@@ -1,0 +1,288 @@
+
+## P1 []
+## **Módulo 4: Correo electrónico y organización de agenda** | ## **Reenviar un mensaje y Calendario** | Persona en una oficina revisando el correo de Outlook en el computador | Comenzar
+
+## P2 []
+# **Introducción** | Ilustración de herramientas digitales de trabajo en pantalla | En esta lección aprenderás a utilizar dos herramientas clave de **Microsoft Outlook** para comunicarte y organizarte en tu trabajo diario.
+
+**Reenviar un mensaje:**
+
+- Qué significa reenviar y en qué se diferencia de responder
+- Cómo reenviar un correo paso a paso
+- Cuándo es correcto reenviar y cuándo no
+- Cómo agregar una nota antes de reenviar
+
+**Calendario de Outlook:**
+
+- Qué es el Calendario y cómo cambiar sus vistas
+- Cómo crear eventos y configurar recordatorios
+- Cómo invitar a personas a una reunión
+- Cómo responder a una invitación desde el calendario
+- Cómo compartir tu calendario
+
+Revisa cada sección con atención. Los temas están diseñados para que puedas aplicarlos desde el primer día en tu trabajo. | ¡Comencemos!
+
+## P3 ['noteTile']
+Una mañana en Distribuidora Cordillera | ### **Una mañana en Distribuidora Cordillera** | Persona mayor trabajando en un computador de oficina con el correo de Outlook en pantalla | Carmen Araya es secretaria de gerencia de **Distribuidora Cordillera**. En la mañana recibe un correo de Hernán Pizarro, de la **jefatura de administración**, con la hoja de ruta de reparto adjunta: el archivo **Hoja\_de\_ruta\_semana\_12.xlsx**.
+
+Matías Leiva, operario de reparto recién ingresado, no estaba en ese correo, pero necesita esa hoja de ruta. Carmen lo reenvía a Matías con una **nota breve**, sin borrar el adjunto.
+
+Después, Carmen agenda en el **Calendario de Outlook** una **reunión de equipo** para el jueves a las 9:00, de 30 minutos, en la sala de reuniones. Invita a Matías Leiva, Rosa Quispe y Tomás Rivas, y configura un **recordatorio de 15 minutos**. | **En esta lección aprenderás a hacer lo mismo que Carmen.** | Siguiente
+
+## P4 ['listTile']
+¿Qué es reenviar un correo? | ## **¿Qué es reenviar un correo?** | **Reenviar** un correo significa tomar un mensaje que ya recibiste y enviárselo a otra persona que no estaba incluida originalmente. La persona que recibe el correo obtiene el contenido completo del mensaje original, incluyendo los archivos adjuntos, si los hay.
+
+Es una herramienta muy útil para **compartir información relevante** con personas de tu equipo o con la jefatura, sin tener que escribir el mismo mensaje desde cero. | ### **¿Para qué se usa reenviar?** | Persona explicando un correo en el computador a otra persona en la oficina | Staircase | Compartir una información que recibiste con alguien de tu equipo | Escalar un correo a la jefatura | Enviar una instrucción o comunicado a personas que no la recibieron | Compartir documentos adjuntos sin volver a adjuntarlos manualmente | Dar continuidad a una conversación con una persona nueva | Siguiente
+
+## P5 ['noteTile', 'tabsTile']
+Responder vs. Reenviar: ¿cuál usar? | ## **Responder vs. Reenviar: ¿cuál usar?** | Muchas personas confunden estas dos opciones. Aunque parecen similares, tienen propósitos muy distintos. Conocer la diferencia te ayudará a comunicarte con mayor precisión y profesionalismo. | Responder | ### ¿Qué hace Responder?
+
+Al hacer clic en **Responder**, el correo se dirige automáticamente a quien te escribió.
+
+**Cuándo usarlo:**
+
+- Cuando quieres contestar una pregunta que te hicieron
+- Cuando necesitas confirmar que recibiste la información
+- Cuando debes dar seguimiento a una conversación existente
+
+**Ejemplo:** La jefatura te pregunta el estado de un informe → usas Responder para contestar directamente.
+
+**Importante:** Al responder, el campo **Para** viene lleno con el remitente y los **archivos adjuntos no se envían**. El asunto cambia a **RE:**. | Reenviar | ### ¿Qué hace Reenviar?
+
+Al hacer clic en **Reenviar**, el correo se prepara para enviarse a una persona nueva que tú eliges, alguien que no recibió el mensaje originalmente.
+
+**Cuándo usarlo:**
+
+- Cuando recibes una información que otra persona del equipo necesita saber
+- Cuando debes escalar un correo a otra área o a la jefatura
+- Cuando quieres compartir un adjunto que ya venía en el correo
+
+**Ejemplo:** Recibes una instrucción de gerencia que debes transmitir a tu equipo → usas Reenviar.
+
+**Importante:** El asunto cambia a **RV:** o **FW:**, el campo **Para queda vacío** para que escribas a la persona nueva y los **archivos adjuntos se conservan**. | Diferencias Clave | ### Comparación rápida
+
+**¿A quién llega?**
+
+- Responder → quien te escribió
+- Reenviar → una persona nueva que tú eliges
+
+**Campo Para**
+
+- Responder → viene lleno con el remitente
+- Reenviar → queda vacío para que escribas a la persona nueva
+
+**Adjuntos**
+
+- Responder → NO se envían
+- Reenviar → SÍ se conservan
+
+**Asunto**
+
+- Responder → agrega **RE:** al inicio
+- Reenviar → agrega **RV:** o **FW:** al inicio | **Regla práctica:** Si la persona ya está en la conversación → usa **Responder**. Si es alguien nuevo que necesita ver el correo → usa **Reenviar**. | Siguiente
+
+## P6 ['customTile', 'flashcardsTile', 'noteTile']
+Cómo reenviar un correo paso a paso | ## **Cómo reenviar un correo paso a paso** | Reenviar un correo en Outlook es un proceso sencillo. Sigue estos pasos y lo harás correctamente desde la primera vez. | reenviar-correo.html | Resumen: | %%En tu **Bandeja de Entrada**, haz clic sobre el correo que deseas reenviar.%%
+
+%%El contenido del mensaje aparecerá en el **Panel de Lectura**.%% | %%**Paso 1**%%
+
+%%**Selecciona el correo**%%
+
+%%¿Qué hago primero para reenviar un mensaje?%% | %%En la barra de herramientas superior, busca el botón **Reenviar** (ícono de flecha hacia adelante).%%
+
+%%Atajo de teclado: **Ctrl + F**%% | %%**Paso 2**%%
+
+%%**Haz clic en Reenviar**%%
+
+%%¿Dónde encuentro el botón para reenviar?%% | %%En el campo **Para:**, escribe el nombre o correo de la persona o personas que deben recibir el mensaje.%%
+
+%%Puedes agregar varias direcciones separadas por punto y coma (;) o usar **CC** para quien solo debe estar informado.%% | %%**Escribe quién lo recibirá**%%
+
+%%¿A quién le envío el correo reenviado?%% | %%Antes del mensaje original, escribe una nota corta que explique **por qué reenvías el correo**.%%
+
+%%Esto le da contexto a la persona que recibe y demuestra profesionalismo. Es opcional pero muy recomendado.%% | %%**Paso 4**%%
+
+%%**Agrega un comentario**%%
+
+%%¿Debo escribir algo antes de reenviar?%% | %%**Antes de enviar, verifica:**%%
+
+%%Que el **archivo adjunto siga en la línea de adjuntos** y no lo borres%%
+
+%%Que la **dirección sea correcta** y tu **nota sea clara**%%
+
+%%Luego haz clic en **Enviar**. El correo llegará con el contenido original y tu nota.%% | %%**Paso 5**%%
+
+%%**Haz clic en Enviar**%%
+
+%%¿Qué verifico antes de enviar?%% | **Atajo útil:** Selecciona el correo y presiona **Ctrl + F** en tu teclado para abrir la ventana de reenvío directamente, sin buscar el botón en la barra. | Siguiente
+
+## P7 ['accordionTile']
+¿Cuándo reenviar y cuándo no? | ## **¿Cuándo reenviar y cuándo no?** | No todo correo debe ser reenviado. Saber cuándo hacerlo — y cuándo no — es parte de una comunicación profesional responsable. Revisa los siguientes casos: | Persona revisando un correo en el computador con atención | **Sí reenviar: Información relevante para otra persona** | Si recibes un correo con **instrucciones, cambios de política o comunicados** que afectan a otra persona o equipo que no fue incluido, reenvíalo para mantenerlos informados. | **Sí reenviar: escalar a la jefatura** | Si recibes un correo que requiere la atención o decisión de la jefatura, reenvíaselo con una nota explicando por qué lo escalas. Esto es parte del flujo normal de trabajo. | **No reenviar: Correos confidenciales** | Nunca reenvíes correos que contengan **información privada, datos personales o documentos confidenciales** sin autorización expresa. Hacerlo puede ser una falta grave o un problema legal. | **No reenviar: Cadenas de correos largas sin contexto** | Si el correo tiene muchas respuestas encadenadas y la información no es clara, no lo reenvíes sin antes **resumir o aclarar** lo que la persona necesita saber. | **No reenviar: Correos de origen dudoso o spam** | Si recibes un correo sospechoso, con enlaces desconocidos o de remitentes que no reconoces, **no lo reenvíes**. Podría ser phishing o malware que se propagaría a otros. | Siguiente
+
+## P8 ['flashcardsTile', 'tableTile']
+Reenviar con una nota | ## **Reenviar con una nota** | Cuando reenvías un correo, es una buena práctica agregar un comentario al inicio del mensaje para explicar por qué lo estás compartiendo. Esto le da contexto a la persona que recibe el correo y demuestra profesionalismo. | ### ¿Cómo se ve un reenvío con nota? | | **Sección** | **Contenido** |
+| --- | --- |
+| **Cuerpo del correo** (la nota de Carmen) | Hola, Matías:<br><br>Te reenvío la hoja de ruta de esta semana que envió Hernán Pizarro. Va adjunta en el archivo Excel. Revísala antes del jueves.<br><br>Saludos,  <br>**Carmen** |
+| **Mensaje reenviado** (correo original) | ---- Mensaje reenviado ----  <br>**De:** Hernán Pizarro (hernan.pizarro@cordillera.cl)  <br>**Para:** Carmen Araya (carmen.araya@cordillera.cl)  <br>**Asunto:** Hoja de ruta semana 12  <br>**Adjunto:** Hoja\_de\_ruta\_semana\_12.xlsx | | El asunto del correo que envía Carmen empieza con **RV:** (o **FW:**), que indica que es un reenvío. | ### **Frases útiles para iniciar un reenvío** | %%Úsala cuando compartes información general que otra persona debe conocer, aunque no requiera acción inmediata.%% | %%**Quiero que estés al tanto de esta información...**%% | %%Úsala cuando la acción depende de la persona que recibe el correo. Le dejas claro que debe hacer algo con esa información.%% | %%**Te reenvío este correo para tu gestión...**%% | %%Úsala cuando reenvías una instrucción de la jefatura y quieres que la persona que recibe preste atención especial.%% | %%**Por favor toma nota de lo indicado por...**%% | %%Úsala cuando reenvías algo a la jefatura que requiere su autorización o punto de vista antes de continuar.%% | %%**Escalo este correo para tu conocimiento y decisión...**%% | Siguiente
+
+## P9 ['questionTile']
+Práctica: reenviar | ### **Práctica: reenviar** | Pon a prueba lo que aprendiste sobre reenviar. **Esta práctica no cuenta para tu nota**: sirve para que te asegures de entender bien la diferencia antes de la evaluación. | Reenviar el correo a Valentina con una nota breve | Correcto. Reenviar envía el mensaje a una persona nueva, conserva el archivo adjunto y la nota explica por qué se lo envías. | Responder el correo y escribir el nombre de Valentina | Responder solo devuelve el correo a quien lo envió y el adjunto no se envía. Valentina no recibiría la lista de precios. | Escribir un correo nuevo sin el archivo adjunto | Sin el adjunto, Valentina no recibiría la lista de precios, y se perdería el mensaje original. Reenviar lo resuelve en un paso. | Imprimir la lista y dejarla en su escritorio | Imprimir no es necesario: Valentina necesita el archivo en su correo para poder usarlo. Reenviar es más rápido y práctico. | ### Rosa Quispe recibió un correo con la lista de precios adjunta y Valentina Soto, de ventas, también la necesita. ¿Qué debe hacer Rosa? | Siguiente
+
+## P10 []
+Calendario en Outlook | ## **Calendario en Outlook** | En este tema aprenderás a utilizar el **Calendario de Outlook** para organizar tu tiempo, crear eventos, invitar a personas de tu equipo, configurar recordatorios y coordinar reuniones. | Siguiente
+
+## P11 ['listTile']
+¿Qué es el Calendario de Outlook? | ## **¿Qué es el Calendario de Outlook?** | Vista de la semana del Calendario de Outlook con reuniones de colores | ### El Calendario de Outlook
+
+Es una herramienta integrada dentro de Outlook que te permite **organizar tu tiempo de trabajo** de manera visual. Funciona como una agenda digital donde puedes:
+
+- Crear eventos, reuniones y citas
+- Programar recordatorios automáticos
+- Ver tu agenda por día, semana o mes
+- Invitar a personas de tu equipo a reuniones
+- Compartir tu disponibilidad con otros
+
+Accedes a él desde la barra de navegación izquierda de Outlook, haciendo clic en el ícono de **Calendario**. | ### **¿Por qué es importante usar el Calendario?** | Bulleted | Evitas olvidar reuniones o compromisos importantes | Coordinas con tu equipo sin conflictos de horario | Recibes alertas automáticas antes de cada evento | Tienes una visión clara de tu semana de trabajo | Puedes ver la disponibilidad de las personas de tu equipo | Mejora tu productividad y puntualidad | Siguiente
+
+## P12 ['noteTile', 'tabsTile']
+Las vistas del Calendario | ## **Las vistas del Calendario** | Outlook te permite ver tu calendario de distintas maneras según tus necesidades del momento. Puedes cambiar la vista en cualquier momento con los botones **Día**, **Semana** y **Mes** de la pestaña **Inicio** o **Vista** de la barra de herramientas, y el botón **Hoy** te lleva de vuelta al día actual. | Día | Vista Día del calendario de Outlook con actividades por horas | ### Vista Día
+
+Muestra todas las actividades programadas para **un solo día**, divididas por horas desde la mañana hasta la noche.
+
+**Cuándo usarla:**
+
+- Cuando tienes un día muy cargado de reuniones
+- Para ver en detalle cada hora de tu jornada
+- Para identificar tiempo libre disponible
+
+**Cómo acceder:** Clic en **Día** en la pestaña **Inicio** o **Vista** de la barra de herramientas. | Semana laborable | Vista Semana laborable del calendario de Outlook, de lunes a viernes | ### Vista Semana laborable
+
+Muestra de **lunes a viernes**, sin los días de fin de semana. Es la vista más utilizada en el trabajo.
+
+**Cuándo usarla:**
+
+- Para planificar tu semana laboral de un vistazo
+- Para coordinar reuniones sin chocar horarios
+- Para visualizar tu carga de trabajo
+
+**Cómo acceder:** Clic en **Semana laborable** en la pestaña **Inicio** o **Vista**. | Semana | Vista Semana del calendario de Outlook, de lunes a domingo | ### Vista Semana
+
+Muestra todos los días de la **semana completa**, de **lunes a domingo**, en columnas paralelas.
+
+**Cuándo usarla:**
+
+- Cuando también necesitas ver tus actividades del fin de semana
+- Para revisar tu semana completa de un vistazo
+- Para planificar compromisos fuera del horario laboral
+
+**Cómo acceder:** Clic en **Semana** en la pestaña **Inicio** o **Vista**. | Mes | Vista Mes del calendario de Outlook con el mes completo en cuadrícula | ### Vista Mes
+
+Muestra todos los días del **mes en una cuadrícula**, similar a un calendario físico de pared.
+
+**Cuándo usarla:**
+
+- Para tener una perspectiva general del mes
+- Para identificar semanas con más o menos actividad
+- Para planificar con anticipación eventos o vacaciones
+
+**Cómo acceder:** Clic en **Mes** en la pestaña **Inicio** o **Vista** de la barra de herramientas. | **Recomendación:** Usa la **Vista Semana laborable** como tu vista principal del día a día. Te muestra de lunes a viernes con suficiente detalle para planificar sin abrumarte. | Siguiente
+
+## P13 ['customTile', 'processTile']
+Cómo crear un evento en el Calendario | ## **Cómo crear un evento en el Calendario** | Crear un evento en el Calendario de Outlook es muy sencillo. Puede ser una reunión, una cita personal, un recordatorio de entrega o cualquier actividad que quieras registrar en tu agenda. | calendario-evento.html | ### Resumen | ## Abre el Calendario
+
+En la barra de navegación izquierda de Outlook, haz clic en el ícono de **Calendario** (ícono de cuadrícula o agenda). Esto abrirá la vista de tu calendario. | ## Haz clic en "Nuevo evento"
+
+En la esquina superior izquierda, haz clic en **+ Nuevo evento** o **Nueva cita**. También puedes hacer doble clic directamente sobre el día y hora que deseas en la vista del calendario. | ## Completa los detalles
+
+Se abrirá un formulario donde puedes escribir el **título del evento**, la **fecha**, la **hora de inicio y fin**, y la **ubicación** (presencial o en línea). | ## Agrega una descripción
+
+En el cuerpo del evento puedes agregar **notas, materiales o instrucciones** que las personas invitadas deben conocer antes de la reunión. Esta información también les llegará con la invitación. | ## Guarda o envía
+
+Si es solo para ti, haz clic en **Guardar**. Si quieres invitar a personas, haz clic en **Enviar** después de agregar sus correos en el campo de personas invitadas. | Siguiente
+
+## P14 ['accordionTile', 'noteTile']
+Invitar a personas a una reunión | ## **Invitar a personas a una reunión** | Una de las funciones más útiles del Calendario de Outlook es la posibilidad de **enviar invitaciones de reunión** directamente desde la agenda. Las personas invitadas recibirán un correo con todos los detalles y podrán aceptar, rechazar o proponer otro horario. | Persona enviando una invitación de reunión desde el calendario de Outlook | ### **¿Cómo invito personas a una reunión?** | **Campo 'Invitar personas' o 'Para:'** | Al crear la reunión, encontrarás un campo llamado **Invitar personas** o **Para:**. Escribe el nombre o correo de la persona que deseas invitar. Outlook buscará automáticamente en tus contactos.
+
+Con el campo **Opcional** puedes diferenciar a las personas cuya presencia es obligatoria de las que solo deben estar informadas. | **Verificar disponibilidad con el Asistente de programación** | Outlook incluye el **Asistente de programación** que muestra, en una cuadrícula, los horarios libres y ocupados de las personas invitadas. Así puedes elegir un horario donde todas estén disponibles sin necesidad de preguntar. | **¿Qué recibe la persona invitada?** | La persona invitada recibirá un **correo de invitación** con el título, la fecha, la hora y la descripción de la reunión. Desde ese correo puede responder con **Aceptar**, **Provisional**, **Rechazar** o **Proponer nueva hora**. | **Ver quién aceptó la reunión** | Una vez enviada la invitación, puedes abrir el evento en tu calendario para ver el **estado de respuesta** de cada persona invitada: si aceptó, rechazó o aún no ha respondido. | **Importante:** Antes de programar una reunión, usa el Asistente de programación para verificar que todas las personas invitadas tengan el horario disponible. Evitarás conflictos y reprogramaciones innecesarias. | Siguiente
+
+## P15 ['noteTile', 'tabsTile']
+Responder a una invitación desde el calendario | ## **Responder a una invitación** | Cuando alguien te invita a una reunión, la invitación llega a tu correo y también aparece en tu calendario. Mientras no respondas, el evento se muestra en **gris claro** o con **rayas**.
+
+Abre el evento en el calendario y elige una de estas opciones: | Aceptar | ### Aceptar
+
+La reunión queda **confirmada en tu agenda**, con su hora y sus detalles.
+
+Es la respuesta correcta cuando sabes que podrás asistir. | Provisional | ### Provisional
+
+Marcas que **quizás asistas**: todavía no lo sabes o esperas confirmar otra cosa.
+
+El evento queda en tu calendario, pero quien organiza la reunión sabe que tu asistencia no está garantizada. | Rechazar | ### Rechazar
+
+El evento **se quita de tu calendario** y quien organiza la reunión sabe que no podrás asistir.
+
+Si puedes, agrega un comentario breve explicando el motivo. | Proponer nueva hora | ### Proponer nueva hora
+
+Sugieres **otro horario** a quien organiza la reunión.
+
+Úsala cuando el horario te queda mal pero quieres asistir. Quien organizó la reunión decide si acepta el cambio. | **Al responder puedes:** enviar la respuesta con un comentario, enviarla sin comentario o solo guardarla sin enviarla.
+
+**Consejo:** responde pronto, así quien organiza la reunión sabe con cuántas personas cuenta. | **Ejemplo:** Matías Leiva recibe la invitación a la reunión del jueves que le envió Carmen Araya. Abre el evento en su calendario y hace clic en **Aceptar**. La reunión queda confirmada en su agenda. | Siguiente
+
+## P16 ['listTile', 'timelineTile']
+Configurar un recordatorio | ## **Configurar un recordatorio** | Los **recordatorios** son alertas automáticas que Outlook te envía antes de que comience un evento. Son clave para asegurarte de llegar puntual a las reuniones y no olvidar compromisos importantes. | ### **¿Cuánto tiempo de anticipación configurar?** | 5 minutos antes | ### Reuniones cortas o internas
+
+Ideal para llamadas rápidas o conversaciones breves con tu equipo. Te da tiempo suficiente para abrir la aplicación o sala de reunión. | 15 minutos antes | ### Reuniones de trabajo habituales
+
+El tiempo estándar recomendado. Te permite cerrar lo que estás haciendo, revisar la agenda de la reunión y llegar puntual. | 1 hora antes | ### Reuniones con preparación requerida
+
+Ideal cuando debes preparar una presentación, reunir datos o revisar documentos antes de la reunión. | 1 día antes | ### Fechas de entrega o eventos importantes
+
+Perfecto para no olvidar una fecha límite, un evento especial o una tarea que debe estar lista al día siguiente. | ### **¿Cómo elegir el recordatorio?** | Formulario de evento de Outlook con el menú de recordatorio abierto | Numbered | Abre el evento que ya creaste en el Calendario | Busca el campo **Recordatorio** (usualmente muestra "15 minutos" por defecto) | Haz clic en el menú desplegable y elige el tiempo de anticipación que necesitas | Guarda o actualiza el evento. El recordatorio quedará activado automáticamente | Siguiente
+
+## P17 ['accordionTile', 'carouselTile']
+Compartir tu calendario | ## **Compartir tu calendario** | Outlook te permite **compartir tu calendario** con personas de tu equipo para que puedan ver tu disponibilidad. Esto facilita la coordinación de reuniones y evita que se programen eventos en horarios en que ya tienes compromisos. | Dos personas del equipo revisando un calendario compartido en el computador | **¿Cómo comparto mi calendario?** | 1. Abre el **Calendario**.
+2. Haz clic en **Compartir** (o clic derecho sobre tu calendario y **Compartir**).
+3. Escribe el nombre o correo de la persona.
+4. Elige el nivel de permiso, por ejemplo **Puede ver cuando estoy ocupado**.
+5. Haz clic en **Compartir** o **Enviar**. | **¿Qué niveles de permiso puedo dar?** | Outlook ofrece distintos niveles al compartir:
+
+- **Puede ver cuando estoy ocupado:** Básico, solo libre/ocupado
+- **Puede ver los títulos y las ubicaciones:** Nivel intermedio
+- **Puede ver todos los detalles:** Acceso completo
+- **Puede editar:** La otra persona puede agregar o modificar eventos en tu calendario | **¿Cómo veo el calendario de otra persona?** | Si una persona de tu equipo compartió su calendario contigo, encontrarás su agenda en la sección **Otros calendarios** en el panel izquierdo del Calendario de Outlook. Puedes activarlo o desactivarlo con un clic para comparar horarios. | **Buenas prácticas al compartir** | - Solo comparte tu calendario con las personas que necesitan coordinarse contigo
+- Usa el nivel de permiso mínimo necesario para proteger tu privacidad
+- Mantén los títulos de tus eventos claros para que las demás personas puedan interpretar tu disponibilidad correctamente | ### **Carrusel: Usos frecuentes del Calendario compartido** | Jefatura revisando un calendario compartido en el computador para coordinar una reunión | **Coordinar reuniones de equipo** sin preguntar persona por persona cuándo tienen tiempo libre. | Equipo de trabajo viendo el calendario de la semana proyectado en la sala de reuniones | **Planificar la semana del equipo** identificando días con menos carga de eventos. | Persona bloqueando tiempo de trabajo en su calendario de Outlook | **Bloquear tiempo de trabajo** para que otros sepan que no estás disponible en ese horario. | Siguiente
+
+## P18 ['questionTile']
+Práctica: Calendario | ### **Práctica: Calendario** | Pon a prueba lo que aprendiste sobre el Calendario. **Esta práctica no cuenta para tu nota**: sirve para que llegues con seguridad a la evaluación. | Anotarlo en un papel pegado en la pantalla | Un papel se puede perder o pasar por alto. El Calendario tiene una función pensada justo para avisarte antes de cada evento. | Pedir a alguien del equipo que se lo recuerde | Depender de otra persona es arriesgado: esa persona también puede olvidarse. Outlook puede avisarte solo. | Revisar el calendario cada cinco minutos | Revisar cada cinco minutos interrumpe tu trabajo y no es necesario: el recordatorio aparece solo a la hora que elijas. | Configurar un recordatorio en el evento | Correcto. El recordatorio del evento envía un aviso con la anticipación que elijas, por ejemplo 15 minutos antes, para preparar los documentos con calma. | ### Tomás Rivas tiene una reunión el lunes a las 10:00 y quiere que Outlook le avise antes para preparar sus documentos. ¿Qué debe hacer? | Siguiente
+
+## P19 []
+## **¡Pon a prueba lo que aprendiste!** | Ha llegado el momento de demostrar lo que aprendiste **en esta lección**. Pondrás a prueba tus conocimientos sobre el **reenvío de mensajes** — cuándo usarlo, cómo hacerlo con una nota y su archivo adjunto — y el **Calendario de Outlook** — sus vistas, la creación de eventos, los recordatorios, las invitaciones y cómo responder a una invitación. | Persona concentrada frente al computador en una oficina | Esta evaluación tiene **5 preguntas** basadas en situaciones prácticas del trabajo: una de **opción múltiple**, una de **relacionar**, una de **clasificar**, una de **ordenar** y una de **respuesta corta**.
+
+**Recuerda:**
+
+- **Lee cada pregunta con calma** antes de responder.
+- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.
+- Cada pregunta incluye una retroalimentación que te ayudará a reforzar lo aprendido. | Comenzar evaluación
+
+## P20 ['questionTile']
+Evaluación: Pregunta 1 | ## **Pregunta 1** | Responder | La respuesta solo vuelve a quien envió el correo y no incluye el adjunto. Matías no recibiría el archivo. | Responder a todos | Solo llega a quienes ya estaban en el correo original, y Matías no estaba. No le llegaría nada. | Reenviar | Reenviar permite escribir a una persona nueva y conserva el archivo adjunto del mensaje original. | Nuevo correo | Habría que adjuntar otra vez el archivo y se perdería el mensaje original. Reenviar lo hace todo en un paso. | Revisa la sección «Responder vs. Reenviar: ¿cuál usar?» de esta lección. | ### Carmen recibió un correo de la jefatura con un archivo adjunto. Matías no estaba en ese correo y necesita el archivo. ¿Qué opción debe usar Carmen?
+
+## P21 ['matchingTile']
+Evaluación: Pregunta 2 | ## **Pregunta 2** | Envía un correo recibido a una persona nueva | Reenviar | Muestra tus actividades de lunes a domingo | Vista Semana | Aviso que aparece antes de un evento | Recordatorio | Respuesta a una invitación cuando quizás asistas | Provisional | Muestra los horarios libres y ocupados de las personas invitadas | Asistente de programación | ### Relaciona cada función con su descripción correcta.
+
+## P22 ['sortingTile']
+Evaluación: Pregunta 3 | ## **Pregunta 3** | Clasifica cada acción según corresponda a **Reenviar un mensaje** o al **Calendario**. Arrastra cada elemento a la categoría correcta. | Escribir una nota arriba del mensaje original | Conservar el archivo adjunto | Agregar un nuevo destinatario en Para | Reenviar un mensaje | Elegir la vista Mes | Configurar un recordatorio de 15 minutos | Aceptar una invitación de reunión | Calendario
+
+## P23 ['rankingTile']
+Evaluación: Pregunta 4 | ## **Pregunta 4** | Abrir el Calendario | Hacer clic en Nuevo evento | Escribir el título, la fecha y la hora | Agregar a las personas invitadas | Elegir el recordatorio y hacer clic en Enviar | El orden correcto es: abrir el Calendario → Nuevo evento → escribir título, fecha y hora → agregar a las personas invitadas → elegir el recordatorio y enviar. Revisa la sección «Cómo crear un evento en el Calendario». | ### Ordena los siguientes pasos para **crear una reunión en el Calendario** de Outlook, del primero al último, arrastrando cada elemento a su posición correcta. | ¡Muy bien! Conoces el proceso completo para crear una reunión en el Calendario.
+
+## P24 ['shortAnswerTile']
+Evaluación: Pregunta 5 | ## **Pregunta 5** | Hola, Rosa: te reenvío el inventario adjunto para que lo revises antes del viernes. Saludos. Agrego la nota para que sepa por qué le llega el correo y qué debe hacer con el archivo. | Hola, Rosa: te reenvío el inventario adjunto para que lo revises antes del viernes. Saludos. La nota sirve para que sepa por qué le llega el correo y qué debe hacer. | ¡Muy bien! Escribiste una nota clara, con saludo, motivo y tarea, y explicaste que la nota da contexto a la persona que recibe el correo. | Hola Rosa, te lo reenvío. | Tu nota tiene saludo, pero falta decir por qué reenvías el correo o qué debe hacer Rosa con el adjunto. Además, falta explicar por qué la nota es útil: da contexto a quien recibe. | No hace falta escribir nada. | Sin nota, la persona que recibe el correo no tiene contexto: no sabe por qué le llega ni qué debe hacer con el adjunto. Escribe una nota breve con saludo y motivo. | ### Escribe la nota breve que agregarías al reenviar a Rosa Quispe un correo con el inventario adjunto, y explica por qué es útil agregar esa nota. | La respuesta debe incluir dos partes: (1) una nota de reenvío con saludo, el motivo del reenvío o lo que la persona debe hacer con el archivo adjunto (por ejemplo, revisarlo antes de una fecha), y (2) una explicación de que la nota da contexto a la persona que recibe: le dice por qué le llega el correo y qué debe hacer. Califica CORRECTO si la respuesta incluye ambas partes. Califica PARCIAL si la nota está bien pero falta la explicación de por qué es útil, o si la explicación existe pero la nota es muy incompleta. Califica INCORRECTO si no incluye nota, dice que no hace falta escribir nada, o no explica la utilidad de la nota.
+
+## P25 []
+Trofeo dorado con confeti celebrando el logro alcanzado | # ¡Felicitaciones!
+
+Has completado esta lección. Ahora sabes reenviar un correo con una nota y su archivo adjunto, y usar el Calendario de Outlook para cambiar de vista, crear eventos, poner recordatorios, invitar a otras personas y responder invitaciones.
+
+**¡Nos vemos en la siguiente lección!**

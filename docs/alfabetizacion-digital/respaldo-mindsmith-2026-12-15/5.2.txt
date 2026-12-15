@@ -1,0 +1,167 @@
+
+## P1 []
+## **Módulo 5: Videollamadas, nueva forma de comunicación** | ## **Compartir pantalla con o sin llamada** | Persona sonriente frente a un computador portátil durante una videollamada | Comenzar
+
+## P2 []
+# **Introducción** | Ilustración de un monitor iluminado rodeado de formas geométricas y líneas de circuito | En esta lección aprenderás a utilizar la función de **compartir pantalla en Microsoft Teams** de manera efectiva y profesional. Explorarás los siguientes temas:
+
+- **¿Qué es compartir pantalla?** Conceptos básicos y cuándo utilizarlo.
+- **Con llamada vs. sin llamada:** diferencias y casos de uso para cada modalidad.
+- **Qué puedes compartir:** pantalla completa, ventanas específicas, PowerPoint Live y pizarra virtual.
+- **Dar control a otra persona participante:** cómo ceder y recuperar el control de tu pantalla.
+- **Preparación y buenas prácticas:** pasos previos para compartir con confianza y de forma ordenada.
+- **Anotaciones y múltiples monitores:** herramientas avanzadas para presentaciones más dinámicas.
+- **Problemas frecuentes:** cómo identificarlos y resolverlos rápidamente.
+
+Revisa cada sección con atención. Los temas están diseñados para construir tu conocimiento paso a paso. | ¡Comencemos!
+
+## P3 []
+¿Qué es compartir pantalla? | ## **¿Qué significa compartir pantalla?** | Dos personas mirando una presentación en la pantalla de un portátil | <span color="#040404">**Compartir pantalla** significa mostrar en tiempo real lo que está en tu monitor a otras personas que están en la misma llamada o reunión.</span>
+
+<span color="#040404">Cuando compartes tu pantalla, las demás personas participantes pueden ver exactamente lo que tú estás viendo: documentos, presentaciones, páginas web, programas o cualquier archivo abierto.</span>
+
+**<span color="#040404">¿Para qué sirve?</span>**
+
+- <span color="#040404">Presentar informes o documentos</span>
+- <span color="#040404">Explicar procesos paso a paso</span>
+- <span color="#040404">Mostrar cómo usar un programa</span>
+- <span color="#040404">Revisar información de forma colaborativa</span> | Siguiente
+
+## P4 ['tabsTile']
+Con llamada vs sin llamada | ## **¿Cuándo compartir pantalla: con o sin llamada?** | <span color="#040404">Teams permite compartir pantalla en dos situaciones distintas. Entiende cuál aplica mejor según lo que necesitas hacer.</span> | Con llamada o reunión | Es la opción más común. Mientras estás en una videollamada o reunión, puedes mostrar tu pantalla a todas las personas participantes en tiempo real.
+
+**Casos de uso:**
+
+- Presentar un informe ante tu equipo
+- Explicar cómo usar un sistema o programa
+- Revisar un documento compartido
+- Capacitar al equipo de trabajo de forma remota
+
+**Ventaja:** Puedes hablar y mostrar al mismo tiempo, lo que facilita la explicación. | Sin llamada (solo chat) | También puedes compartir tu pantalla directamente desde el chat, sin necesitar una llamada previa. Teams iniciará automáticamente una sesión de video para la transmisión.
+
+**Casos de uso:**
+
+- Mostrar algo rápidamente sin programar una reunión
+- Resolver una duda puntual con una persona de tu equipo
+- Cuando una llamada formal no es necesaria
+
+**Cómo hacerlo:** En el chat, haz clic en el ícono de pantalla o en los tres puntos y selecciona **Compartir pantalla**. | Siguiente
+
+## P5 ['customTile', 'processTile']
+Compartir pantalla durante una llamada | ## **Paso a paso: compartir pantalla durante una llamada** | Sigue estos pasos para compartir tu pantalla de manera correcta mientras estás en una llamada o reunión activa en Teams. | compartir-pantalla-teams.html | ### Resumen | ## Únete a la llamada o reunión
+
+Abre Teams y accede a la llamada o reunión que ya está en curso o que tú iniciaste. | ## Haz clic en "Compartir contenido"
+
+En la barra de controles de la llamada (parte inferior), haz clic en el ícono de una flecha apuntando hacia arriba sobre un rectángulo. Este es el botón **Compartir contenido**. | ## Elige qué compartir
+
+Aparecerá un panel con opciones:
+
+- **Pantalla completa:** muestra todo lo que hay en tu monitor
+- **Ventana:** comparte solo una aplicación específica
+- **Pestaña de navegador:** muestra solo una pestaña del navegador
+- **PowerPoint:** comparte directamente una presentación | ## Selecciona tu opción
+
+Haz clic en la opción que prefieras. Las demás personas participantes verán inmediatamente lo que seleccionaste. Aparecerá un borde rojo alrededor de lo que estás compartiendo. | ## Detén el uso compartido
+
+Cuando termines, haz clic nuevamente en el botón de compartir y selecciona **Detener uso compartido**. Tu pantalla dejará de ser visible para los demás. | Siguiente
+
+## P6 ['hotButtonTile']
+Qué puedes compartir en Teams | ## **¿Qué puedes compartir durante una llamada?** | <span color="#040404">Teams te ofrece varias opciones para compartir exactamente lo que necesitas sin mostrar información innecesaria. Explora cada botón para conocer sus usos.</span> | Panel Compartir contenido de Teams con sus opciones | Comparte todo lo que aparece en tu pantalla. Las personas participantes verán absolutamente todo lo que hagas, incluyendo notificaciones. Úsalo cuando necesitas navegar entre varias aplicaciones. | Pantalla completa (Escritorio) | Comparte solo una aplicación abierta (por ejemplo, solo Excel o solo Word). Los demás no verán el resto de tu pantalla. Ideal para mantener la privacidad. | Ventana específica | Muestra únicamente una pestaña específica de tu navegador web. Perfecto para presentar páginas web sin mostrar otras pestañas abiertas. | Pestaña del navegador | Presenta directamente un archivo de PowerPoint desde OneDrive o tu computador. Las personas participantes pueden avanzar las diapositivas de forma independiente para ver lo que necesitan. | PowerPoint Live | Siguiente
+
+## P7 ['noteTile']
+Compartir pantalla sin llamada | ## **Cómo compartir pantalla sin iniciar una llamada** | Persona frente al computador con el chat de Teams abierto | <span color="#040404">Puedes compartir tu pantalla directamente desde un chat sin necesidad de programar una reunión:</span>
+
+1. <span color="#040404">Abre el **chat** con la persona o grupo con quien quieres compartir</span>
+2. <span color="#040404">En la barra de herramientas del chat, busca el ícono de **pantalla compartida** (puede estar en los tres puntos **...**)</span>
+3. <span color="#040404">Haz clic en **Compartir pantalla**</span>
+4. <span color="#040404">Teams iniciará automáticamente una sesión de video</span>
+5. <span color="#040404">Selecciona qué quieres compartir y haz clic para comenzar</span>
+
+<span color="#040404">La otra persona recibirá una notificación para ver tu pantalla.</span> | **Dato importante:** Cuando compartes pantalla sin una llamada activa, Teams inicia una sesión de video básica. No tienes acceso a todas las funciones de una reunión formal, pero es ideal para consultas rápidas con tu equipo de trabajo. | Siguiente
+
+## P8 ['processTile']
+Dar control de tu pantalla a otro | ## **Dar control de tu pantalla a otra persona participante** | <span color="#040404">Teams permite que le entregues el control de tu pantalla a otra persona participante, para que pueda interactuar con ella como si estuviera en tu computador. Esto es muy útil para soporte técnico o trabajo colaborativo.</span> | Dos personas colaborando frente a un portátil | ## Paso 1: Inicia el uso compartido
+
+Comienza compartiendo tu pantalla como ya aprendiste. Asegúrate de que la otra persona pueda verla. | ## Paso 2: Haz clic en "Dar control"
+
+En la barra superior que aparece al compartir, verás la opción **Dar control**. Haz clic en ella. | ## Paso 3: Selecciona a la persona
+
+Aparecerá una lista de las personas participantes. Haz clic en el nombre de la persona a quien quieres dar el control. | ## Paso 4: La persona recibe el control
+
+La persona elegida podrá mover el mouse y hacer clic en tu pantalla. Verás un cursor con su nombre moviéndose. | ## Paso 5: Recupera el control
+
+En cualquier momento puedes hacer clic en **Recuperar control** para volver a tener el control exclusivo de la pantalla. | Siguiente
+
+## P9 ['listTile', 'noteTile']
+Preparación antes de compartir pantalla | ## **Prepárate antes de compartir tu pantalla** | <span color="#040404">Antes de compartir tu pantalla en una reunión profesional, es importante hacer algunos ajustes para proteger tu privacidad y dar una imagen ordenada.</span> | Checkbox | Cierra o minimiza aplicaciones y archivos que no vayas a utilizar en la presentación | Desactiva las notificaciones emergentes del sistema (correos, mensajes, alertas) | Organiza tu escritorio para que solo estén visibles los archivos relevantes | Abre previamente los documentos, páginas web o presentaciones que vas a mostrar | Verifica que el archivo que vas a mostrar esté actualizado y guardado | Asegúrate de tener buena conexión a internet para evitar interrupciones | **Recuerda:** Al compartir pantalla completa, los demás pueden ver TODO lo que aparece en tu pantalla, incluyendo notificaciones de mensajes personales, correos o archivos abiertos. Por eso es fundamental prepararte con anticipación. | Siguiente
+
+## P10 ['accordionTile']
+PowerPoint Live en Teams | ## **PowerPoint Live: presenta con más impacto** | Persona presentando diapositivas en una videoconferencia | <span color="#040404">**PowerPoint Live** es una función especial de Teams que permite presentar directamente un archivo .pptx sin necesidad de abrirlo en tu computador.</span>
+
+**<span color="#040404">Ventajas de PowerPoint Live:</span>**
+
+- <span color="#040404">Las personas participantes pueden ver las notas de quien presenta (si se les permite)</span>
+- <span color="#040404">Cada persona participante puede navegar las diapositivas de forma independiente</span>
+- <span color="#040404">Quien presenta puede ver las notas en privado mientras presenta</span>
+- <span color="#040404">No necesitas tener PowerPoint instalado</span>
+- <span color="#040404">Funciona directamente desde OneDrive o el computador</span> | **¿Cómo usar PowerPoint Live?** | 1. Durante la reunión, haz clic en **Compartir contenido**
+2. Selecciona **Examinar** y elige tu archivo PowerPoint
+3. El archivo se cargará directamente en la reunión
+4. Usa las flechas para avanzar las diapositivas
+5. Las personas participantes verán las diapositivas en tiempo real | **¿Qué pueden ver las personas participantes?** | Las personas participantes ven las diapositivas en pantalla completa. Si quien presenta lo permite, también pueden avanzar por su cuenta y ver las notas de quien presenta. | **¿Dónde debo tener guardado el archivo?** | El archivo puede estar en **OneDrive** (recomendado) o en tu computador. Si está en OneDrive, se carga más rápido y no afecta el rendimiento de tu equipo. | Siguiente
+
+## P11 ['listTile', 'noteTile']
+Anotaciones durante la presentación | ## **Hacer anotaciones mientras compartes pantalla** | <span color="#040404">Teams incluye una herramienta de anotación que permite dibujar o destacar elementos sobre la pantalla compartida en tiempo real. Es muy útil para señalar información importante.</span> | Pyramid | Mientras compartes tu pantalla, busca el ícono de **lápiz** en la barra superior que aparece al compartir | Haz clic en **Anotar** para activar las herramientas de dibujo | Usa el **lápiz** para dibujar líneas o círculos que señalen información importante | Usa el **resaltador** para marcar texto o zonas específicas con color | Usa el **borrador** para eliminar las anotaciones que ya no necesitas | Las demás personas participantes también pueden agregar anotaciones si quien presenta lo permite | **Consejo:** Las anotaciones son temporales y desaparecen cuando detienes el uso compartido. Si necesitas conservarlas, toma una captura de pantalla antes de detener. | Siguiente
+
+## P12 ['listTile', 'noteTile']
+Pizarra virtual en Teams | ## **La pizarra virtual de Teams (Whiteboard)** | Pizarra digital colaborativa con diagramas y notas adhesivas | <span color="#040404">**Microsoft Whiteboard** es una pizarra digital integrada en Teams que permite a todas las personas participantes de una reunión escribir, dibujar y colaborar en tiempo real sobre un lienzo compartido.</span> | ### **<span color="#f8f0f0">¿Cómo abrirla?</span>** | Staircase | Durante la reunión, haz clic en **Compartir contenido** | Selecciona **Pizarra de Microsoft Whiteboard** | Se abrirá un lienzo en blanco visible para todos | Cualquier persona participante puede dibujar, escribir o pegar notas | <span color="rgb(4, 4, 4)">**Ideal para:** Lluvias de ideas, esquemas, mapas mentales y planificación colaborativa.</span> | Siguiente
+
+## P13 ['flashcardsTile']
+Problemas frecuentes al compartir pantalla | ## **Problemas frecuentes y cómo solucionarlos** | <span color="#040404">Al compartir pantalla pueden presentarse algunas dificultades técnicas. Conocer las soluciones te ahorrará tiempo y evitará interrupciones en tus reuniones.</span> | %%Verifica que seas **Presentador** en la reunión. Las personas asistentes no tienen acceso a esta función por defecto. Pide a quien organiza que te otorgue el rol de presentador.%% | **El botón de compartir pantalla no aparece** | %%Esto suele ocurrir por conexión lenta. Prueba compartir solo una **ventana específica** en lugar de la pantalla completa. También verifica que tu conexión a internet sea estable.%% | **Los demás ven la pantalla en negro o borrosa** | %%Detén el uso compartido y vuelve a iniciarlo. Si el problema persiste, cierra aplicaciones innecesarias para liberar memoria de tu computador.%% | **La pantalla compartida se congela** | %%Cuando compartes un video, activa la opción **Incluir audio del sistema** que aparece en el panel de compartir. Esta opción transmite el sonido de tu computador.%% | **El audio del video no se escucha al compartir** | %%Sal de la reunión y vuelve a entrar. Si el problema sigue, verifica tu conexión a internet y que Teams esté actualizado a la última versión.%% | **No puedo ver lo que comparten** | Siguiente
+
+## P14 ['accordionTile']
+Compartir con múltiples monitores | ## **Usar múltiples monitores al compartir pantalla** | <span color="#040404">Si trabajas con más de un monitor conectado a tu computador, Teams te permite elegir cuál de ellos compartir. Esta función es muy útil para mantener privacidad o tener más espacio de trabajo.</span> | Escritorio con dos monitores: uno con una presentación y otro con una videollamada | **Cómo elegir el monitor** | Cuando haces clic en **Compartir contenido** y seleccionas **Escritorio (pantalla completa)**, Teams mostrará una vista previa de cada monitor conectado.
+
+Haz clic en el monitor que deseas compartir. El borde rojo aparecerá solo alrededor de ese monitor. | **Ventaja de múltiples monitores** | Si tienes dos monitores:
+
+- **Monitor 1:** compártelo con las personas participantes (muestra la presentación)
+- **Monitor 2:** úsalo para ver el chat, las notas de quien presenta y la lista de personas participantes sin que los demás lo vean
+
+Esta configuración es ideal para reuniones largas y presentaciones profesionales. | **Sin segundo monitor** | No te preocupes. Puedes compartir **solo la ventana** de la aplicación que necesitas sin mostrar el resto de tu pantalla. Esto te da privacidad similar a tener un segundo monitor. | Siguiente
+
+## P15 ['carouselTile']
+Buenas prácticas al compartir pantalla | ## **Buenas prácticas al compartir pantalla** | Compartir pantalla de forma efectiva requiere más que saber dónde hacer clic. Estas prácticas te ayudarán a dar presentaciones más claras y profesionales. | Pantalla de portátil ordenada con un solo documento abierto | **Ordena tu escritorio:** Cierra todo lo que no vayas a usar. Una pantalla limpia proyecta profesionalismo y evita distracciones. | Pantalla con las notificaciones silenciadas | **Silencia las notificaciones:** Activa el modo 'No molestar' para evitar que aparezcan mensajes privados durante tu presentación. | Persona ajustando la resolución de pantalla | **Ajusta la resolución:** Una resolución alta puede dificultar la lectura para las personas participantes con pantallas pequeñas. Prueba con 1280x720. | Persona hablando a la cámara durante una videollamada | **Habla mientras compartes:** No te limites a mostrar la pantalla en silencio. Explica lo que haces para que los demás puedan seguirte. | Siguiente
+
+## P16 ['flashcardsTile']
+Resumen - Compartir pantalla | ## **Resumen: compartir pantalla en Teams** | <span color="#040404">Repasa los conceptos clave de esta sección con las siguientes tarjetas. Da vuelta cada tarjeta para ver la respuesta.</span> | Es mostrar en tiempo real lo que aparece en tu monitor a las demás personas participantes de una llamada o reunión. | **¿Qué significa compartir pantalla?** | Pantalla completa, ventana específica, pestaña del navegador, presentación PowerPoint Live o pizarra Whiteboard. | **¿Qué opciones tienes al compartir en Teams?** | Haz clic en 'Dar control' en la barra superior de la pantalla compartida y selecciona el nombre de la persona participante. | **¿Cómo das el control de tu pantalla a otra persona participante?** | Cerrar aplicaciones innecesarias, silenciar notificaciones, organizar el escritorio y tener abiertos los archivos que vas a mostrar. | **¿Qué debes hacer antes de compartir tu pantalla?** | Es una función de Teams que permite presentar un archivo .pptx directamente en la reunión, sin necesidad de tenerlo abierto en tu computador. | **¿Qué es PowerPoint Live?** | Siguiente
+
+## P17 []
+## **¡Pon a prueba lo que aprendiste!** | Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre **compartir pantalla en Microsoft Teams**: qué es y cuándo usarlo, las diferencias entre compartir con y sin llamada, las distintas opciones disponibles (pantalla completa, ventanas, PowerPoint Live y pizarra virtual), cómo dar control a otra persona participante, la preparación previa, el uso de anotaciones, múltiples monitores y las buenas prácticas para compartir de forma profesional. | Persona frente al computador concentrada resolviendo una tarea | Esta evaluación está compuesta por preguntas de selección múltiple basadas en situaciones prácticas relacionadas con compartir pantalla en Teams. Cada pregunta evalúa tu comprensión sobre los temas trabajados en la lección.
+
+**Recuerda:**
+
+- **Lee cada pregunta con calma** antes de responder.
+- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.
+- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido. | Comenzar Evaluación
+
+## P18 ['questionTile']
+Pregunta 1 | ## **Pregunta 1** | La cámara web como contenido compartido | ¡Correcto! La cámara web no se puede compartir como pantalla. Puedes mostrar tu video, pero no usarla como contenido de pantalla compartida. | El escritorio completo (pantalla completa) | Incorrecto: esta opción sí está disponible en Compartir contenido; el escritorio completo es una opción disponible al compartir contenido en Teams. | Una ventana de aplicación específica | Incorrecto: esta opción sí está disponible en Compartir contenido; puedes seleccionar una ventana específica para compartir sin mostrar el resto del escritorio. | La pizarra de Microsoft Whiteboard | Incorrecto: esta opción sí está disponible en Compartir contenido; la pizarra de Whiteboard se puede compartir como opción de contenido compartido. | Durante una videollamada en Teams, ¿cuál de las siguientes opciones **no** está disponible al hacer clic en "Compartir contenido"?
+
+## P19 ['matchingTile']
+Pregunta 2 | ## **Pregunta 2** | Muestra todo lo que aparece en tu monitor, incluyendo notificaciones y otras ventanas abiertas. | Pantalla completa | Comparte solo un programa específico sin exponer el resto del escritorio. | Ventana de aplicación | Permite ver las notas de quien presenta mientras compartes la presentación y el público puede navegar las diapositivas. | PowerPoint Live | Espacio colaborativo donde todas las personas participantes pueden dibujar, escribir y pegar notas en tiempo real. | Pizarra de Whiteboard | Relaciona cada opción de uso compartido con su descripción correcta.
+
+## P20 ['sortingTile']
+Pregunta 3 | ## **Pregunta 3** | Arrastra cada acción a la categoría que corresponde: **Antes de compartir pantalla** o **Durante la presentación**. | Cerrar ventanas y notificaciones innecesarias | Probar el audio y el video | Verificar el fondo virtual o el entorno visible | Antes de compartir pantalla | Usar la función de anotaciones sobre la pantalla | Dar control de la pantalla a otra persona participante | Activar el modo Presentador en PowerPoint Live | Durante la presentación
+
+## P21 ['rankingTile']
+Pregunta 4 | ## **Pregunta 4** | Inicia el uso compartido de pantalla desde "Compartir contenido" | Haz clic en "Dar control" en la barra superior de uso compartido | Selecciona el nombre de la persona participante en la lista desplegable | La persona participante recibe el control y puede interactuar con tu pantalla | Haz clic en "Recuperar control" para volver a tener el control exclusivo | El orden correcto es: iniciar el uso compartido → hacer clic en Dar control → seleccionar a la persona participante → la persona recibe el control → recuperar el control cuando sea necesario. | Ordena los pasos para dar control de tu pantalla a otra persona participante en Teams, **del primero al último**. | ¡Excelente! Conoces a la perfección el proceso para ceder y recuperar el control de tu pantalla.
+
+## P22 ['shortAnswerTile']
+Pregunta 5 | ## **Pregunta 5** | Con PowerPoint Live puedes ver tus notas de quien presenta mientras compartes la presentación, sin que los demás las vean. | Respuesta completa que identifica la ventaja clave de privacidad de las notas. | No se ve toda la pantalla, solo la presentación. | Correcto, pero incompleto. Hay más ventajas como las notas de quien presenta o la navegación independiente del público. | No hay diferencia, es lo mismo que compartir la pantalla. | Incorrecto. PowerPoint Live ofrece ventajas exclusivas como las notas de quien presenta y la navegación independiente del público. | ¿Cuál es la principal ventaja de usar **PowerPoint Live** en Teams frente a compartir la pantalla completa durante una presentación? | La respuesta debe mencionar al menos una ventaja de PowerPoint Live: ver las notas de quien presenta sin que los demás las vean, que el público puede navegar las diapositivas de forma independiente, mayor privacidad al no mostrar el escritorio completo, o mejor calidad de visualización para las personas participantes.
+
+## P23 []
+Trofeo dorado con confeti | # ¡Felicitaciones!
+
+Has completado esta lección. Ahora sabes cómo **compartir pantalla en Teams**: elegir qué compartir, hacerlo con o sin llamada, usar PowerPoint Live, la pizarra virtual, dar control a otras personas participantes y aplicar buenas prácticas para una presentación profesional.
+
+**¡Nos vemos en la siguiente lección!**

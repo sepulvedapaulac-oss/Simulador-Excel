@@ -1,0 +1,171 @@
+
+## P1 []
+## **<span color="rgb(245, 243, 243)">Módulo 2: </span>Herramientas Básicas De Microsoft 365** | ## **Planilla de Cálculo** | Persona trabajando con una hoja de cálculo de Excel en su computador | Comenzar
+
+## P2 []
+# **Introducción** | Un escritorio de oficina moderno y minimalista con una computadora que muestra los íconos de Microsoft Word, Excel y PowerPoint en la pantalla. | En esta lección aprenderás a usar **Microsoft Excel**, una herramienta esencial para organizar información y realizar cálculos de forma automática.
+
+Recorrerás los siguientes temas:
+
+- **La interfaz de Excel:** celdas, filas, columnas, hojas de cálculo y barra de fórmulas.
+- **Entrada y formato de datos:** cómo ingresar texto y números, seleccionar celdas y aplicar formatos como moneda o porcentaje.
+- **Fórmulas y funciones:** operaciones aritméticas básicas y el uso de SUMA, PROMEDIO y Autosuma.
+- **Organización de datos:** cómo ordenar y filtrar información para encontrar lo que necesitas.
+- **Guardar y cerrar:** cómo conservar tu trabajo de forma segura.
+
+Puedes avanzar a tu propio ritmo y volver a revisar cualquier sección cuando lo necesites. Aprovecha cada ejemplo y explora los elementos interactivos: son la mejor forma de afianzar lo aprendido. | Comenzar
+
+## P3 []
+## **Conociendo la Interfaz de Excel** | Dominar el espacio de trabajo de Excel es el primer paso para gestionar tus datos de forma eficaz. La interfaz está diseñada para que puedas organizar, calcular y analizar información de manera intuitiva. Comprender sus componentes clave te permitirá trabajar más rápido y con mayor precisión, convirtiendo los datos en decisiones informadas. | Interfaz de Excel en un monitor, con la cuadrícula, las pestañas de hojas y la barra de fórmulas | Antes de comenzar a trabajar con datos y números, es importante conocer **cómo es Excel y cómo se organiza su espacio de trabajo**.  
+Excel puede parecer complejo al principio, pero al igual que otros programas de Office, su funcionamiento se basa en elementos simples que se repiten. | Siguiente
+
+## P4 ['videoTile']
+## **Primeros Pasos en Excel** | En este video conocerás **qué es Excel y para qué se utiliza**.  
+Verás cómo abrir el programa y comprenderás su función principal como herramienta para **organizar información y realizar cálculos automáticos**. | Siguiente
+
+## P5 ['videoTile']
+## **Pantalla principal en Excel** | En este video se explica la **pantalla principal de Excel**.  
+Aprenderás a identificar los elementos básicos de la interfaz, como filas, columnas y celdas, que son la base para trabajar dentro de una planilla.
+
+Reconocer estos elementos es fundamental, ya que **todo el trabajo en Excel se realiza dentro de esta estructura**. | Siguiente
+
+## P6 ['noteTile']
+## **Resumen: Conociendo Excel** | En las páginas anteriores aprendiste los fundamentos de Microsoft Excel: cómo está organizada su interfaz, qué son las celdas, filas y columnas, y cómo la barra de fórmulas te ayuda a ver y editar el contenido de cada celda. También exploraste cómo Excel organiza los datos dentro de hojas de cálculo que forman un libro de trabajo. | Notebook con Excel abierto junto a un cuaderno con notas y un lápiz, sobre un escritorio blanco | ### Este resumen te ayudará a consolidar todo lo aprendido antes de continuar. | ### La cuadrícula de Excel
+
+Todo en Excel ocurre dentro de una cuadrícula formada por **filas**, **columnas** y **celdas**. Las columnas se identifican con letras (A, B, C...) y las filas con números (1, 2, 3...). Cada celda tiene una dirección única —como **B3**— y es el lugar donde ingresas tus datos. | Cuadrícula de Excel con la celda B3 destacada | Barra de fórmulas de Excel con la fórmula =SUMA(B2:B5) | ### La Barra de Fórmulas
+
+Ubicada sobre la cuadrícula, la **Barra de Fórmulas** muestra el contenido real de la celda activa. Si una celda muestra **150**, la barra puede revelar que en realidad contiene `=100+50`. Es aquí donde escribes y editas todas tus fórmulas. | ### Hojas y Libros de Trabajo
+
+Un archivo de Excel se llama **libro de trabajo** y puede contener varias **hojas de cálculo**, cada una visible como una pestaña en la parte inferior. Esto te permite organizar distintos conjuntos de datos en un mismo archivo sin mezclarlos. | Pestañas de hojas Enero, Febrero y Marzo en la parte inferior de la ventana de Excel | **¿Para qué sirve Excel?** Registrar datos, ordenar listas, controlar gastos y realizar cálculos automáticos. Si modificas un valor, Excel actualiza todos los resultados de inmediato. | Siguiente
+
+## P7 ['hotButtonTile']
+## **Explora la interfaz de Excel** | Haz clic en cada punto para conocer los elementos principales de la pantalla. | Ventana de Excel con la cinta de opciones, la barra de fórmulas y la cuadrícula con datos de ejemplo | La **Cinta de opciones** contiene todas las herramientas organizadas en pestañas como Inicio, Insertar y Datos. Desde aquí accedes a formatos, fórmulas y opciones de visualización. | Cinta de opciones (Ribbon) | Muestra el contenido real de la celda activa. Si la celda muestra un número, aquí puedes ver la fórmula que lo genera, como `=SUMA(A1:A5)`. | Barra de Fórmulas | Las letras **A, B, C...** identifican cada columna vertical de la cuadrícula. Son parte de la dirección de cada celda. | Encabezados de Columnas | Los números **1, 2, 3...** identifican cada fila horizontal. Junto con la letra de la columna forman la dirección única de cada celda, como **C4**. | Números de Fila | La cuadrícula principal donde ingresas y visualizas tus datos: texto, números o fórmulas. Cada celda es una unidad independiente. Ej: 20% | Área de Celdas | Siguiente
+
+## P8 ['tabsTile']
+## **Entrada y Formato de Datos en Excel** | Trabajar con datos en Excel implica tres habilidades básicas que usarás constantemente: **ingresar la información** correctamente en cada celda, **seleccionar** las celdas que necesitas para aplicar cambios, y **darles formato** para que tus datos sean más claros y fáciles de leer.
+
+Explora cada pestaña para aprender cómo hacerlo paso a paso. | Hoja de cálculo de Excel con celdas resaltadas y valores en formato de moneda y porcentaje | Ingresar Datos | ### ¿Cómo ingresar datos?
+
+Ingresar información en Excel es tan simple como hacer clic en una celda y comenzar a escribir. Puedes introducir **texto**, **números**, **fechas** o **fórmulas**.
+
+- **Texto:** Para etiquetas como nombres, descripciones o categorías.
+- **Números:** Para cualquier valor cuantitativo como ventas, cantidades o precios.
+
+Una vez que hayas escrito tu dato, presiona la tecla **Enter** para confirmar y moverte a la celda de abajo, o presiona **Tab** para moverte a la celda de la derecha. | Seleccionar Celdas | ### Métodos de Selección
+
+Seleccionar las celdas correctas es el primer paso para aplicar cualquier formato, fórmula o función.
+
+- **Seleccionar una celda:** Simplemente haz clic en la celda que te interesa.
+- **Seleccionar un rango de celdas:** Haz clic en la primera celda del rango, mantén presionado el botón del ratón y arrástralo hasta la última celda que quieras incluir.
+- **Seleccionar celdas no contiguas:** Mantén presionada la tecla **Ctrl** (o **Cmd** en Mac) mientras haces clic en cada una de las celdas que deseas seleccionar. | Formato de Celdas | ### Da vida a tus datos
+
+El formato adecuado hace que tus datos no solo se vean mejor, sino que también sean más fáciles de entender. Desde la pestaña **Inicio**, puedes acceder a las herramientas de formato más comunes.
+
+- **Color de Relleno:** Usa el ícono del bote de pintura para cambiar el color de fondo de las celdas y así destacar información clave, como un resultado positivo o una advertencia.
+- **Bordes:** Aplica bordes para estructurar visualmente tus datos, creando tablas claras y definidas.
+- **Formato de Número:** Convierte números simples en formatos específicos para darles contexto, como **Moneda ($)** para un informe de gastos o **Porcentaje (%)** para mostrar el crecimiento de las ventas. | Siguiente
+
+## P9 ['tabsTile']
+## **Cálculos Simples con Fórmulas** | Una de las funciones más importantes de Excel es la posibilidad de **realizar cálculos de forma automática**. Para esto se utilizan las **fórmulas**, que son instrucciones simples que le indican al programa qué operación debe realizar.
+
+Una fórmula en Excel **siempre comienza con el signo igual (=)**.  
+Este signo le dice al programa que no se trata solo de un texto o un número, sino de un cálculo.
+
+Por ejemplo, si en una celda escribimos `=2+2` y presionamos Enter, Excel mostrará el resultado del cálculo en lugar de la operación escrita. | Celdas de Excel con números y fórmulas, y un gráfico de barras de fondo | Operaciones Aritméticas | ### Realiza cálculos directos en cualquier celda.
+
+Puedes usar Excel como una calculadora. Simplemente escribe el signo de igual (=) seguido de tu cálculo.
+
+**Ejemplos prácticos:**
+
+- Para sumar dos números: `=15+28`
+- Para calcular un descuento: `=150*0.20`
+- Para encontrar la diferencia: `=C4-D4`
+
+Esto es ideal para cálculos rápidos que no involucran grandes conjuntos de datos. | Funciones SUMA y PROMEDIO | ### Analiza rangos de datos de forma eficiente.
+
+Las funciones te permiten realizar cálculos complejos en un rango de celdas rápidamente.
+
+- **Función `SUMA`:** Se usa para sumar todos los números en un rango. Por ejemplo, `=SUMA(B2:B50)` sumará todos los valores desde la celda B2 hasta la B50. Es perfecta para totalizar ventas mensuales o gastos.
+- **Función `PROMEDIO`:** Calcula el promedio de los números en un rango. Por ejemplo, `=PROMEDIO(C2:C12)` te dará la calificación promedio de una lista de exámenes. | La Herramienta Autosuma | ### Ahorra tiempo y reduce errores.
+
+La herramienta **Autosuma** (representada por el símbolo griego sigma: **Σ**) es un atajo increíblemente útil.
+
+1. Selecciona la celda vacía justo debajo de una columna de números o a la derecha de una fila.
+2. Haz clic en el botón **Autosuma** en la pestaña "Inicio".
+3. Excel insertará automáticamente la función `SUMA` con el rango correcto. ¡Solo presiona Enter!
+
+Esta herramienta simplifica la tarea de sumar columnas o filas enteras con un solo clic. | Siguiente
+
+## P10 ['accordionTile']
+## **Organizando y Guardando en Excel** | Saber cómo organizar tus datos en Excel es tan crucial como introducirlos correctamente. Cuando trabajas con grandes conjuntos de datos, ordenarlos y filtrarlos te permite encontrar información específica, identificar tendencias y analizar subconjuntos de datos de manera eficiente. Además, guardar tu trabajo de forma adecuada asegura que no pierdas tu progreso y puedas volver a él en cualquier momento. | Cinta de opciones de Excel con la pestaña Datos y los botones Ordenar y Filtro | Ordenar Datos | ### ¿Qué es?
+
+La función de ordenar te permite reorganizar filas de datos basándose en el contenido de una o más columnas. Puedes ordenar en orden **ascendente** (A a Z, del 1 al 100) o **descendente** (Z a A, del 100 al 1).
+
+**¿Por qué es útil?** Es ideal para clasificar rápidamente una lista, como organizar al personal por apellido, productos por precio o fechas en orden cronológico.
+
+**¿Cómo se usa?**
+
+1. Selecciona una celda en la columna que deseas ordenar.
+2. Ve a la pestaña **Datos**.
+3. Haz clic en el icono **AZ** para ordenar de forma ascendente o **ZA** para ordenar de forma descendente. | Filtros Básicos | ### ¿Qué es?
+
+Los filtros te permiten ocultar temporalmente las filas que no cumplen con ciertos criterios que estableces, mostrando solo el subconjunto de datos que te interesa analizar.
+
+**¿Por qué es útil?** Es perfecto para enfocarte en datos específicos sin eliminar el resto. Por ejemplo, puedes filtrar para ver solo las ventas de una región particular o los productos de una categoría específica.
+
+**¿Cómo se usa?**
+
+1. Selecciona el rango de datos que quieres filtrar.
+2. Ve a la pestaña **Datos** y haz clic en **Filtro**.
+3. Aparecerán flechas desplegables en cada encabezado de columna. Haz clic en una flecha para seleccionar los criterios de filtrado. | Guardar Libros de Trabajo | ### ¿Qué es?
+
+Guardar es el proceso de almacenar tu libro de trabajo de Excel como un archivo en tu computadora o en la nube (como OneDrive) para poder acceder a él más tarde.
+
+**¿Por qué es útil?** Evita la pérdida de datos por un cierre inesperado y te permite compartir tu trabajo con otros, así como continuar editándolo en el futuro. Es una acción fundamental.
+
+**¿Cómo se usa?**
+
+1. Ve a la pestaña **Archivo**.
+2. Selecciona **Guardar** o **Guardar como**.
+3. Elige una ubicación, dale un nombre a tu archivo y haz clic en **Guardar**. | ### El Arte de Guardar: Guardar vs. Guardar Como
+
+Aunque parecen similares, **Guardar** y **Guardar como** tienen propósitos distintos y es clave conocer la diferencia.
+
+- **Guardar (Ctrl + G):** Utiliza este comando para actualizar el archivo existente con los últimos cambios que has realizado. Si es la primera vez que guardas el documento, actuará como "Guardar como".
+- **Guardar como (F12):** Utiliza este comando cuando necesites crear una nueva copia del archivo, cambiarle el nombre, guardarlo en una ubicación diferente o cambiar el tipo de archivo (por ejemplo, de .xlsx a .pdf). | Siguiente
+
+## P11 ['videoTile']
+## **Guardar y cerrar un libro** | Guardar correctamente tu trabajo es uno de los hábitos más importantes al usar Excel. En este video aprenderás a **guardar un libro de trabajo** para conservar todos los datos y cambios realizados, y a **cerrarlo** de forma segura una vez que hayas terminado.
+
+Conocer la diferencia entre **Guardar** y **Guardar como** te permitirá mantener tus archivos organizados y evitar la pérdida de información. | Siguiente
+
+## P12 []
+## **¡Pon a prueba lo que aprendiste!** | Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre la **interfaz de Excel**, el **ingreso y formato de datos**, el uso de **fórmulas y funciones**, la **organización de información** con filtros y ordenamiento, y cómo **guardar y cerrar un libro de trabajo**. | Persona frente a un computador, concentrada en resolver una tarea | Esta evaluación está compuesta por preguntas basadas en los contenidos de la lección. Cada pregunta refleja situaciones prácticas del uso de Excel en el día a día.
+
+**Recuerda:**
+
+- **Lee cada pregunta con calma** antes de responder.
+- Puedes volver a revisar los contenidos de la lección si lo necesitas antes de comenzar.
+- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido. | Comenzar Evaluación
+
+## P13 ['questionTile']
+Pregunta 1 | ## **Pregunta 1** | La pestaña de hoja de cálculo | Las pestañas permiten navegar entre hojas, pero no muestran el contenido de una celda. | El encabezado de columna | Los encabezados de columna solo muestran las letras que identifican cada columna (A, B, C...), no el contenido de las celdas. | La Barra de Fórmulas | Correcto. La Barra de Fórmulas muestra el contenido real de la celda activa, incluyendo las fórmulas como =SUMA(A1:A5). | La cinta de opciones | La cinta de opciones contiene las herramientas del programa organizadas en pestañas, no muestra el contenido de las celdas. | Recuerda: la Barra de Fórmulas está ubicada sobre la cuadrícula y revela lo que realmente contiene cada celda. | ¿Qué elemento de la interfaz de Excel muestra el contenido real de una celda, incluyendo las fórmulas que generan un resultado? | Excelente. La Barra de Fórmulas es clave para trabajar con datos y fórmulas en Excel.
+
+## P14 ['matchingTile']
+Pregunta 2 | ## **Pregunta 2** | Calcula el total de un rango de valores, ej: =SUMA(B2:B10) | Función SUMA | Unidad básica de Excel con dirección única como A1 o B3 | Celda | Atajo que inserta automáticamente la función SUMA en el rango correcto | Autosuma | Archivo de Excel que puede contener múltiples hojas de cálculo | Libro de trabajo | Oculta temporalmente filas que no cumplen un criterio seleccionado | Filtro | Relaciona cada concepto de Excel con su descripción correcta.
+
+## P15 ['sortingTile']
+Pregunta 3 | ## **Pregunta 3** | Lee cada acción y arrástrala a la categoría que corresponde: **Ingresar datos** o **Formatear celdas**. Cuando hayas clasificado todas, haz clic en comprobar para ver tu resultado. | Hacer clic en una celda y escribir texto | Presionar Enter para confirmar y bajar a la celda siguiente | Presionar Tab para moverse a la celda de la derecha | Ingresar datos | Aplicar color de relleno para destacar información clave | Cambiar el formato de número a Moneda ($) o Porcentaje (%) | Agregar bordes para estructurar visualmente los datos | Formatear celdas
+
+## P16 ['rankingTile']
+Pregunta 4 | ## **Pregunta 4** | Elegir la ubicación donde se guardará el archivo | Ir a la pestaña Archivo en la cinta de opciones | Hacer clic en el botón Guardar | Seleccionar la opción Guardar como | Escribir un nombre para el archivo | El orden correcto es: Archivo → Guardar como → elegir ubicación → nombrar el archivo → Guardar. Seguir este proceso asegura que el archivo quede almacenado correctamente. | Ordena los siguientes pasos para guardar un libro de trabajo en Excel por primera vez, desde el primero hasta el último. | Perfecto. Conocer el proceso completo de guardado te evitará perder tu trabajo en el futuro.
+
+## P17 ['shortAnswerTile']
+Pregunta 5 | ## **Pregunta 5** | La función PROMEDIO calcula el valor medio de un rango de celdas. Por ejemplo, =PROMEDIO(C2:C10) calcula el promedio de los valores entre C2 y C10. | PROMEDIO sirve para calcular el promedio de un rango. Por ejemplo =PROMEDIO(A1:A5) suma todos los valores y los divide entre la cantidad. | Respuesta completa con definición y ejemplo correcto. | Sirve para sumar números en Excel. | Confunde PROMEDIO con SUMA. PROMEDIO calcula el valor medio, no la suma total. | Calcula el promedio de celdas como =PROMEDIO(B1:B10). | Incluye un buen ejemplo pero no explica qué significa calcular el promedio. | Explica con tus propias palabras para qué sirve la función PROMEDIO en Excel y escribe un ejemplo de cómo se usaría. | El estudiante debe mencionar que PROMEDIO calcula el valor medio o promedio de un conjunto de datos, e incluir un ejemplo con la sintaxis correcta usando un rango de celdas.
+
+## P18 []
+Trofeo dorado con una estrella y confeti | # ¡Felicitaciones!
+
+Has completado esta lección. Ahora conoces la interfaz de Excel, sabes ingresar y formatear datos, puedes realizar cálculos con fórmulas y funciones, organizar información con filtros, y guardar tus libros de trabajo con confianza.
+
+**¡Nos vemos en la siguiente lección!**

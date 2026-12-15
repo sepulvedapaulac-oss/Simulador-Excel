@@ -1,0 +1,236 @@
+
+## P1 []
+## **Módulo 4: Correo electrónico y organización de agenda** | ## **Redactando un correo electrónico** | Persona escribiendo un correo formal en su portátil | Comenzar
+
+## P2 []
+# **Introducción** | Ilustración de un mundo digital colorido con un monitor y símbolos de comunicación | En esta lección aprenderás a redactar correos electrónicos de manera profesional en **Microsoft Outlook**. Los temas que cubriremos son:
+
+- Cuándo y cómo abrir un nuevo correo
+- Uso correcto de los campos PARA, CC y CCO
+- Cómo escribir un buen asunto y estructurar el cuerpo del mensaje
+- Adjuntar archivos, dar formato al texto y configurar tu firma
+- Envío a múltiples destinatarios, borradores, errores comunes y tipos de correos laborales
+
+Revisa cada sección con atención. Los temas están diseñados para construir tu conocimiento paso a paso. | ¡Comencemos!
+
+## P3 []
+¿Cuándo Redactar un Correo? | ## **¿Cuándo es Apropiado Redactar un Correo Electrónico?** | Dos personas del equipo revisando un documento en un portátil | ### El correo electrónico es la herramienta ideal cuando necesitas:
+
+- **Comunicar algo de manera formal** y dejar registro escrito
+- **Enviar documentos, informes o archivos** adjuntos
+- **Llegar a múltiples personas** con el mismo mensaje
+- **Coordinar con personas** de otras áreas o empresas
+- **Confirmar acuerdos o decisiones** tomadas en reuniones
+
+A diferencia de una llamada telefónica o un mensaje de chat, el correo queda **guardado permanentemente** y puede consultarse en cualquier momento. | Siguiente
+
+## P4 ['customTile']
+Cómo Abrir la Ventana de Redacción | ## **Cómo Abrir la Ventana de Nuevo Correo** | A continuación encontrarás un simulador interactivo. Sigue cada paso indicado en pantalla para practicar cómo abrir una nueva ventana de redacción en Outlook. | paso_nuevo_correo_outlook.html | Siguiente
+
+## P5 ['hotButtonTile']
+El Campo Para: A Quién Envías el Correo | ## **El Campo PARA: ¿A Quién Va Dirigido tu Correo?** | ### Consejo práctico
+
+Antes de hacer clic en **Enviar**, verifica siempre el campo **PARA** para confirmar que estás enviando el correo a la persona correcta. Un error en el destinatario puede causar que información confidencial llegue a quien no corresponde. | ### <span color="#f8f0f0">Haz clic en cada botón de la imagen para conocer la función de los campos del correo.</span> | Captura de la ventana de redacción de un correo nuevo en Outlook, con los campos PARA, CC y CCO señalados | Aquí escribes el **correo del destinatario principal**, la persona a quien va dirigido el mensaje. Empieza a escribir el nombre y Outlook buscará automáticamente en tus contactos. Puedes agregar múltiples destinatarios separando las direcciones con punto y coma (;). | Campo PARA (To) | Agrega aquí a quienes deben **estar informados** del correo pero no son los responsables de responder. Todos los destinatarios pueden ver quiénes están en CC. | Campo CC (Con Copia) | Similar al CC, pero estos destinatarios **no son visibles** para los demás. Si el campo CCO no aparece, haz clic en la opción CCO en la pestaña Opciones de la ventana de redacción. | Campo CCO (Con Copia Oculta) | Siguiente
+
+## P6 ['listTile', 'tableTile']
+Cómo Redactar un Buen Asunto | ## **Cómo Escribir un Asunto Efectivo** | El asunto es lo primero que ve la persona destinataria. Un buen asunto **determina si el correo se leerá rápido o se ignorará**. Observa la diferencia entre asuntos poco efectivos y asuntos claros: | | **Asunto Poco Efectivo** | **Asunto Claro y Efectivo** |
+| --- | --- |
+| Hola | Reunión de equipo — Jueves 15 de mayo, 10:00 am |
+| Información | Solicitud de vacaciones — María García — Junio 2025 |
+| Urgente | URGENTE: Aprobación requerida — Contrato proveedor XYZ |
+| Consulta | Consulta sobre proceso de liquidación de nómina |
+| Archivo adjunto | Informe mensual de ventas — Abril 2025 | | ### <span color="#f8f0f0">Recomendaciones para un Buen Asunto</span> | Pyramid | **Sé específico**: incluye el tema principal, nombres relevantes o fechas cuando aplique. | **Sé breve**: entre 5 y 10 palabras es suficiente. Los asuntos muy largos se cortan en la vista de la bandeja. | **Indica la acción esperada**: si necesitas una respuesta urgente, úsalo en el asunto. | **Evita asuntos en blanco**: un correo sin asunto puede parecer spam o irrelevante. | Siguiente
+
+## P7 ['processTile']
+Estructura del Cuerpo del Correo | ## **Estructura del Cuerpo de un Correo Profesional** | Un correo laboral bien estructurado tiene cuatro partes esenciales. Conocerlas te ayudará a escribir mensajes claros, respetuosos y efectivos desde el primer intento. | Mujer revisando un documento impreso con notas en su escritorio | ### 1. Saludo
+
+Comienza siempre con un saludo formal:
+
+- *Estimado/a [Nombre]:*
+- *Buen día, [Nombre]:*
+- *Cordial saludo, [Nombre]:*
+
+Evita comenzar directamente con el contenido sin saludar. | ### 2. Introducción o contexto
+
+En 1 o 2 oraciones, explica **por qué estás escribiendo** o a qué tema hace referencia el correo. Ejemplo: *Me permito escribirle para hacerle llegar el informe correspondiente al mes de abril.* | ### 3. Desarrollo del mensaje
+
+Esta es la parte principal. Incluye toda la información relevante de manera **clara, ordenada y concisa**. Usa párrafos cortos o listas con viñetas cuando sea necesario para facilitar la lectura. | ### 4. Cierre y despedida
+
+Termina el correo con una frase de cierre y tu firma. Ejemplos:
+
+- *Quedo atento/a a cualquier inquietud.*
+- *Agradezco su colaboración.*
+- *Sin otro particular, me despido cordialmente.* | Siguiente
+
+## P8 ['accordionTile', 'customTile']
+Cómo Adjuntar Archivos a un Correo | ## **Cómo Adjuntar Archivos a tu Correo** | A continuación te presentamos nuestro simulador interactivo para que aprendas cómo adjuntar archivos a un correo en Outlook. | adjuntar_archivos_outlook.html | ### Resumen | Método 1: Botón Adjuntar archivo | En la ventana de redacción, busca el botón **Adjuntar archivo** (ícono de clip) en la barra de herramientas. Al hacer clic, se abrirá el explorador de archivos. Busca y selecciona el archivo que deseas adjuntar y haz clic en **Insertar** o **Abrir**. | Método 2: Arrastrar y soltar | Abre la carpeta donde está el archivo en tu computador, **haz clic en el archivo y arrástralo** directamente al área del cuerpo del correo en Outlook. El archivo se adjuntará automáticamente. | Adjuntar desde OneDrive | Si el archivo está en **OneDrive** (la nube de Microsoft), puedes adjuntarlo directamente sin descargarlo. Haz clic en el botón de adjuntar y selecciona *Examinar en la nube*. Esto es útil para archivos grandes. | ¿Cuánto puede pesar un archivo adjunto? | La mayoría de cuentas corporativas permiten adjuntos de hasta **25 MB por correo**. Si tu archivo es más grande, Outlook puede ofrecerte enviarlo como enlace de OneDrive. Para varios archivos, considera comprimirlos en un archivo ZIP. | Siguiente
+
+## P9 ['noteTile', 'tableTile']
+Ejemplo de Correo Profesional Completo | ## **Ejemplo de un Correo Profesional Completo** | A continuación, encontrarás un ejemplo real de cómo debe verse un correo profesional. Observa cómo se aplican las cuatro partes de la estructura que acabas de aprender. | | **Campo** | **Detalle** |
+| --- | --- |
+| **Para** | ana.rodriguez@empresa.com |
+| **CC** | gerencia@empresa.com |
+| **Asunto** | Solicitud de aprobación — Compra de materiales de oficina — Mayo 2025 |
+| **Cuerpo del mensaje** | Estimada Ana:<br><br>Espero que se encuentre bien. Me permito escribirle para solicitar su aprobación en la compra de materiales de oficina para el mes de mayo:<br><br>• Resmas de papel (10 unidades) • Bolígrafos (2 cajas) • Carpetas archivadoras (5 unidades)<br><br>El costo total estimado es de $85.000. Adjunto la cotización del proveedor para su revisión.<br><br>Agradezco de antemano su gestión y quedo atenta a cualquier observación.<br><br>Cordialmente, <br><br><br><br>**Laura Martínez** Auxiliar Administrativa \| <br><br>Área de Compras Tel: +56973760000 | | Nota: Observa que el correo incluye saludo inicial, contexto claro, información organizada en lista, cierre cordial y firma completa con nombre, cargo y teléfono. | Siguiente
+
+## P10 ['accordionTile']
+Formato del Texto en el Correo | ## **Cómo Dar Formato al Texto de tu Correo** | Outlook incluye herramientas de formato similares a las de Word. Usarlas con moderación hace que tu correo sea **más fácil de leer**. Aprende qué función tiene cada opción de formato. | **Negrita, Cursiva, Subrayado** | ### Negrita, Cursiva y Subrayado
+
+- **Negrita (Ctrl+N)**: Resalta palabras clave o información importante. Úsala con moderación.
+- *Cursiva (Ctrl+K)*: Para títulos de documentos, términos técnicos o énfasis suave.
+- Subrayado (Ctrl+S): Generalmente se evita en correos porque puede confundirse con un enlace.
+
+**Recomendación:** No uses más de uno o dos elementos de formato por párrafo. | **Listas y Viñetas** | ### Listas con Viñetas y Numeradas
+
+Cuando tienes varios elementos o pasos que mencionar, **usar listas es mucho más claro** que escribirlos todos en una sola oración larga.
+
+**Lista con viñetas**: Para elementos que no tienen un orden específico. **Lista numerada**: Para pasos o procedimientos que deben seguirse en orden. | **Fuente y Tamaño** | ### Tamaño y Tipo de Fuente
+
+Para correos corporativos, lo más profesional es mantener:
+
+- **Fuente**: Calibri, Arial o Times New Roman
+- **Tamaño**: 11 o 12 puntos para el cuerpo del texto
+- **Color**: Negro o gris oscuro sobre fondo blanco
+
+Evita fuentes decorativas, tamaños muy grandes y colores llamativos. | **Fondos y Temas** | ### Fondos y Temas de Color
+
+Outlook permite agregar **fondos de color o papelería decorativa**, pero en el entorno laboral se recomienda **no usarlos** porque:
+
+- Pueden dificultar la lectura
+- Algunos clientes de correo no los muestran correctamente
+- Dan una apariencia poco profesional
+
+Mantén siempre un **fondo blanco y texto oscuro**. | Siguiente
+
+## P11 ['processTile']
+Configurar la Firma del Correo | ## **Tu Firma de Correo: La Tarjeta de Presentación Digital** | Tarjeta de presentación junto al teclado de un portátil | La firma de correo aparece **automáticamente al final de cada mensaje** que envías. Es tu identificación profesional. | ### ¿Qué debe incluir tu firma?
+
+- **Nombre completo**
+- **Cargo o posición**
+- **Departamento o área**
+- **Nombre de la empresa**
+- **Teléfono de contacto** | ### ¿Cómo configurarla en Outlook?
+
+1. Ve a **Archivo > Opciones**
+2. Selecciona **Correo**
+3. Haz clic en **Firmas**
+4. Crea una **nueva firma** con el botón Nueva
+5. Escribe tu información y dale formato
+6. Elige si se agrega en correos nuevos, en respuestas o en ambos | ### Lo que NO debe ir en tu firma
+
+Evita incluir:
+
+- Frases motivadoras o citas filosóficas
+- Imágenes de gran tamaño (pueden bloquearse)
+- Información personal no relevante
+- Demasiados datos que compitan con el contenido del correo | Siguiente
+
+## P12 ['flashcardsTile']
+Enviar a Múltiples Destinatarios | ## **Enviar un Correo a Múltiples Destinatarios** | En muchas situaciones laborales necesitarás enviar el **mismo correo a varias personas**. Outlook te permite hacerlo de diferentes maneras. Conocer cuándo usar cada opción es fundamental para una comunicación efectiva. | %%Cuando **todos los destinatarios deben responder o actuar**. Por ejemplo: enviar una circular a todo el equipo esperando confirmación de cada uno. Se separan las direcciones con punto y coma (;).%% | **¿Cuándo uso el campo PARA con varios destinatarios?** | %%Cuando quieres **informar** a alguien del mensaje, pero no necesitas que responda. Ejemplo: informar a tu jefatura de una solicitud que enviaste al área de sistemas.%% | **¿Cuándo uso el campo CC?** | %%Cuando quieres incluir a alguien en el correo **sin que los demás lo sepan**. Útil para envíos masivos donde los destinatarios no deben ver la lista de otros correos.%% | **¿Cuándo uso el campo CCO?** | %%Es una opción al responder que enviará tu respuesta **a todos los que aparecen en PARA y CC** del mensaje original. Úsala solo cuando todos necesitan ver tu respuesta.%% | **¿Qué es Responder a todos?** | Siguiente
+
+## P13 []
+Guardar Borradores y Recuperarlos | ## **Guardar Borradores: Continúa tu Correo Después** | Hombre haciendo una pausa en su trabajo frente al portátil | ### ¿Para qué sirve guardar un borrador?
+
+Si empiezas a escribir un correo pero **no puedes terminarlo en ese momento**, Outlook guarda automáticamente el texto en la carpeta **Borradores**.
+
+### ¿Cómo recuperar un borrador?
+
+1. En el panel de navegación, haz clic en la carpeta **Borradores**
+2. Busca tu correo incompleto en la lista
+3. Haz doble clic para abrirlo
+4. Continúa escribiendo y luego envíalo
+
+### Guardar manualmente
+
+Presiona **Ctrl + S** mientras estás en la ventana de redacción. El correo se guardará en Borradores sin enviarse. | Siguiente
+
+## P14 ['flashcardsTile']
+Errores Comunes al Redactar Correos | ## **Errores Comunes al Redactar Correos y Cómo Evitarlos** | Incluso los profesionales con experiencia cometen errores al enviar correos. Conocer los más frecuentes te ayudará a evitarlos y a mantener una comunicación impecable. | %%**El problema**: Outlook autocompleta con el contacto incorrecto al escribir las primeras letras de un nombre.%%
+
+%%**Cómo evitarlo**: Siempre verifica visualmente la dirección completa del destinatario antes de hacer clic en Enviar.%% | **Error 1: Enviar al destinatario equivocado** | %%**El problema**: Mencionar en el correo que se adjunta un archivo, pero olvidar adjuntarlo antes de enviar.%%
+
+%%**Cómo evitarlo**: Adjunta el archivo **antes** de redactar el cuerpo del correo. Outlook también puede alertarte cuando detecta que mencionas la palabra adjunto pero no hay archivos.%% | **Error 2: Olvidar adjuntar el archivo** | %%**El problema**: Enviar correos con asunto en blanco o con frases genéricas como Hola o Importante.%%
+
+%%**Cómo evitarlo**: Escribe siempre un asunto específico que describa el contenido y la acción esperada.%% | **Error 3: Asunto vacío o poco claro** | %%**El problema**: Usar Responder a todos cuando solo el remitente necesita tu respuesta, llenando las bandejas de otras personas.%%
+
+%%**Cómo evitarlo**: Pregúntate: ¿Todos en esta conversación necesitan leer mi respuesta? Si la respuesta es no, usa solo Responder.%% | %%**Error 4: Responder a todos innecesariamente**%% | %%**El problema**: Escribir correos muy informales, con abreviaturas o sin saludos.%%
+
+%%**Cómo evitarlo**: Recuerda que el correo es un documento formal y permanente. Léelo en voz alta antes de enviarlo y verifica que el tono sea respetuoso.%% | **Error 5: Tono inadecuado** | Siguiente
+
+## P15 ['tabsTile']
+Tipos de Correos en el Entorno Laboral | ## **Tipos de Correos que Redactarás en tu Trabajo** | En el entorno laboral, los correos tienen diferentes propósitos. Reconocer el tipo de correo que necesitas redactar te ayudará a elegir el tono, la estructura y la información adecuada. | Mujer ordenando documentos y escribiendo un correo en la oficina | Solicitudes | ### Correos de Solicitud
+
+Se usan para **pedir algo**: aprobación, información, materiales, permisos, etc.
+
+**Claves:**
+
+- Explica claramente **qué necesitas** y **para qué**
+- Incluye la **fecha límite** si aplica
+- Sé respetuoso y agradece de antemano
+
+*Ejemplo de asunto:* Solicitud de permiso de ausencia — 20 de mayo de 2025 | Informes | ### Correos de Informe o Reporte
+
+Se usan para **comunicar resultados**, avances o situaciones.
+
+**Claves:**
+
+- Presenta la información de forma **organizada y concisa**
+- Usa listas o tablas cuando haya múltiples datos
+- Adjunta documentos de soporte si es necesario
+
+*Ejemplo de asunto:* Reporte semanal de actividades — Área de Logística — Semana 20 | Comunicaciones Internas | ### Correos de Comunicación Interna
+
+Se usan para **compartir información** dentro del equipo de trabajo o entre equipos.
+
+**Claves:**
+
+- Puedes usar un tono ligeramente más directo
+- Verifica que la lista de destinatarios esté completa
+
+*Ejemplo de asunto:* Recordatorio: Reunión mensual de equipo — Viernes 23 de mayo, 9:00 am | Seguimientos | ### Correos de Seguimiento
+
+Se usan para **recordar a alguien** sobre una solicitud pendiente.
+
+**Claves:**
+
+- Referencia el correo anterior: *Me permito hacer seguimiento a mi solicitud del [fecha]...*
+- Sé amable y sin presionar
+
+*Ejemplo de asunto:* Seguimiento: Solicitud de cotización — Proveedor ABC | Siguiente
+
+## P16 ['accordionTile']
+Repaso: Redactando un Correo | ## **Repaso: Puntos Clave para Redactar Correos** | Repasa los conceptos más importantes de este tema antes de pasar a la evaluación. Haz clic en cada tarjeta para ver la explicación. | **¿Cuáles son las 4 partes de un correo profesional?** | 1. **Saludo** — Presentación cortés al destinatario
+2. **Contexto** — Por qué escribes
+3. **Desarrollo** — El mensaje principal
+4. **Cierre** — Despedida y firma profesional | **¿Cómo abres la ventana de nuevo correo en Outlook?** | Haz clic en el botón **Nuevo correo electrónico** en la barra de herramientas, o usa el atajo de teclado **Ctrl + N** desde la bandeja de entrada. | **¿Dónde se guardan los correos sin terminar?** | En la carpeta **Borradores**. Outlook guarda automáticamente tu progreso. También puedes guardar manualmente presionando **Ctrl + S**. | **¿Qué incluye una firma de correo profesional?** | **Nombre completo, cargo, departamento, empresa y teléfono de contacto**. Se configura en Archivo > Opciones > Correo > Firmas. | **¿Cuándo debes usar Responder a todos?** | Solo cuando **todos los destinatarios del correo original necesitan ver tu respuesta**. Si solo el remitente necesita tu respuesta, usa Responder simple. | Siguiente
+
+## P17 []
+## **¡Pon a prueba lo que aprendiste!** | Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre la **redacción de correos profesionales en Outlook**: el uso de los **campos PARA, CC y CCO**, cómo escribir un buen **asunto**, estructurar el **cuerpo del mensaje**, **adjuntar archivos**, configurar tu **firma** y evitar los **errores más comunes** al enviar correos. | Persona concentrada frente a la pantalla en una oficina luminosa | Esta evaluación está compuesta por preguntas de selección múltiple, ordenamiento y relación de conceptos. Cada pregunta está basada en situaciones prácticas de redacción de correos en el entorno laboral.
+
+**Recuerda:**
+
+- **Lee cada pregunta con calma** antes de responder.
+- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.
+- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido. | Comenzar Evaluación
+
+## P18 ['questionTile']
+Pregunta 1 | ## **Pregunta 1** | CC (con copia visible) | CC envía una copia visible: la gerencia aparecería en la lista y tu jefatura y las demás personas lo verían. | CCO (con copia oculta) | Correcto. CCO (con copia oculta) envía una copia a la gerencia sin que tu jefatura ni las demás personas destinatarias la vean en la lista. | PARA (destinatario principal) | El campo PARA es para la persona destinataria principal y es visible para todas. No permite ocultar a nadie. | Asunto (título del correo) | El Asunto es el título del correo. No es un campo para agregar destinatarios. | Recuerda: CCO envía una copia al destinatario sin que los demás puedan verlo en la lista de destinatarios. | ### Necesitas enviar el informe mensual a tu jefatura directa, pero también quieres que la gerencia lo reciba sin que aparezca a la vista de las demás personas destinatarias. ¿Qué campo usarías para incluir a la gerencia? | ¡Muy bien! CCO (Con Copia Oculta) es exactamente el campo correcto cuando quieres incluir a alguien de forma discreta.
+
+## P19 ['matchingTile']
+Pregunta 2 | ## **Pregunta 2** | Destinatario principal del correo. Todos pueden ver quién está en este campo. | PARA | Copia del correo enviada a alguien que debe estar informado. Es visible para todos los destinatarios. | Copia oculta del correo. El destinatario no aparece en la lista visible para los demás. | CCO | Título del correo. Resume en pocas palabras el contenido o la acción esperada. | Asunto | Información profesional que aparece automáticamente al final de cada correo enviado. | Firma | ### Relaciona cada campo o elemento del correo con su definición correcta.
+
+## P20 ['rankingTile']
+Pregunta 3 | ## **Pregunta 3** | Saludo al destinatario | Contexto o introducción del mensaje | Desarrollo del mensaje | Cierre y despedida | El orden correcto es: Saludo → Contexto → Desarrollo → Cierre y despedida. Esta estructura hace que tu mensaje sea claro y profesional. | ### Ordena las cuatro partes del cuerpo de un correo profesional, desde la primera hasta la última. | ¡Excelente! Un correo profesional siempre comienza con un saludo, luego el contexto, el desarrollo del mensaje y finalmente el cierre con despedida.
+
+## P21 ['sortingTile']
+Pregunta 4 | ## **Pregunta 4** | Lee cada acción y arrástrala a la columna que corresponde: **Buenas prácticas** o **Errores comunes**. | Verificar el destinatario antes de hacer clic en Enviar | Adjuntar el archivo antes de redactar el cuerpo del mensaje | Escribir un asunto específico que describa el contenido del correo | Buenas prácticas al redactar correos | Dejar el campo Asunto en blanco | Usar Responder a todos cuando solo el remitente necesita tu respuesta | Mencionar un archivo adjunto en el correo pero olvidar adjuntarlo | Errores comunes a evitar
+
+## P22 ['shortAnswerTile']
+Pregunta 5 | ## **Pregunta 5** | CC es para enviar una copia a alguien que debe estar informado y todos pueden ver quién está en copia. CCO es para enviar una copia oculta, los demás destinatarios no saben que esa persona la recibió. Usaría CC para informar a mi jefatura y CCO para envíos masivos donde los destinatarios no deben verse entre sí. | Excelente respuesta. Identificaste correctamente la diferencia y diste ejemplos prácticos de uso. | CC es para copiar a alguien y CCO es para copia oculta. | Correcto en lo esencial, pero intenta agregar cuándo se usa cada campo en situaciones reales. | CC es para responder y CCO es para reenviar el correo. | No es correcto. Ambos campos son para agregar destinatarios, no para responder o reenviar. Revisa la sección sobre los campos del correo. | ### Explica con tus propias palabras cuál es la diferencia entre el campo CC y el campo CCO al enviar un correo en Outlook. ¿Cuándo usarías cada uno? | El aprendiz debe explicar que CC envía una copia visible para todos los destinatarios, mientras que CCO (Con Copia Oculta) envía una copia sin que los demás puedan verla. Idealmente también menciona cuándo usar cada uno.
+
+## P23 []
+Trofeo dorado con confeti de celebración | # ¡Felicitaciones!
+
+Has completado esta lección. Ahora sabes cómo redactar correos profesionales en Outlook: desde usar correctamente los campos PARA, CC y CCO, escribir un buen asunto y estructurar el mensaje, hasta adjuntar archivos, configurar tu firma y evitar errores comunes.
+
+**¡Nos vemos en la siguiente lección!**

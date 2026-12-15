@@ -1,0 +1,94 @@
+
+## P1 []
+## **Módulo 3: Internet básico e introducción a la IA** | ## **¿Qué es la Inteligencia Artificial (IA)?** | Cerebro formado por circuitos de luz que representa la inteligencia artificial | Comenzar
+
+## P2 []
+# **Introducción** | Un entorno de oficina moderno y profesional con una persona utilizando un ordenador portátil. En el fondo, de forma sutil, se aprecian iconos digitales y líneas de conexión que simbolizan el acceso a internet y a las herramientas digitales. | En esta lección darás tus primeros pasos en el mundo de la **inteligencia artificial**, comprendiendo qué es, cómo funciona y cómo puedes aprovecharla en tu vida profesional.
+
+A lo largo de esta lección abordaremos los siguientes temas:
+
+- **Introducción a la Inteligencia Artificial en Internet:** Qué es la IA, cómo funciona y cuáles son sus tipos.
+- **¿Qué es ChatGPT y para qué se utiliza?:** Conocerás esta herramienta de IA generativa y sus principales aplicaciones.
+- **Uso básico de ChatGPT:** Aprenderás a interactuar con la herramienta usando prompts efectivos para obtener los mejores resultados.
+- **Uso responsable de la IA:** Descubrirás los principios éticos y prácticos para utilizar la IA de forma segura y consciente.
+
+Te invitamos a recorrer cada sección con atención, ya que los conocimientos que adquieras aquí te permitirán incorporar la inteligencia artificial como una herramienta poderosa en tu trabajo diario. ¿Comenzamos? | Comenzar
+
+## P3 ['flashcardsTile']
+## **¿Qué es la Inteligencia Artificial (IA)?** | <span color="#000000">La **inteligencia artificial** es un campo de la informática que busca crear sistemas capaces de realizar tareas que, normalmente, requieren de la **inteligencia humana**. Esto incluye actividades como reconocer nuestra voz, tomar decisiones, resolver problemas matemáticos o comprender el lenguaje natural.</span> | Ilustración digital de una cabeza humana formada por circuitos luminosos y manos robóticas que representa la inteligencia artificial | <span color="#000000">En el contexto de Internet, la IA funciona como un **cerebro digital** que ha sido entrenado con cantidades masivas de información (libros, artículos, páginas web) para aprender patrones y ayudarnos de forma personalizada. Es importante distinguir dos tipos:</span> | <span color="#00000">Diseñada para tareas específicas, como los filtros de correo no deseado o los asistentes como Siri y Alexa</span> | **IA Débil** | <span color="#00000">Un concepto teórico de una máquina que podría pensar y aprender cualquier cosa como un humano; actualmente **no existe**</span> | **IA Fuerte**
+
+## P4 ['flashcardsTile']
+## **De la IA a la IA Generativa y ChatGPT** | <span color="rgb(48, 48, 48)">Aquí es donde la tecnología da un salto emocionante. Hasta hace poco, la IA servía principalmente para clasificar cosas (como decir si un correo era spam o no). Pero ahora tenemos la </span>**IA Generativa.** | Ilustración sobre la IA generativa y los asistentes de chat | <span color="#000000">A diferencia de la IA tradicional, la **generativa puede crear contenido nuevo**: textos, imágenes, códigos de programación o música, basándose en lo que ha aprendido de datos ya existentes.</span>
+
+<span color="#000000">El ejemplo más famoso es **ChatGPT**, desarrollado por la empresa OpenAI. Es un modelo de lenguaje que utiliza una arquitectura llamada **Transformer.**</span> | <span color="#000000">sobre casi cualquier tema</span> | **Responder dudas** | <span color="#000000">de correos, ensayos o cartas de presentación profesional</span> | **Ayudar en la redacción** | <span color="#000000">como crear menús de cocina basados en lo que tienes en el refrigerador o planificar tus gastos mensuales</span> | **Organizar tareas** | <span color="#000000">entre diferentes idiomas de manera fluida</span> | **Traducir textos**
+
+## P5 ['videoTile']
+## **<span color="#f0eded">Resumen </span>** | En el siguiente video encontrarás un resumen de los principales conceptos abordados en esta lección: qué es la inteligencia artificial, cómo funciona ChatGPT, cómo utilizarlo con prompts efectivos y de qué manera aplicar un uso responsable y ético de estas herramientas en tu vida profesional.
+
+## P6 ['accordionTile', 'tabsTile']
+## **Uso Básico de ChatGPT: ¿Cómo empezar?** | <span color="#000000">Ahora que comprendemos su naturaleza, pasemos a la acción. Para utilizar este sistema, no necesitas ser especialista en tecnología; solo necesitas saber comunicarte.</span> | Ilustración de un cerebro de circuitos con el logotipo de OpenAI | Acceso y Registro | <span color="#000000">Lo primero es entrar al sitio oficial de **OpenAI** ([chat.openai.com](http://chat.openai.com)). Puedes crear una cuenta gratuita usando tu correo electrónico o vinculando directamente tus cuentas de Google o Microsoft para una conexión rápida. Existe una versión gratuita (actualmente basada en modelos como GPT-3.5 o 4o-mini) y una versión de pago (ChatGPT Plus) que ofrece mayor velocidad y funciones avanzadas.</span> | La Interfaz del Chat | <span color="#000000">Una vez dentro, verás una pantalla minimalista con dos elementos clave:</span>
+
+1. **Campo de entrada de texto:** Ubicado en la parte inferior, es donde escribes tus peticiones.
+
+ 2. **Historial de conversaciones:** En el lateral izquierdo, el sistema guarda tus chats anteriores para que puedas retomarlos o renombrarlos más tarde. | ### **El Arte de Conversar: El Uso de Prompts** | <span color="#000000">Para que la IA sea realmente útil, debemos aprender a hablarle. A la instrucción o pregunta que le damos se le llama **"Prompt"**. Un prompt vago da una respuesta vaga. Para ser efectivos, usaremos la siguiente formula.</span> | **Contexto + Información Específica + Propósito + Formato** | <span color="#00000">Para que veas cómo este "cerebro digital" puede facilitarte la vida hoy mismo, revisemos estos cinco casos de uso:</span> | Chef | <span color="#00000">Imagina que abres tu refrigerador y no sabes qué cocinar. Puedes tomarle una **fotografía al interior de tu refri** o simplemente listarle los ingredientes que tienes.</span>
+
+<span color="#00000">***Ejemplo:*** "Tengo pollo, calabacitas y un poco de queso (Información específica). Actúa como un chef (Contexto) y dame tres opciones de recetas nutritivas y rápidas (Propósito) presentadas en una lista de pasos (Formato)". La IA es capaz incluso de detectar ingredientes en tu foto que tú no habías notado, como un poco de ajo o perejil en el fondo</span> | Sommelier | <span color="#00000">Si tienes una cena y quieres quedar bien, puedes pedirle recomendaciones de vinos basadas en tu ubicación y presupuesto.</span>
+
+<span color="#00000">***Ejemplo:*** "Voy a tener una carne asada (Contexto). Recomiéndame un vino tinto de sabor maderoso que pueda encontrar en la tienda X de mi ciudad (Información específica) y que cueste entre $10.000 y $20.0000 Pesos Chilenos (Propósito)</span> | Diseñador de Marcas | Si estás emprendiendo, ChatGPT es excelente para la **lluvia de ideas**.
+
+***Ejemplo:*** "Tengo un negocio de búsqueda de calcetines perdidos (Información específica). Ayúdame a crear un nombre creativo y un eslogan divertido (Propósito)". Así han nacido nombres ingeniosos como *"Media Naranja"* con el eslogan *"Tu calcetín también merece encontrar a su media naranja"* | Asistente  | <span color="#00000">Es ideal para redactar correos, currículums o cartas de presentación. Un truco avanzado es compartirle un enlace a tu perfil de LinkedIn o textos anteriores tuyos para que la IA **aprenda tu estilo de escritura** y la respuesta no suene genérica.</span>
+
+Imagina que necesitas postularte a un empleo y no sabes cómo empezar tu carta. Un prompt efectivo sería:
+
+"Actúa como especialista en recursos humanos (Contexto). Voy a postularme para el puesto de Diseñador Industrial en la empresa 'Apple' (Información específica). Basándote en mi experiencia previa en empresas de tecnología y con mi tono de voz profesional pero cercano, ayúdame a redactar una carta de presentación (Propósito) que no supere las 300 palabras y esté lista para ser enviada por correo electrónico (Formato) | Finanzas  | <span color="#00000">Puedes usarlo como un asistente contable gratuito.</span>
+
+<span color="#00000">*Ejemplo:* "Gano X cantidad y mis gastos son renta, comida y transporte (Información específica). Crea una **tabla mensual** que muestre qué porcentaje de mi sueldo se va a cada rubro y dame un plan de ahorro (Propósito)</span> | <span color="#00000">Como puedes ver, cuanto más uses la herramienta, más aprenderá de tus intereses y estilo de vida, adaptándose para ser cada vez más eficaz en sus respuestas. Por tanto, el límite es tu creatividad al momento de preguntar.</span>
+
+## P7 ['flashcardsTile']
+## **Uso Responsable de la IA: Actuar con Sabiduría** | <span color="#000000">Para avanzar en este recorrido de aprendizaje, es fundamental detenerse en un aspecto crítico: **la ética y la responsabilidad**. La inteligencia artificial no es una entidad infalible; es una herramienta poderosa que requiere de un criterio humano sólido para ser utilizada con éxito. Actuar con sabiduría implica comprender que, aunque la IA puede realizar tareas asombrosas, no posee principios morales, empatía ni sentido común.</span> | Ilustración sobre la ética y la responsabilidad en el uso de la IA | <span color="#000000">A continuación, exploraremos los pilares para un uso responsable:</span> | ### **1. El fenómeno de las "Alucinaciones"** | <span color="#000000">Uno de los errores más comunes de la IA generativa son las llamadas **alucinaciones**. Este término se refiere a situaciones donde el sistema genera información que parece muy convincente y lógica, pero que es **totalmente falsa, inventada o inexistente.**</span> | <span color="#000000">La IA puede inventar citas bibliográficas, estadísticas, fechas o incluso leyes que no existen en la realidad</span> | **El riesgo** | %%<span color="#000000">Nunca tomes una respuesta de la IA como una verdad absoluta. Es obligatorio contrastar cualquier dato importante con **fuentes académicas y bibliográficas confiables** antes de utilizarlo.</span>%% | **La acción**
+
+## P8 ['processTile']
+## **Uso Responsable de la IA: Actuar con Sabiduría** | ### **2. Privacidad y Seguridad de Datos** | <span color="#000000">Es vital recordar que la mayoría de estas herramientas funcionan bajo un modelo de aprendizaje continuo. Esto significa que las conversaciones que mantienes pueden ser registradas y utilizadas por los desarrolladores para seguir entrenando al sistema.</span> | ## **<span color="#fdf2f2">La regla de oro:</span>**
+
+<span color="#fdf2f2">No ingreses nunca **información personal, datos financieros, secretos comerciales** o cualquier contenido sensible. Una vez que la información entra en el chat, dejas de tener control total sobre ella</span>
+
+## P9 ['timelineTile']
+## **Uso Responsable de la IA: Actuar con Sabiduría** | ### **3. Sesgos e Imprecisiones** | <span color="#000000">La inteligencia artificial se entrena con volúmenes masivos de datos provenientes de Internet, los cuales reflejan los prejuicios de la sociedad humana.</span> | ### **<span color="#000000">Sesgo Algorítmico:</span>**
+
+%%<span color="#000000">La IA puede perpetuar **estereotipos de género, culturales o raciales** en sus respuestas</span>%% | ### **<span color="#000000">Conocimiento limitado</span>**
+
+%%<span color="#000000">Muchas versiones gratuitas, como ChatGPT-3.5, tienen una fecha de corte de conocimiento (enero de 2022). Esto significa que no están conectadas a Internet en tiempo real y desconocen eventos ocurridos después de esa fecha</span>%%
+
+## P10 ['accordionTile']
+## **Uso Responsable de la IA: Actuar con Sabiduría** | ### **4. Integridad Académica y Profesional** | <span color="#000000">El uso de la IA debe potenciar tu trabajo, no reemplazar tu pensamiento original. Presentar un texto generado íntegramente por IA como si fuera de autoría propia se considera **deshonestidad académica o plagio.**</span> |  Transparencia | <span color="#000000">Si utilizas la IA para estructurar un informe o generar ideas, lo correcto es declarar su uso. Se recomienda citar la herramienta como una consulta a un algoritmo, detallando qué partes fueron asistidas por la tecnología</span> | Pensamiento Crítico | <span color="#000000">La IA puede ayudarte a vencer el "bloqueo del escritor" o resumir documentos largos, pero la decisión final, la revisión de estilo y la validación de la calidad siempre deben ser **responsabilidad tuya.**</span> | <span color="#000000">Como puedes ver la sabiduría en la era digital no consiste en saber usar todas las herramientas, sino en saber **cuándo y cómo confiar en ellas**. Utiliza la inteligencia artificial como un aliado estratégico o un asistente creativo, manteniendo siempre una postura crítica y vigilante. El futuro del aprendizaje no está en que la máquina piense por nosotros, sino en cómo nosotros usamos la máquina para llegar más lejos.</span>
+
+## P11 []
+## **¡Pon a prueba lo que aprendiste!** | Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre la **inteligencia artificial en Internet**, **qué es ChatGPT y para qué se utiliza**, el uso de **prompts efectivos** y los principios de **uso responsable y ético de la IA**. | Persona concentrada frente a la pantalla en una oficina luminosa | Esta evaluación está compuesta por preguntas basadas en los contenidos de la lección. Cada pregunta refleja situaciones prácticas del uso de la inteligencia artificial en el ámbito profesional.
+
+**Recuerda:**
+
+- **Lee cada pregunta con calma** antes de responder.
+- Puedes volver a revisar los contenidos de la lección si lo necesitas antes de comenzar.
+- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido. | Comenzar Evaluación
+
+## P12 ['questionTile']
+Pregunta 1 | ## **Pregunta 1** | Una red de computadoras conectadas a Internet para compartir información. | Incorrecto. Eso describe Internet, no la inteligencia artificial. La IA es un campo de la informática enfocado en simular inteligencia humana. | Un programa que solo puede realizar cálculos matemáticos simples y rápidos. | Incorrecto. Los programas de cálculo siguen reglas fijas; la IA va más allá, porque aprende de los datos para reconocer patrones, comprender lenguaje y tomar decisiones. | Un campo de la informática que crea sistemas capaces de aprender. | ¡Correcto! La IA es un campo de la informática que crea sistemas capaces de aprender y resolver tareas, como el razonamiento, la comprensión del lenguaje y la toma de decisiones. | Un sistema exclusivo para los robots industriales que trabajan en fábricas. | Incorrecto. Aunque la IA se aplica en robótica, su alcance es mucho más amplio e incluye asistentes virtuales, generación de texto, traducción y más. | ¿Cuál de las siguientes opciones describe mejor qué es la inteligencia artificial? | ¡Muy bien! Comprendes el concepto central de la inteligencia artificial.
+
+## P13 ['shortAnswerTile']
+Pregunta 2 | ## **Pregunta 2** | Un prompt es la instrucción o pregunta que le damos a ChatGPT. Formularlo de forma clara y específica es importante porque una instrucción vaga genera respuestas imprecisas, mientras que un prompt detallado produce resultados más útiles y relevantes. | Un prompt es lo que le escribes a ChatGPT. Si es claro, la respuesta es mejor. | Respuesta parcialmente correcta. Mencionas lo esencial, pero podrías explicar por qué la claridad mejora la calidad de la respuesta. | El prompt es la instrucción que das a ChatGPT. Debe ser específico e incluir contexto, información e intención para que la IA entienda exactamente qué necesitas y genere una respuesta útil y precisa. | Excelente respuesta. Describes con claridad qué es un prompt y la importancia de estructurarlo bien. | Es un mensaje para hablar con la IA. | Respuesta incompleta. Falta explicar por qué es importante que el prompt sea claro y específico. | Escribe con tus propias palabras: ¿para qué sirve un "prompt" al usar ChatGPT y por qué es importante formularlo de manera clara y específica? | La persona participante debe mencionar que un prompt es la instrucción o pregunta que se le da a ChatGPT, y que mientras más específico y claro sea, mejores y más útiles serán las respuestas obtenidas.
+
+## P14 ['matchingTile']
+Pregunta 3 | ## **Pregunta 3** | Diseñada para tareas específicas como filtros de spam o asistentes virtuales. | IA Débil | Capaz de crear contenido nuevo como textos, imágenes o código a partir de datos aprendidos. | IA Generativa | Cuando la IA genera información que parece convincente pero es falsa o inventada. | Alucinación de la IA | Modelo de lenguaje desarrollado por OpenAI que usa arquitectura Transformer para interactuar en lenguaje natural. | ChatGPT | Instrucción o pregunta que le damos a la IA para obtener una respuesta. | Prompt | Une cada concepto con su descripción correcta.
+
+## P15 ['sortingTile']
+Pregunta 4 | ## **Pregunta 4** | Clasifica cada acción en la categoría correcta: **Uso responsable de la IA** o **Uso irresponsable de la IA**. | Verificar los datos generados por la IA con fuentes confiables antes de usarlos. | Declarar cuando un informe fue asistido por inteligencia artificial. | No compartir información confidencial de la empresa en herramientas de IA públicas. | Uso responsable de la IA | Presentar un texto generado íntegramente por IA como si fuera de autoría propia. | Ingresar datos financieros sensibles en el chat de ChatGPT. | Aceptar como verdad absoluta todas las respuestas de la IA sin revisarlas. | Uso irresponsable de la IA
+
+## P16 ['rankingTile']
+Pregunta 5 | ## **Pregunta 5** | Definir el contexto: ¿quién soy y en qué situación estoy? | Agregar la información específica necesaria para la tarea. | Indicar el propósito: ¿qué quiero lograr con la respuesta? | Especificar el formato deseado para la respuesta (lista, tabla, párrafo, etc.). | El orden correcto sigue la fórmula: Contexto → Información específica → Propósito → Formato. Comenzar con el contexto le da a la IA el marco necesario para entender la situación antes de recibir los detalles y el objetivo. | Ordena los siguientes pasos para crear un prompt efectivo en ChatGPT, desde el primero al último. | ¡Excelente! Dominas la fórmula para construir prompts efectivos: Contexto + Información específica + Propósito + Formato.
+
+## P17 []
+Trofeo dorado con confeti de celebración | # ¡Felicitaciones!
+
+Has completado esta lección. Ahora comprendes qué es la inteligencia artificial, cómo usar ChatGPT con prompts efectivos y cómo aplicarla de forma responsable y ética en tu vida profesional.
+
+**¡Nos vemos en la siguiente lección!**

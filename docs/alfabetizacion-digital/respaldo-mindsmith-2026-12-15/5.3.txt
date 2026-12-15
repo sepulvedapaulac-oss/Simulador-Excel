@@ -1,0 +1,192 @@
+
+## P1 []
+## **Módulo 5: Videollamadas, nueva forma de comunicación** | ## **Agendar una reunión enviando invitación por correo** | Persona en su escritorio redactando una invitación a reunión en un portátil | Comenzar
+
+## P2 []
+# **Introducción** | Ilustración de un monitor iluminado rodeado de formas geométricas | En esta lección aprenderás a **agendar reuniones en Microsoft Teams** de forma correcta y profesional, desde que decides convocar un encuentro hasta que las personas participantes reciben su invitación. Estos son los temas que trabajarás:
+
+- **¿Por qué agendar reuniones?** Las ventajas de programar encuentros con anticipación y cómo facilita la organización del equipo.
+- **Desde dónde agendar:** cómo crear reuniones desde Teams, Outlook o el calendario web, y cómo completar cada campo del formulario.
+- **El Planificador y las personas participantes:** cómo encontrar el mejor horario para todos y la diferencia entre personas participantes requeridas y opcionales.
+- **Opciones de la reunión:** sala de espera, permisos de presentación, micrófono, cámara y chat.
+- **Configuraciones avanzadas:** reuniones recurrentes, cómo escribir una buena agenda, editar o cancelar una reunión e invitar personas externas.
+
+Revisa cada sección con atención. Los temas están diseñados para guiarte paso a paso en todo el proceso. | ¡Comencemos!
+
+## P3 []
+¿Por qué agendar reuniones? | ## **¿Por qué es importante agendar reuniones?** | Persona revisando un calendario digital en una tableta | <span color="#040404">Agendar una reunión tiene muchas ventajas sobre simplemente llamar a alguien en el momento:</span>
+
+- <span color="#040404">Todas las personas participantes saben con anticipación cuándo será la reunión</span>
+- <span color="#040404">Pueden prepararse con tiempo (llevar documentos, revisar información)</span>
+- <span color="#040404">La invitación aparece automáticamente en el calendario de cada persona participante</span>
+- <span color="#040404">Se evitan confusiones de horario o zona horaria</span>
+- <span color="#040404">Queda un registro formal de la reunión</span>
+- <span color="#040404">Quienes no puedan asistir pueden excusarse con tiempo</span> | Siguiente
+
+## P4 ['tabsTile']
+Desde dónde agendar reuniones | ## **¿Desde dónde puedes agendar reuniones?** | <span color="#040404">En el ecosistema de Microsoft 365, puedes agendar reuniones de Teams desde diferentes plataformas. Todas se sincronizan automáticamente.</span> | Desde Teams | Calendario de Teams con el botón Nueva reunión | ## Agendar desde Teams
+
+Es la opción más directa. En el menú lateral izquierdo, haz clic en **Calendario** y luego en el botón **+ Nueva reunión** (esquina superior derecha).
+
+Desde aquí puedes configurar todos los detalles y la invitación se enviará automáticamente al correo de las personas participantes. | Desde Outlook | Formulario de nuevo evento en Outlook con la opción Reunión de Teams | ## Agendar desde Outlook
+
+Si ya usas Outlook para gestionar tu correo, puedes crear reuniones de Teams directamente desde el calendario de Outlook.
+
+Haz clic en **Nuevo evento** en el calendario y activa el botón **Reunión de Teams** que aparece en la barra superior del formulario. | Desde el calendario web | Calendario de Outlook en la web con un nuevo evento | ## Agendar desde Outlook Web
+
+Si accedes a tu correo por navegador (outlook.office.com), también puedes agendar reuniones de Teams.
+
+Entra al calendario, haz clic en un horario disponible, completa el formulario de nuevo evento y activa la opción **Reunión de Teams** antes de guardar. | Siguiente
+
+## P5 ['processTile']
+Agendar reunión paso a paso desde Teams | ## **Agendar una reunión desde el calendario de Teams** | Sigue estos pasos para crear una reunión de Teams y enviar las invitaciones automáticamente por correo a todas las personas participantes. | Barra lateral de Teams con el ícono Calendario destacado | ## Paso 1: Abre el calendario
+
+En el menú lateral izquierdo de Teams, haz clic en el ícono de **Calendario** (el ícono que parece una agenda). | Vista de calendario con el botón Nueva reunión | ## Paso 2: Crea una nueva reunión
+
+En la esquina superior derecha, haz clic en el botón **+ Nueva reunión**. Se abrirá un formulario de creación de reunión. | Formulario de nueva reunión con el campo de título | ## Paso 3: Escribe el título
+
+En el campo **Agregar título**, escribe un nombre descriptivo para la reunión. Por ejemplo: 'Revisión mensual de indicadores - Área Operaciones'. | Campo para agregar personas requeridas | ## Paso 4: Agrega a las personas participantes
+
+En el campo **Agregar personas requeridas**, escribe el nombre o correo de cada persona. Teams buscará automáticamente en los contactos de tu organización. | Formulario de nueva reunión con los campos de fecha y hora | ## Paso 5: Define fecha y hora
+
+Selecciona la **fecha**, **hora de inicio** y **hora de finalización** de la reunión. Teams te mostrará si las personas participantes tienen disponibilidad en ese horario. | Formulario de nueva reunión con el botón Enviar destacado | ## Paso 6: Guarda y envía
+
+Haz clic en el botón **Enviar**. Cada persona participante recibirá automáticamente una invitación en su correo electrónico con el enlace para unirse. | Siguiente
+
+## P6 ['hotButtonTile']
+Campos del formulario de reunión | ## **Conoce cada campo del formulario de reunión** | <span color="#040404">El formulario de nueva reunión tiene varios campos importantes. Completarlos correctamente garantiza que la invitación llegue con toda la información necesaria.</span> | Formulario de nueva reunión de Teams con sus campos | Escribe un nombre claro y descriptivo. El título aparecerá en el correo de invitación y en el calendario de todas las personas participantes. | Título de la reunión | Agrega a las personas que deben asistir. Teams les enviará una invitación y marcará la reunión como pendiente de confirmación en su calendario. | Personas requeridas | Puedes agregar personas cuya asistencia es deseable pero no obligatoria. Recibirán la invitación pero saben que su presencia no es crítica. | Personas opcionales | Define cuándo será la reunión. Teams te mostrará un asistente de disponibilidad para que veas si las personas participantes están libres en ese horario. | Fecha y hora | Escribe los temas que se tratarán en la reunión. Esto ayuda a las personas participantes a prepararse con anticipación. | Descripción o agenda | Si la reunión es para un equipo específico, puedes vincularla a un canal de Teams para que quede registrada allí y todas las personas del canal puedan unirse. | Canal (opcional) | Siguiente
+
+## P7 ['hotButtonTile', 'listTile']
+Planificador de reuniones | ## **El asistente de programación: encuentra el mejor horario** | Calendario de Teams con el botón Planificador | Al crear el evento, haz clic en el botón **Planificador** que aparece junto al campo de fecha y hora. | Paso 1: Abre el Planificador | En el panel de la derecha verás un calendario con los horarios del día. Aquí se muestra la disponibilidad de cada persona participante. | Paso 2: Ve el panel de disponibilidad | Revisa los bloques de tiempo disponibles y elige un horario donde todas las personas invitadas estén libres. | Paso 3: Elige un horario libre | Confirma la hora seleccionada y haz clic en **Guardar**. Cada persona participante recibirá la invitación automáticamente. | Paso 4: Guarda y envía | ### **Resumen** | Numbered | **Abre el Planificador** — Al crear el evento en Teams, haz clic en el botón **Planificador** que aparece junto al campo de fecha y hora. | **Ve el panel de disponibilidad** — En el lado derecho verás un calendario con los horarios del día y la disponibilidad de cada persona participante. | **Elige un horario libre** — Revisa los bloques de tiempo y selecciona uno donde todas las personas invitadas estén disponibles. | **Guarda y envía** — Confirma la hora y haz clic en **Guardar**. Cada persona participante recibirá la invitación automáticamente en su correo. | Siguiente
+
+## P8 ['customTile', 'noteTile']
+La invitación que reciben por correo | ## **¿Qué reciben las personas participantes en su correo?** | Cuando guardas la reunión, Teams genera automáticamente un correo de invitación con toda la información necesaria. Conoce qué contiene para entender lo que verán las personas invitadas. | infografia-correo-reunion.html | **Importante:** El enlace de la reunión es único y personal para cada persona invitada. No debes compartirlo públicamente con personas que no fueron invitadas, especialmente en reuniones con información confidencial. | Siguiente
+
+## P9 ['flashcardsTile']
+Personas participantes requeridas y opcionales | ## **Personas participantes requeridas y opcionales** | Al agendar una reunión puedes clasificar a las personas participantes en dos categorías. Esto facilita la organización y ayuda a las personas invitadas a entender qué tan importante es su presencia. | %%Su presencia es indispensable para que la reunión tenga sentido. Sin estas personas, la reunión no puede llevarse a cabo o pierde su propósito principal.%% | %%**Persona REQUERIDA** %%
+
+%%¿Qué significa?%% | %%Personas que toman decisiones, que van a presentar información, jefaturas de área involucradas o quienes deben aprobar algo en la reunión.%% | %%**Persona REQUERIDA** %%
+
+%%¿Quiénes son?%% | %%Pueden aportar valor si asisten, pero la reunión puede desarrollarse normalmente sin su presencia. Su asistencia es bienvenida pero no crítica.%% | %%**Persona OPCIONAL** %%
+
+%%¿Qué significa?%% | %%Personas que tienen interés en el tema, que pueden aportar información adicional, o que deben estar informadas del resultado pero no necesitan participar activamente.%% | %%**Persona OPCIONAL**%%
+
+%% ¿Quiénes son?%% | Siguiente
+
+## P10 ['accordionTile']
+Opciones de la reunión | ## **Opciones y configuración de la reunión** | <span color="#040404">Antes o durante la reunión, quien organiza puede configurar opciones para controlar cómo se desarrolla el encuentro. Estas opciones protegen la reunión y mejoran la experiencia de todas las personas participantes.</span>
+
+<span color="#040404">Entre las configuraciones disponibles puedes definir quién entra directamente o pasa por la **sala de espera**, quién tiene permiso para **compartir pantalla**, si las personas asistentes pueden activar su **micrófono** o **cámara**, y si el **chat** estará habilitado. Ajustar estas opciones según el tipo de reunión te permite mantener el orden, el enfoque y la seguridad durante el encuentro.</span> | Persona en una videoconferencia desde su escritorio | Sala de espera de Teams con botón para admitir | **¿Quién puede evitar la sala de espera?** | La **sala de espera** es un área donde las personas participantes esperan hasta que quien organiza las admite. Puedes configurar:
+
+- **Solo yo:** nadie entra sin tu permiso
+- **Personas de mi organización:** las personas de tu empresa entran directo
+- **Todos:** cualquier persona con el enlace entra sin esperar | Persona compartiendo pantalla en una reunión de Teams | **¿Quién puede presentar?** | Controla quién puede compartir pantalla y gestionar participantes:
+
+- **Solo yo:** máximo control para quien organiza
+- **Personas específicas:** seleccionas tú quién puede presentar
+- **Todos:** cualquier persona participante puede presentar | Control del micrófono en la barra de la reunión | **¿Pueden activar el micrófono las personas asistentes?** | Puedes permitir o bloquear que las personas asistentes activen su micrófono. Bloquear micrófonos es útil en reuniones informativas grandes donde solo habla quien presenta. | Control de la cámara en la barra de la reunión | **¿Se permite la cámara?** | Puedes controlar si las personas asistentes pueden encender su cámara. Útil para mantener un formato más formal o ahorrar ancho de banda en llamadas con muchos participantes. | Panel de chat de la reunión | **¿Se permite el chat durante la reunión?** | Puedes habilitar o deshabilitar el chat durante la reunión. Si lo deshabilitas, las personas participantes solo podrán comunicarse por voz o video. | Siguiente
+
+## P11 ['listTile']
+Reuniones recurrentes | ## **Reuniones recurrentes: un solo paso para toda la serie** | Calendario con reuniones recurrentes marcadas | <span color="#040404">Si tienes reuniones que se repiten regularmente (por ejemplo, cada semana o cada mes), no necesitas crearlas una por una. Teams tiene una opción de **repetición** que programa toda la serie automáticamente.</span> | ### **<span color="#f8f0f0">¿Cómo configurarla?</span>** | Pyramid | Crea la reunión normalmente | Haz clic en el ícono de **repetición** (flechas circulares) junto al campo de fecha | Selecciona la frecuencia: **diaria**, **semanal**, **mensual** o **personalizada** | Define la fecha de fin de la serie | Haz clic en **Enviar**. Todos recibirán una invitación para toda la serie de una vez. | Siguiente
+
+## P12 ['tabsTile']
+Escribir una buena agenda | ## **Cómo escribir una buena agenda para la reunión** | <span color="#040404">La **descripción o agenda** de la reunión es el texto que aparece en el cuerpo del correo de invitación. Una buena agenda ayuda a las personas participantes a prepararse y hace las reuniones más productivas.</span> | Qué incluir en la agenda | ## Elementos de una buena agenda
+
+1. **Objetivo de la reunión:** ¿Para qué se reúnen? ¿Qué se espera lograr?
+2. **Temas a tratar:** Lista los puntos del orden del día con el tiempo estimado para cada uno
+3. **Documentos de referencia:** Si hay archivos que las personas participantes deben revisar antes, mencionarlos
+4. **Responsables:** ¿Quién presenta cada tema?
+5. **Resultado esperado:** ¿Se tomará una decisión? ¿Se asignarán tareas? | Ejemplo de agenda | ## Ejemplo de agenda bien escrita
+
+**Reunión:** Revisión mensual de indicadores - Área Operaciones
+
+**Objetivo:** Revisar el cumplimiento de metas del mes de junio y definir acciones de mejora.
+
+**Orden del día:**
+
+1. Bienvenida y presentación de asistentes (5 min)
+2. Revisión de indicadores de productividad (15 min) — Juan Pérez
+3. Análisis de novedades operativas (10 min) — Ana Rodríguez
+4. Definición de compromisos y próximas acciones (10 min)
+
+**Documento de referencia:** Informe de indicadores junio 2025 (compartido por OneDrive) | Por qué es importante | ## Beneficios de una agenda clara
+
+- Las personas participantes llegan preparadas
+- La reunión se mantiene enfocada en los temas acordados
+- Se respetan los tiempos establecidos
+- Quienes no asistieron pueden conocer qué se trató
+- Mejora la percepción de profesionalismo de quien organiza | Siguiente
+
+## P13 ['noteTile', 'processTile']
+Editar o cancelar una reunión | ## **Cómo editar o cancelar una reunión ya programada** | <span color="#040404">A veces es necesario cambiar la fecha, hora o participantes de una reunión ya creada, o cancelarla completamente. Teams lo permite de forma sencilla.</span> | ## Cómo editar una reunión
+
+1. Ve al **Calendario** de Teams
+2. Haz clic sobre la reunión que quieres modificar
+3. Haz clic en el ícono de **lápiz (Editar)**
+4. Realiza los cambios (fecha, hora, participantes, descripción)
+5. Haz clic en **Enviar actualización**. Las personas participantes recibirán un correo con los cambios. | ## Cómo cancelar una reunión
+
+1. Ve al **Calendario** de Teams
+2. Haz clic sobre la reunión
+3. Haz clic en los tres puntos (**...**) y selecciona **Cancelar reunión**
+4. Puedes escribir un mensaje explicando el motivo de la cancelación
+5. Haz clic en **Enviar cancelación**. Todas las personas invitadas recibirán un correo avisando que la reunión fue cancelada. | **Buena práctica:** Cuando canceles o postergues una reunión, siempre incluye un mensaje explicando el motivo. Esto muestra respeto por el tiempo de las personas participantes y mantiene una comunicación transparente. | Siguiente
+
+## P14 ['noteTile']
+Invitar participantes externos | ## **Cómo invitar personas externas a la organización** | Videollamada con una persona de otra empresa | <span color="#040404">También puedes invitar a reuniones de Teams a personas que no pertenecen a tu organización, como clientes, proveedores o socios externos.</span>
+
+**<span color="#040404">¿Cómo hacerlo?</span>**
+
+- <span color="#040404">En el campo de participantes, escribe la **dirección de correo completa** de la persona externa (ej: contacto@empresa.com)</span>
+- <span color="#040404">Teams le enviará la invitación por correo normalmente</span>
+- <span color="#040404">La persona podrá unirse **desde su navegador web** sin necesidad de tener Teams instalado</span>
+- <span color="#040404">Al unirse, pasará por la **sala de espera** hasta que quien organiza la admita</span> | **Importante:** Las personas externas tienen permisos limitados en la reunión. No pueden ver archivos compartidos en canales de Teams ni acceder a información interna de tu organización. | Siguiente
+
+## P15 ['carouselTile']
+Tipos de reuniones en Teams | ## **Tipos de reuniones que puedes programar** | <span color="#040404">Teams ofrece diferentes formatos de reunión según el número de personas participantes y el objetivo. Navega el carrusel para conocerlos.</span> | Reunión uno a uno en un portátil | **Reunión uno a uno:** Encuentro privado entre dos personas. Ideal para seguimientos individuales, retroalimentación o conversaciones confidenciales. | Reunión de un equipo pequeño en videollamada | **Reunión de equipo pequeño:** Entre 3 y 10 personas. Perfecta para coordinación de proyectos, revisión de avances o toma de decisiones ágil. | Reunión masiva con muchas personas en pantalla | **Reunión masiva (Town Hall):** Más de 50 personas participantes. Quien organiza transmite información a todo el grupo. Las personas asistentes pueden hacer preguntas por chat. | Persona presentando un seminario web | **Seminario web (Webinar):** Formato unidireccional donde una o varias personas presentadoras exponen a una audiencia amplia con registro previo. | Siguiente
+
+## P16 ['timelineTile']
+Línea de tiempo: proceso completo | ## **Proceso completo para agendar una reunión** | <span color="#040404">Repasa el proceso completo desde que decides convocar una reunión hasta el momento en que las personas participantes se unen.</span> | Paso 1 | ### Identifica la necesidad
+
+Define el objetivo de la reunión, qué se va a decidir o tratar, y quiénes deben participar. | Paso 2 | ### Consulta disponibilidad
+
+Usa el asistente de programación de Teams para encontrar un horario donde todas las personas participantes estén libres. | Paso 3 | ### Crea la reunión
+
+Abre el calendario de Teams, completa todos los campos: título, participantes, fecha, hora y descripción con la agenda. | Paso 4 | ### Envía la invitación
+
+Haz clic en 'Enviar'. Las personas participantes recibirán el correo con el enlace de acceso y los botones para confirmar asistencia. | Paso 5 | ### Haz seguimiento
+
+Revisa en el calendario quiénes aceptaron, rechazaron o marcaron la asistencia como tentativa. | Paso 6 | ### La reunión se realiza
+
+En la fecha y hora acordadas, cada persona hace clic en el enlace de la invitación y se unen a Teams. | Siguiente
+
+## P17 []
+## **¡Pon a prueba lo que aprendiste!** | Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre **cómo agendar reuniones en Microsoft Teams**: desde crear una reunión paso a paso y completar correctamente el formulario, hasta usar el Planificador para encontrar el mejor horario, clasificar a las personas participantes como requeridas u opcionales, configurar las opciones de la reunión, programar reuniones recurrentes, redactar una buena agenda, editar o cancelar una reunión e invitar personas externas a tu organización. | Persona frente al computador concentrada resolviendo una tarea | Esta evaluación está compuesta por preguntas de selección múltiple basadas en situaciones prácticas relacionadas con reuniones en Teams. Cada pregunta evalúa tu comprensión sobre los temas trabajados en la lección.
+
+**Recuerda:**
+
+- **Lee cada pregunta con calma** antes de responder.
+- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.
+- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido. | Comenzar Evaluación
+
+## P18 ['questionTile']
+Pregunta 1 | ## **Pregunta 1** | Microsoft Teams (Calendario) | Incorrecto: Teams sí permite agendar reuniones. Desde la sección de Calendario en el menú lateral puedes crear nuevas reuniones fácilmente. | Outlook de escritorio | Incorrecto: Outlook de escritorio permite crear reuniones de Teams activando el botón 'Reunión de Teams' al crear un nuevo evento en el calendario. | Google Calendar | ¡Correcto! Google Calendar pertenece al ecosistema de Google y no está integrado con Microsoft Teams. | Outlook en la web | Incorrecto: Outlook en la web también permite agendar reuniones de Teams desde el navegador, activando la opción 'Reunión de Teams' al crear un evento. | ¿Cuál de las siguientes opciones **NO** es una plataforma desde la que puedes agendar una reunión de Teams? | ¡Correcto! Google Calendar no pertenece al ecosistema de Microsoft 365 y no permite agendar reuniones de Teams directamente. | Incorrecto. Recuerda que puedes agendar reuniones de Teams desde Teams, Outlook escritorio y Outlook Web. Google Calendar es una herramienta de Google, no de Microsoft.
+
+## P19 ['rankingTile']
+Pregunta 2 | ## **Pregunta 2** | Haz clic en el ícono de **Calendario** en el menú lateral de Teams | Haz clic en el botón **+ Nueva reunión** | Escribe un título descriptivo para la reunión | Agrega a las personas requeridas | Define la fecha, hora de inicio y hora de finalización | Haz clic en **Enviar** para enviar las invitaciones | El orden correcto es: 1) Abrir el Calendario, 2) Nueva reunión, 3) Escribir el título, 4) Agregar personas participantes, 5) Definir fecha y hora, 6) Enviar. | Ordena los siguientes pasos en el orden correcto para agendar una reunión desde el calendario de Teams. | ¡Perfecto! Dominas el proceso completo para agendar una reunión en Teams.
+
+## P20 ['matchingTile']
+Pregunta 3 | ## **Pregunta 3** | Área donde las personas participantes aguardan hasta que quien organiza las admite a la reunión | Sala de espera | Herramienta que muestra la disponibilidad de todas las personas participantes para encontrar el mejor horario | Planificador | Persona cuya presencia es indispensable para que la reunión tenga sentido | Persona requerida | Serie de reuniones que se programa automáticamente con un solo envío a todas las personas participantes | Reunión recurrente | Relaciona cada concepto con su descripción correcta.
+
+## P21 ['sortingTile']
+Pregunta 4 | ## **Pregunta 4** | Clasifica cada acción según si corresponde a **editar** o **cancelar** una reunión en Teams. | Hacer clic en el ícono de lápiz sobre la reunión | Realizar cambios en la fecha, hora o participantes | Hacer clic en 'Enviar actualización' | Editar una reunión | Seleccionar 'Cancelar reunión' desde los tres puntos (...) | Escribir un mensaje explicando el motivo | Hacer clic en 'Enviar cancelación' | Cancelar una reunión
+
+## P22 ['shortAnswerTile']
+Pregunta 5 | ## **Pregunta 5** | Las personas participantes reciben un correo informando que la reunión fue cancelada y esta desaparece automáticamente de su calendario. | Respuesta completa: menciona el correo de cancelación y el efecto en el calendario. | Les llega un correo avisando que se canceló la reunión. | Mencionas el correo pero no describes qué ocurre en el calendario de las personas participantes. | No pasa nada, deben revisar el chat de Teams. | Incorrecto. Teams envía automáticamente un correo de cancelación a todas las personas participantes y la reunión se elimina de sus calendarios. | ¿Qué sucede con las personas participantes cuando quien organiza cancela una reunión en Teams? Describe qué reciben y qué ocurre en su calendario. | Una respuesta completa debe mencionar que las personas participantes reciben un correo electrónico de cancelación y que la reunión desaparece o se elimina de su calendario. También puede mencionar que quien organiza puede incluir un mensaje con el motivo de la cancelación.
+
+## P23 []
+Trofeo dorado con confeti | # ¡Felicitaciones!
+
+Has completado esta lección. Ahora sabes cómo **agendar reuniones en Microsoft Teams**: crear y enviar invitaciones, usar el Planificador para encontrar el mejor horario, clasificar a las personas participantes, configurar las opciones de la reunión, programar series recurrentes, redactar una buena agenda e invitar personas externas a tu organización.
+
+**¡Nos vemos en la siguiente lección!**

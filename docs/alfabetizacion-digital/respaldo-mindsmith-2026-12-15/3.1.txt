@@ -1,0 +1,138 @@
+
+## P1 []
+## **<span color="#fbf2f2">Curso Alfabetización digital </span>** | ## **Módulo 3: Internet básico e introducción a la IA** | Ilustración sobre Internet y la inteligencia artificial | Comenzar
+
+## P2 []
+# Introducción a la lección | Un entorno de oficina moderno y profesional con una persona utilizando un ordenador portátil. En el fondo, de forma sutil, se aprecian iconos digitales y líneas de conexión que simbolizan el acceso a internet y a las herramientas digitales. | En esta lección darás tus primeros pasos en el mundo digital, conociendo las herramientas y conceptos esenciales para conectarte y navegar por Internet de manera eficiente y segura en tu entorno laboral.
+
+Estos son los temas que exploraremos juntos:
+
+- **Tipos de conexión:** Aprenderás a distinguir entre la conexión por cable (Red) y la inalámbrica (Wi-Fi), y cuándo conviene usar cada una.
+- **¿Qué es Internet?:** Comprenderás qué es esta gran red global, cómo funciona y para qué nos sirve en el día a día.
+- **¿Qué es un navegador web?:** Identificarás las partes de un navegador, cómo usarlo correctamente y cómo navegar de forma segura.
+- **Buscadores:** Aprenderás a encontrar información confiable en línea usando herramientas como Google o Bing de manera efectiva.
+- **Contraseñas seguras y verificación en dos pasos:** cómo proteger tus cuentas.
+
+¡Todo lo que necesitas saber está a un clic de distancia! Recorre cada sección con calma, explora los ejemplos y no tengas miedo de practicar. Al finalizar esta lección, contarás con las bases digitales que marcarán una diferencia real en tu trabajo diario. | Comenzar
+
+## P3 ['accordionTile']
+## **Tipos de conexión** | <span color="#000000">Para entender cómo nos conectamos al mundo digital, es útil imaginar que la conexión es el **"camino" o "puente"** que permite que tu dispositivo (computador, celular o tablet) llegue a una gran ciudad llamada **Internet.**</span>
+
+<span color="#000000">Existen dos formas principales de construir ese puente: a través de cables (**Red cableada**) o de forma inalámbrica (**WiFi**). A continuación explicamos te explicamos cada uno:</span> | ### Conexiones por Cable (Ethernet) | <span color="#000000">Es la conexión que utiliza **cables físicos** (como los de cobre o fibra óptica) para unir tu equipo directamente a un router o módem.</span>
+
+<span color="#030303">**¿Cómo funciona?**: La información viaja de forma segura y directa por dentro del cable, sin interrupciones externas</span> | Mano conectando un cable Ethernet azul a un computador portátil | ### Ventajas Clave: | Estabilidad y Velocidad | <span color="#000000">Es muy rápida y constante porque no le afectan los obstáculos como paredes o interferencias de otros aparatos</span> | Seguridad | <span color="#000000">Es más difícil que alguien "intercepte" tu información, ya que necesitaría conectarse físicamente al cable</span> | ### Desventajas a Considerar
+
+La principal desventaja es la falta de movilidad. Con una conexión por cable, tu dispositivo queda físicamente atado a un punto de conexión, lo que limita la flexibilidad para moverte por la oficina mientras trabajas.
+
+## P4 ['flashcardsTile']
+## **Tipos de conexión** | ## **Conexiones Inalámbricas  (Wi-Fi)** | <span color="#000000">El WiFi es una tecnología que permite que tus equipos se conecten entre sí y a Internet **sin usar cables**, enviando la información a través del aire mediante ondas.</span>
+
+
+
+<span color="#020202">**¿Cómo funciona?**: El router emite una señal invisible que tus dispositivos captan siempre que estén dentro de su alcance</span> | Persona trabajando con su portátil en un sofá de un área común de oficina | ### Ventajas del Wi-fi | <span color="#010101">Puedes navegar desde el sofá, el jardín o cualquier habitación sin cables estorbando</span> | **Libertad de movimiento** | <span color="#000000">Permite conectar fácilmente muchos aparatos a la vez, como teléfonos, relojes inteligentes y hasta ampolletas</span> | **Múltiples dispositivos** | <span color="#020202">No necesitas romper paredes ni pasar cables por toda la casa; solo necesitas encender el router</span> | **Fácil instalación** | **Desventajas:** <span color="#000000">La señal puede perder fuerza si te alejas mucho del router o si hay muchas paredes de por medio</span>
+
+## P5 ['noteTile', 'tableTile']
+## **<span color="#f0eded">Resumen Comparativo</span>** | | **<span color="#090909">Característica</span>** | **<span color="#000000">Red Cableada 🔌</span>** | **<span color="#000000">WiFi 📶</span>** |
+| --- | --- | --- |
+| **Movilidad** | <span color="#000000">Limitada (debes estar cerca del cable).</span> | <span color="#000000">Total (dentro del área de señal)</span> |
+| **Velocidad** | <span color="#000000">Muy alta y constante</span> | <span color="#000000">Puede variar según la distancia</span> |
+| **Seguridad** | <span color="#000000">Mayor (requiere acceso físico)</span> | <span color="#000000">Menor (la señal viaja por el aire)</span> |
+| **Uso ideal** | <span color="#000000">Jugar en línea o trabajar con archivos pesados</span> | <span color="#000000">Revisar redes sociales o navegar desde el celular</span> | | ### Foco en la Seguridad
+
+Las redes Wi-Fi, especialmente las públicas, pueden ser menos seguras que las conexiones por cable. Para proteger la información de la empresa, es **crucial** utilizar siempre la red corporativa segura, que debe estar protegida con contraseñas fuertes y cifrado avanzado. Evita conectarte a redes Wi-Fi abiertas o desconocidas con dispositivos de trabajo.
+
+## P6 ['noteTile', 'tabsTile']
+## **Ejemplo: Eligiendo la Conexión Adecuada** | Un entorno de oficina moderno y colaborativo, con personas trabajando en computadoras de escritorio y laptops, mostrando un balance entre conexiones fijas y móviles. | ### El Desafío de Conectividad en Innovatech
+
+En Innovatech, una empresa tecnológica en crecimiento, la productividad depende de una conexión a Internet impecable. Sin embargo, no todas las personas del equipo tienen las mismas necesidades. La gerencia ha notado que la elección entre una conexión por cable y Wi-Fi puede impactar directamente en la eficiencia de las tareas diarias. Acompañemos a Innovatech a analizar cómo optimizar su infraestructura de red. | Puestos Fijos | Una persona en un escritorio con varios monitores y un cable Ethernet visible | #### Conexión por Cable para Máxima Potencia
+
+Para roles que no requieren movilidad, como quienes desarrollan software o analizan datos, una conexión por cable es la opción superior. Ofrece la máxima velocidad y estabilidad, eliminando las fluctuaciones de señal del Wi-Fi. Esto es crucial para transferir archivos de gran tamaño, realizar compilaciones de código o mantener videoconferencias de alta definición sin interrupciones.
+
+**Ejemplo:** Una persona del área de finanzas que procesa grandes volúmenes de datos en tiempo real no puede permitirse una caída de conexión. El cable Ethernet le garantiza la fiabilidad necesaria. | Equipos Móviles | Un grupo de personas en una sala de reuniones moderna colaborando con sus portátiles mediante Wi-Fi. | #### Wi-Fi para la Productividad en Movimiento
+
+Las jefaturas, el equipo de ventas y el área de consultoría están constantemente en movimiento, desplazándose entre reuniones y áreas comunes. Para ellos, el Wi-Fi no es solo una conveniencia, es una necesidad. Les permite acceder a documentos en la nube, responder correos electrónicos y colaborar desde cualquier lugar de la oficina con sus laptops, tabletas y smartphones.
+
+**Ejemplo:** La jefatura de proyectos necesita poder llevar su laptop a una sala de reuniones para presentar un avance y luego volver a su escritorio sin perder la conexión. | Evaluación de Necesidades | Una infografía sencilla que compara un escritorio de diseñador con muchos archivos grandes y una persona caminando con una tableta. | #### ¿Cable o Wi-Fi? Depende de la Tarea
+
+La elección ideal surge de un análisis del rol específico.
+
+- **Diseñador Gráfico:** Pasa la mayor parte del día en su escritorio transfiriendo archivos de diseño de varios gigabytes. Una conexión por **cable** es indispensable para minimizar los tiempos de espera.
+- **Jefatura de Ventas:** Se mueve constantemente por la oficina y necesita acceso inmediato a su CRM desde su tableta. Una red **Wi-Fi** robusta es su principal aliada.
+
+Evaluar las tareas diarias es el primer paso para una asignación de recursos inteligente. | #### Punto Clave
+
+La pregunta no es si el cable es mejor que el Wi-Fi, sino **qué conexión se adapta mejor a cada necesidad laboral**. Optimizar la conectividad en la oficina significa adecuar la tecnología a las tareas específicas de cada rol para maximizar la eficiencia y la productividad general.
+
+## P7 ['flashcardsTile', 'videoTile']
+## **Internet y Navegadores Web** | **Internet**<span color="rgb(48, 48, 48)"> es una </span>**red mundial de computadores y dispositivos interconectados**<span color="rgb(48, 48, 48)"> entre sí a nivel global. Imagínalo como un gran puente o una telaraña invisible que permite que la información viaje de un lugar a otro de forma casi instantánea. Su función principal es permitir la </span>**transmisión constante de datos**<span color="rgb(48, 48, 48)">, lo que nos ayuda a conectar con personas e instituciones sin importar las barreras de tiempo o distancia.</span> | Globo terráqueo digital con líneas de luz que conectan los continentes | <span color="#000000">Para entender mejor cómo funciona y para qué sirve revisemos el siguiente video: </span> | <span color="#f3f3f3">En resumen, Internet es la **infraestructura tecnológica** que hace posible que el mundo digital esté unido, facilitando la comunicación y el acceso a una cantidad inmensa de conocimientos e ideas</span> | %%<span color="rgb(48, 48, 48)">Para funcionar, utiliza diversas tecnologías como </span>**cables de fibra óptica, satélites, redes móviles e incluso líneas telefónicas**%% | **¿Cómo se conecta?** | %%<span color="rgb(48, 48, 48)">A través de esta red se intercambia todo tipo de contenido, como </span>**textos, archivos, imágenes, música y videos en vivo**%% | **¿Qué viaja por ella?** | %%<span color="rgb(48, 48, 48)">A menudo se le llama </span>**World Wide Web (WWW)**<span color="rgb(48, 48, 48)">, que es el sistema de documentos enlazados que visualizamos mediante un programa llamado navegador</span>%% | **¿Qué es World Wide Web?**
+
+## P8 []
+## **¿Cómo navegar de manera segura?** | <span color="#040404">En la era actual, navegar por internet se ha vuelto una actividad cotidiana esencial para aprender, trabajar y gestionar nuestra vida. Sin embargo, es fundamental distinguir entre **Internet**, que es la red global de conexiones físicas y lógicas, y la **World Wide Web**, que es el sistema de páginas que "corre" sobre esa red. Para acceder a esta última, utilizamos una herramienta clave: el **navegador web.**</span> | Manos escribiendo en un portátil con un navegador abierto y varias pestañas | <span color="#000000">Un navegador es el software que interpreta lenguajes de programación como HTML para mostrarnos textos, imágenes y videos en nuestros dispositivos. Pero, al ser nuestra ventana al mundo exterior, también puede ser la puerta de entrada para diversas amenazas. Por ello, la alfabetización digital no solo implica saber usar la tecnología, sino también entender cómo protegernos en ella.</span>
+
+## P9 ['flashcardsTile', 'videoTile']
+## **<span color="#fffefe">Aprende a navegar con seguridad</span>** | <span color="#000000">En el siguiente video, exploraremos de manera práctica los pilares de la ciberseguridad personal. Aprenderás a identificar las partes críticas de un navegador, como la **barra de direcciones**, donde reside la **URL** o dirección única de cada sitio</span> | ### **<span color="#f7f2f2">Pautas clave para una navegación responsable</span>** | <span color="#000000">Para consolidar lo aprendido, aquí tienes los puntos clave que toda persona usuaria debe recordar:</span> | %%<span color="#000000">Comprueba siempre que el sitio use el protocolo **HTTPS**. Es una condición necesaria para transmitir datos sensibles, aunque no garantiza por sí sola que el sitio sea honesto</span>%% | **Identifica conexiones seguras:** | %%<span color="#000000">Una contraseña segura debe tener al menos **12 caracteres**, incluyendo mayúsculas, minúsculas, números y símbolos. Un método útil es usar las iniciales de una frase recordable (ej. "Tdeeece2004"). Se recomienda el uso de **gestores de contraseñas** para evitar repetirlas en diferentes sitios</span>%% | **Gestiona tus contraseñas** | %%◦ Borra periódicamente el **historial de navegación** y las **cookies** (ficheros que guardan tus preferencias pero que también pueden rastrear tus hábitos).%%
+
+%% ◦ Evita realizar transacciones financieras en **redes Wi-Fi públicas** u ordenadores compartidos%% | **Cuida tu privacidad y huella digital:** | %%<span color="#000000">Nunca hagas clic en enlaces sospechosos ni descargues archivos de sitios no oficiales. Ten precaución con las **extensiones** del navegador; aunque algunas son muy útiles para el trabajo diario, otras pueden ocultar malware o spyware</span>%% | **Desconfía de lo desconocido:** | %%<span color="#020202">Configura tu navegador para que realice **actualizaciones automáticas**. Esto corrige vulnerabilidades que los atacantes usan para tomar el control de tu equipo mediante técnicas como el "Drive-by download"</span>%% | **Mantén todo actualizado**
+
+## P10 ['noteTile', 'questionTile']
+Buscadores: Google y Bing | ## **<span color="#fffefe">Buscadores: Google y Bing</span>** | Un **buscador** es una herramienta que encuentra páginas web a partir de las **palabras clave** que escribes. Los más usados son **Google** y **Bing**.
+
+**¿En qué se diferencia del navegador?** El navegador es el programa con el que entras a Internet (como Chrome o Edge); el buscador es un sitio que se abre dentro de ese navegador para ayudarte a encontrar contenido. | Persona usando un buscador en un computador | ### Cómo escribir una búsqueda útil
+
+- Usa **palabras clave concretas**: mejor «formulario vacaciones Dirección del Trabajo 2026» que «necesito un formulario de vacaciones».
+- Usa **comillas** para buscar una frase exacta, por ejemplo «"certificado de antigüedad"».
+- **Agrega lugar o año** para acotar los resultados y encontrar la versión vigente. | ### Cuidado con los resultados patrocinados
+
+Los primeros resultados suelen llevar la etiqueta **«Patrocinado»** o **«Anuncio»**: son publicidad pagada, no necesariamente la mejor respuesta. Revisa también los resultados siguientes antes de elegir. | ### ¿Cómo reconocer un sitio confiable?
+
+- Revisa el **dominio**: los sitios oficiales suelen usar dominios como **.gob.cl** o el del organismo correspondiente.
+- Confirma que la conexión sea **HTTPS**.
+- Busca **autoría y fecha visibles** en el contenido.
+- Desconfía de **promesas exageradas** y de sitios sin información clara sobre quién los publica. | ### Pongamos a prueba tu criterio
+
+Responde este caso breve. Es una práctica sin puntaje, así que puedes equivocarte con calma y aprender de la retroalimentación. | Revisar los resultados siguientes y elegir el sitio oficial del organismo. | ¡Correcto! Los resultados patrocinados son publicidad pagada; el sitio oficial del organismo es la fuente confiable para descargar el formulario. | Abrir el anuncio porque es el primer resultado de la lista. | Ser el primero no significa ser el mejor: esa posición se paga. Mejor revisa los resultados siguientes y busca el sitio oficial. | Descargar el formulario desde cualquier sitio que lo ofrezca. | Descargar desde sitios no oficiales puede exponer tu equipo a archivos falsos o con malware. Usa siempre la fuente oficial. | Dejar de buscar porque los buscadores no muestran sitios oficiales. | Los buscadores sí muestran sitios oficiales; solo debes identificarlos y preferirlos sobre la publicidad. | ### Martín busca el formulario oficial para solicitar un certificado y el primer resultado dice «Patrocinado». ¿Qué le conviene hacer?
+
+## P11 ['noteTile', 'questionTile']
+Contraseñas seguras y verificación en dos pasos | ## **<span color="#fffefe">Contraseñas seguras y verificación en dos pasos</span>** | Tu contraseña es la llave de tus cuentas de trabajo y personales. Crearla bien y protegerla con un segundo paso es una de las formas más simples de evitar incidentes de seguridad. | Candado digital sobre un teclado junto a un teléfono con código de verificación | ### Crea una contraseña segura
+
+- **Larga:** al menos **12 caracteres**.
+- Usa una **frase de contraseña** que combine mayúsculas, números y símbolos.
+- **Sin datos personales:** evita fechas de nacimiento, nombres o datos que otras personas puedan conocer. | ### No la reutilices y apóyate en un gestor
+
+- Si usas la misma contraseña en varias cuentas y una se filtra, **quedan expuestas todas**.
+- Un **gestor de contraseñas** es una aplicación que guarda y genera claves seguras: solo necesitas recordar una contraseña maestra. | ### ¿Qué es la verificación en dos pasos?
+
+Además de la contraseña, agrega un **segundo factor**: un código en tu celular, una aplicación autenticadora o una llave física. Así, aunque roben tu contraseña, no podrán entrar sin ese segundo paso. **Nunca compartas esos códigos** con nadie, ni siquiera con quien diga ser de soporte técnico. | ### Pongamos a prueba tu criterio
+
+Responde este caso breve. Es una práctica sin puntaje, así que puedes equivocarte con calma y aprender de la retroalimentación. | Mantenerla igual, pero anotarla en un papel junto al computador. | Anotarla en un papel visible deja la contraseña al alcance de cualquier persona. La mejor protección es una clave distinta por cuenta más un segundo factor. | Cambiarla solo cuando el sistema lo pida de forma obligatoria. | Esperar a que el sistema lo exija deja las cuentas expuestas mientras tanto. Conviene usar claves distintas por cuenta y verificación en dos pasos. | Usar una contraseña distinta en cada cuenta y activar la verificación en dos pasos. | ¡Correcto! Con claves distintas, una filtración en un sitio no compromete las demás, y la verificación en dos pasos agrega un segundo muro aunque roben la contraseña. | Agregar el año actual al final de la misma contraseña. | Agregar el año es un cambio mínimo y muy predecible. Lo recomendable es una contraseña distinta por cuenta y activar la verificación en dos pasos. | ### Rosa usa la misma contraseña para su correo del trabajo y para una tienda en línea. ¿Cuál es la mejor recomendación?
+
+## P12 []
+## **¡Pon a prueba lo que aprendiste!** | Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre los **tipos de conexión a Internet** (Red y Wi-Fi), qué es **Internet** y cómo funciona, el uso de **navegadores web** y cómo navegar de forma segura, cómo utilizar los **buscadores** para encontrar información confiable en línea, y cómo proteger tus cuentas con **contraseñas seguras** y **verificación en dos pasos**. | Persona concentrada frente a la pantalla en una oficina luminosa | Esta evaluación está compuesta por preguntas basadas en los contenidos de la lección. Cada pregunta refleja situaciones prácticas del uso de Internet en el entorno laboral.
+
+**Recuerda:**
+
+- **Lee cada pregunta con calma** antes de responder.
+- Puedes volver a revisar los contenidos de la lección si lo necesitas antes de comenzar.
+- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido. | Comenzar Evaluación
+
+## P13 ['questionTile']
+Pregunta 1 | ## **<span color="#ffffff">Pregunta 1</span>** | Usa cables físicos para unir el equipo al router. | Eso describe una conexión por cable (Ethernet), que necesita un cable físico entre el equipo y el router. | Solo funciona a menos de un metro del router. | El Wi-Fi funciona a mayor distancia; la señal se debilita con obstáculos, pero no exige esa cercanía. | Exige instalar un programa especial en cada equipo. | Los equipos modernos traen la conexión Wi-Fi integrada, sin necesidad de programas especiales. | Transmite datos por el aire mediante ondas, sin usar cables. | ¡Correcto! El Wi-Fi envía la información por el aire mediante ondas de radio, sin usar cables. | Revisa la sección de Tipos de Conexión para reforzar este concepto. | ¿Cuál de las siguientes opciones describe correctamente una conexión Wi-Fi? | ¡Excelente! Tienes claro cómo funciona el Wi-Fi.
+
+## P14 ['matchingTile']
+Pregunta 2 | ## **<span color="#ffffff">Pregunta 2</span>** | Red global de computadoras interconectadas que permite compartir información. | Internet | Software para acceder y visualizar sitios web, como Chrome o Firefox. | Navegador web | Herramienta para encontrar información en Internet usando palabras clave. | Buscador | Conexión inalámbrica que transmite datos a través de ondas de radio. | Wi-Fi | Conexión que usa cables físicos para unir el dispositivo al router. | Red cableada (Ethernet) | Empareja cada concepto con su descripción correcta.
+
+## P15 ['rankingTile']
+Pregunta 3 | ## **<span color="#ffffff">Pregunta 3</span>** | Abrir el navegador web en tu dispositivo. | Ingresar palabras clave claras y específicas en el buscador. | Revisar los resultados y seleccionar fuentes confiables. | Leer y evaluar la información antes de usarla. | El orden correcto es: abrir el navegador, escribir palabras clave, revisar resultados y evaluar la información. | Ordena los siguientes pasos para realizar una búsqueda efectiva en Internet. | ¡Muy bien! Sigues el proceso correcto para buscar información en línea.
+
+## P16 ['sortingTile']
+Pregunta 4 | ## **<span color="#ffffff">Pregunta 4</span>** | Lee cada característica y arrástrala a la columna que corresponda según el tipo de conexión al que pertenece: **Red Cableada** o **Wi-Fi**. | Mayor estabilidad y velocidad de conexión. | Mayor seguridad, requiere acceso físico al cable. | Ventajas de la Red Cableada | Libertad de movimiento dentro del área de señal. | Permite conectar múltiples dispositivos sin cables. | Fácil instalación sin necesidad de pasar cables. | Ventajas del Wi-Fi
+
+## P17 ['shortAnswerTile']
+Pregunta 5 | ## **<span color="#ffffff">Pregunta 5</span>** | Internet es la red global de computadoras conectadas entre sí. La World Wide Web es el sistema de páginas y sitios web que funciona sobre esa red. Un navegador web es el programa que usamos para acceder y visualizar esas páginas. | Internet es la red global y la WWW son las páginas que se ven en esa red. El navegador como Chrome nos permite ver esas páginas. | Buena respuesta, cubre los conceptos clave. | Internet y la WWW son lo mismo, el navegador sirve para buscar cosas. | No son lo mismo. Internet es la red y la WWW es solo una parte de lo que funciona sobre ella. | Explica con tus propias palabras la diferencia entre Internet y la World Wide Web (WWW), y menciona para qué sirve un navegador web. | La persona participante debe diferenciar Internet (red global) de la WWW (sistema de páginas sobre esa red), y mencionar que el navegador es la herramienta para acceder a la WWW.
+
+## P18 []
+Trofeo dorado con confeti de celebración | # ¡Felicitaciones!
+
+Has completado esta lección. Ahora sabes distinguir los tipos de conexión a Internet, comprendes qué es Internet y cómo funciona, puedes usar un navegador web de forma segura, realizar búsquedas efectivas con buscadores como Google y Bing, y proteger tus cuentas con contraseñas seguras y verificación en dos pasos.
+
+**¡Nos vemos en la siguiente lección!**

@@ -1,0 +1,206 @@
+
+## P1 []
+## **<span color="#fbf2f2">Curso Alfabetización digital </span>** | ## **<span color="#f5f3f3">Módulo 1: Componentes Básicos de un Computador</span>** | Ilustración plana de un chip de procesador, una memoria RAM y una placa madre. | Comenzar
+
+## P2 []
+# **Introducción** | Ilustración plana de un monitor brillante rodeado de figuras geométricas y líneas de circuito, que representa el mundo digital. | En esta lección aprenderás los conceptos fundamentales para entender y usar un computador con confianza. Explorarás los siguientes temas:
+
+- **Hardware y Software:** qué son, cómo se diferencian y por qué se necesitan mutuamente para que el computador funcione.
+- **Las partes del computador:** conocerás sus componentes internos y externos, y las entradas o conectores que permiten conectar dispositivos.
+- **El Mouse:** aprenderás cómo funciona, cuáles son sus partes principales y cómo usarlo correctamente.
+- **El Teclado:** identificarás sus divisiones principales y las funciones de sus teclas más importantes.
+
+Recuerda revisar cada sección con atención. Cada tema está diseñado para construir tu conocimiento paso a paso, así que no te saltes ninguno. ¡Vamos allá! | Siguiente
+
+## P3 []
+## **Conceptos básicos de Hardware y Software** | Ilustración plana de un monitor, un teclado y un ratón junto a íconos de programas de software. | Siguiente
+
+## P4 ['flashcardsTile']
+## **Hardware: Los Componentes Físicos** | Ilustración plana de componentes de hardware: un procesador, una memoria RAM, un disco duro y un monitor. | El **hardware** corresponde a todas las partes físicas y tangibles de un computador, es decir, todo aquello que puedes ver y tocar.
+
+Piensa en el hardware como el "cuerpo" del sistema. Incluye desde los componentes internos como los circuitos y cables, hasta los dispositivos externos que usamos para interactuar con la máquina, como la pantalla, el teclado y el ratón. | %%CPU, Memoria RAM, Placa madre.%%
+
+%%GPU (Tarjeta de video)%%
+
+%%Disco Duro%% | **Componentes Internos** | %%Monitor, Teclado, Ratón%%
+
+%%Impresora%% | **Componentes Externos** | Las funciones del hardware son permitir la interacción física con el computador, recibir información de la persona que usa el equipo y mostrar los resultados de las acciones realizadas a través de sus distintos componentes. | Siguiente
+
+## P5 ['accordionTile']
+## **Software: Las Instrucciones y Programas** | El **software** es el conjunto de instrucciones, programas y datos que le dicen al hardware qué hacer y cómo funcionar. A diferencia del hardware, el software es **intangible**, lo que significa que no se puede tocar físicamente. Es la "mente" que controla el "cuerpo" del computador. | Ilustración plana de íconos de programas de software: un navegador, un documento, una hoja de cálculo y un engranaje de configuración. | ### **Clasificación de software o programas** | El software se clasifica según su función y el tipo de tareas que realiza. Conocer estas categorías te ayudará a identificar qué tipo de programa necesitas para cada actividad. Explora cada categoría a continuación: | Sistemas Operativos | Software esencial que gestiona todos los recursos del computador. Ejemplos: Windows, macOS, Linux. | Navegadores Web | Aplicaciones utilizadas para acceder y navegar por Internet. Ejemplos: Google Chrome, Mozilla Firefox, Microsoft Edge. | Aplicaciones de Productividad | Programas diseñados para realizar tareas de oficina. Ejemplos: Microsoft Word o documentos de Google (procesador de texto), Microsoft Excel o Google Sheets (hoja de cálculo). Microsoft PowerPoint, Presentaciones de Google. | Siguiente
+
+## P6 ['processTile']
+## **Relación Esencial entre Hardware y Software** | El hardware y el software son completamente interdependientes; no pueden funcionar el uno sin el otro. Podemos imaginar que el **hardware** es el cuerpo de un sistema informático (las partes físicas como el procesador, la memoria y el monitor), mientras que el **software** es la mente que le da instrucciones a ese cuerpo.
+
+Sin el software que lo controle, el hardware sería simplemente una colección de piezas electrónicas inútiles. Y sin el hardware donde ejecutarse, el software no sería más que líneas de código sin un lugar donde cobrar vida. Juntos, forman un sistema informático completo y funcional. | Ilustración plana de un monitor conectado a íconos de programas, que representa la relación entre hardware y software. | ## **Un Ejemplo Práctico: Abrir un Programa**
+
+Veamos cómo esta relación funciona en la práctica con una tarea cotidiana. Este proceso, que parece instantáneo, es en realidad una coreografía perfecta entre el software y el hardware. | ## Tarea Completada
+
+Como has visto, tu simple clic desencadenó una serie de pasos perfectamente coordinados. Ni el software ni el hardware podrían haberlo hecho solos. Su colaboración es lo que hace que tu computador sea una herramienta tan poderosa y funcional. | ### Tu acción inicial
+
+Todo comienza cuando haces clic en el ícono de un programa. Con esta simple acción, estás utilizando un dispositivo de hardware (el ratón) para darle una orden al sistema operativo (software). | ### El Software Procesa la Instrucción
+
+El sistema operativo (software) interpreta tu clic y le envía una instrucción clara al procesador o CPU (hardware), que es el cerebro del computador. | ### El Hardware Ejecuta la Tarea
+
+La CPU (hardware) ejecuta la instrucción, accede a la memoria (hardware) para cargar el programa y utiliza la tarjeta de video (hardware) para mostrar la ventana del programa en tu monitor (hardware). | Infografía de hardware y software: piezas físicas del computador a la izquierda y logotipos de programas a la derecha, unidas por un signo más. | Siguiente
+
+## P7 []
+## **Las partes principales de un computador y sus funciones** | Ilustración plana de un computador de escritorio con monitor, teclado, ratón y gabinete. | Siguiente
+
+## P8 ['videoTile']
+## **¿Qué es un computador?** | Un computador es una **máquina que nos permite realizar distintas tareas de manera rápida y sencilla**, como escribir una carta o un documento, realizar cálculos básicos (sumas, restas, multiplicaciones y divisiones), guardar y copiar fotos, entre otras actividades que apoyan el trabajo, el estudio y la vida diaria.
+
+El computador está compuesto por **diversas partes**, y cada una de ellas cumple una **función específica** que permite que el equipo funcione correctamente y podamos utilizarlo con mayor seguridad y confianza. | Si una de estas partes no funciona correctamente, el computador no podrá utilizarse de forma adecuada. | ### ¿Qué entradas encontramos en un PC? | Las **entradas del computador o PC** son los espacios o conectores que permiten **conectar otros dispositivos** al equipo. A través de estos conectores, el computador puede **recibir y enviar información**, transmitir sonido o imagen y obtener la energía necesaria para funcionar.
+
+Existen **conectores de entrada y de salida de información**, y cada uno cumple una función específica según el tipo de dispositivo que se conecte. Con el paso del tiempo, estos tipos de conexión han ido **evolucionando y mejorando**, con el objetivo de ofrecer una mejor calidad y mayor velocidad en la transmisión de datos. | Fotografía de la parte trasera de un gabinete de computador con varios conectores y puertos resaltados en naranja. | Siguiente
+
+## P9 ['hotButtonTile', 'processTile']
+## **Mouse y Teclado: sus partes importantes** | ### El Mouse: Tu Guía Digital
+
+El mouse es un **dispositivo de entrada** fundamental que te permite interactuar con los elementos en la pantalla de tu computador. Es como una extensión de tu mano, moviendo un puntero visual para seleccionar, abrir y manipular programas y archivos. | Ilustración plana de un ratón de computador visto desde arriba. | Haz clic en cada punto de la imagen para conocer la función de sus tres componentes principales. | Fotografía de un ratón de computador en primer plano, con sus dos botones y la rueda central visibles. | ### Botón Izquierdo
+
+%%Es el botón **más utilizado** del mouse. Sus funciones principales son:%%
+
+%%**Un clic** → Seleccionar elementos%%
+
+%%**Doble clic** → Abrir archivos o programas%%
+
+%%**Clic sostenido** → Arrastrar y mover elementos en la pantalla%% | Botón Izquierdo | ### Scroll (Rueda de desplazamiento)
+
+%%Es la **rueda central** ubicada entre los dos botones. Permite:%%
+
+%%**Desplazarse hacia arriba o abajo** en páginas web y documentos%%
+
+%%**Hacer clic** sobre ella para activar el desplazamiento automático%%
+
+%%En algunos modelos, moverse también de forma **horizontal**%% | Scroll (Rueda de desplazamiento) | ### Botón Derecho
+
+%%Al hacer clic con este botón aparece un **menú contextual** con opciones adicionales según el elemento seleccionado. Permite:%%
+
+%%**Copiar, pegar o eliminar** elementos%%
+
+%%**Ver propiedades** de archivos y carpetas%%
+
+%%Acceder a **opciones avanzadas** del programa activo%% | Botón Derecho | ### Dirigiendo el Puntero
+
+Cuando mueves el mouse, verás un **puntero** (generalmente una flecha) que se desplaza en la pantalla. Este puntero es tu herramienta principal para interactuar. Para un control óptimo, es recomendable usar un **mouse pad**, una superficie diseñada para que el mouse se deslice suavemente y con precisión. | ## **Postura Correcta para el Mouse** | Adoptar una postura correcta y movimientos suaves te ayudará a usar el mouse de forma cómoda y precisa, previniendo la fatiga y mejorando tu experiencia digital. | ### Colocación Suave
+
+Coloca tu mano suavemente sobre el mouse, de modo que tu palma descanse cómodamente en su parte superior. | ### Dedos Relajados
+
+Asegúrate de que tus dedos índice y medio estén relajados sobre los botones izquierdo y derecho, respectivamente. El pulgar y los otros dedos deben sostener el mouse sin tensión. | ### Movimiento desde la Muñeca y el Brazo
+
+Para mover el puntero, desliza el mouse suavemente sobre la superficie del mouse pad. Utiliza tanto movimientos de la muñeca para ajustes finos como movimientos del brazo para desplazamientos más amplios, evitando la tensión. | Siguiente
+
+## P10 ['hotButtonTile']
+## **El Teclado: Tu Herramienta de Comunicación** | Después del ratón, el **teclado** es otro componente esencial de hardware que utilizamos para interactuar con el computador. Es un dispositivo de entrada fundamental que nos permite escribir, introducir números y ejecutar comandos, siendo indispensable para casi cualquier tarea digital. Con aproximadamente 100 teclas, el teclado organiza sus funciones en grupos lógicos para facilitar su uso. | Ilustración plana de un teclado de computador visto desde arriba. | ### Conociendo las Divisiones del Teclado | Aunque los teclados pueden variar en diseño, todos comparten una estructura básica con **cuatro divisiones principales**. Comprender estas secciones te ayudará a utilizar el teclado de manera más eficiente y a encontrar las teclas que necesitas rápidamente. | Fotografía vista desde arriba de un teclado completo sobre un fondo claro, con todas sus secciones visibles. | **Teclas Alfanuméricas**
+
+Es la sección **más grande** del teclado. Incluye:
+
+Todas las **letras del alfabeto** (A–Z)
+
+**Números** del 0 al 9
+
+**Símbolos** como @, #, $, %, &
+
+Se usan para escribir texto, ingresar datos y comunicarnos digitalmente. | Teclas Alfanuméricas | **Teclas de Función (F1–F12)**
+
+Se encuentran en la **fila superior** del teclado. Realizan acciones especiales según el programa que estés usando:
+
+**F1** → Abre la ayuda
+
+**F2** → Renombrar archivos
+
+**F5** → Actualizar página
+
+**F12** → Guardar como (en muchos programas) | Teclas de Función (F1–F12) | **Teclas de Control**
+
+Están ubicadas en las **esquinas inferiores** del teclado. Se usan en combinación con otras teclas para ejecutar atajos:
+
+**Ctrl + C** → Copiar
+
+**Ctrl + V** → Pegar
+
+**Alt + F4** → Cerrar programa
+
+**Shift** → Mayúsculas o símbolos alternos
+
+**Tecla Windows** → Abre el menú de inicio | Teclas de Control | **Teclado Numérico**
+
+Situado en el **lado derecho** del teclado, funciona como una calculadora integrada. Ideal para:
+
+Ingresar **números rápidamente**
+
+Realizar **operaciones matemáticas**
+
+Navegar con las **teclas de dirección** cuando Num Lock está desactivado | Teclado Numérico | Siguiente
+
+## P11 ['hotButtonTile']
+## **Teclas principales de un teclado** | El teclado es uno de los dispositivos de entrada más importantes del computador. Conocer sus teclas principales te permitirá escribir con mayor rapidez, corregir errores fácilmente y ejecutar acciones sin necesidad de usar el ratón. A continuación, explora cada componente y descubre para qué sirve. | Fotografía vista desde arriba de un teclado completo sobre fondo gris claro, con la barra espaciadora, la tecla Enter y las teclas de dirección visibles. | ### Barra Espaciadora
+
+Es la tecla **más larga** del teclado, ubicada en la parte inferior central. Su función es insertar un **espacio en blanco** entre palabras o caracteres mientras escribes. | Barra Espaciadora | ### **Tecla Enter**
+
+Ubicada en el lado derecho del área alfanumérica. Tiene dos usos principales:
+
+- **Confirmar** comandos o acciones
+- **Crear un salto de línea** al escribir un texto o documento | Enter | ### Cursores (Teclas de Dirección)
+
+Son las **4 flechas** ubicadas en la parte inferior derecha del teclado (↑ ↓ ← →). Se usan para:
+
+- **Mover el cursor** por un texto o documento
+- **Navegar** por menús, páginas web y hojas de cálculo | Cursores (Teclas de Dirección) | ### **Inicio:**
+
+Mueve el cursor **al inicio de una línea o documento**, según el programa que se esté usando. | ### **Fin**
+
+Mueve el cursor **al final de una línea o documento**. | Fotografía vista desde arriba de un teclado completo sobre fondo gris claro, con la barra espaciadora, la tecla Enter y las teclas de dirección visibles. | ### **Supr (suprimir)**
+
+Permite borrar el carácter que está a la derecha del cursor o eliminar elementos seleccionados. | Cursores (Teclas de Dirección) | ### **Av Pág (Avance de página)**
+
+Sirve para **bajar una página completa** en documentos o páginas web. | ### **Re Pág (Retroceso de página)**
+
+Permite **subir una página completa** en documentos o páginas web. | ### **Bloq Mayús (Bloqueo de mayúsculas):** 
+
+Permite **escribir todas las letras en mayúscula** sin mantener presionada la tecla Shift. Se desactiva al presionarla nuevamente. | ### Tecla Retroceder (Backspace)
+
+Se encuentra en la **esquina superior derecha** del área alfanumérica. Permite:
+
+- Eliminar el carácter **a la izquierda** del cursor
+- Corregir errores mientras escribes rápidamente | Siguiente
+
+## P12 []
+## **¡Pon a prueba tus conocimientos!** | Ahora es el momento de aplicar lo aprendido sobre los **componentes básicos de un computador**.
+
+En las siguientes preguntas analizarás situaciones que te permitirán demostrar tu comprensión de los conceptos clave revisados: hardware, software, partes del computador, el mouse y el teclado. | Ilustración plana de una persona sentada frente a un computador. | Esta evaluación verificará tu comprensión de los conceptos abordados en las páginas anteriores.
+
+**Temas clave:**
+
+- Qué es el hardware y el software, y cómo se diferencian
+- La relación de interdependencia entre hardware y software
+- Las partes internas y externas del computador y sus funciones
+- Las entradas y conectores del computador
+- Las partes del mouse y su función (botón izquierdo, scroll y botón derecho)
+- Las divisiones del teclado: teclas alfanuméricas, de función, de control y teclado numérico
+- Las teclas principales del teclado: barra espaciadora, Enter, Retroceder y cursores
+
+Cada pregunta incluye retroalimentación para consolidar tu aprendizaje. | Comenzar evaluación
+
+## P13 ['questionTile']
+Pregunta 1 | ## **Pregunta 1** | Sistema operativo Windows | Incorrecto. Windows es un sistema operativo: un programa que no se puede tocar, por lo tanto es software. | Teclado del computador | Correcto. El teclado es un componente físico y tangible que puedes ver y tocar, por lo tanto es hardware. | Navegador Google Chrome | Incorrecto. Google Chrome es un navegador web, es decir, un programa (software) que se instala en el equipo. | Procesador de textos Microsoft Word | Incorrecto. Word es una aplicación de productividad para escribir documentos; es software, no una pieza física. | Incorrecto. Recuerda que el hardware es todo lo que puedes ver y tocar. El sistema operativo, el navegador y Word son programas, es decir, software. | ¿Cuál de las siguientes opciones es un ejemplo de **hardware**? | Correcto. El teclado es un componente físico y tangible del computador, por lo tanto es hardware.
+
+## P14 ['matchingTile']
+Pregunta 2 | ## **Pregunta 2** | Ejecuta instrucciones y procesa datos. Es el "cerebro" del computador. | CPU (Procesador) | Almacena temporalmente los datos que el computador está usando en ese momento. | Memoria RAM | Guarda la información de forma permanente, incluso con el computador apagado. | Disco Duro (HDD/SSD) | Muestra la información visual y la interfaz gráfica en pantalla. | Monitor | Conecta y comunica todos los componentes del computador entre sí. | Placa Madre | Une cada componente del computador con su función correcta.
+
+## P15 ['sortingTile']
+Pregunta 3 | ## **Pregunta 3** | Arrastra cada elemento a la categoría correcta: **Hardware** o **Software**. Recuerda que el hardware son los componentes físicos del computador y el software son los programas e instrucciones. | Monitor | Teclado | Memoria RAM | Mouse | Hardware | Sistema Operativo Windows | Google Chrome | Microsoft Word | Hoja de cálculo Excel | Software
+
+## P16 ['shortAnswerTile']
+Pregunta 4 | ## **Pregunta 4** | El botón derecho del mouse abre un menú contextual con opciones adicionales según el elemento seleccionado, como copiar, pegar, eliminar o ver propiedades. | Al hacer clic derecho aparece un menú con opciones como copiar y pegar. Por ejemplo, cuando quiero copiar un archivo hago clic derecho y elijo Copiar. | Respuesta completa con buena explicación y ejemplo. | Sirve para hacer cosas en el computador. | Demasiado vaga. Debes mencionar que abre un menú contextual con opciones específicas. | Abre un menú con opciones cuando hago clic sobre algo. | Correcto, pero falta dar un ejemplo concreto de cuándo lo usarías. | Describe con tus propias palabras para qué sirve el **botón derecho del mouse** y da un ejemplo concreto de cuándo lo usarías. | La respuesta debe mencionar que el botón derecho abre un menú contextual con opciones adicionales y dar un ejemplo como copiar, pegar, ver propiedades o acceder a opciones avanzadas.
+
+## P17 ['rankingTile']
+Pregunta 5 | ## **Pregunta 5** | Teclado Alfanumérico (letras, números y símbolos) | Teclado Numérico (panel derecho) | Teclas de Función (F1–F12) | Teclas de Control (Ctrl, Alt, Shift, Windows) | El teclado alfanumérico es la sección más grande. Le siguen el teclado numérico, luego las teclas de función y finalmente las teclas de control. | Ordena las siguientes secciones del teclado **de la más grande a la más pequeña** según el espacio que ocupan físicamente. | Excelente. Reconoces correctamente la distribución física de las secciones del teclado.
+
+## P18 []
+Ilustración plana de un trofeo dorado con una estrella y confeti de colores. | # ¡Felicitaciones!
+
+Has completado esta lección. Ahora reconoces la diferencia entre hardware y software, identificas las partes del computador, y sabes cómo usar el mouse y el teclado correctamente.
+
+**¡Nos vemos en la siguiente lección!**

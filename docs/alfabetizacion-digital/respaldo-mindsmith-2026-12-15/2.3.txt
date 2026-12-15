@@ -1,0 +1,503 @@
+
+## P1 []
+## **<span color="rgb(245, 243, 243)">Módulo 2: </span>Herramientas Básicas De Microsoft 365** | ## **Presentaciones: PowerPoint** | Persona presentando diapositivas de PowerPoint en una pantalla grande ante una audiencia en una sala de conferencias | Comenzar
+
+## P2 []
+# **Introducción a PowerPoint** | Escritorio de oficina con una computadora que muestra los íconos de Microsoft 365 en pantalla | En esta lección aprenderás a usar **Microsoft PowerPoint** desde cero, con un enfoque práctico y progresivo. Explorarás los siguientes temas:
+
+- **Interfaz de PowerPoint** — Conoce el entorno de trabajo: panel de diapositivas, área de edición, cinta de opciones y panel de notas.
+- **Espacio de trabajo** — Domina las distintas vistas y herramientas disponibles en la pantalla principal.
+- **Crear contenido y dar formato** — Agrega texto, imágenes y aplica temas de diseño para presentaciones profesionales.
+- **Transiciones y animaciones** — Dale movimiento a tus diapositivas para captar la atención de tu audiencia.
+- **Modo Presentación** — Aprende a exponer con confianza usando la Vista del Presentador y los atajos de teclado.
+- **Guardar y exportar** — Guarda tu trabajo en el formato adecuado: .pptx, PDF, video o imagen.
+- **Verificación y organización** — Revisa la ortografía, alinea objetos y organiza las capas de tu presentación.
+
+¿Comenzamos? Al terminar podrás crear y presentar con la seguridad de una persona especialista en PowerPoint. Navega por cada sección, explora los contenidos interactivos y practica lo aprendido. ¡Todo lo que necesitas para crear presentaciones impactantes está aquí! | Comenzar
+
+## P3 ['videoTile']
+## **Explorando la Interfaz de PowerPoint** | **Microsoft PowerPoint** es una herramienta que permite **crear presentaciones visuales** a partir de diapositivas. Antes de aprender a diseñar o presentar, es importante conocer **cómo iniciar el programa**, **cómo comenzar una presentación** y **cómo moverse dentro del espacio de trabajo**.
+
+Este primer acercamiento tiene como objetivo que **te familiarices con la herramienta**, entiendas su lógica básica y puedas trabajar con mayor seguridad. | Monitor con la interfaz de PowerPoint en español: panel de diapositivas, cinta de opciones y área de edición | ### Abrir PowerPoint y comenzar una presentación | En este video puedes observar cómo **abrir Microsoft PowerPoint**, seleccionar una plantilla o comenzar desde cero, y navegar por los elementos clave de la interfaz: la **cinta de opciones** (Ribbon), el **panel de diapositivas** a la izquierda y el **área de edición** central.
+
+Estos pasos son fundamentales para empezar a trabajar con presentaciones de forma organizada y eficiente.
+
+## P4 ['hotButtonTile']
+## **Conociendo el espacio de trabajo** | Una vez abierta la presentación, se accede al **panel de trabajo de PowerPoint**, que es el lugar donde se crean y editan las diapositivas.
+
+El espacio de trabajo se organiza de la siguiente forma: | Manos frente a un portátil con PowerPoint abierto en español en la pantalla | ### **Entorno de trabajo** | Haz clic en cada uno de los **botones interactivos** sobre la imagen para descubrir la función de cada área del entorno de trabajo de PowerPoint. Conocer estos elementos te permitirá moverte con confianza dentro del programa desde el primer momento. | Captura de la interfaz de PowerPoint con marcadores interactivos sobre el panel de diapositivas, la cinta de opciones, el área de la diapositiva y el panel de notas | Ubicado a la izquierda, muestra miniaturas de todas las diapositivas. Te permite navegar rápidamente entre ellas y tener una visión general de la secuencia de tu presentación. | Panel de Diapositivas | Situada en la parte superior, es la barra de herramientas principal. Contiene todas las funciones organizadas en pestañas como Inicio, Insertar, Diseño, Transiciones y más. | Cinta de Opciones (Ribbon) | Es el lienzo principal de trabajo. Aquí diseñas la diapositiva seleccionada añadiendo y editando texto, imágenes, gráficos y cualquier otro elemento visual. | Área de la Diapositiva | Situado debajo del área de la diapositiva, es tu guion secreto. Puedes escribir notas que solo tú verás durante el Modo Presentación. | Panel de Notas
+
+## P5 ['editableVideoTile']
+## **Crear Contenido y Dar Formato** | Una vez que te has familiarizado con la interfaz de PowerPoint, el siguiente paso es empezar a construir tu presentación. Esto implica agregar diapositivas, insertar tu contenido y darle un aspecto profesional y coherente para comunicar tus ideas de manera efectiva. | Captura de la interfaz de PowerPoint en español con una diapositiva nueva vacía y el panel de diapositivas a la izquierda | En esta sección aprenderás cómo crear contenido en PowerPoint y darle el formato adecuado para lograr presentaciones claras, organizadas y con un aspecto profesional.
+
+Para agregar texto, haz clic en los marcadores de posición de la diapositiva. Puedes escribir el título en el cuadro superior y el contenido en el área central. Si necesitas más espacio, usa la pestaña Insertar para añadir un cuadro de texto adicional.
+
+Desde la pestaña Insertar puedes añadir imágenes, formas y gráficos para enriquecer tus diapositivas. Las imágenes hacen tu presentación más visual y atractiva, mientras que los gráficos ayudan a representar datos de forma clara.
+
+Para dar formato al texto, selecciónalo y usa las opciones de la pestaña Inicio: puedes cambiar el tipo y tamaño de fuente, aplicar negrita, cursiva, subrayado, y modificar el color. Un buen formato mejora la legibilidad y el impacto visual de tu presentación.
+
+Finalmente, para unificar el aspecto de tu presentación, ve a la pestaña Diseño y elige un tema. Los temas aplican automáticamente colores, fuentes y efectos a todas tus diapositivas, logrando una presentación coherente y profesional con un solo clic. | 2026-12-10T05:04:50.088Z | 
+<style>
+.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}
+.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}
+.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}
+.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}
+.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}
+.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}
+.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}
+.legacy-v1-tiptap>*{margin:0;}
+.legacy-v1-tiptap>*+*{margin-top:.75em;}
+.legacy-v1-tiptap p{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}
+.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:"PT Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;color:inherit;}
+.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}
+.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}
+.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}
+.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}
+.legacy-v1-tiptap .caption{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}
+.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}
+.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}
+.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}
+.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}
+.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}
+.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}
+.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}
+.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}
+.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}
+.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}
+.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}
+</style>
+<div class="legacy-v1-root">
+  <div class="legacy-v1-animated">
+    
+    <div class="legacy-v1-columns"><div class="legacy-v1-column legacy-v1-element-0"></div><div class="legacy-v1-column legacy-v1-element-1"><div class="legacy-v1-text" style="text-align:left;color:#FFFFFF"><div class="legacy-v1-tiptap"><h2>Crear Contenido y Dar Formato</h2><p>Presentaciones claras y profesionales en PowerPoint.</p></div></div></div></div>
+  </div>
+  <div class="legacy-v1-speaker-fixed" style="left:0%;width:50%"><div class="legacy-v1-speaker" data-character-pose="speaker" data-character="bdc18bd6c8874f4298de406bc33db2b2"></div></div>
+</div>
+ | En esta sección aprenderás cómo crear contenido en PowerPoint y darle el formato adecuado para lograr presentaciones claras, organizadas y con un aspecto profesional. | eleven_v4_turbo | TvwXlYKDN9mj53AXl78x | En esta sección aprenderás cómo crear contenido en PowerPoint y darle el formato adecuado para lograr presentaciones claras, organizadas y con un aspecto profesional. | 
+<style>
+.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}
+.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}
+.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}
+.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}
+.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}
+.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}
+.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}
+.legacy-v1-tiptap>*{margin:0;}
+.legacy-v1-tiptap>*+*{margin-top:.75em;}
+.legacy-v1-tiptap p{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}
+.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:"PT Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;color:inherit;}
+.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}
+.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}
+.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}
+.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}
+.legacy-v1-tiptap .caption{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}
+.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}
+.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}
+.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}
+.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}
+.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}
+.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}
+.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}
+.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}
+.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}
+.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}
+.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}
+</style>
+<div class="legacy-v1-root">
+  <div class="legacy-v1-animated">
+    
+    <div class="legacy-v1-columns"><div class="legacy-v1-column legacy-v1-element-0"><div class="legacy-v1-media legacy-v1-contain"><img data-image-ref="image-0" alt="Diapositiva de PowerPoint con marcador de título seleccionado y cursor de texto parpadeando, lista para escribir"></div></div><div class="legacy-v1-column legacy-v1-element-1"><div class="legacy-v1-text" style="text-align:left;color:#FFFFFF"><div class="legacy-v1-tiptap"><h2>Agregar Texto</h2><ul><li><p>Haz clic en el marcador de posición</p></li><li><p>Escribe el título y el contenido</p></li><li><p>Usa <strong>Insertar &gt; Cuadro de texto</strong> para más espacio</p></li></ul></div></div></div></div>
+  </div>
+  
+</div>
+ | Para agregar texto, haz clic en los marcadores de posición de la diapositiva. Puedes escribir el título en el cuadro superior y el contenido en el área central. Si necesitas más espacio, usa la pestaña Insertar para añadir un cuadro de texto adicional. | eleven_v4_turbo | TvwXlYKDN9mj53AXl78x | Para agregar texto, haz clic en los marcadores de posición de la diapositiva. Puedes escribir el título en el cuadro superior y el contenido en el área central. Si necesitas más espacio, usa la pestaña Insertar para añadir un cuadro de texto adicional. | Diapositiva de PowerPoint con marcador de título seleccionado y cursor de texto parpadeando, lista para escribir | 
+<style>
+.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}
+.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}
+.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}
+.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}
+.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}
+.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}
+.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}
+.legacy-v1-tiptap>*{margin:0;}
+.legacy-v1-tiptap>*+*{margin-top:.75em;}
+.legacy-v1-tiptap p{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}
+.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:"PT Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;color:inherit;}
+.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}
+.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}
+.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}
+.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}
+.legacy-v1-tiptap .caption{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}
+.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}
+.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}
+.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}
+.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}
+.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}
+.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}
+.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}
+.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}
+.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}
+.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}
+.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}
+</style>
+<div class="legacy-v1-root">
+  <div class="legacy-v1-animated">
+    
+    <div class="legacy-v1-columns"><div class="legacy-v1-column legacy-v1-element-0"></div><div class="legacy-v1-column legacy-v1-element-1"><div class="legacy-v1-media legacy-v1-contain"><img data-image-ref="image-0" alt="Cinta de opciones de PowerPoint con la pestaña Insertar activa, mostrando opciones de imagen, formas y gráficos"></div></div></div>
+  </div>
+  <div class="legacy-v1-speaker-fixed" style="left:0%;width:50%"><div class="legacy-v1-speaker" data-character-pose="speaker" data-character="bdc18bd6c8874f4298de406bc33db2b2"></div></div>
+</div>
+ | Desde la pestaña Insertar puedes añadir imágenes, formas y gráficos para enriquecer tus diapositivas. Las imágenes hacen tu presentación más visual y atractiva, mientras que los gráficos ayudan a representar datos de forma clara. | eleven_v4_turbo | TvwXlYKDN9mj53AXl78x | Desde la pestaña Insertar puedes añadir imágenes, formas y gráficos para enriquecer tus diapositivas. Las imágenes hacen tu presentación más visual y atractiva, mientras que los gráficos ayudan a representar datos de forma clara. | Cinta de opciones de PowerPoint con la pestaña Insertar activa, mostrando opciones de imagen, formas y gráficos | 
+<style>
+.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}
+.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}
+.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}
+.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}
+.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}
+.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}
+.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}
+.legacy-v1-tiptap>*{margin:0;}
+.legacy-v1-tiptap>*+*{margin-top:.75em;}
+.legacy-v1-tiptap p{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}
+.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:"PT Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;color:inherit;}
+.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}
+.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}
+.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}
+.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}
+.legacy-v1-tiptap .caption{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}
+.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}
+.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}
+.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}
+.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}
+.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}
+.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}
+.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}
+.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}
+.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}
+.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}
+.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}
+</style>
+<div class="legacy-v1-root">
+  <div class="legacy-v1-animated">
+    
+    <div class="legacy-v1-columns"><div class="legacy-v1-column legacy-v1-element-0"><div class="legacy-v1-media legacy-v1-contain"><img data-image-ref="image-0" alt="Cinta de la pestaña Inicio en PowerPoint con opciones de formato de texto resaltadas: negrita, cursiva, tamaño de fuente y color"></div></div><div class="legacy-v1-column legacy-v1-element-1"><div class="legacy-v1-text" style="text-align:left;color:#FFFFFF"><div class="legacy-v1-tiptap"><h2>Dar Formato al Texto</h2><ul><li><p><strong>Fuente y tamaño</strong> para jerarquía visual</p></li><li><p><strong>Negrita, cursiva, subrayado</strong> para énfasis</p></li><li><p><strong>Color</strong> para coherencia y contraste</p></li></ul></div></div></div></div>
+  </div>
+  
+</div>
+ | Para dar formato al texto, selecciónalo y usa las opciones de la pestaña Inicio: puedes cambiar el tipo y tamaño de fuente, aplicar negrita, cursiva, subrayado, y modificar el color. Un buen formato mejora la legibilidad y el impacto visual de tu presentación. | eleven_v4_turbo | TvwXlYKDN9mj53AXl78x | Para dar formato al texto, selecciónalo y usa las opciones de la pestaña Inicio: puedes cambiar el tipo y tamaño de fuente, aplicar negrita, cursiva, subrayado, y modificar el color. Un buen formato mejora la legibilidad y el impacto visual de tu presentación. | Cinta de la pestaña Inicio en PowerPoint con opciones de formato de texto resaltadas: negrita, cursiva, tamaño de fuente y color | 
+<style>
+.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}
+.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}
+.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}
+.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}
+.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}
+.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}
+.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}
+.legacy-v1-tiptap>*{margin:0;}
+.legacy-v1-tiptap>*+*{margin-top:.75em;}
+.legacy-v1-tiptap p{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}
+.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:"PT Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;color:inherit;}
+.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}
+.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}
+.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}
+.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}
+.legacy-v1-tiptap .caption{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}
+.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}
+.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}
+.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}
+.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}
+.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}
+.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}
+.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}
+.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}
+.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}
+.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}
+.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}
+</style>
+<div class="legacy-v1-root">
+  <div class="legacy-v1-animated">
+    
+    <div class="legacy-v1-columns"><div class="legacy-v1-column legacy-v1-element-0"></div><div class="legacy-v1-column legacy-v1-element-1"><div class="legacy-v1-text" style="text-align:left;color:#FFFFFF"><div class="legacy-v1-tiptap"><h2>Aplicar Temas de Diseño</h2><ul><li><p>Ve a la pestaña <strong>Diseño</strong></p></li><li><p>Elige un tema con un solo clic</p></li><li><p>Colores, fuentes y efectos aplicados automáticamente a todas las diapositivas</p></li></ul></div></div></div></div>
+  </div>
+  <div class="legacy-v1-speaker-fixed" style="left:0%;width:50%"><div class="legacy-v1-speaker" data-character-pose="speaker" data-character="bdc18bd6c8874f4298de406bc33db2b2"></div></div>
+</div>
+ | Finalmente, para unificar el aspecto de tu presentación, ve a la pestaña Diseño y elige un tema. Los temas aplican automáticamente colores, fuentes y efectos a todas tus diapositivas, logrando una presentación coherente y profesional con un solo clic. | eleven_v4_turbo | TvwXlYKDN9mj53AXl78x | Finalmente, para unificar el aspecto de tu presentación, ve a la pestaña Diseño y elige un tema. Los temas aplican automáticamente colores, fuentes y efectos a todas tus diapositivas, logrando una presentación coherente y profesional con un solo clic.
+
+## P6 ['noteTile', 'processTile', 'tabsTile']
+Transiciones y Animaciones | ## Transiciones y Animaciones
+
+Dale vida a tu presentación con movimiento estratégico. | Estelas de luz coloridas sobre fondo oscuro, con sensación de movimiento | Las **transiciones** controlan cómo cambia una diapositiva a la siguiente, mientras que las **animaciones** aplican movimiento a elementos individuales dentro de una diapositiva. Usadas con moderación, hacen la presentación más dinámica y profesional. | Pantalla de PowerPoint con la pestaña Transiciones abierta y su galería de efectos | ### ¿Cómo aplicar transiciones? | PowerPoint con una diapositiva seleccionada y resaltada en el panel de diapositivas | ## Selecciona la diapositiva
+
+En el panel de diapositivas, haz clic en la diapositiva a la que deseas aplicar la transición. | Cinta de opciones de PowerPoint con la pestaña Transiciones seleccionada y su galería de efectos | ## Abre la pestaña Transiciones
+
+Haz clic en la pestaña **Transiciones** en la cinta de opciones. Verás una galería de efectos disponibles. | Vista previa de dos diapositivas de PowerPoint unidas por un efecto de fundido | ## Elige un efecto
+
+Haz clic en cualquier efecto para previsualizar cómo lucirá. Usa efectos sutiles como **Fundido** o **Empuje** para presentaciones profesionales. | Cinta de Transiciones de PowerPoint con el botón Aplicar a todas resaltado | ## Aplica a todas
+
+Haz clic en **Aplicar a todas** para mantener coherencia en toda tu presentación con un solo clic. | ### Transiciones vs. Animaciones | Transiciones | Dos diapositivas de PowerPoint que se funden una en la otra durante una transición | ## Transiciones de diapositiva
+
+Controlan el **paso de una diapositiva a otra**. Se aplican desde la pestaña **Transiciones**.
+
+- **Fundido:** Cambio suave y elegante, ideal para presentaciones formales
+- **Empuje:** Una diapositiva empuja a la anterior, da sensación de avance
+- **Desvelar:** Revela la siguiente diapositiva de forma gradual
+- **Barrido:** Efecto dinámico que barre la pantalla
+
+Puedes ajustar la **duración** del efecto y agregar **sonido**. | Animaciones | Pestaña Animaciones de PowerPoint con el panel de animaciones abierto y un elemento con efecto | ## Animaciones de elementos
+
+Controlan cómo **aparecen, se mueven o desaparecen** los elementos dentro de una diapositiva. Se aplican desde la pestaña **Animaciones**.
+
+- **Aparecer:** El elemento aparece de golpe al hacer clic
+- **Desvanecer:** Aparece gradualmente con efecto suave
+- **Volar hacia dentro:** Entra desde un borde de la pantalla
+- **Zoom:** Crece desde el centro hacia su tamaño final
+
+Usa el **Panel de animaciones** para controlar el orden y duración. | **Consejo profesional:** Menos es más. Usa una sola transición para toda la presentación y limita las animaciones a los elementos clave. El exceso de movimiento distrae a la audiencia y resta profesionalismo.
+
+## P7 ['flashcardsTile', 'processTile']
+Modo Presentación | ## Modo Presentación
+
+Expón tu trabajo con confianza y control total. | Persona presentando ante una audiencia en una sala oscura, con luz de reflector | Portátil con la Vista del presentador de PowerPoint en español: notas, diapositiva siguiente y cronómetro | ## La vista del presentador
+
+El **Modo Presentación** te permite mostrar la diapositiva a pantalla completa a tu audiencia, mientras tú ves en tu pantalla:
+
+- La diapositiva actual
+- La **siguiente diapositiva**
+- Tus **notas del orador**
+- Un **cronómetro** para controlar el tiempo | ### Cómo iniciar el Modo Presentación | ## Desde el principio
+
+Ve a la pestaña **Presentación** y haz clic en **Desde el principio** o pulsa **F5**. La presentación iniciará desde la primera diapositiva. | ## Desde la diapositiva actual
+
+Haz clic en **Desde la diapositiva actual** o pulsa **Mayús + F5** para iniciar desde donde estás trabajando. | ## Vista del presentador
+
+Activa la **Vista del presentador** para ver tus notas y la siguiente diapositiva en tu monitor, mientras la audiencia ve solo la presentación. | ## Navegar durante la presentación
+
+Usa las **flechas del teclado** para avanzar o retroceder. Presiona **Escape** para salir en cualquier momento. | ### Atajos de teclado esenciales | Inicia la presentación **desde el principio**. | **F5** | Inicia desde la **diapositiva actual**. | **Mayús + F5** | Avanza a la **siguiente diapositiva** o animación. | **Flecha derecha / Enter** | Regresa a la **diapositiva anterior**. | **Flecha izquierda / Retroceso** | Pone la pantalla en **negro**. Útil para pausar la atención del público. | **B** | **Sale** del modo presentación. | **Escape**
+
+## P8 ['editableVideoTile', 'noteTile', 'timelineTile']
+Guardar y Exportar | ## **Guardar y Exportar**
+
+Asegura tu trabajo y compártelo en el formato correcto. | Guardar tu trabajo correctamente es fundamental para no perder ningún cambio. PowerPoint también te permite **exportar** tu presentación en distintos formatos según cómo la vayas a compartir o usar. | Cuadro de diálogo Guardar como de PowerPoint en español con opciones de formato como PDF y video MP4 | Guardar tu presentación es el paso más importante para proteger tu trabajo. Usa Control más G para guardar rápidamente en cualquier momento, o ve a Archivo y selecciona Guardar como para elegir dónde guardarlo.
+
+Para compartir tu presentación, puedes exportarla en diferentes formatos. El formato PDF es ideal para enviar por correo o imprimir, ya que mantiene el diseño exacto. El formato PPTX es el estándar para seguir editando en PowerPoint.
+
+También puedes exportar tu presentación como video en formato MP4. Esto es muy útil para publicarla en redes sociales, enviarla a personas que no tienen PowerPoint, o reproducirla en modo quiosco de forma automática. | 2026-12-10T05:05:04.258Z | 
+<style>
+.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}
+.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}
+.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}
+.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}
+.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}
+.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}
+.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}
+.legacy-v1-tiptap>*{margin:0;}
+.legacy-v1-tiptap>*+*{margin-top:.75em;}
+.legacy-v1-tiptap p{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}
+.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:"PT Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;color:inherit;}
+.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}
+.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}
+.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}
+.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}
+.legacy-v1-tiptap .caption{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}
+.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}
+.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}
+.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}
+.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}
+.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}
+.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}
+.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}
+.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}
+.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}
+.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}
+.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}
+</style>
+<div class="legacy-v1-root">
+  <div class="legacy-v1-animated">
+    
+    <div class="legacy-v1-columns"><div class="legacy-v1-column legacy-v1-element-0"></div><div class="legacy-v1-column legacy-v1-element-1"><div class="legacy-v1-text" style="text-align:left;color:#FFFFFF"><div class="legacy-v1-tiptap"><h2>Guardar tu presentación</h2><p><strong>Ctrl + G</strong> — Guardar rápido <strong>Archivo &gt; Guardar como</strong> — Elegir ubicación</p></div></div></div></div>
+  </div>
+  <div class="legacy-v1-speaker-fixed" style="left:0%;width:50%"><div class="legacy-v1-speaker" data-character-pose="speaker" data-character="bdc18bd6c8874f4298de406bc33db2b2"></div></div>
+</div>
+ | Guardar tu presentación es el paso más importante para proteger tu trabajo. Usa Control más G para guardar rápidamente en cualquier momento, o ve a Archivo y selecciona Guardar como para elegir dónde guardarlo. | eleven_v4_turbo | TvwXlYKDN9mj53AXl78x | Guardar tu presentación es el paso más importante para proteger tu trabajo. Usa Control más G para guardar rápidamente en cualquier momento, o ve a Archivo y selecciona Guardar como para elegir dónde guardarlo. | 
+<style>
+.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}
+.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#2d1a50;font-size:24px;color:#ffffff;}
+.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}
+.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}
+.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}
+.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}
+.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}
+.legacy-v1-tiptap>*{margin:0;}
+.legacy-v1-tiptap>*+*{margin-top:.75em;}
+.legacy-v1-tiptap p{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}
+.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:"PT Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;color:inherit;}
+.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}
+.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}
+.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}
+.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}
+.legacy-v1-tiptap .caption{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}
+.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}
+.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}
+.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}
+.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}
+.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}
+.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}
+.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}
+.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}
+.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}
+.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}
+.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}
+</style>
+<div class="legacy-v1-root">
+  <div class="legacy-v1-animated">
+    
+    <div class="legacy-v1-columns"><div class="legacy-v1-column legacy-v1-element-0"><div class="legacy-v1-media legacy-v1-contain"><img data-image-ref="image-0" alt="Menú de exportación de PowerPoint con opciones PDF y video resaltadas"></div></div><div class="legacy-v1-column legacy-v1-element-1"><div class="legacy-v1-text" style="text-align:left;color:#ffffff"><div class="legacy-v1-tiptap"><h2>Formatos de exportación</h2><ul><li><p><strong>.pptx</strong> → Para seguir editando</p></li><li><p><strong>.pdf</strong> → Para compartir e imprimir</p></li><li><p><strong>.mp4</strong> → Para publicar como video</p></li></ul></div></div></div></div>
+  </div>
+  
+</div>
+ | Para compartir tu presentación, puedes exportarla en diferentes formatos. El formato PDF es ideal para enviar por correo o imprimir, ya que mantiene el diseño exacto. El formato PPTX es el estándar para seguir editando en PowerPoint. | eleven_v4_turbo | TvwXlYKDN9mj53AXl78x | Para compartir tu presentación, puedes exportarla en diferentes formatos. El formato PDF es ideal para enviar por correo o imprimir, ya que mantiene el diseño exacto. El formato PPTX es el estándar para seguir editando en PowerPoint. | Menú de exportación de PowerPoint con opciones PDF y video resaltadas | 
+<style>
+.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}
+.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#0f3d30;font-size:24px;color:#ffffff;}
+.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}
+.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}
+.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}
+.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}
+.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}
+.legacy-v1-tiptap>*{margin:0;}
+.legacy-v1-tiptap>*+*{margin-top:.75em;}
+.legacy-v1-tiptap p{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}
+.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:"PT Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;color:inherit;}
+.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}
+.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}
+.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}
+.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}
+.legacy-v1-tiptap .caption{font-family:"DM Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Hebrew","Noto Sans JP","Noto Sans KR","Noto Sans SC","Noto Sans TC","Noto Sans Thai","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Gujarati","Noto Sans Gurmukhi","Noto Sans Malayalam","Noto Sans Myanmar","Noto Sans Khmer","Noto Sans Lao","Noto Sans Sinhala","Noto Sans Ethiopic","Noto Sans Georgian","Noto Sans Armenian",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}
+.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}
+.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}
+.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}
+.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}
+.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}
+.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}
+.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}
+.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}
+.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}
+.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}
+.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}
+</style>
+<div class="legacy-v1-root">
+  <div class="legacy-v1-animated">
+    
+    <div class="legacy-v1-columns"><div class="legacy-v1-column legacy-v1-element-0"></div><div class="legacy-v1-column legacy-v1-element-1"><div class="legacy-v1-text" style="text-align:left;color:#ffffff"><div class="legacy-v1-tiptap"><h2>Exportar como Video</h2><p>Ideal para redes sociales, presentaciones automáticas o compartir sin necesitar PowerPoint.</p></div></div></div></div>
+  </div>
+  <div class="legacy-v1-speaker-fixed" style="left:0%;width:50%"><div class="legacy-v1-speaker" data-character-pose="speaker" data-character="bdc18bd6c8874f4298de406bc33db2b2"></div></div>
+</div>
+ | También puedes exportar tu presentación como video en formato MP4. Esto es muy útil para publicarla en redes sociales, enviarla a personas que no tienen PowerPoint, o reproducirla en modo quiosco de forma automática. | eleven_v4_turbo | TvwXlYKDN9mj53AXl78x | También puedes exportar tu presentación como video en formato MP4. Esto es muy útil para publicarla en redes sociales, enviarla a personas que no tienen PowerPoint, o reproducirla en modo quiosco de forma automática. | ### Cuándo usar cada formato | \.PPTX | ### Archivo de PowerPoint
+
+Formato nativo. Úsalo siempre que quieras **seguir editando** la presentación. Compatible con todas las versiones y con Google Slides. | \.PDF | ### Documento PDF
+
+Ideal para **compartir e imprimir**. El diseño se conserva exactamente como fue creado, sin importar el dispositivo del receptor. | \.MP4 | ### Video MP4
+
+Perfecto para **publicar en redes sociales**, enviar a personas sin PowerPoint o reproducir automáticamente en pantallas informativas. | \.PNG \/ \.JPG | ### Imágenes
+
+Exporta **diapositivas individuales** como imágenes. Útil para redes sociales, documentos o materiales de marketing. | **Autoguardado:** Si usas PowerPoint con OneDrive o SharePoint, activa el **Autoguardado** en la esquina superior izquierda. Tus cambios se guardarán automáticamente en la nube en tiempo real.
+
+## P9 ['processTile', 'tabsTile']
+Verificación y Organización | ## **Verificación Ortográfica y Organización**
+
+Detalles que hacen la diferencia en una presentación profesional. | Diapositiva de PowerPoint con una palabra subrayada en rojo por el corrector ortográfico | ## Pulir tu presentación
+
+Antes de presentar, revisa dos aspectos clave:
+
+- **Verificación ortográfica** — Detecta errores de escritura automáticamente
+- **Organización de objetos** — Alineación, distribución y orden en capas
+
+Estos dos pasos elevan la calidad visual y la credibilidad de tu presentación. | ### Herramientas esenciales de revisión | Verificación Ortográfica | Pestaña Revisar de PowerPoint con el botón Ortografía resaltado y el panel de corrección abierto | ## Cómo usar el corrector ortográfico
+
+PowerPoint subraya automáticamente los errores en **rojo**. Para una revisión completa:
+
+- Ve a la pestaña **Revisar**
+- Haz clic en **Ortografía** o presiona **F7**
+- El panel de corrección aparecerá con sugerencias
+- Elige **Cambiar** para corregir o **Omitir** para ignorar
+
+**Sinónimos:** Haz clic derecho sobre una palabra y selecciona **Sinónimos** para mejorar el vocabulario. | Alinear y Distribuir | Menú Alinear de PowerPoint con las opciones de alineación y distribución | ## Alineación precisa de elementos
+
+Selecciona los objetos y ve a **Formato de forma > Organizar > Alinear**:
+
+- **Alinear a la izquierda / derecha / centro:** Alinea horizontalmente
+- **Alinear arriba / abajo / centro:** Alinea verticalmente
+- **Distribuir:** Espaciado igual entre elementos
+
+**Truco:** Mantén presionada la tecla **Mayús** para seleccionar múltiples objetos a la vez. | Orden y Capas | Panel de selección de PowerPoint con la lista de capas de objetos de la diapositiva | ## Organizar objetos en capas
+
+Cuando los elementos se superponen, controla cuál aparece encima con **Formato de forma > Organizar**:
+
+- **Traer al frente:** Mueve el objeto encima de todos
+- **Enviar al fondo:** Mueve el objeto detrás de todos
+- **Traer adelante / Enviar atrás:** Mueve un nivel a la vez
+
+Usa el **Panel de selección** para ver y gestionar todas las capas de tu diapositiva. | ### Lista de revisión antes de presentar | ## Revisar ortografía
+
+Presiona **F7** y corrige todos los errores detectados. Revisa también nombres propios y términos técnicos que el corrector podría marcar incorrectamente. | ## Alinear todos los elementos
+
+Selecciona los elementos de cada diapositiva y usa las herramientas de alineación para asegurar posicionamiento perfecto y espaciado correcto. | ## Verificar el orden de capas
+
+Revisa que ningún elemento importante quede oculto detrás de otro. Usa el Panel de selección para gestionar las capas visualmente. | ## Vista previa completa
+
+Presiona **F5** y visualiza tu presentación completa como lo haría tu audiencia. Detecta problemas de diseño, texto cortado o animaciones fuera de orden.
+
+## P10 []
+## **¡Pon a prueba lo que aprendiste!** | Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre la **interfaz de PowerPoint**, la **creación y formato de contenido**, el uso de **transiciones y animaciones**, cómo **presentar con el Modo Presentación**, y la forma correcta de **guardar y exportar** tu presentación. | Persona concentrada frente a una computadora en una oficina, como evaluando o resolviendo un problema | Esta evaluación está compuesta por preguntas basadas en los contenidos de la lección. Cada pregunta refleja situaciones prácticas del uso de PowerPoint en el entorno académico y profesional.
+
+**Recuerda:**
+
+- **Lee cada pregunta con calma** antes de responder.
+- Puedes volver a revisar los contenidos de la lección si lo necesitas antes de comenzar.
+- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido. | Comenzar Evaluación
+
+## P11 ['questionTile']
+Pregunta 1 | ## **Pregunta 1** | Editar el contenido de la diapositiva seleccionada en detalle | No es esa. Editar el contenido en detalle se hace en el área de edición central, trabajando sobre la diapositiva seleccionada. | Mostrar las miniaturas para navegar entre diapositivas | ¡Correcto! El Panel de Diapositivas muestra miniaturas de todas las diapositivas, de modo que puedes revisar la secuencia completa y moverte entre ellas con rapidez. | Aplicar temas y colores a toda la presentación de una vez | No es esa. Los temas y los colores se aplican desde la pestaña Diseño, no desde el Panel de Diapositivas. | Escribir las notas que verás al presentar ante el público | No es esa. Las notas se escriben en el Panel de Notas, ubicado debajo del área de edición. | Revisa la sección de Interfaz de PowerPoint para repasar esta función. | ¿Cuál es la función principal del **Panel de Diapositivas** en PowerPoint? | ¡Excelente! Conoces bien los elementos del entorno de trabajo.
+
+## P12 ['matchingTile']
+Pregunta 2 | ## **Pregunta 2** | Formato editable nativo de PowerPoint | .PPTX | Ideal para compartir e imprimir sin que se modifique el diseño | .PDF | Exporta la presentación como video para reproducir sin PowerPoint | .MP4 | Exporta diapositivas individuales como imágenes | .PNG | Relaciona cada formato de exportación con su uso correcto.
+
+## P13 ['rankingTile']
+Pregunta 3 | ## **Pregunta 3** | Abre tu presentación en PowerPoint | Ve a la pestaña **Presentación con diapositivas** | Haz clic en **Desde el principio** o presiona **F5** | Usa las teclas de flecha para avanzar entre diapositivas | Presiona **Esc** para finalizar la presentación | Recuerda el orden correcto: abrir, ir a la pestaña, iniciar, navegar y finalizar. | Ordena los pasos correctos para iniciar el **Modo Presentación** en PowerPoint. | ¡Perfecto! Conoces el proceso completo para presentar.
+
+## P14 ['sortingTile']
+Pregunta 4 | ## **Pregunta 4** | Arrastra cada función a la pestaña de PowerPoint a la que pertenece: **Inicio**, **Insertar** o **Diseño**. | Cambiar tipo y tamaño de fuente | Aplicar negrita, cursiva y subrayado | Modificar el color del texto | Pestaña Inicio | Agregar imágenes a la diapositiva | Insertar formas y gráficos | Añadir cuadros de texto | Pestaña Insertar | Aplicar un tema a toda la presentación | Cambiar la variante de colores | Pestaña Diseño
+
+## P15 ['shortAnswerTile']
+Pregunta 5 | ## **Pregunta 5** | Una transición es el efecto visual que ocurre al pasar de una diapositiva a otra. Una animación es el movimiento aplicado a elementos individuales dentro de una diapositiva, como texto o imágenes. Las transiciones se usan para dar fluidez entre diapositivas, mientras que las animaciones se usan para revelar o destacar contenido dentro de una diapositiva. | La transición es el efecto al pasar de una diapositiva a otra, por ejemplo un fundido. La animación mueve un elemento dentro de la diapositiva, como hacer aparecer una viñeta con “Entrada”. | Respuesta ejemplar: distingue ambos conceptos y da ejemplos concretos de cada uno. | La transición es entre diapositivas y la animación es dentro de una. | La idea es correcta, pero falta explicar para qué se usa cada una o dar un ejemplo. | Son lo mismo, sirven para que la presentación se vea bonita. | No distingue los conceptos: la transición afecta el cambio de diapositiva y la animación, a los elementos individuales. | Explica con tus propias palabras la diferencia entre una **transición** y una **animación** en PowerPoint. ¿Cuándo usarías cada una? | El aprendiz debe distinguir correctamente que las transiciones ocurren entre diapositivas y las animaciones afectan elementos dentro de una diapositiva. Acepta respuestas que reflejen esta comprensión aunque usen palabras distintas. Usa los ejemplos calificados como referencia: una respuesta como el ejemplo correcto se califica como correcta; si solo distingue los dos conceptos sin ejemplos ni usos, asigna calificación parcial; si los confunde o los trata como lo mismo, asigna incorrecta.
+
+## P16 []
+Trofeo dorado con una estrella y confeti de celebración | # ¡Felicitaciones!
+
+Has completado esta lección. Ahora dominas la interfaz de PowerPoint, puedes crear y dar formato a presentaciones, aplicar transiciones y animaciones, presentar con confianza usando el Modo Presentación, y guardar o exportar tu trabajo en el formato adecuado.
+
+**¡Nos vemos en la siguiente lección!**
