@@ -1,0 +1,2185 @@
+{
+  "lessonId": "cmp62owit00k904k1chxfb0wp",
+  "title": "5.2 Compartir pantalla con o sin llamada",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp62owit00k904k1chxfb0wp",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "59ed0984-6012-4e18-8ef9-5a2f31d01bce",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T03:53:02.851Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo. En la pantalla 2, el bloque de título «Introducción» ahora tiene el texto alternativo en español: «Ilustración de un monitor iluminado rodeado de formas geométricas y líneas de circuito». No cambió la imagen, ni el texto, ni nada más: la lección mantiene sus 23 pantallas."
+    ]
+  },
+  "lesson": {
+    "id": "cmp62owit00k904k1chxfb0wp",
+    "title": "5.2 Compartir pantalla con o sin llamada",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "pnwllemwl",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "ivbkymtnt",
+            "type": "textTile",
+            "data": {
+              "text": "## **Módulo 5: Videollamadas, nueva forma de comunicación**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "pnlgzzrur",
+            "width": "lg"
+          },
+          {
+            "id": "vjkbmpnzy",
+            "row": [
+              {
+                "id": "fwrtomfsy",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Compartir pantalla con o sin llamada**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "svarekiaq",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona sonriente frente a un computador portátil durante una videollamada",
+                    "source": "generated",
+                    "imageId": "svarekiaq:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F728b964d-3aaf-453a-8f4c-86ea0c3479e1%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "eleycbfru",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "csluktgxg",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "tkhuuedfj",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "irqjqqdrc",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.78)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Ilustración de un monitor iluminado rodeado de formas geométricas y líneas de circuito",
+                "source": "generated",
+                "imageId": "irqjqqdrc:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F245f8f17-7b19-467a-9e5c-7158bcd34093%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "wbdcdzrha",
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "uriwisdfb",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás a utilizar la función de **compartir pantalla en Microsoft Teams** de manera efectiva y profesional. Explorarás los siguientes temas:\n\n- **¿Qué es compartir pantalla?** Conceptos básicos y cuándo utilizarlo.\n- **Con llamada vs. sin llamada:** diferencias y casos de uso para cada modalidad.\n- **Qué puedes compartir:** pantalla completa, ventanas específicas, PowerPoint Live y pizarra virtual.\n- **Dar control a otra persona participante:** cómo ceder y recuperar el control de tu pantalla.\n- **Preparación y buenas prácticas:** pasos previos para compartir con confianza y de forma ordenada.\n- **Anotaciones y múltiples monitores:** herramientas avanzadas para presentaciones más dinámicas.\n- **Problemas frecuentes:** cómo identificarlos y resolverlos rápidamente.\n\nRevisa cada sección con atención. Los temas están diseñados para construir tu conocimiento paso a paso.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "gswpqtpfk",
+            "width": "lg"
+          },
+          {
+            "id": "pggpelrlz",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+                  "label": "¡Comencemos!",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "zfyjxbbxi",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "425b6087-f794-4c61-8519-7ee654d69700",
+        "title": "¿Qué es compartir pantalla?",
+        "blocks": [
+          {
+            "id": "ae6ec7fd-9377-4f38-8d5e-31ebf4a67f8b",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué significa compartir pantalla?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "c26c0bed-936c-4fae-ac78-59d5af114d49",
+            "width": "lg"
+          },
+          {
+            "id": "0d242408-ec93-4683-85c0-6a15a1587477",
+            "row": [
+              {
+                "id": "2882f1aa-865e-4ed4-8052-8d7a2f772245",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Dos personas mirando una presentación en la pantalla de un portátil",
+                    "source": "generated",
+                    "imageId": "2882f1aa-865e-4ed4-8052-8d7a2f772245:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fd01ba550-7c13-44b3-ac8d-45aa2226505d%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "3f7d0b7d-a04a-471a-aa89-1fab0a92e0ba",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">**Compartir pantalla** significa mostrar en tiempo real lo que está en tu monitor a otras personas que están en la misma llamada o reunión.</span>\n\n<span color=\"#040404\">Cuando compartes tu pantalla, las demás personas participantes pueden ver exactamente lo que tú estás viendo: documentos, presentaciones, páginas web, programas o cualquier archivo abierto.</span>\n\n**<span color=\"#040404\">¿Para qué sirve?</span>**\n\n- <span color=\"#040404\">Presentar informes o documentos</span>\n- <span color=\"#040404\">Explicar procesos paso a paso</span>\n- <span color=\"#040404\">Mostrar cómo usar un programa</span>\n- <span color=\"#040404\">Revisar información de forma colaborativa</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 464
+          },
+          {
+            "id": "znyxxvuxz",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p3",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "wpuphvmsu"
+          }
+        ]
+      },
+      {
+        "id": "25267f56-cd50-453d-bf1e-5a3527e72fc9",
+        "title": "Con llamada vs sin llamada",
+        "blocks": [
+          {
+            "id": "d2b76dbf-1e4b-4218-95f2-9a7773c54965",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Cuándo compartir pantalla: con o sin llamada?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "8e364aba-b512-4559-9374-db6f518480e0"
+          },
+          {
+            "id": "a42f6baa-97e5-4735-820e-cafd8226eb35",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Teams permite compartir pantalla en dos situaciones distintas. Entiende cuál aplica mejor según lo que necesitas hacer.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "afd960df-b056-40b9-b209-53e4a9fa7d4e"
+          },
+          {
+            "id": "fe3e5d94-b3d7-4b28-866e-65d9a4e50e95",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "t2tab1",
+                  "label": "Con llamada o reunión",
+                  "media": null,
+                  "content": "Es la opción más común. Mientras estás en una videollamada o reunión, puedes mostrar tu pantalla a todas las personas participantes en tiempo real.\n\n**Casos de uso:**\n\n- Presentar un informe ante tu equipo\n- Explicar cómo usar un sistema o programa\n- Revisar un documento compartido\n- Capacitar al equipo de trabajo de forma remota\n\n**Ventaja:** Puedes hablar y mostrar al mismo tiempo, lo que facilita la explicación."
+                },
+                {
+                  "id": "t2tab2",
+                  "label": "Sin llamada (solo chat)",
+                  "media": null,
+                  "content": "También puedes compartir tu pantalla directamente desde el chat, sin necesitar una llamada previa. Teams iniciará automáticamente una sesión de video para la transmisión.\n\n**Casos de uso:**\n\n- Mostrar algo rápidamente sin programar una reunión\n- Resolver una duda puntual con una persona de tu equipo\n- Cuando una llamada formal no es necesaria\n\n**Cómo hacerlo:** En el chat, haz clic en el ícono de pantalla o en los tres puntos y selecciona **Compartir pantalla**."
+                }
+              ]
+            },
+            "rowId": "c563a99c-b607-4cf0-a805-7327bb80300c"
+          },
+          {
+            "id": "ubmntumxj",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p4",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "fhkseehuh"
+          }
+        ]
+      },
+      {
+        "id": "6072e049-2ce2-4594-bb69-ab07594e97ba",
+        "title": "Compartir pantalla durante una llamada",
+        "blocks": [
+          {
+            "id": "0dfd5c3c-612c-4635-81b1-39356511505c",
+            "type": "textTile",
+            "data": {
+              "text": "## **Paso a paso: compartir pantalla durante una llamada**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d28204c1-126d-4527-b412-0f99460a97c8",
+            "width": "lg"
+          },
+          {
+            "id": "8a42b773-2af8-4792-8968-133c891f550c",
+            "type": "textTile",
+            "data": {
+              "text": "Sigue estos pasos para compartir tu pantalla de manera correcta mientras estás en una llamada o reunión activa en Teams.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "8ce61f28-411e-470e-acbf-9c0d94cf6691",
+            "width": "lg"
+          },
+          {
+            "id": "ewquyecfq",
+            "type": "customTile",
+            "data": {
+              "file": {
+                "source": "https://storage.googleapis.com/mindsmith/custom-code-tiles/2be322c9-2419-4c0e-88ae-b121494e442c/processed/compartir-pantalla-teams.html",
+                "fileName": "compartir-pantalla-teams.html",
+                "fileSize": 46423
+              },
+              "autoHeight": false,
+              "requireCompletion": false
+            },
+            "rowId": "satmnxajb",
+            "width": "lg",
+            "height": 675
+          },
+          {
+            "id": "dmxvvlsqi",
+            "type": "textTile",
+            "data": {
+              "text": "### Resumen",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "xkkmhmrpu"
+          },
+          {
+            "id": "90139933-2018-4668-8501-38f9e4f63f86",
+            "type": "processTile",
+            "data": {
+              "intro": {
+                "id": "hxaqotfib",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "outro": {
+                "id": "amzqkcqqh",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "elements": [
+                {
+                  "id": "t2ps1",
+                  "media": null,
+                  "content": "## Únete a la llamada o reunión\n\nAbre Teams y accede a la llamada o reunión que ya está en curso o que tú iniciaste.",
+                  "justify": null
+                },
+                {
+                  "id": "t2ps2",
+                  "media": null,
+                  "content": "## Haz clic en \"Compartir contenido\"\n\nEn la barra de controles de la llamada (parte inferior), haz clic en el ícono de una flecha apuntando hacia arriba sobre un rectángulo. Este es el botón **Compartir contenido**.",
+                  "justify": null
+                },
+                {
+                  "id": "t2ps3",
+                  "media": null,
+                  "content": "## Elige qué compartir\n\nAparecerá un panel con opciones:\n\n- **Pantalla completa:** muestra todo lo que hay en tu monitor\n- **Ventana:** comparte solo una aplicación específica\n- **Pestaña de navegador:** muestra solo una pestaña del navegador\n- **PowerPoint:** comparte directamente una presentación",
+                  "justify": null
+                },
+                {
+                  "id": "t2ps4",
+                  "media": null,
+                  "content": "## Selecciona tu opción\n\nHaz clic en la opción que prefieras. Las demás personas participantes verán inmediatamente lo que seleccionaste. Aparecerá un borde rojo alrededor de lo que estás compartiendo.",
+                  "justify": null
+                },
+                {
+                  "id": "t2ps5",
+                  "media": null,
+                  "content": "## Detén el uso compartido\n\nCuando termines, haz clic nuevamente en el botón de compartir y selecciona **Detener uso compartido**. Tu pantalla dejará de ser visible para los demás.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "ef7b07b1-308a-40bf-900f-37552cb4d57d"
+          },
+          {
+            "id": "cvgdmkilu",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p5",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "apwasnrff"
+          }
+        ]
+      },
+      {
+        "id": "81f1f91c-314d-4e0a-a377-ca82e0eec61d",
+        "title": "Qué puedes compartir en Teams",
+        "blocks": [
+          {
+            "id": "9142c34f-4500-4cb9-93d1-2b19cabc9026",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué puedes compartir durante una llamada?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "200d1bac-b4ca-46ec-8bb1-667da322e3c7"
+          },
+          {
+            "id": "cdcf3fbb-b841-4153-9522-e391c5824011",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Teams te ofrece varias opciones para compartir exactamente lo que necesitas sin mostrar información innecesaria. Explora cada botón para conocer sus usos.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "27ca1ce6-a344-4aba-97c6-1a1dec116fc1"
+          },
+          {
+            "id": "bd45a1b7-545f-47fc-b6a5-10cce1722a2a",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Panel Compartir contenido de Teams con sus opciones",
+                "source": "generated",
+                "imageId": "bd45a1b7-545f-47fc-b6a5-10cce1722a2a:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F5b284a3b-f44f-42bd-939b-e5b997df4f36%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "items": [
+                {
+                  "x": 32.135,
+                  "y": 43.8,
+                  "id": "bb12f23f-e2ac-4c0d-9423-c95ab6bf12d5",
+                  "text": "Comparte todo lo que aparece en tu pantalla. Las personas participantes verán absolutamente todo lo que hagas, incluyendo notificaciones. Úsalo cuando necesitas navegar entre varias aplicaciones.",
+                  "image": null,
+                  "header": "Pantalla completa (Escritorio)"
+                },
+                {
+                  "x": 47.585,
+                  "y": 49.955,
+                  "id": "470d51e6-0320-498b-834c-3a54320858d1",
+                  "text": "Comparte solo una aplicación abierta (por ejemplo, solo Excel o solo Word). Los demás no verán el resto de tu pantalla. Ideal para mantener la privacidad.",
+                  "image": null,
+                  "header": "Ventana específica"
+                },
+                {
+                  "x": 62.92999999999999,
+                  "y": 46.435,
+                  "id": "3f7d9ee6-e90b-4732-b39e-a3c61b34b9d7",
+                  "text": "Muestra únicamente una pestaña específica de tu navegador web. Perfecto para presentar páginas web sin mostrar otras pestañas abiertas.",
+                  "image": null,
+                  "header": "Pestaña del navegador"
+                },
+                {
+                  "x": 78.33500000000001,
+                  "y": 49.955,
+                  "id": "05ab9a62-dd02-4fb8-8500-fc1e258f0f25",
+                  "text": "Presenta directamente un archivo de PowerPoint desde OneDrive o tu computador. Las personas participantes pueden avanzar las diapositivas de forma independiente para ver lo que necesitan.",
+                  "image": null,
+                  "header": "PowerPoint Live"
+                }
+              ]
+            },
+            "rowId": "6ec8ad9c-79b9-4669-b45c-6b624480dbbe"
+          },
+          {
+            "id": "fulmarbzq",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p6",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "gfagsikgw"
+          }
+        ]
+      },
+      {
+        "id": "5dd63354-3cc5-405c-a7d7-57fa8eda18eb",
+        "title": "Compartir pantalla sin llamada",
+        "blocks": [
+          {
+            "id": "b2ca9eaf-84c3-4a15-994d-82e200cb5bf1",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo compartir pantalla sin iniciar una llamada**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "9e31d3c7-5e34-4dc0-b314-e5fcc2a722f8",
+            "width": "lg"
+          },
+          {
+            "id": "b8266f05-2ae6-4076-95e8-a3ad45cbd589",
+            "row": [
+              {
+                "id": "467c596f-77c9-44e5-b270-09df9389d5eb",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona frente al computador con el chat de Teams abierto",
+                    "source": "generated",
+                    "imageId": "467c596f-77c9-44e5-b270-09df9389d5eb:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Faa141396-5064-4652-bd4d-d866d726cf04%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.4
+              },
+              {
+                "id": "0a20b379-b905-4402-8db3-c7bfd25f2644",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">Puedes compartir tu pantalla directamente desde un chat sin necesidad de programar una reunión:</span>\n\n1. <span color=\"#040404\">Abre el **chat** con la persona o grupo con quien quieres compartir</span>\n2. <span color=\"#040404\">En la barra de herramientas del chat, busca el ícono de **pantalla compartida** (puede estar en los tres puntos **...**)</span>\n3. <span color=\"#040404\">Haz clic en **Compartir pantalla**</span>\n4. <span color=\"#040404\">Teams iniciará automáticamente una sesión de video</span>\n5. <span color=\"#040404\">Selecciona qué quieres compartir y haz clic para comenzar</span>\n\n<span color=\"#040404\">La otra persona recibirá una notificación para ver tu pantalla.</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.6
+              }
+            ],
+            "width": "lg",
+            "height": 338
+          },
+          {
+            "id": "e06d4b70-065d-4c84-b9f3-01ac62fb78a5",
+            "type": "noteTile",
+            "data": {
+              "content": "**Dato importante:** Cuando compartes pantalla sin una llamada activa, Teams inicia una sesión de video básica. No tienes acceso a todas las funciones de una reunión formal, pero es ideal para consultas rápidas con tu equipo de trabajo."
+            },
+            "rowId": "8baed30e-f6aa-40da-b5fa-34b0183064d3",
+            "width": "lg"
+          },
+          {
+            "id": "vvgqqatwp",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p7",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "tsxfsbbsp"
+          }
+        ]
+      },
+      {
+        "id": "86e47e76-382f-4905-ba2b-d1a01f9c22f5",
+        "title": "Dar control de tu pantalla a otro",
+        "blocks": [
+          {
+            "id": "367d463b-9280-482e-9a0b-d975f85a8f3b",
+            "type": "textTile",
+            "data": {
+              "text": "## **Dar control de tu pantalla a otra persona participante**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "50fad36d-c4bf-43e2-8afe-b8ad776821d9",
+            "width": "lg"
+          },
+          {
+            "id": "b4ab3b4e-2a1d-49ee-baeb-68ee444d26b4",
+            "row": [
+              {
+                "id": "333be24c-96e4-4db0-b243-76dddd9627c4",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">Teams permite que le entregues el control de tu pantalla a otra persona participante, para que pueda interactuar con ella como si estuviera en tu computador. Esto es muy útil para soporte técnico o trabajo colaborativo.</span>",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "qmmquqvnd",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Dos personas colaborando frente a un portátil",
+                    "source": "generated",
+                    "imageId": "qmmquqvnd:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F80336ae5-8f99-4776-b180-be855849c1a4%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "26d5bc80-cde7-46e3-9a27-638c9ede8af9",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "ctrl1",
+                  "media": null,
+                  "content": "## Paso 1: Inicia el uso compartido\n\nComienza compartiendo tu pantalla como ya aprendiste. Asegúrate de que la otra persona pueda verla.",
+                  "justify": null
+                },
+                {
+                  "id": "ctrl2",
+                  "media": null,
+                  "content": "## Paso 2: Haz clic en \"Dar control\"\n\nEn la barra superior que aparece al compartir, verás la opción **Dar control**. Haz clic en ella.",
+                  "justify": null
+                },
+                {
+                  "id": "ctrl3",
+                  "media": null,
+                  "content": "## Paso 3: Selecciona a la persona\n\nAparecerá una lista de las personas participantes. Haz clic en el nombre de la persona a quien quieres dar el control.",
+                  "justify": null
+                },
+                {
+                  "id": "ctrl4",
+                  "media": null,
+                  "content": "## Paso 4: La persona recibe el control\n\nLa persona elegida podrá mover el mouse y hacer clic en tu pantalla. Verás un cursor con su nombre moviéndose.",
+                  "justify": null
+                },
+                {
+                  "id": "ctrl5",
+                  "media": null,
+                  "content": "## Paso 5: Recupera el control\n\nEn cualquier momento puedes hacer clic en **Recuperar control** para volver a tener el control exclusivo de la pantalla.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "8cbd9a49-1f48-4400-90b2-b877dbb49c53"
+          },
+          {
+            "id": "ttshcldry",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p8",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "hxgpxdrnu"
+          }
+        ]
+      },
+      {
+        "id": "df47933a-547c-48ad-b265-9cd24a369667",
+        "title": "Preparación antes de compartir pantalla",
+        "blocks": [
+          {
+            "id": "42453882-ad2c-411a-8e50-ae312954bb0a",
+            "type": "textTile",
+            "data": {
+              "text": "## **Prepárate antes de compartir tu pantalla**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "987e23e7-dce9-4a64-9862-b2c1a862c4df"
+          },
+          {
+            "id": "5e3d4383-6d7c-4407-b0e8-4762b23ad6d0",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Antes de compartir tu pantalla en una reunión profesional, es importante hacer algunos ajustes para proteger tu privacidad y dar una imagen ordenada.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "0deb3009-a336-47c4-a4bc-723c78881b11"
+          },
+          {
+            "id": "327396d5-5f04-4a55-b323-6512ffd877c2",
+            "type": "listTile",
+            "data": {
+              "mode": "Checkbox",
+              "items": [
+                {
+                  "id": "chk1",
+                  "text": "Cierra o minimiza aplicaciones y archivos que no vayas a utilizar en la presentación"
+                },
+                {
+                  "id": "chk2",
+                  "text": "Desactiva las notificaciones emergentes del sistema (correos, mensajes, alertas)"
+                },
+                {
+                  "id": "chk3",
+                  "text": "Organiza tu escritorio para que solo estén visibles los archivos relevantes"
+                },
+                {
+                  "id": "chk4",
+                  "text": "Abre previamente los documentos, páginas web o presentaciones que vas a mostrar"
+                },
+                {
+                  "id": "chk5",
+                  "text": "Verifica que el archivo que vas a mostrar esté actualizado y guardado"
+                },
+                {
+                  "id": "chk6",
+                  "text": "Asegúrate de tener buena conexión a internet para evitar interrupciones"
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "277009de-1ce8-4707-83a9-a80782901fc0"
+          },
+          {
+            "id": "54847f58-a0cb-4332-86c7-feef2443a747",
+            "type": "noteTile",
+            "data": {
+              "content": "**Recuerda:** Al compartir pantalla completa, los demás pueden ver TODO lo que aparece en tu pantalla, incluyendo notificaciones de mensajes personales, correos o archivos abiertos. Por eso es fundamental prepararte con anticipación."
+            },
+            "rowId": "8b1406bb-1a44-4c2f-bd96-89b396501666"
+          },
+          {
+            "id": "jzxurabaz",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p9",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "vsnsexstd"
+          }
+        ]
+      },
+      {
+        "id": "6012d3f7-21c6-48d7-b5f5-2b7512681b23",
+        "title": "PowerPoint Live en Teams",
+        "blocks": [
+          {
+            "id": "cee07492-3460-4a4e-a766-5b8b78611f33",
+            "type": "textTile",
+            "data": {
+              "text": "## **PowerPoint Live: presenta con más impacto**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "c4f3f5f8-4c5c-4d92-b8d6-6bc2354a4627",
+            "width": "lg"
+          },
+          {
+            "id": "d77d57f5-def9-461f-99d3-ead85c587dc8",
+            "row": [
+              {
+                "id": "55a1a4dd-9dd5-4d76-8f3e-a96d6c0a5e3c",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona presentando diapositivas en una videoconferencia",
+                    "source": "generated",
+                    "imageId": "55a1a4dd-9dd5-4d76-8f3e-a96d6c0a5e3c:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F20830a3b-1a69-4367-b25e-5159a2d51b6c%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "b2b0457d-a66d-4a22-923b-17ad77b727ab",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">**PowerPoint Live** es una función especial de Teams que permite presentar directamente un archivo .pptx sin necesidad de abrirlo en tu computador.</span>\n\n**<span color=\"#040404\">Ventajas de PowerPoint Live:</span>**\n\n- <span color=\"#040404\">Las personas participantes pueden ver las notas de quien presenta (si se les permite)</span>\n- <span color=\"#040404\">Cada persona participante puede navegar las diapositivas de forma independiente</span>\n- <span color=\"#040404\">Quien presenta puede ver las notas en privado mientras presenta</span>\n- <span color=\"#040404\">No necesitas tener PowerPoint instalado</span>\n- <span color=\"#040404\">Funciona directamente desde OneDrive o el computador</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 506
+          },
+          {
+            "id": "37ec84f3-f1f4-4bd9-9f37-1dfd6d1e3ccd",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "pptl1",
+                  "image": null,
+                  "media": null,
+                  "header": "**¿Cómo usar PowerPoint Live?**",
+                  "content": "1. Durante la reunión, haz clic en **Compartir contenido**\n2. Selecciona **Examinar** y elige tu archivo PowerPoint\n3. El archivo se cargará directamente en la reunión\n4. Usa las flechas para avanzar las diapositivas\n5. Las personas participantes verán las diapositivas en tiempo real",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "pptl2",
+                  "image": null,
+                  "media": null,
+                  "header": "**¿Qué pueden ver las personas participantes?**",
+                  "content": "Las personas participantes ven las diapositivas en pantalla completa. Si quien presenta lo permite, también pueden avanzar por su cuenta y ver las notas de quien presenta.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "pptl3",
+                  "image": null,
+                  "media": null,
+                  "header": "**¿Dónde debo tener guardado el archivo?**",
+                  "content": "El archivo puede estar en **OneDrive** (recomendado) o en tu computador. Si está en OneDrive, se carga más rápido y no afecta el rendimiento de tu equipo.",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "aysxumymp",
+            "width": "lg"
+          },
+          {
+            "id": "iawaralmt",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p10",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "gvfzxsbam"
+          }
+        ]
+      },
+      {
+        "id": "8c980335-f956-4aaf-9ec7-7e494dd151d4",
+        "title": "Anotaciones durante la presentación",
+        "blocks": [
+          {
+            "id": "0a37ebe3-8177-46e5-9e55-25cd79a9ad81",
+            "type": "textTile",
+            "data": {
+              "text": "## **Hacer anotaciones mientras compartes pantalla**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "6732ae89-80a3-4cbe-92e0-c426c184c67e"
+          },
+          {
+            "id": "72ab3cf3-06eb-439b-a1c8-e082d8f51f49",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Teams incluye una herramienta de anotación que permite dibujar o destacar elementos sobre la pantalla compartida en tiempo real. Es muy útil para señalar información importante.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "59546cad-8fa7-4558-b036-1becd0ef0a55"
+          },
+          {
+            "id": "6462835e-81d6-47f2-bf5b-930698de7d63",
+            "type": "listTile",
+            "data": {
+              "mode": "Pyramid",
+              "items": [
+                {
+                  "id": "ano1",
+                  "text": "Mientras compartes tu pantalla, busca el ícono de **lápiz** en la barra superior que aparece al compartir"
+                },
+                {
+                  "id": "ano2",
+                  "text": "Haz clic en **Anotar** para activar las herramientas de dibujo"
+                },
+                {
+                  "id": "ano3",
+                  "text": "Usa el **lápiz** para dibujar líneas o círculos que señalen información importante"
+                },
+                {
+                  "id": "ano4",
+                  "text": "Usa el **resaltador** para marcar texto o zonas específicas con color"
+                },
+                {
+                  "id": "ano5",
+                  "text": "Usa el **borrador** para eliminar las anotaciones que ya no necesitas"
+                },
+                {
+                  "id": "ano6",
+                  "text": "Las demás personas participantes también pueden agregar anotaciones si quien presenta lo permite"
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "bb6b7dd0-fe65-4fe7-ac17-9d280f1c51a1"
+          },
+          {
+            "id": "f4d342d3-8522-40ac-a46c-e354625b186e",
+            "type": "noteTile",
+            "data": {
+              "content": "**Consejo:** Las anotaciones son temporales y desaparecen cuando detienes el uso compartido. Si necesitas conservarlas, toma una captura de pantalla antes de detener."
+            },
+            "rowId": "f1adfb67-c924-40ec-a978-02643b2ca903"
+          },
+          {
+            "id": "aoccuwlxw",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p11",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "lmvkxtchz"
+          }
+        ]
+      },
+      {
+        "id": "0a397b9f-1672-4830-8761-2699fb29bf1f",
+        "title": "Pizarra virtual en Teams",
+        "blocks": [
+          {
+            "id": "be858b4b-60bd-41c9-b761-f24e45d5fa40",
+            "type": "textTile",
+            "data": {
+              "text": "## **La pizarra virtual de Teams (Whiteboard)**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "844dcbd9-2ee6-49b1-aace-31c63a4f7052",
+            "width": "lg"
+          },
+          {
+            "id": "30977024-2d9d-4ddc-85c6-6454a34186fe",
+            "row": [
+              {
+                "id": "48c50754-d1cd-4b67-b5ef-1bc8db558fc7",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Pizarra digital colaborativa con diagramas y notas adhesivas",
+                    "source": "generated",
+                    "imageId": "48c50754-d1cd-4b67-b5ef-1bc8db558fc7:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F92eac39f-ceca-4fb5-a554-07d832093054%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "f690cd58-bd41-467d-9b84-a6134de5b73a",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">**Microsoft Whiteboard** es una pizarra digital integrada en Teams que permite a todas las personas participantes de una reunión escribir, dibujar y colaborar en tiempo real sobre un lienzo compartido.</span>",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "jrsjedzhn",
+            "type": "textTile",
+            "data": {
+              "text": "### **<span color=\"#f8f0f0\">¿Cómo abrirla?</span>**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "albhlvdpp"
+          },
+          {
+            "id": "pquplknkt",
+            "type": "listTile",
+            "data": {
+              "mode": "Staircase",
+              "items": [
+                {
+                  "id": "item1",
+                  "text": "Durante la reunión, haz clic en **Compartir contenido**"
+                },
+                {
+                  "id": "item2",
+                  "text": "Selecciona **Pizarra de Microsoft Whiteboard**"
+                },
+                {
+                  "id": "item3",
+                  "text": "Se abrirá un lienzo en blanco visible para todos"
+                },
+                {
+                  "id": "item4",
+                  "text": "Cualquier persona participante puede dibujar, escribir o pegar notas"
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "cacxnvjao"
+          },
+          {
+            "id": "hlouwsdpe",
+            "type": "noteTile",
+            "data": {
+              "content": "<span color=\"rgb(4, 4, 4)\">**Ideal para:** Lluvias de ideas, esquemas, mapas mentales y planificación colaborativa.</span>"
+            },
+            "rowId": "npubwfiqv"
+          },
+          {
+            "id": "nlfiboqrd",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p12",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ilcrvjqsl"
+          }
+        ]
+      },
+      {
+        "id": "19eef9f3-06f0-438c-8f1d-eb22c66bab51",
+        "title": "Problemas frecuentes al compartir pantalla",
+        "blocks": [
+          {
+            "id": "a6b0a8e0-206d-41fb-84a5-eb22fce139ff",
+            "type": "textTile",
+            "data": {
+              "text": "## **Problemas frecuentes y cómo solucionarlos**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "98cca055-cf78-44b7-b2d6-b23fed469362"
+          },
+          {
+            "id": "6a0012c6-a9df-4cbd-a9ea-41ca24bc5162",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Al compartir pantalla pueden presentarse algunas dificultades técnicas. Conocer las soluciones te ahorrará tiempo y evitará interrupciones en tus reuniones.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "c5df6a6e-7427-45a2-8f9f-39bf127a0a80"
+          },
+          {
+            "id": "hmxaxmvby",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "prob1",
+                  "back": "%%Verifica que seas **Presentador** en la reunión. Las personas asistentes no tienen acceso a esta función por defecto. Pide a quien organiza que te otorgue el rol de presentador.%%",
+                  "front": "**El botón de compartir pantalla no aparece**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "prob2",
+                  "back": "%%Esto suele ocurrir por conexión lenta. Prueba compartir solo una **ventana específica** en lugar de la pantalla completa. También verifica que tu conexión a internet sea estable.%%",
+                  "front": "**Los demás ven la pantalla en negro o borrosa**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "prob3",
+                  "back": "%%Detén el uso compartido y vuelve a iniciarlo. Si el problema persiste, cierra aplicaciones innecesarias para liberar memoria de tu computador.%%",
+                  "front": "**La pantalla compartida se congela**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "prob4",
+                  "back": "%%Cuando compartes un video, activa la opción **Incluir audio del sistema** que aparece en el panel de compartir. Esta opción transmite el sonido de tu computador.%%",
+                  "front": "**El audio del video no se escucha al compartir**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "prob5",
+                  "back": "%%Sal de la reunión y vuelve a entrar. Si el problema sigue, verifica tu conexión a internet y que Teams esté actualizado a la última versión.%%",
+                  "front": "**No puedo ver lo que comparten**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                }
+              ]
+            },
+            "rowId": "tvvzghhvu",
+            "width": "lg"
+          },
+          {
+            "id": "dwwzlqolt",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p13",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "xlkzaznnk"
+          }
+        ]
+      },
+      {
+        "id": "f9b83c48-81a2-4bdb-b331-1d61b5b2f152",
+        "title": "Compartir con múltiples monitores",
+        "blocks": [
+          {
+            "id": "1223538b-dc90-4cec-bc85-0a608451dde0",
+            "type": "textTile",
+            "data": {
+              "text": "## **Usar múltiples monitores al compartir pantalla**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "8d6ae189-e626-4e42-a22e-92c7359cb659",
+            "width": "lg"
+          },
+          {
+            "id": "5d7ed611-829c-41aa-9441-5ced117af968",
+            "row": [
+              {
+                "id": "7cf50551-828e-4de6-ba64-d663dfceac9d",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">Si trabajas con más de un monitor conectado a tu computador, Teams te permite elegir cuál de ellos compartir. Esta función es muy útil para mantener privacidad o tener más espacio de trabajo.</span>",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "armhgvxnb",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Escritorio con dos monitores: uno con una presentación y otro con una videollamada",
+                    "source": "generated",
+                    "imageId": "armhgvxnb:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F85d30246-afb5-4dfb-b457-e0f14418e558%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "evdxkmpky",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "mon1",
+                  "image": null,
+                  "header": "**Cómo elegir el monitor**",
+                  "content": "Cuando haces clic en **Compartir contenido** y seleccionas **Escritorio (pantalla completa)**, Teams mostrará una vista previa de cada monitor conectado.\n\nHaz clic en el monitor que deseas compartir. El borde rojo aparecerá solo alrededor de ese monitor.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "mon2",
+                  "image": null,
+                  "header": "**Ventaja de múltiples monitores**",
+                  "content": "Si tienes dos monitores:\n\n- **Monitor 1:** compártelo con las personas participantes (muestra la presentación)\n- **Monitor 2:** úsalo para ver el chat, las notas de quien presenta y la lista de personas participantes sin que los demás lo vean\n\nEsta configuración es ideal para reuniones largas y presentaciones profesionales.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "mon3",
+                  "image": null,
+                  "header": "**Sin segundo monitor**",
+                  "content": "No te preocupes. Puedes compartir **solo la ventana** de la aplicación que necesitas sin mostrar el resto de tu pantalla. Esto te da privacidad similar a tener un segundo monitor.",
+                  "imageAlign": "start"
+                }
+              ]
+            },
+            "rowId": "f82c7686-ee9e-47d5-9c69-cc84274c7ad9"
+          },
+          {
+            "id": "tdpmfgssc",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p14",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "npcgthzew"
+          }
+        ]
+      },
+      {
+        "id": "3b39f374-fd72-4d4a-a804-41dddeaedfc1",
+        "title": "Buenas prácticas al compartir pantalla",
+        "blocks": [
+          {
+            "id": "7dbed206-6e12-405a-8e91-371539a0de8c",
+            "type": "textTile",
+            "data": {
+              "text": "## **Buenas prácticas al compartir pantalla**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "7fe8dbbc-ed3b-41e5-b473-7d91cdbdca9e"
+          },
+          {
+            "id": "889100ac-427d-47c6-ab81-ce8b9a3e77d6",
+            "type": "textTile",
+            "data": {
+              "text": "Compartir pantalla de forma efectiva requiere más que saber dónde hacer clic. Estas prácticas te ayudarán a dar presentaciones más claras y profesionales.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "dcf2c173-e872-4d22-acb3-989684afd500"
+          },
+          {
+            "id": "ea3d135c-1673-44ab-9ca4-dea1345edeb9",
+            "type": "carouselTile",
+            "data": {
+              "images": [
+                {
+                  "id": "t2c1",
+                  "image": {
+                    "alt": "Pantalla de portátil ordenada con un solo documento abierto",
+                    "source": "generated",
+                    "imageId": "ea3d135c-1673-44ab-9ca4-dea1345edeb9:data.images.0.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F4ae48010-4392-45cd-9876-2f855df0a6a0%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Ordena tu escritorio:** Cierra todo lo que no vayas a usar. Una pantalla limpia proyecta profesionalismo y evita distracciones.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "t2c2",
+                  "image": {
+                    "alt": "Pantalla con las notificaciones silenciadas",
+                    "source": "generated",
+                    "imageId": "ea3d135c-1673-44ab-9ca4-dea1345edeb9:data.images.1.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F02da6f76-ec13-405c-b0a8-2a4c2ee6a8ad%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Silencia las notificaciones:** Activa el modo 'No molestar' para evitar que aparezcan mensajes privados durante tu presentación.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "t2c3",
+                  "image": {
+                    "alt": "Persona ajustando la resolución de pantalla",
+                    "source": "generated",
+                    "imageId": "ea3d135c-1673-44ab-9ca4-dea1345edeb9:data.images.2.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe01c1e83-3137-48a1-b4bc-615e25bcc432%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Ajusta la resolución:** Una resolución alta puede dificultar la lectura para las personas participantes con pantallas pequeñas. Prueba con 1280x720.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "t2c4",
+                  "image": {
+                    "alt": "Persona hablando a la cámara durante una videollamada",
+                    "source": "generated",
+                    "imageId": "ea3d135c-1673-44ab-9ca4-dea1345edeb9:data.images.3.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F7c457f96-8fe0-4b5c-97cb-ae867b72db25%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Habla mientras compartes:** No te limites a mostrar la pantalla en silencio. Explica lo que haces para que los demás puedan seguirte.",
+                  "objectFit": "cover"
+                }
+              ],
+              "hasCaptions": true
+            },
+            "rowId": "e54ecf3e-239f-4baf-81f4-7a4b09a2a56b",
+            "width": "sm",
+            "height": 337
+          },
+          {
+            "id": "yaglcidth",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p15",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "mlvmvdngb"
+          }
+        ]
+      },
+      {
+        "id": "4b6891f7-0648-4a44-ae42-795127896d48",
+        "title": "Resumen - Compartir pantalla",
+        "blocks": [
+          {
+            "id": "11132a6c-811f-49eb-9f76-49eaba31037e",
+            "type": "textTile",
+            "data": {
+              "text": "## **Resumen: compartir pantalla en Teams**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "c66dc4f9-9ebd-46d1-9104-c82fb4d7fe09"
+          },
+          {
+            "id": "4b827c0e-d548-4f1d-984f-33a1ad946933",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Repasa los conceptos clave de esta sección con las siguientes tarjetas. Da vuelta cada tarjeta para ver la respuesta.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "922776a8-6994-4671-9ec4-210e9ca64981"
+          },
+          {
+            "id": "29a0c6c3-ed00-4d1c-b218-e122fc7ae3ae",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "t2fc1",
+                  "back": "Es mostrar en tiempo real lo que aparece en tu monitor a las demás personas participantes de una llamada o reunión.",
+                  "front": "**¿Qué significa compartir pantalla?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "t2fc2",
+                  "back": "Pantalla completa, ventana específica, pestaña del navegador, presentación PowerPoint Live o pizarra Whiteboard.",
+                  "front": "**¿Qué opciones tienes al compartir en Teams?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "t2fc3",
+                  "back": "Haz clic en 'Dar control' en la barra superior de la pantalla compartida y selecciona el nombre de la persona participante.",
+                  "front": "**¿Cómo das el control de tu pantalla a otra persona participante?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "t2fc4",
+                  "back": "Cerrar aplicaciones innecesarias, silenciar notificaciones, organizar el escritorio y tener abiertos los archivos que vas a mostrar.",
+                  "front": "**¿Qué debes hacer antes de compartir tu pantalla?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "t2fc5",
+                  "back": "Es una función de Teams que permite presentar un archivo .pptx directamente en la reunión, sin necesidad de tenerlo abierto en tu computador.",
+                  "front": "**¿Qué es PowerPoint Live?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "sgsgjvhhs",
+            "width": "lg"
+          },
+          {
+            "id": "zvymuvxbd",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p16",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "vskctkgrt"
+          }
+        ]
+      },
+      {
+        "id": "qmlxftvze",
+        "blocks": [
+          {
+            "id": "ziqqhduku",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "kwqjvpekt",
+            "width": "lg"
+          },
+          {
+            "id": "lybjckzxu",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre **compartir pantalla en Microsoft Teams**: qué es y cuándo usarlo, las diferencias entre compartir con y sin llamada, las distintas opciones disponibles (pantalla completa, ventanas, PowerPoint Live y pizarra virtual), cómo dar control a otra persona participante, la preparación previa, el uso de anotaciones, múltiples monitores y las buenas prácticas para compartir de forma profesional.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "bcnzrfnvp"
+          },
+          {
+            "id": "lnirwhbjt",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona frente al computador concentrada resolviendo una tarea",
+                "source": "generated",
+                "imageId": "lnirwhbjt:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "bduzstzwl",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "twqvcmmnw",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas de selección múltiple basadas en situaciones prácticas relacionadas con compartir pantalla en Teams. Cada pregunta evalúa tu comprensión sobre los temas trabajados en la lección.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "wtafdoaxh"
+          },
+          {
+            "id": "mosyodpbo",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "zhusuoqux"
+          }
+        ]
+      },
+      {
+        "id": "ytopadzzs",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "sxqvpskaz",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ebxttlonz",
+            "width": "lg"
+          },
+          {
+            "id": "meatsykxt",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "op1a",
+                  "text": "La cámara web como contenido compartido",
+                  "correct": true,
+                  "feedback": "¡Correcto! La cámara web no se puede compartir como pantalla. Puedes mostrar tu video, pero no usarla como contenido de pantalla compartida."
+                },
+                {
+                  "id": "op1b",
+                  "text": "El escritorio completo (pantalla completa)",
+                  "correct": false,
+                  "feedback": "Incorrecto: esta opción sí está disponible en Compartir contenido; el escritorio completo es una opción disponible al compartir contenido en Teams."
+                },
+                {
+                  "id": "op1c",
+                  "text": "Una ventana de aplicación específica",
+                  "correct": false,
+                  "feedback": "Incorrecto: esta opción sí está disponible en Compartir contenido; puedes seleccionar una ventana específica para compartir sin mostrar el resto del escritorio."
+                },
+                {
+                  "id": "op1d",
+                  "text": "La pizarra de Microsoft Whiteboard",
+                  "correct": false,
+                  "feedback": "Incorrecto: esta opción sí está disponible en Compartir contenido; la pizarra de Whiteboard se puede compartir como opción de contenido compartido."
+                }
+              ],
+              "question": "Durante una videollamada en Teams, ¿cuál de las siguientes opciones **no** está disponible al hacer clic en \"Compartir contenido\"?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true
+            },
+            "rowId": "lvojljfor"
+          }
+        ]
+      },
+      {
+        "id": "jwljdusbz",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "xxrlsgeoo",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "srhyajolx",
+            "width": "lg"
+          },
+          {
+            "id": "ikzksdewj",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Muestra todo lo que aparece en tu monitor, incluyendo notificaciones y otras ventanas abiertas.",
+                  "choice": "Pantalla completa"
+                },
+                {
+                  "id": "m2",
+                  "match": "Comparte solo un programa específico sin exponer el resto del escritorio.",
+                  "choice": "Ventana de aplicación"
+                },
+                {
+                  "id": "m3",
+                  "match": "Permite ver las notas de quien presenta mientras compartes la presentación y el público puede navegar las diapositivas.",
+                  "choice": "PowerPoint Live"
+                },
+                {
+                  "id": "m4",
+                  "match": "Espacio colaborativo donde todas las personas participantes pueden dibujar, escribir y pegar notas en tiempo real.",
+                  "choice": "Pizarra de Whiteboard"
+                }
+              ],
+              "title": "Relaciona cada opción de uso compartido con su descripción correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "sedafswot"
+          }
+        ]
+      },
+      {
+        "id": "vagbpsiht",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "ngrrizapv",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "egxehimto",
+            "width": "lg"
+          },
+          {
+            "id": "ziljafmbc",
+            "type": "textTile",
+            "data": {
+              "text": "Arrastra cada acción a la categoría que corresponde: **Antes de compartir pantalla** o **Durante la presentación**.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "akpdvwdjd"
+          },
+          {
+            "id": "funvtdxhi",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "s1",
+                      "content": "Cerrar ventanas y notificaciones innecesarias"
+                    },
+                    {
+                      "id": "s2",
+                      "content": "Probar el audio y el video"
+                    },
+                    {
+                      "id": "s3",
+                      "content": "Verificar el fondo virtual o el entorno visible"
+                    }
+                  ],
+                  "content": "Antes de compartir pantalla"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "s4",
+                      "content": "Usar la función de anotaciones sobre la pantalla"
+                    },
+                    {
+                      "id": "s5",
+                      "content": "Dar control de la pantalla a otra persona participante"
+                    },
+                    {
+                      "id": "s6",
+                      "content": "Activar el modo Presentador en PowerPoint Live"
+                    }
+                  ],
+                  "content": "Durante la presentación"
+                }
+              ]
+            },
+            "rowId": "vfyhtbkwa"
+          }
+        ]
+      },
+      {
+        "id": "rkzgpcakd",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "cobgepedy",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "wbsxatzcs",
+            "width": "lg"
+          },
+          {
+            "id": "vzwxplmbh",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Inicia el uso compartido de pantalla desde \"Compartir contenido\""
+                },
+                {
+                  "id": "r2",
+                  "text": "Haz clic en \"Dar control\" en la barra superior de uso compartido"
+                },
+                {
+                  "id": "r3",
+                  "text": "Selecciona el nombre de la persona participante en la lista desplegable"
+                },
+                {
+                  "id": "r4",
+                  "text": "La persona participante recibe el control y puede interactuar con tu pantalla"
+                },
+                {
+                  "id": "r5",
+                  "text": "Haz clic en \"Recuperar control\" para volver a tener el control exclusivo"
+                }
+              ],
+              "graded": true,
+              "feedback": "El orden correcto es: iniciar el uso compartido → hacer clic en Dar control → seleccionar a la persona participante → la persona recibe el control → recuperar el control cuando sea necesario.",
+              "question": "Ordena los pasos para dar control de tu pantalla a otra persona participante en Teams, **del primero al último**.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Excelente! Conoces a la perfección el proceso para ceder y recuperar el control de tu pantalla."
+            },
+            "rowId": "prvjapuxl"
+          }
+        ]
+      },
+      {
+        "id": "blperyjrt",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "xnirxqneo",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "rwvafenvp",
+            "width": "lg"
+          },
+          {
+            "id": "sueqvudcy",
+            "type": "shortAnswerTile",
+            "data": {
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "tiyopjnoz",
+                  "grade": "correct",
+                  "answer": "Con PowerPoint Live puedes ver tus notas de quien presenta mientras compartes la presentación, sin que los demás las vean.",
+                  "feedback": "Respuesta completa que identifica la ventaja clave de privacidad de las notas."
+                },
+                {
+                  "id": "kdkyxghyo",
+                  "grade": "partial",
+                  "answer": "No se ve toda la pantalla, solo la presentación.",
+                  "feedback": "Correcto, pero incompleto. Hay más ventajas como las notas de quien presenta o la navegación independiente del público."
+                },
+                {
+                  "id": "lbenxkkau",
+                  "grade": "incorrect",
+                  "answer": "No hay diferencia, es lo mismo que compartir la pantalla.",
+                  "feedback": "Incorrecto. PowerPoint Live ofrece ventajas exclusivas como las notas de quien presenta y la navegación independiente del público."
+                }
+              ],
+              "question": "¿Cuál es la principal ventaja de usar **PowerPoint Live** en Teams frente a compartir la pantalla completa durante una presentación?",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "La respuesta debe mencionar al menos una ventaja de PowerPoint Live: ver las notas de quien presenta sin que los demás las vean, que el público puede navegar las diapositivas de forma independiente, mayor privacidad al no mostrar el escritorio completo, o mejor calidad de visualización para las personas participantes."
+            },
+            "rowId": "uyxjphcyr"
+          }
+        ]
+      },
+      {
+        "id": "nlsemhrhu",
+        "blocks": [
+          {
+            "id": "uuzndktdn",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con confeti",
+                "source": "generated",
+                "imageId": "uuzndktdn:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "orhlfeoyd",
+            "height": 506
+          },
+          {
+            "id": "vlsbvvkhc",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora sabes cómo **compartir pantalla en Teams**: elegir qué compartir, hacerlo con o sin llamada, usar PowerPoint Live, la pizarra virtual, dar control a otras personas participantes y aplicar buenas prácticas para una presentación profesional.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "vrcttljpb"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": true,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES-419",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

@@ -1,0 +1,2402 @@
+{
+  "lessonId": "cmp614sqq001907i71l2goc8o",
+  "title": "2.1 Word y OneDrive",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp614sqq001907i71l2goc8o",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "e6721060-a133-405d-bd8f-0f071cdea4ae",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:35:20.179Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo. En la pantalla 14, el bloque «Ejemplo» ahora dice que Valentina Soto es **encargada de ventas** y que prepara en Word el informe **«Ventas_abril»**. Verifiqué que «Inventario_abril» no aparecía en ningún otro lugar de esa pantalla, así que no hubo cambios adicionales. Todo lo demás quedó intacto y la lección no se publicó."
+    ]
+  },
+  "lesson": {
+    "id": "cmp614sqq001907i71l2goc8o",
+    "title": "2.1 Word y OneDrive",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "59f1c524-3c94-49d4-8bcf-b0cb415ac5b3",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "c5291f56-3ce1-4097-864b-92b1aaec5356",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#fbf2f2\">Curso Alfabetización digital </span>**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "54ea75e1-65ed-49b5-aff4-ce839529d563",
+            "width": "lg"
+          },
+          {
+            "id": "4c0e579f-e06a-49d0-8f73-aed37b149b78",
+            "row": [
+              {
+                "id": "956923d6-ce21-4177-bcf6-f34dbc043c0f",
+                "type": "textTile",
+                "data": {
+                  "text": "## **<span color=\"#f5f3f3\">Módulo 2: </span>Herramientas Básicas De Microsoft 365**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "afded66a-b2d8-4b73-88e4-90e6a74b2e38",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Primer plano de memorias RAM y un procesador instalados en una placa madre de computador.",
+                    "source": "generated",
+                    "imageId": "afded66a-b2d8-4b73-88e4-90e6a74b2e38:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F40cad2a8-34e4-4c3a-98eb-2556763b6c75%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 506
+          },
+          {
+            "id": "2be17f76-d5c0-49b4-b23c-e24f0c10fea1",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "bbc9a63e-dab7-4642-925b-03d164a46b86",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "31184934-2e07-4581-8c0c-79c84f64dba9",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "ad734574-afd8-4fed-bf30-4c6c60f577c2",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción a Word y OneDrive**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.65)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Un escritorio de oficina moderno y minimalista con una computadora que muestra los íconos de Microsoft Word, Excel y PowerPoint en la pantalla.",
+                "source": "generated",
+                "imageId": "ad734574-afd8-4fed-bf30-4c6c60f577c2:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F9f08eac1-1d3e-418c-b21e-1bcf753e2905%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "76c9f1f7-b85d-416d-9455-c8ae8ed8769c",
+            "width": "full",
+            "height": 338
+          },
+          {
+            "id": "52325810-c728-4990-8f17-670f8235dbf3",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección explorarás **Microsoft Word**, uno de los procesadores de texto más utilizados en el mundo laboral y académico. A lo largo de los contenidos aprenderás a:\n\n- Reconocer la **interfaz y los elementos básicos** del programa: cursor, párrafos y barra de herramientas.\n- Navegar por la **cinta de opciones** y personalizar tu espacio de trabajo.\n- **Crear, editar y guardar** documentos desde cero.\n- Aplicar **formato al texto y los párrafos** para comunicar tus ideas con claridad.\n- Insertar **imágenes**, usar la **revisión ortográfica** e **imprimir** tus documentos.\n- Guardar y compartir tus archivos en **OneDrive**.\n\nAl finalizar, tendrás las habilidades esenciales para producir documentos profesionales con confianza.\n\n**Tómate el tiempo para revisar cada sección.** Cada tema está diseñado para construir sobre el anterior, así que avanzar con atención te ayudará a consolidar lo aprendido y aplicarlo de inmediato en tu trabajo o estudio.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "6b4f67a6-dbc3-44eb-9084-c7d4767a7240",
+            "width": "lg"
+          },
+          {
+            "id": "70218914-d735-4da7-9647-d08c4f15a34b",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "70218914-d735-4da7-9647-d08c4f15a34b",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "cffb43a7-34df-4471-9492-5247117d7eec",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "8aaf752d-3f50-410e-803f-6e21f710b61e",
+        "blocks": [
+          {
+            "id": "36aeb065-d9e9-419e-986c-d167ac8867dc",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué Herramienta Usar?**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "aa294dc8-5f1e-433a-9405-44e37e25f367",
+            "width": "lg"
+          },
+          {
+            "id": "49868a8c-e522-415e-a407-944252461757",
+            "row": [
+              {
+                "id": "f8ba44ec-2f6a-4f45-8b9a-3e3e13d76499",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de un espacio de trabajo luminoso con un computador portátil abierto, un cuaderno y un bolígrafo al lado.",
+                    "source": "generated",
+                    "imageId": "f8ba44ec-2f6a-4f45-8b9a-3e3e13d76499:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F0fbbc713-6289-4277-9202-0cd8417760d1%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "f8382b07-55de-45df-8f7d-310b5758442f",
+                "type": "textTile",
+                "data": {
+                  "text": "Elegir la herramienta digital adecuada para cada tarea es fundamental para trabajar de manera eficiente y obtener resultados profesionales. Cada programa de Microsoft 365 está diseñado con un propósito específico. Saber cuándo usar cada uno te ahorrará tiempo y te ayudará a comunicar tus ideas de la forma más efectiva.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 380
+          },
+          {
+            "id": "0f2f370a-73d3-4504-8843-54b31daeb686",
+            "type": "accordionTile",
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "16e0a9a0-4ea4-4429-8631-596edefb621e",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Captura de pantalla de Microsoft Word.",
+                      "source": "upload",
+                      "imageId": "0f2f370a-73d3-4504-8843-54b31daeb686:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F7d74fca9-929f-4c57-9f86-24a744ecad9e%2Fcaptura-de-pantalla-2026-01-07-124302.webp",
+                      "aspectRatio": 1.871819960861057
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Microsoft Word**",
+                  "content": "**Ideal para crear documentos de texto.** Úsalo cuando necesites redactar documentos de aspecto profesional como cartas, informes, propuestas, currículos y boletines informativos. Su enfoque está en el formato de texto y la maquetación de páginas.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "6d9b128e-e15d-4aa3-b6da-0491739732e2",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Captura de pantalla de Microsoft Excel.",
+                      "source": "upload",
+                      "imageId": "0f2f370a-73d3-4504-8843-54b31daeb686:data.items.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F59edef03-dd94-47e3-9a6f-034f40177efd%2Fcaptura-de-pantalla-2026-01-07-124506.webp",
+                      "aspectRatio": 2.006403415154749
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Microsoft Excel**",
+                  "content": "**Tu aliado para los números y datos.** Utilízalo para organizar información en filas y columnas, realizar cálculos, analizar datos, crear presupuestos detallados, hacer un seguimiento de gastos y generar gráficos dinámicos para visualizar tendencias.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "c9e29a5c-6287-4443-9567-e94e89752e13",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Captura de pantalla de Microsoft PowerPoint.",
+                      "source": "upload",
+                      "imageId": "0f2f370a-73d3-4504-8843-54b31daeb686:data.items.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fbd9a942c-06ee-40d7-81c3-7b6f61dd2e40%2Fcaptura-de-pantalla-2026-01-07-124559.webp",
+                      "aspectRatio": 1.874233128834356
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Microsoft PowerPoint**",
+                  "content": "**La mejor opción para contar una historia visualmente.** Empléalo para diseñar y realizar presentaciones impactantes. Es perfecto para comunicar ideas de forma clara y atractiva en reuniones, clases o conferencias a través de diapositivas.",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "a85cfa81-c666-4478-b8ca-95511f122355"
+          },
+          {
+            "id": "faf37a40-7766-46ee-89ef-81c916006e08",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p3",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "536d99ae-516c-4f28-a303-14f6cb772cc9"
+          }
+        ]
+      },
+      {
+        "id": "90c4a055-d2cd-4466-9b3a-8f620d6690f2",
+        "blocks": [
+          {
+            "id": "7dfe6aac-acf3-4565-ade7-277ae0a4c590",
+            "type": "textTile",
+            "data": {
+              "text": "## **Procesador de texto (Word)**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "8e2f502b-fa8f-4bc1-8aba-e3ad7409a6f8",
+            "width": "lg"
+          },
+          {
+            "id": "d87bf9d0-4a82-464c-a875-d55b5cf688ac",
+            "row": [
+              {
+                "id": "db04f7a2-9918-4ab7-b9e5-b99deca1c4c3",
+                "type": "textTile",
+                "data": {
+                  "text": "Un procesador de texto es un programa que permite **crear documentos escritos digitales**, modificarlos y presentarlos de forma ordenada y profesional. A diferencia de escribir a mano, aquí puedes corregir errores, cambiar formatos y reorganizar el contenido sin volver a empezar.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "f910eb01-64d1-4a39-88c0-f4578e3ae57e",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de la pantalla de un computador mostrando un documento de texto abierto en una oficina iluminada.",
+                    "source": "generated",
+                    "imageId": "f910eb01-64d1-4a39-88c0-f4578e3ae57e:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F723fceb4-26b7-437e-9847-3643ca10bda7%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "b3e9a743-374b-4573-8c9f-a7c1394373bb",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "2ab7103e-a4ab-43f2-9567-635e0254d3b2"
+          },
+          {
+            "id": "86a8a891-413d-4f2c-b057-ad8d9b95f901",
+            "type": "textTile",
+            "data": {
+              "text": "### **Añadir acceso directo de Word**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "73da25cc-ab14-42ee-a62d-bb1294f502d9"
+          },
+          {
+            "id": "25aa855e-b77e-434b-a9dc-e103de75a3e0",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2Fb9c4544c-b3fe-47e2-aa08-119f20056ea8%2Faadir-acceso-directo-de-word.mp4",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.777777777777778
+              }
+            },
+            "rowId": "3ee52794-4c57-444e-bdfc-b3113b58bbb1",
+            "width": "sm"
+          },
+          {
+            "id": "d766f90f-168b-4c87-8171-bb13b971e023",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p4",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "95150162-a485-45fa-9210-999bf7a34ca7",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "a9146508-ddca-4327-b35e-bebef52bf074",
+        "blocks": [
+          {
+            "id": "990db228-0003-427e-b186-0bf3d3a188a2",
+            "type": "textTile",
+            "data": {
+              "text": "## **Los elementos básicos que debes conocer son:**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "34768ca4-5c44-4ed5-88eb-f18d23070d4e",
+            "width": "lg"
+          },
+          {
+            "id": "3890e554-943c-4a79-b7f1-a63dc9aa80a4",
+            "row": [
+              {
+                "id": "79056e92-b63d-41ee-850c-23d674f2eb28",
+                "type": "textTile",
+                "data": {
+                  "text": "Cuando abres un procesador de texto como Microsoft Word, te encuentras con un espacio de trabajo diseñado para ayudarte a redactar y dar formato a cualquier documento. Antes de comenzar a escribir, es importante familiarizarte con sus **tres elementos fundamentales**: el cursor, los párrafos y la barra de herramientas.\n\nConocer estos componentes te permitirá moverte con confianza dentro del programa y aprovechar al máximo sus funciones desde el primer momento.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.55
+              },
+              {
+                "id": "f990570d-6c8f-4b20-9fe1-ddf81eaffd31",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Mujer trabajando con un computador portátil en una oficina luminosa.",
+                    "source": "generated",
+                    "imageId": "f990570d-6c8f-4b20-9fe1-ddf81eaffd31:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fb9429b33-c7b7-498c-a9fc-d61f8b644395%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "5c92e351-8ada-4b21-8bec-6dd403f30629",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "fe2bf948-8967-4e20-a1c8-b17a8a3d83bc",
+                  "back": "Indica dónde se escribirá el texto.",
+                  "front": "**Cursor**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "8ba40e0f-bfe8-4d15-b8df-7939a02b328d",
+                  "back": "Cada vez que presionas “Enter” creas uno nuevo.",
+                  "front": "**Párrafos**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "e3cb9daf-7fe0-4f6b-8fa2-9b9a0cd08737",
+                  "back": "Contiene los botones para dar formato al texto.",
+                  "front": "**Barra de herramientas**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "5c9f6ffa-de0c-4571-ab2a-f6dc043e87ba",
+            "width": "lg"
+          },
+          {
+            "id": "b75292a3-5826-47ae-8163-52e986a3ae32",
+            "type": "textTile",
+            "data": {
+              "text": "### Explora la interfaz de Microsoft Word",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d2f90d6b-6bcc-45e4-a920-3782ab661f6b"
+          },
+          {
+            "id": "c65c7e67-ffed-4ea9-83ec-423df4abe31d",
+            "type": "textTile",
+            "data": {
+              "text": "Ahora que conoces los tres elementos fundamentales, es momento de verlos en acción. En la siguiente imagen encontrarás una captura real de Microsoft Word. Haz clic en cada punto para descubrir qué elemento representa y qué función cumple dentro del programa.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "0777afd3-c2fa-4940-842c-71f350856ac7"
+          },
+          {
+            "id": "aa704407-7c30-41d8-8f57-edc90bef612b",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Captura de pantalla de Microsoft Word mostrando la barra de herramientas en la parte superior, el cursor parpadeante en el área de edición y párrafos de texto en el cuerpo del documento",
+                "source": "upload",
+                "imageId": "aa704407-7c30-41d8-8f57-edc90bef612b:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F65bc0752-f84d-4b65-828b-5d6bae7645fe%2Fhoja-de-word.webp",
+                "aspectRatio": 1.777777777777778
+              },
+              "items": [
+                {
+                  "x": 38.1563593932322,
+                  "y": 23.19761410788382,
+                  "id": "7c9d9654-e75e-43bc-8d62-aa8a54ac4029",
+                  "text": "### Barra de herramientas\n\nEs la franja ubicada en la parte superior de Word. Contiene todos los botones y menús para dar formato al texto: cambiar fuente, tamaño, negrita, alineación y mucho más.",
+                  "image": null
+                },
+                {
+                  "x": 53.67561260210035,
+                  "y": 63.44657676348547,
+                  "id": "ff209ce1-4fd4-4da6-b571-e0a9748f83b7",
+                  "text": "## Cursor\n\nEs la pequeña línea vertical parpadeante que aparece en el área de escritura. Indica exactamente en qué punto del documento se escribirá el próximo carácter.",
+                  "image": null
+                },
+                {
+                  "x": 26.27771295215868,
+                  "y": 52.60580912863071,
+                  "id": "c45e51b2-31be-43ad-be8c-11ce477bbc38",
+                  "text": "## Párrafos\n\nCada vez que presionas Enter, creas un nuevo párrafo. Son los bloques de texto que organizan y estructuran el contenido del documento.",
+                  "image": null
+                }
+              ]
+            },
+            "rowId": "ac4c99b2-2ebb-4792-9055-a8a833d2e425",
+            "width": "sm"
+          },
+          {
+            "id": "2c152b9d-601b-4b10-a348-a6754fca581c",
+            "type": "textTile",
+            "data": {
+              "text": "El procesador de texto no solo sirve para escribir, sino también para **ordenar la información**, mejorar la lectura y comunicar ideas de manera clara en contextos laborales.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "fd9f9d4e-e85e-449e-a682-405b27f383ff",
+            "width": "sm"
+          },
+          {
+            "id": "3857af5b-a800-48f8-975f-08b2ca5c5631",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p5",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "2d654e75-c157-40a8-b220-dadbdf92ac87",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "c54279ad-c170-4a49-ac3d-68c4330b1273",
+        "blocks": [
+          {
+            "id": "d78f7bf2-96df-4ceb-bf44-66ca3b514a1a",
+            "type": "textTile",
+            "data": {
+              "text": "## **Conociendo la interfaz de Word**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "aa92a2d9-fb33-4493-946f-e7c0c8be2a81"
+          },
+          {
+            "id": "b49b79db-c0fc-4d2c-b91e-33e1fbe470e4",
+            "type": "textTile",
+            "data": {
+              "text": "En el siguiente video podrás observar cómo está organizada la interfaz de Microsoft Word y cuáles son sus principales componentes. Presta atención a cada sección de la pantalla, ya que reconocerlas te ayudará a trabajar con mayor fluidez desde el inicio.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "b22d1f87-2442-4cd9-a609-767b8ed221cd"
+          },
+          {
+            "id": "d4a948d2-7d2d-4642-a950-92b08c2fdf85",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2Fecd42982-05ef-4182-844a-c614c570407f%2Fvideo-interfaz.mp4",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.777777777777778
+              }
+            },
+            "rowId": "7e36b42d-5ae0-46ae-896e-4b2720a4a244",
+            "width": "sm"
+          },
+          {
+            "id": "7e5fd55f-caa1-41fb-8477-7b12dbc56d0e",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "faf2aea2-f3b7-4904-8c49-396e91f07671"
+          },
+          {
+            "id": "54dac2c1-58f8-43d7-b2e0-318d75f5d9de",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p6",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "416e9fea-2a66-4b44-9d12-65656ac5c41b",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "73f84e09-3b78-4440-bb6c-3942e9d9a677",
+        "blocks": [
+          {
+            "id": "1e52a825-aecb-4132-9535-705a19b8743b",
+            "type": "textTile",
+            "data": {
+              "text": "## **Conociendo la interfaz de Word**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "2775bfc5-d523-4348-97db-de44c87fe941"
+          },
+          {
+            "id": "f2331873-725a-448d-9e85-b2f5cb25ac90",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "a8659acb-be1b-4554-816d-c30e17dbf54d"
+          },
+          {
+            "id": "a958c8fc-0c05-4a30-b291-7b069edc0ef2",
+            "type": "textTile",
+            "data": {
+              "text": "### Mostrar u ocultar la cinta de opciones",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "93181f75-1f38-4ea5-9106-74560c037103"
+          },
+          {
+            "id": "29d6a9eb-696c-4f8a-a794-ab2f35d58fba",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Captura de Word con el menú de opciones de visualización de la cinta abierto en la esquina superior derecha.",
+                "source": "upload",
+                "imageId": "29d6a9eb-696c-4f8a-a794-ab2f35d58fba:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F2a48aa34-fc37-4c79-a586-0c16aa9a525b%2Fcaptura-de-pantalla-2026-01-21-211757.webp",
+                "aspectRatio": 5.775384615384615
+              },
+              "objectFit": "custom"
+            },
+            "rowId": "b8af2173-2732-4422-92b8-f9295b568b8f",
+            "height": 169
+          },
+          {
+            "id": "debd239f-8a47-4b35-a86e-6255b6b28987",
+            "type": "textTile",
+            "data": {
+              "text": "Word permite **cambiar la forma en que se visualiza la cinta de opciones** para adaptar el espacio de trabajo a distintas necesidades. A través de un botón ubicado en la parte superior derecha de la pantalla, es posible mostrar u ocultar total o parcialmente las herramientas, lo que ayuda a **ganar espacio**, **reducir distracciones** o **acceder rápidamente a los comandos**, según la tarea que se esté realizando.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e98efcd7-1cec-4b0d-a13c-1f6a68cf9bf0"
+          },
+          {
+            "id": "ce754cd2-8936-4429-ae19-b185e6effa4d",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p7",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "aa253645-4243-49b0-8f7b-42f52a8c3aa0"
+          }
+        ]
+      },
+      {
+        "id": "8b7cec57-371e-4993-89eb-5c8aee4eba2d",
+        "blocks": [
+          {
+            "id": "109959ea-ae59-4cf0-a1ee-d5e4d3b5de41",
+            "type": "textTile",
+            "data": {
+              "text": "## **Conociendo la interfaz de Word**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "f5ac3623-a0f8-4dee-886f-ec7dd21eced9"
+          },
+          {
+            "id": "e06ac224-7596-4876-9479-4f78c283a838",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "f4154413-7874-440f-89bd-d474d5d8f821"
+          },
+          {
+            "id": "c77cec42-b456-4624-a78b-066f5069f466",
+            "type": "textTile",
+            "data": {
+              "text": "### Ocultar automáticamente la cinta",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "bc1e232f-88fc-4408-a28f-45eb4487c8c8"
+          },
+          {
+            "id": "27af9092-8cca-4a1f-9df8-104bc0f8df76",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Captura de Word con la cinta de opciones oculta, donde solo se ve el documento.",
+                "source": "upload",
+                "imageId": "27af9092-8cca-4a1f-9df8-104bc0f8df76:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F99cb0245-027b-428f-966a-8cc4db09d4b0%2Fcaptura-de-pantalla-2026-01-21-220230.webp",
+                "aspectRatio": 2.428187919463087
+              },
+              "objectFit": "cover"
+            },
+            "rowId": "6d1e2e44-8118-41f8-81d7-051121d503f5",
+            "height": 380
+          },
+          {
+            "id": "96a27355-3212-49bb-b047-93e3ef8ce1dc",
+            "type": "textTile",
+            "data": {
+              "text": "Cuando seleccionamos **“Ocultar automáticamente la cinta”**, Word oculta por completo la cinta de opciones y las pestañas.  \nEn pantalla solo queda visible el **documento**, lo que permite aprovechar al máximo el espacio de trabajo.\n\nLas herramientas de la cinta aparecen **solo de forma temporal** cuando llevamos el cursor a la parte superior de la pantalla o hacemos clic en esa zona. Al volver a hacer clic en el documento, la cinta desaparece nuevamente.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "b46ca272-c494-482f-abcb-c0ed86a166c3"
+          },
+          {
+            "id": "1b5e19b6-4ebe-4eb1-921a-a9f1f9455e55",
+            "type": "textTile",
+            "data": {
+              "text": "### ¿Cuándo se puede utilizar?",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ff27d5f9-42c0-4d8f-b902-299550e43b1c"
+          },
+          {
+            "id": "6469bc81-c79e-47de-aefe-187ae648617a",
+            "type": "textTile",
+            "data": {
+              "text": "Esta opción es útil cuando:",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "89e15755-24b3-4b86-a8e9-c04024ea1406"
+          },
+          {
+            "id": "fe788213-a511-4cb7-9111-fcc65ca51856",
+            "type": "processTile",
+            "data": {
+              "intro": {
+                "id": "0a33c4a0-e04e-4643-a067-19d8cbe9a305",
+                "media": null,
+                "content": "##",
+                "justify": "center"
+              },
+              "outro": {
+                "id": "89ccd2cb-73f8-4bc5-aca1-805dec43efca",
+                "media": null,
+                "content": "##",
+                "justify": "center"
+              },
+              "elements": [
+                {
+                  "id": "b153adf4-99f4-42f8-9b5a-5f2ec727a28e",
+                  "media": null,
+                  "content": "## Se trabaja en **pantallas pequeñas**.",
+                  "justify": "left"
+                },
+                {
+                  "id": "51d356c6-bc2e-4d79-8c83-d14315cd191d",
+                  "media": null,
+                  "content": "## Se necesita **máximo espacio para escribir o leer**.",
+                  "justify": "left"
+                },
+                {
+                  "id": "5029f226-238c-4945-8920-da44308e3c76",
+                  "media": null,
+                  "content": "## Se quiere evitar distracciones visuales.",
+                  "justify": null
+                },
+                {
+                  "id": "721c938c-fb1f-42cd-b53b-8fd0776ae6bf",
+                  "media": null,
+                  "content": "## Se está revisando un documento largo y no se necesitan herramientas constantemente.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": true
+            },
+            "rowId": "533a7eb5-02f6-46c5-a3d5-d0756dfcba32"
+          },
+          {
+            "id": "cbc0b598-c383-4070-a4ee-7e373cf65ac8",
+            "type": "textTile",
+            "data": {
+              "text": "Es ideal para lectura o escritura continua, pero puede resultar incómoda si se requiere usar muchas herramientas seguidas.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "3e671773-7345-4eba-8e5d-08d8d1513a74"
+          },
+          {
+            "id": "26f9c18e-c2b4-4085-84e2-0c021d895085",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p8",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "7318ce05-9715-4064-bf70-483af53577f0"
+          }
+        ]
+      },
+      {
+        "id": "92692270-4282-45e8-8b73-b9a5dc7c96d6",
+        "blocks": [
+          {
+            "id": "aa97b3a4-42d4-497c-adc6-ab5af52fa873",
+            "type": "textTile",
+            "data": {
+              "text": "## **Conociendo la interfaz de Word**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "2d0068c0-8053-4165-b117-d4c28d238726"
+          },
+          {
+            "id": "cd451a46-80dc-4dc5-a8b8-bd9b669626a0",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "4b5f4aae-2251-4ff9-81fd-bd3099839746"
+          },
+          {
+            "id": "8d71da23-d288-4bf4-bb03-63dab38ea2cf",
+            "type": "textTile",
+            "data": {
+              "text": "### Mostrar solo las pestañas",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "e9d8543a-cd65-4198-9283-00f3afc84d0e"
+          },
+          {
+            "id": "4b42b99e-e665-4582-b016-355f92855dd3",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Captura de Word mostrando solo las pestañas de la cinta de opciones.",
+                "source": "upload",
+                "imageId": "4b42b99e-e665-4582-b016-355f92855dd3:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F412ee667-bd6e-4554-8f26-e62a309fca5e%2Fcaptura-de-pantalla-2026-01-21-220610.webp",
+                "aspectRatio": 1.805042016806723
+              },
+              "objectFit": "custom"
+            },
+            "rowId": "d5d6c509-b907-48ea-bfbf-ab4c94428e63",
+            "height": 337
+          },
+          {
+            "id": "ab6d2819-921a-419b-9325-bf49c866080a",
+            "type": "textTile",
+            "data": {
+              "text": "Al elegir **“Mostrar solo las pestañas”**, Word muestra únicamente los **nombres de las pestañas** (Inicio, Insertar, Diseño, etc.), pero **no muestra los botones ni comandos** de forma permanente.\n\nPara ver las herramientas, es necesario hacer clic en una pestaña.  \nUna vez que se hace clic nuevamente en el documento, las opciones se ocultan otra vez y solo quedan visibles las pestañas.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "ddc0236b-0077-41af-a4d1-b9bb89572b7b"
+          },
+          {
+            "id": "49a437d5-8644-4292-8b93-1da328e08478",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "65d09f72-5ea4-4f4b-95a1-f5c3851ddf23"
+          },
+          {
+            "id": "7faefaa3-d40a-4811-bccb-f62766faa608",
+            "type": "textTile",
+            "data": {
+              "text": "### ¿Cuándo se puede utilizar?",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "74747b28-5dff-48f5-9085-d83b10aa939c"
+          },
+          {
+            "id": "0c5023e1-1fc2-481c-8a57-d9189a49989b",
+            "type": "textTile",
+            "data": {
+              "text": "Esta opción es especialmente útil cuando:",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "2ed92cc4-4368-4fdd-8042-559db194da30"
+          },
+          {
+            "id": "35117da0-77c2-4caa-83c1-f61e649dacd9",
+            "type": "processTile",
+            "data": {
+              "intro": {
+                "id": "4a5afbe5-7a0f-4277-9a3f-daa3fc249cc2",
+                "media": null,
+                "content": "##",
+                "justify": "center"
+              },
+              "outro": {
+                "id": "92a4c061-ac9c-40c1-b86f-389bc41acf89",
+                "media": null,
+                "content": "##",
+                "justify": "center"
+              },
+              "elements": [
+                {
+                  "id": "85a177af-3a80-44ae-aad1-0e70fb162dc1",
+                  "media": null,
+                  "content": "## Se desea **ganar espacio de trabajo**, pero sin ocultar completamente la cinta.",
+                  "justify": "left"
+                },
+                {
+                  "id": "120cafa2-2182-4826-b343-62c097107a21",
+                  "media": null,
+                  "content": "## Se trabaja en **modo presentación** o compartiendo pantalla.",
+                  "justify": "left"
+                },
+                {
+                  "id": "6b9c7d5f-cbf2-411d-94c8-30d9b53d7243",
+                  "media": null,
+                  "content": "## Se quiere acceder rápidamente a herramientas, pero sin tenerlas siempre visibles",
+                  "justify": null
+                },
+                {
+                  "id": "c556fd2c-2b55-47fc-8398-a459ba86e48b",
+                  "media": null,
+                  "content": "## Se utiliza Word en notebooks o pantallas de tamaño reducido.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "23647d89-a226-4968-be70-b98bd5e7c242"
+          },
+          {
+            "id": "453f6c11-e35a-49d4-928b-2abcf1283d0e",
+            "type": "textTile",
+            "data": {
+              "text": "Es un equilibrio entre espacio y acceso a herramientas.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "c4ea9cf3-62d2-444b-9892-e699502bf55e"
+          },
+          {
+            "id": "1d372f3e-48de-4888-b0c4-fc28878e1fa9",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p9",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "e60f15b2-6e27-4ed6-ab2f-c1805abfec3f"
+          }
+        ]
+      },
+      {
+        "id": "d8e879b9-d6b7-4f7f-a9bf-8bc7aee555e1",
+        "blocks": [
+          {
+            "id": "3d28c4b3-e298-4238-ac55-a49d01fd1f15",
+            "type": "textTile",
+            "data": {
+              "text": "## **Conociendo la interfaz de Word**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "644d708e-613f-4483-a899-73a88c886e70"
+          },
+          {
+            "id": "05f104bd-f1e6-439f-8faa-9346feeb26a3",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "9d47c82f-9213-4441-b02d-b61209b2ed53"
+          },
+          {
+            "id": "6f96a5d7-6d48-42a4-be59-512315a03adc",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "aca550f0-e0c3-4663-a977-4804977866cf"
+          },
+          {
+            "id": "8a2217f3-8716-4f2a-a913-959e82d678de",
+            "type": "textTile",
+            "data": {
+              "text": "### Mostrar pestañas y comandos",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "3f1e3e76-6a76-4e45-854c-52e0c0c74479"
+          },
+          {
+            "id": "c8cbd5fa-fdde-4b29-a975-c3ae915e3806",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Captura de Word con las pestañas y los comandos de la cinta de opciones visibles.",
+                "source": "upload",
+                "imageId": "c8cbd5fa-fdde-4b29-a975-c3ae915e3806:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F87362db5-ac80-4f15-9fdc-08416d5b8869%2Fcaptura-de-pantalla-2026-01-21-220857.webp",
+                "aspectRatio": 1.799666110183639
+              },
+              "objectFit": "custom"
+            },
+            "rowId": "0831e338-7d4f-4bc8-84f6-99621b23621a",
+            "height": 337
+          },
+          {
+            "id": "34e37dfa-b1e8-4e32-a99e-1feb4592e90f",
+            "type": "textTile",
+            "data": {
+              "text": "La opción **“Mostrar pestañas y comandos”** es la vista **completa y tradicional** de Word.  \nAquí se muestran:\n\n- Las **pestañas**\n- Todos los **botones y herramientas** de forma permanente\n\nLas opciones permanecen visibles en todo momento y no desaparecen al hacer clic en el documento.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "7e722ddb-cba5-4ebb-8f4c-0ff304cc818d"
+          },
+          {
+            "id": "af38688b-6c93-40ab-a913-a55522f32294",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "7089a50c-d13f-489d-a962-abc5bb1dfa84"
+          },
+          {
+            "id": "e641f571-2956-4291-b84a-c3f5af5fd0ff",
+            "type": "textTile",
+            "data": {
+              "text": "### ¿Cuándo se puede utilizar?",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "6080e4d4-1fbc-4489-82e8-5e6766650ba8"
+          },
+          {
+            "id": "761c28d3-e346-49a7-989f-828d374673c4",
+            "type": "textTile",
+            "data": {
+              "text": "Esta opción es la más recomendada cuando:",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "48ab680f-ec98-4820-a1e1-be228ed83597"
+          },
+          {
+            "id": "857bc731-c61d-44dd-a519-8de26052405a",
+            "type": "processTile",
+            "data": {
+              "intro": {
+                "id": "d0ea4914-27e7-4814-90da-51a2ad06d19a",
+                "media": null,
+                "content": "##",
+                "justify": "center"
+              },
+              "outro": {
+                "id": "3c28a627-bba3-4e3c-94e0-dbed48ca5788",
+                "media": null,
+                "content": "##",
+                "justify": "center"
+              },
+              "elements": [
+                {
+                  "id": "595b663f-9439-4388-8d75-a0b66c0de87d",
+                  "media": null,
+                  "content": "## Se está **aprendiendo a usar Word**.",
+                  "justify": "left"
+                },
+                {
+                  "id": "5a3051e3-5768-46dc-a4bd-ea3d9aa99130",
+                  "media": null,
+                  "content": "## Se utilizan herramientas con frecuencia.",
+                  "justify": "left"
+                },
+                {
+                  "id": "0ed7bd53-9c3f-4ebc-97ca-5a2ca4749815",
+                  "media": null,
+                  "content": "## Se realizan tareas de edición, formato o diseño.",
+                  "justify": null
+                },
+                {
+                  "id": "2169fbea-cd57-4fd6-84d4-8c68b26f97d2",
+                  "media": null,
+                  "content": "## Se necesita ver todas las opciones disponibles sin pasos adicionales.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "31ff7171-e547-41ef-9223-be5cb05c3f48"
+          },
+          {
+            "id": "c9913c67-de08-478c-81cc-180e7362ce45",
+            "type": "textTile",
+            "data": {
+              "text": "Es la opción más cómoda para la mayoría de las personas, ya que permite trabajar sin ocultar herramientas ni cambiar constantemente la vista.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "ead7ce2c-7d9e-40ca-82c5-e153a61ad0d9"
+          },
+          {
+            "id": "a358d5b9-fedb-44cd-8861-408415d96908",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p10",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "2bdcf77c-1047-4834-983b-739e34e80771"
+          }
+        ]
+      },
+      {
+        "id": "d3cc5e44-4c94-4cee-9a01-79d38ff154e5",
+        "blocks": [
+          {
+            "id": "3b01338f-8269-4017-bd8b-043b68d409d6",
+            "type": "textTile",
+            "data": {
+              "text": "## **Espacio de trabajo en Word**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "247209d6-389a-4220-8a9f-7c7615516965"
+          },
+          {
+            "id": "9a5e2da4-a093-404f-b2c3-08d152c025b5",
+            "type": "textTile",
+            "data": {
+              "text": "En el siguiente video conocerás cómo está organizado el espacio de trabajo en Microsoft Word. Observa con atención cada área de la pantalla: identificarlas desde el principio te permitirá moverte con mayor seguridad y aprovechar mejor las herramientas del programa.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "1445b0d2-178c-4685-a918-ae2c775e9d8d"
+          },
+          {
+            "id": "100e26ac-8e6f-4e1c-aaed-21aadc0e106f",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2F4ea3424d-7e50-41a5-8bda-cdb67611a9f3%2Fespacio-de-trabajo-final.mp4",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.777777777777778
+              }
+            },
+            "rowId": "0cd58885-d301-4cf5-b7d0-324bdd84affe",
+            "width": "sm"
+          },
+          {
+            "id": "937a1bda-bb4d-4a59-bacc-7f5f80bcd5fc",
+            "row": [
+              {
+                "id": "1d114bc9-4265-4d36-a8fe-3b156867486a",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía realista de una persona escribiendo en un ordenador portátil en un escritorio ordenado, con la pantalla mostrando una interfaz de procesador de textos. Iluminación brillante y natural.",
+                    "source": "generated",
+                    "imageId": "1d114bc9-4265-4d36-a8fe-3b156867486a:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F3b640988-5bb4-45dc-93a7-642013a8b4e3%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "7180b34c-b89f-4b13-8d9a-37fb1fe69a16",
+                "type": "textTile",
+                "data": {
+                  "text": "### ¡Acelera tu Trabajo!\n\nUsa los atajos de teclado para ser más eficiente:\n\n- **Ctrl + X:** Cortar el texto seleccionado.\n- **Ctrl + C:** Copiar el texto seleccionado.\n- **Ctrl + V:** Pegar el texto que has cortado o copiado.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 169
+          },
+          {
+            "id": "7cb0b04d-d054-4e61-ac8f-17b345238e7a",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p11",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "add38be7-7347-4a11-a462-12556301579c",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "3ce8977c-5cea-49ba-9693-89186559088c",
+        "blocks": [
+          {
+            "id": "4f3e4242-b30c-42c8-ba86-963f401f7ecb",
+            "type": "textTile",
+            "data": {
+              "text": "## **Dando Formato a tu Documento**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "5bce444b-f1be-4657-98c9-d7fd2884e9fd",
+            "width": "lg"
+          },
+          {
+            "id": "5ed51e73-ab37-4c07-ae59-176efeb8a9d8",
+            "row": [
+              {
+                "id": "770209f8-ddf3-4ff0-afe9-4ad828cbbf5b",
+                "type": "textTile",
+                "data": {
+                  "text": "Dar formato a tu documento es fundamental para asegurar que sea fácil de leer y tenga una apariencia profesional. Un buen formato no solo mejora la estética, sino que también ayuda a guiar la atención de quien lee y a estructurar la información de manera clara. A continuación, revisaremos las herramientas esenciales para transformar tus textos.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "7e840e97-0917-43ad-a2d9-a1acdc5af433",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía realista de una persona seleccionando opciones de formato de texto en Microsoft Word en un monitor de ordenador bien iluminado.",
+                    "source": "generated",
+                    "imageId": "7e840e97-0917-43ad-a2d9-a1acdc5af433:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ff714c4c9-a804-425e-b988-1fc8370e0849%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 169
+          },
+          {
+            "id": "76688cd4-0e31-4b58-bc2d-062e04166534",
+            "type": "accordionTile",
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "ff09be24-55c5-4074-a662-f61dd5c161ba",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Captura de pantalla de las opciones de formato de fuente en Word.",
+                      "source": "upload",
+                      "imageId": "76688cd4-0e31-4b58-bc2d-062e04166534:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe7deeeb9-5e60-4f9d-891f-1a1348396576%2Fcaptura-de-pantalla-2026-01-21-230108.webp",
+                      "aspectRatio": 2.805970149253731
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Formato de Fuente**",
+                  "content": "Con el **formato de fuente** se define **cómo se ve el texto**, no lo que dice. Sirve para **mejorar la lectura, ordenar la información y destacar partes importantes** de un documento.\n\nA través del formato de fuente se puede cambiar el **tipo de letra**, el **tamaño**, el **color** y aplicar estilos como **negrita**, *cursiva* o subrayado. Estas opciones permiten diferenciar títulos de párrafos, resaltar conceptos clave y darle una apariencia más clara y profesional al documento.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "bc11c6ee-f8ca-4ecb-8d37-11ab8a46394c",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Captura de pantalla de las opciones de formato de párrafo en Word.",
+                      "source": "upload",
+                      "imageId": "76688cd4-0e31-4b58-bc2d-062e04166534:data.items.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F00ceac43-5f46-4a53-bd8a-57cff9ca0030%2Fcaptura-de-pantalla-2026-01-21-230335.webp",
+                      "aspectRatio": 2.545454545454545
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Formato de Párrafo**",
+                  "content": "### Organiza tus Párrafos\n\nEl formato de párrafo se aplica a bloques enteros de texto, ayudando a estructurar tu documento y mejorar el flujo de lectura.\n\n- **Alineación:** Puedes alinear tu texto a la izquierda (lo más común para leer), a la derecha, al centro (ideal para títulos) o justificarlo para que los bordes queden rectos en ambos lados.\n- **Sangría:** Aplica una sangría a la primera línea de cada párrafo para separar visualmente las ideas. También puedes aplicar sangría a un párrafo completo para citar un bloque de texto.\n- **Espaciado:** Modifica el espacio entre líneas (interlineado) para que el texto no se sienta apretado. Un interlineado de 1.15 o 1.5 es común para una mejor legibilidad. También puedes ajustar el espacio antes y después de cada párrafo.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "c83b2d5f-28d2-4055-887b-32ac3a230f91",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Captura de pantalla de las opciones de listas en Word.",
+                      "source": "upload",
+                      "imageId": "76688cd4-0e31-4b58-bc2d-062e04166534:data.items.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fca8909e3-88f1-4c9a-982d-46f2df97e03d%2Fcaptura-de-pantalla-2026-01-21-230505.webp",
+                      "aspectRatio": 2.857142857142857
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Listas**",
+                  "content": "Las listas son una excelente manera de organizar información y hacerla más fácil de digerir para quien lee.\n\n- **Listas con Viñetas:** Úsalas cuando el orden de los elementos no importa. Son perfectas para enumerar características, ideas o puntos clave sin una secuencia específica.\n- **Listas Numeradas:** Empléalas cuando necesites presentar una secuencia de pasos, un proceso o un ranking donde el orden es crucial. Por ejemplo, para instrucciones o una clasificación.",
+                  "imageAlign": "start"
+                }
+              ]
+            },
+            "rowId": "fb0aca93-7d00-4546-9d15-a3650acfab33"
+          },
+          {
+            "id": "546c977b-3c07-43d4-8f4b-072c106d3a49",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p12",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "92f3ad42-f99b-484b-8e99-84460f88ae89"
+          }
+        ]
+      },
+      {
+        "id": "ccd68af5-273f-42ed-a678-65fb1c5ca2e3",
+        "blocks": [
+          {
+            "id": "fc0ba0a9-ab79-4db3-a856-7789604e8816",
+            "type": "textTile",
+            "data": {
+              "text": "## **Elementos Finales en Word**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "c70fb253-bde9-4c04-9b4b-800c6a8aba72",
+            "width": "lg"
+          },
+          {
+            "id": "b3736cf4-7cfd-45c0-b953-f045b643d616",
+            "row": [
+              {
+                "id": "2e8154f9-90c4-459e-92fa-17d4af1bfc7a",
+                "type": "textTile",
+                "data": {
+                  "text": "Una vez que has redactado el contenido principal, los toques finales son los que realmente elevan la calidad de tu trabajo. Añadir elementos visuales, asegurar que no haya errores y prepararlo para su distribución son pasos clave para crear un documento profesional y pulido.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "be210d43-bd7c-4fa2-b782-a15d4cee150b",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía realista de las manos de una persona revisando un documento impreso de aspecto profesional en un escritorio de oficina bien iluminado.",
+                    "source": "generated",
+                    "imageId": "be210d43-bd7c-4fa2-b782-a15d4cee150b:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F2e14d9ed-a9c3-455b-9c2f-a07337b8093d%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 169
+          },
+          {
+            "id": "ad80752d-aa2d-4405-a98c-610c160c70ce",
+            "type": "accordionTile",
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "89f1d62d-6213-44c2-a41c-d807d18abedb",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Captura de pantalla de la pestaña Insertar de Word con la opción Imágenes.",
+                      "source": "upload",
+                      "imageId": "ad80752d-aa2d-4405-a98c-610c160c70ce:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F70319163-fa04-4c45-b807-13727f97d258%2Fcaptura-de-pantalla-2026-01-21-230617.webp",
+                      "aspectRatio": 4.994117647058824
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Insertar Imágenes**",
+                  "content": "### Enriquece tu Documento\n\nLas imágenes pueden hacer que tu documento sea más atractivo y fácil de entender. Para añadir una imagen:\n\n1. Ve a la pestaña **Insertar** en la cinta de opciones.\n2. Haz clic en **Imágenes** y selecciona \"Este dispositivo\".\n3. Busca la imagen en tu computadora, selecciónala y haz clic en \"Insertar\".\n4. Una vez insertada, puedes cambiar su tamaño y posición según sea necesario.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "21969d84-7a16-451b-a429-6c3604249b76",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Captura de pantalla de la revisión ortográfica y gramatical en Word.",
+                      "source": "upload",
+                      "imageId": "ad80752d-aa2d-4405-a98c-610c160c70ce:data.items.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F80b7c30b-8505-426a-8557-c77b67c415be%2Fcaptura-de-pantalla-2026-01-21-230716.webp",
+                      "aspectRatio": 3.170833333333333
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Revisión Ortográfica y Gramatical**",
+                  "content": "### Asegura la Profesionalidad\n\nUn documento sin errores de ortografía o gramática demuestra atención al detalle. Word te facilita esta tarea:\n\n1. Navega a la pestaña **Revisar**.\n2. Haz clic en **Ortografía y gramática**.\n3. Se abrirá un panel que te mostrará los errores sugeridos. Puedes aceptar las correcciones, ignorarlas o añadir palabras a tu diccionario personal.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "8df2af4f-eedf-4daa-b4c2-c59ec034ec6e",
+                  "image": null,
+                  "media": null,
+                  "header": "**Imprimir tu Documento**",
+                  "content": "### Obtén una Copia Física\n\nCuando tu documento esté listo, puedes imprimirlo.\n\n1. Haz clic en la pestaña **Archivo** en la esquina superior izquierda.\n2. Selecciona **Imprimir** en el menú de la izquierda.\n3. Aquí podrás ver una vista previa y configurar opciones como la impresora que deseas usar, el número de copias, la orientación de la página y más.\n4. Cuando todo esté configurado, haz clic en el botón **Imprimir**.",
+                  "imageAlign": "start"
+                }
+              ]
+            },
+            "rowId": "50b586cd-dda7-489b-9283-dd9e8fcd171d"
+          },
+          {
+            "id": "efd7cb8f-698f-4b4c-8003-836cf19d2cb5",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p13",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "416bde41-f0d4-4acc-82fb-e9661ddb2345"
+          }
+        ]
+      },
+      {
+        "id": "vbkufowan",
+        "title": "Guardar y compartir archivos en OneDrive",
+        "blocks": [
+          {
+            "id": "makxcqwin",
+            "type": "textTile",
+            "data": {
+              "text": "## **Guardar y compartir archivos en OneDrive**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "row-makxcqwin"
+          },
+          {
+            "id": "vbqkzlahc",
+            "type": "textTile",
+            "data": {
+              "text": "OneDrive es el almacenamiento en la nube de Microsoft 365. Guardar tus archivos ahí te permite abrirlos desde cualquier equipo con tu cuenta y compartirlos sin enviar adjuntos por correo.\n\nEn el siguiente ejemplo verás el proceso completo paso a paso.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-vbqkzlahc"
+          },
+          {
+            "id": "row-evnxigqzb",
+            "row": [
+              {
+                "id": "evnxigqzb",
+                "type": "textTile",
+                "data": {
+                  "text": "### Ejemplo\n\nValentina Soto, encargada de ventas de la empresa ficticia «Distribuidora Cordillera», prepara en Word el informe **«Ventas_abril»**. Debe revisarlo desde su casa y compartirlo con su jefatura, Hernán Pizarro.\n\nGuardando el informe en OneDrive puede hacer las dos cosas sin copiar el archivo a un pendrive ni enviarlo por correo.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none"
+                },
+                "columnWidth": 0.55
+              },
+              {
+                "id": "ijfsaithi",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona guardando un documento de Word en la nube desde su computador portátil.",
+                    "source": "generated",
+                    "imageId": "ijfsaithi:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc79044d5-7eb4-4487-a2f9-8cff2e74c71e%2Fgenerated-image.png",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              }
+            ],
+            "height": 450
+          },
+          {
+            "id": "mhangltes",
+            "type": "processTile",
+            "data": {
+              "intro": {
+                "id": "masihffta",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "outro": {
+                "id": "zsfggtqjw",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "elements": [
+                {
+                  "id": "aeaaueymu",
+                  "media": null,
+                  "content": "## Guardar en la nube\n\nEn Word, ve a **Archivo > Guardar como > OneDrive**. Elige o crea la carpeta «Informes», escribe el nombre del archivo y haz clic en **Guardar**. Con el **Autoguardado** activado, los cambios se guardan solos mientras trabajas.",
+                  "justify": null
+                },
+                {
+                  "id": "kudnffzll",
+                  "media": null,
+                  "content": "## Abrir desde otro equipo\n\nEn otro computador, entra a **office.com** o a OneDrive con tu cuenta. Abre la carpeta «Informes» y haz clic en el archivo para abrirlo en Word en línea o en la aplicación instalada.",
+                  "justify": null
+                },
+                {
+                  "id": "ezueauiwf",
+                  "media": null,
+                  "content": "## Compartir un enlace\n\nEn Word, haz clic en **Compartir** (arriba a la derecha) o, en OneDrive, haz clic derecho sobre el archivo y elige **Compartir**. Selecciona el permiso **«Puede ver»** (solo lectura) o **«Puede editar»** (permite modificar), escribe el correo de la persona o copia el enlace y envíalo.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "row-mhangltes"
+          },
+          {
+            "id": "dkeqfttuv",
+            "type": "textTile",
+            "data": {
+              "text": "**Consejo:** Comparte con **«Puede ver»** cuando solo necesiten leer el documento y con **«Puede editar»** solo a quienes deban hacer cambios. Si te equivocas, puedes quitar el acceso después.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-dkeqfttuv"
+          },
+          {
+            "id": "txssyjegf",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-one",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "center",
+              "fullWidth": false
+            },
+            "rowId": "row-txssyjegf"
+          }
+        ]
+      },
+      {
+        "id": "d7887f65-3d8a-4fdd-8b44-0654e50c9888",
+        "blocks": [
+          {
+            "id": "78e6088d-1f20-412b-a05c-72814c96f102",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba tus conocimientos!**",
+              "align": "start",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d0db6c22-9f7c-4d8b-92e6-8bb8f70c7589"
+          },
+          {
+            "id": "ebdc3091-b98f-4556-929c-58fa1d218a6a",
+            "type": "textTile",
+            "data": {
+              "text": "Ahora es el momento de aplicar lo aprendido sobre **Microsoft Word**.\n\nEn las siguientes preguntas analizarás situaciones que te permitirán demostrar tu comprensión de los conceptos clave revisados a lo largo de esta lección.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "9fadf3e0-1bf3-4b27-a8dd-f91190ea2afa"
+          },
+          {
+            "id": "1226bf03-051f-45ed-b64f-593808641c1e",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Ilustración de una persona sentada frente a un computador de escritorio.",
+                "source": "generated",
+                "imageId": "1226bf03-051f-45ed-b64f-593808641c1e:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fab76ef06-ceb9-42fc-bdd8-801c88f7ca88%2Fgenerated-image.webp",
+                "aspectRatio": 1
+              },
+              "status": "Available",
+              "objectFit": "cover"
+            },
+            "rowId": "5307b4d9-e765-477e-925d-0dc9c85fc3b1",
+            "width": "sm",
+            "height": 422
+          },
+          {
+            "id": "084f9e37-35bd-474a-9965-4af4d2e0fd66",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación verificará tu comprensión de los contenidos abordados en las páginas anteriores.\n\n**Temas clave:**\n\n- La interfaz de Microsoft Word: cursor, párrafos y barra de herramientas\n- La cinta de opciones y sus modos de visualización\n- El espacio de trabajo y sus áreas principales\n- Crear, editar y guardar documentos en Word\n- Formato de texto: fuente, tamaño, negrita, cursiva y subrayado\n- Formato de párrafo: alineación, sangría y espaciado\n- Uso de listas con viñetas y numeradas\n- Inserción de imágenes y elementos en el documento\n- Revisión ortográfica y gramatical\n- Impresión de documentos\n- Guardar y compartir archivos en OneDrive\n\nCada pregunta incluye retroalimentación para consolidar tu aprendizaje.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "d17f36e6-e871-4b19-8fdc-790fce5fd759"
+          },
+          {
+            "id": "d24d8ced-b81f-442d-bbd8-a4cfa604f4a9",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "37008ab9-f093-47f1-832f-e4aa50bdcfb1"
+          }
+        ]
+      },
+      {
+        "id": "0be31ce8-e207-448f-b8d7-c65307561b78",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "0da1dc24-3ff1-454f-bf7f-a7fdc3526564",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f8f0f0\">Pregunta 1</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": {
+                "alias": "page"
+              },
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "bf06393e-daf7-4706-a0da-32f70fbf4fff"
+          },
+          {
+            "id": "2c3b2af9-acc3-44c9-8298-137e6af29558",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "op2",
+                  "text": "Marca el punto donde aparecerá lo que escribas.",
+                  "correct": true,
+                  "feedback": "Correcto. El cursor es la línea vertical parpadeante que marca dónde aparecerá lo que escribas."
+                },
+                {
+                  "id": "op1",
+                  "text": "Contiene los botones para dar formato al texto escrito.",
+                  "correct": false,
+                  "feedback": "Incorrecto. Esa es la función de la barra de herramientas o cinta de opciones, no del cursor."
+                },
+                {
+                  "id": "op3",
+                  "text": "Separa el contenido del documento en bloques distintos.",
+                  "correct": false,
+                  "feedback": "Incorrecto. Los párrafos son los que separan el contenido en bloques; se crean al presionar Enter."
+                },
+                {
+                  "id": "op4",
+                  "text": "Permite mostrar u ocultar la cinta de opciones de Word.",
+                  "correct": false,
+                  "feedback": "Incorrecto. Mostrar u ocultar la cinta se hace con el botón de opciones de presentación de la cinta, arriba a la derecha."
+                }
+              ],
+              "feedback": "No es correcto. El cursor es la pequeña línea vertical parpadeante que aparece en el área de escritura e indica dónde se escribirá el próximo carácter.",
+              "question": "## ¿Cuál es la función del cursor en Microsoft Word?",
+              "feedbackMode": "granular",
+              "optionMarker": {
+                "kind": "letter"
+              },
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "Correcto. El cursor es la línea vertical parpadeante que indica el punto exacto donde se insertará el texto al escribir."
+            },
+            "rowId": "e55779db-df10-491d-8ea1-63c806cc8a38"
+          }
+        ]
+      },
+      {
+        "id": "0dd44a9f-8fc8-4760-9f3d-464eeda6e958",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "43762e94-8894-4ffd-a87a-220f9fa6e141",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f8f0f0\">Pregunta 2</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": {
+                "alias": "page"
+              },
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "96f1608d-2340-417f-b8ff-46d3dceaa22c",
+            "width": "sm"
+          },
+          {
+            "id": "146bfac2-4c42-4b38-9ab0-76ac7b8854a1",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Contiene botones y menús para dar formato al texto.",
+                  "choice": "Barra de herramientas"
+                },
+                {
+                  "id": "m2",
+                  "match": "Se crea cada vez que presionas la tecla Enter.",
+                  "choice": "Párrafo"
+                },
+                {
+                  "id": "m3",
+                  "match": "Franja con pestañas como Inicio, Insertar y Diseño.",
+                  "choice": "Cinta de opciones"
+                },
+                {
+                  "id": "m4",
+                  "match": "Espacio en blanco donde se escribe y edita el texto.",
+                  "choice": "Área del documento"
+                },
+                {
+                  "id": "m5",
+                  "match": "Permite acceder rápido a comandos como Guardar y Deshacer.",
+                  "choice": "Barra de acceso rápido"
+                }
+              ],
+              "title": "## Une cada elemento de Word con su descripción correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "7eee4c22-fdb7-489f-861b-9a0829e05129"
+          }
+        ]
+      },
+      {
+        "id": "22af30e1-48d5-4794-816d-881c498a4541",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "821c6059-ca9c-49ea-a129-f7c35449b709",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f8f0f0\">Pregunta 3</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": {
+                "alias": "page"
+              },
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "bb97665d-d6b4-434a-97ad-a2b4021567dd"
+          },
+          {
+            "id": "d958ce11-cfbb-4d23-9421-7c36a965c7ea",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Abrir Microsoft Word y crear un documento nuevo en blanco."
+                },
+                {
+                  "id": "r2",
+                  "text": "Escribir el contenido del documento."
+                },
+                {
+                  "id": "r3",
+                  "text": "Hacer clic en la pestaña Archivo o presionar Ctrl + G."
+                },
+                {
+                  "id": "r4",
+                  "text": "Seleccionar \"Guardar como\" y elegir la ubicación."
+                },
+                {
+                  "id": "r5",
+                  "text": "Escribir el nombre del archivo y confirmar guardando."
+                }
+              ],
+              "graded": true,
+              "feedback": "El orden correcto es: crear el documento, escribir el contenido, ir a Archivo, seleccionar Guardar como, y finalmente nombrar y confirmar el guardado.",
+              "question": "## Ordena los pasos para guardar un documento en Word por primera vez, de primero a último.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "Excelente. Ese es el proceso correcto para guardar un documento por primera vez en Word."
+            },
+            "rowId": "0f0b1c9e-b822-4860-b542-7352afc8dcd0"
+          }
+        ]
+      },
+      {
+        "id": "a4ed2cad-0c01-47f0-8a87-76ff710a5d8b",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "51f1fe5d-6bbe-4ad9-b31d-b2271e4d806d",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f8f0f0\">Pregunta 4</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": {
+                "alias": "page"
+              },
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "7d423c13-8eac-463d-984d-c445614cfa70"
+          },
+          {
+            "id": "64baa72c-8a06-4f73-baef-9f802b84b8a9",
+            "type": "textTile",
+            "data": {
+              "text": "Lee cada opción y arrástrala a la categoría que corresponde: **Formato de texto** o **Formato de párrafo**. Recuerda que el formato de texto afecta la apariencia de las letras, mientras que el formato de párrafo controla la distribución y estructura del contenido.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "b51fab7e-c584-447c-9454-e7745fd32e9f"
+          },
+          {
+            "id": "fed72f94-5248-482d-8741-5af9301a8f15",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "s1",
+                      "content": "Cambiar el tipo de fuente"
+                    },
+                    {
+                      "id": "s2",
+                      "content": "Aplicar negrita o cursiva"
+                    },
+                    {
+                      "id": "s3",
+                      "content": "Modificar el color del texto"
+                    }
+                  ],
+                  "content": "Formato de texto"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "s4",
+                      "content": "Ajustar la alineación del texto"
+                    },
+                    {
+                      "id": "s5",
+                      "content": "Aplicar sangría"
+                    },
+                    {
+                      "id": "s6",
+                      "content": "Modificar el espaciado entre líneas"
+                    }
+                  ],
+                  "content": "Formato de párrafo"
+                }
+              ]
+            },
+            "rowId": "28f82fa5-858a-4e68-8c51-52a896b3b129"
+          }
+        ]
+      },
+      {
+        "id": "7440ebc4-535d-43ab-8b00-5d663a6db913",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "440e5af7-37d9-4205-b337-25f5b4a6a804",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f8f0f0\">Pregunta 5</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": {
+                "alias": "page"
+              },
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "4ae9a64f-c693-4df3-a630-e3af05d73345"
+          },
+          {
+            "id": "ebc63f74-1c05-4ee3-bce6-3c655f07f8d5",
+            "type": "shortAnswerTile",
+            "data": {
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "043e4545-e033-4adf-a9e0-8b39cdd0a9e2",
+                  "grade": "correct",
+                  "answer": "La cinta de opciones es donde están todos los botones para trabajar en Word, organizados en pestañas como Inicio e Insertar.",
+                  "feedback": "Correctamente identificada la función y dos pestañas válidas."
+                },
+                {
+                  "id": "4e3ff17b-9ad1-4d63-a294-934090e0dd0a",
+                  "grade": "partial",
+                  "answer": "Es la barra de arriba con botones.",
+                  "feedback": "Descripción muy general. No menciona las pestañas que la componen."
+                },
+                {
+                  "id": "5ab5cb41-62bf-4fac-aa95-c41e4f446179",
+                  "grade": "incorrect",
+                  "answer": "Es para escribir texto en el documento.",
+                  "feedback": "Confunde la cinta de opciones con el área de escritura del documento."
+                }
+              ],
+              "question": "## Describe con tus palabras para qué sirve la cinta de opciones en Microsoft Word y menciona al menos dos pestañas que la componen.",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "El estudiante debe explicar que la cinta de opciones contiene las herramientas y comandos organizados en pestañas. Debe mencionar al menos dos pestañas como: Inicio, Insertar, Diseño, Diseño de página, Referencias, Revisar o Vista."
+            },
+            "rowId": "4bbc4277-4863-47fc-86aa-65111e18e42d"
+          }
+        ]
+      },
+      {
+        "id": "e78be0f9-ab61-4d7e-9f4e-0ec725ad88de",
+        "blocks": [
+          {
+            "id": "fe9e0fe1-3cd7-4121-98e6-8c3381996d04",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Ilustración de un trofeo dorado con una estrella y confeti de colores alrededor.",
+                "source": "generated",
+                "imageId": "fe9e0fe1-3cd7-4121-98e6-8c3381996d04:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F336095b1-f03e-41b0-81a5-2bc90e2cf6a8%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "eac3d6c0-cb48-4028-849c-ea788a84b531",
+            "height": 506
+          },
+          {
+            "id": "c97c46ce-2f50-4072-86a5-72ed13e3846a",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora conoces la interfaz de Word, sabes cómo crear y formatear documentos, insertar imágenes, usar las herramientas de revisión e impresión y guardar y compartir archivos en OneDrive.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "2ba62159-d8ab-4cf1-a6fd-a02ea0d1823c"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "logo": null,
+      "logoStyle": "white-background",
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "logoAspectRatio": null,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": false,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

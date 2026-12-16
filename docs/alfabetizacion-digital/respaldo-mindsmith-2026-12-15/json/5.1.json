@@ -1,0 +1,2259 @@
+{
+  "lessonId": "cmp62or6600al04jpb1u4tc99",
+  "title": "5.1 ¿Qué es Microsoft Teams?",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp62or6600al04jpb1u4tc99",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "ea0e6f86-2a76-45ed-98f5-8de43e12b3e0",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T03:39:14.096Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo. En la pantalla 7, el paso 5 del proceso («¡Ya estás en la llamada!») ahora dice «Podrás ver y escuchar a la otra persona.». No se tocó nada más: las 23 pantallas y la Pregunta 1 quedan exactamente como estaban."
+    ]
+  },
+  "lesson": {
+    "id": "cmp62or6600al04jpb1u4tc99",
+    "title": "5.1 ¿Qué es Microsoft Teams?",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "uvvdmmroz",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "qqiwewlnc",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"rgb(251, 242, 242)\">Curso Alfabetización digital </span>**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "uglvkhbuv",
+            "width": "lg"
+          },
+          {
+            "id": "qwmwkvkve",
+            "row": [
+              {
+                "id": "fnjkfikrw",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Módulo 5: Videollamadas, nueva forma de comunicación**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "gvdvxyvcg",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Oficina con una pantalla grande que muestra una videollamada con varias personas",
+                    "source": "generated",
+                    "imageId": "gvdvxyvcg:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fa79772c2-7197-4665-b3cc-22d63c5a8319%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 506
+          },
+          {
+            "id": "yvmetbkxv",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "fcwhupccb",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "luiaiigfw",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "uuhnlvgbg",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.78)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Ilustración colorida de un mundo digital conectado",
+                "source": "generated",
+                "imageId": "uuhnlvgbg:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F245f8f17-7b19-467a-9e5c-7158bcd34093%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "zvrncgxht",
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "zeasrcpzz",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás a usar **Microsoft Teams** como herramienta de comunicación y colaboración en tu entorno laboral. Explorarás los siguientes temas:\n\n- **Conoce Teams:** qué es, para qué sirve y cómo navegar su interfaz y menú superior.\n- **Comunicación:** tipos de comunicación disponibles, cómo iniciar videollamadas y manejar los controles durante ellas.\n- **Tu perfil y contactos:** estados de disponibilidad, administración de contactos y dispositivos desde los que puedes acceder.\n- **Antes de una reunión:** configuración de audio, video y fondos virtuales para proyectar una imagen profesional.\n- **Durante una reunión:** cómo interactuar, grabar la sesión y entender los roles de cada participante.\n\nRevisa cada sección con atención. Los temas están diseñados para construir tu conocimiento paso a paso.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "xrsbzsbfc",
+            "width": "lg"
+          },
+          {
+            "id": "xbktouzgj",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+                  "label": "¡Comencemos!",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "aexrpwesi",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "06a62057-2d8f-4c42-860d-a00e8b018ee7",
+        "title": "¿Qué es Microsoft Teams?",
+        "blocks": [
+          {
+            "id": "1e876474-7157-4f39-982c-96ec83f8ee55",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué es Microsoft Teams?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "14fe6678-141e-4bc9-bd39-0ff4dd22b1b9",
+            "width": "lg"
+          },
+          {
+            "id": "8e8f7732-e00c-48f9-8e6f-69dd8858677b",
+            "row": [
+              {
+                "id": "f4f7df74-2087-4b47-a6a9-2bacd363bf03",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Computador portátil con la aplicación Microsoft Teams abierta",
+                    "source": "generated",
+                    "imageId": "f4f7df74-2087-4b47-a6a9-2bacd363bf03:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F22313b5f-e4a9-4732-98c4-823cb0b88154%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "db169f40-56c5-4a0b-8c9c-67f1401dd294",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">**Microsoft Teams** es una plataforma digital que permite a los equipos de trabajo comunicarse y colaborar desde cualquier lugar.</span>\n\n<span color=\"#040404\">A través de Teams puedes:</span>\n\n- <span color=\"#040404\">Enviar mensajes instantáneos</span>\n- <span color=\"#040404\">Realizar videollamadas y reuniones</span>\n- <span color=\"#040404\">Compartir archivos y documentos</span>\n- <span color=\"#040404\">Trabajar en equipo en tiempo real</span>\n\n<span color=\"#040404\">Es como tener una oficina virtual siempre disponible.</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "gwjeavasi",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p3",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "hkiueqywl"
+          }
+        ]
+      },
+      {
+        "id": "ab7b42d2-3b6a-4ca3-ac98-3968e94dd7fe",
+        "title": "Pantalla principal de Teams",
+        "blocks": [
+          {
+            "id": "e13e21cf-6112-499b-8a1b-5013b28a6ced",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pantalla principal de Teams**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "9c036616-ccd8-475c-9a0d-9a913a87e59c"
+          },
+          {
+            "id": "2a29c05d-aa11-4f42-b64a-ca395399fa2e",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Al abrir Teams por primera vez, verás una pantalla con varias secciones. A continuación, explora cada parte haciendo clic en los botones interactivos para conocer qué hace cada una.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "0b363d4a-e7a2-4aa9-a088-5c6361ef974c"
+          },
+          {
+            "id": "f972e215-7ab6-416f-a250-9ae71e3721a1",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Pantalla principal de Microsoft Teams mostrando barra lateral izquierda con íconos de navegación, lista de chats, panel central de actividad y área de contenido principal",
+                "source": "upload",
+                "imageId": "f972e215-7ab6-416f-a250-9ae71e3721a1:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F7663346e-e159-45e6-8f3d-ded1185ffb22%2Fcaptura-de-pantalla-2026-04-01-202206.webp",
+                "aspectRatio": 1.886922320550639
+              },
+              "items": [
+                {
+                  "x": 5.484247374562427,
+                  "y": 8.083699768335284,
+                  "id": "f4962ad2-d596-4a69-b8e9-b0b2f8e2f7c6",
+                  "text": "## Actividad\n\nEste ícono muestra todas tus notificaciones recientes: menciones en conversaciones, respuestas a tus mensajes y novedades en los equipos. Es el primer lugar que debes revisar al abrir Teams para saber qué pasó mientras no estabas en línea.",
+                  "image": null
+                },
+                {
+                  "x": 5.484247374562427,
+                  "y": 14.9118936009344,
+                  "id": "2f670364-77ab-4e6d-a8da-12ac6e7db36a",
+                  "text": "## Chat\n\nAquí encuentras todas tus conversaciones directas con personas de tu equipo de trabajo. Puedes enviar mensajes de texto, archivos, imágenes y reacciones. Es ideal para comunicaciones rápidas entre dos o más personas sin necesidad de crear un equipo.",
+                  "image": null
+                },
+                {
+                  "x": 5.484247374562427,
+                  "y": 23.28193765379784,
+                  "id": "e8601ab9-711e-4e2f-9851-5aedfc25cb4e",
+                  "text": "## Equipos\n\nEn esta sección se listan todos los equipos y canales a los que perteneces. Cada equipo agrupa a varias personas y puede tener múltiples canales organizados por proyectos, áreas o temas específicos. Aquí se concentra el trabajo colaborativo.",
+                  "image": null
+                },
+                {
+                  "x": 5.717619603267211,
+                  "y": 36.71806100181546,
+                  "id": "f9fbb631-97c5-4e0f-83e3-9616f3c085b6",
+                  "text": "## Llamadas\n\nDesde este ícono puedes realizar llamadas de voz o video directamente a tus contactos, sin necesidad de programar una reunión. También puedes ver el historial de llamadas anteriores y marcar contactos como favoritos para acceder a ellos rápidamente.",
+                  "image": null
+                },
+                {
+                  "x": 26.95449241540257,
+                  "y": 4.118942059084183,
+                  "id": "dae5512f-e2ca-40cd-b079-c244e2474db5",
+                  "text": "## Barra de búsqueda\n\nUbicada en la parte superior central de la pantalla. Escribe el nombre de una persona, una palabra clave o el nombre de un archivo y Teams lo encontrará de inmediato. También puedes usarla para ejecutar comandos rápidos escribiendo el símbolo **/**.",
+                  "image": null
+                },
+                {
+                  "x": 35.82263710618436,
+                  "y": 39.58149712516348,
+                  "id": "76c9dfcd-e83f-4df4-b80a-903fb8a5e1c1",
+                  "text": "## Área de contenido principal\n\nEs el espacio más grande de la pantalla. Aquí se muestra el contenido del canal o chat que tengas seleccionado: los mensajes enviados, archivos compartidos, pestañas de aplicaciones y mucho más. Todo lo que haces en Teams se refleja en esta área.",
+                  "image": null
+                }
+              ],
+              "pendingSpots": []
+            },
+            "rowId": "bbd59246-7923-4c52-a96c-b847387e1abb"
+          },
+          {
+            "id": "aouzyshfx",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p4",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "klagzilxs"
+          }
+        ]
+      },
+      {
+        "id": "614bd54a-f5fd-46c9-a49d-8d2e91dc5d3e",
+        "title": "Funciones del menú superior",
+        "blocks": [
+          {
+            "id": "97143bda-6511-4c86-aa6c-4ed44f57065b",
+            "type": "textTile",
+            "data": {
+              "text": "## **Funciones del menú superior**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "5ef2eaff-8847-43a0-910b-49f34dc0b680"
+          },
+          {
+            "id": "82af450e-31bd-4442-a7a9-1086a959388e",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">En la parte superior de Teams encontrarás herramientas que facilitan la navegación y la búsqueda de información. Explora cada pestaña para conocer su función.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "9db35b0f-c904-4b76-b222-71f8ef5a23e0"
+          },
+          {
+            "id": "cdca05a8-8176-45eb-aba5-1000c8229eaf",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "tab-search",
+                  "label": "Barra de búsqueda",
+                  "media": {
+                    "data": {
+                      "alt": "Barra de búsqueda de Microsoft Teams",
+                      "source": "generated",
+                      "imageId": "cdca05a8-8176-45eb-aba5-1000c8229eaf:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F5a54c19e-e925-416d-87c7-b4a217ec5a0d%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "Ubicada en la parte superior central de la pantalla. Escribe el nombre de una persona, archivo o mensaje para encontrarlo rápidamente.\n\n**¿Cómo usarla?**\n\n1. Haz clic en la barra de búsqueda.\n2. Escribe el nombre o tema que buscas.\n3. Filtra los resultados por personas, mensajes o archivos."
+                },
+                {
+                  "id": "tab-config",
+                  "label": "Configuración",
+                  "media": null,
+                  "content": "Accede a la configuración haciendo clic en tu foto de perfil (esquina superior derecha).\n\n**Desde aquí puedes:**\n\n- Cambiar tu estado (Disponible, Ocupado, Ausente)\n- Ajustar notificaciones\n- Cambiar idioma y apariencia\n- Gestionar dispositivos de audio y video"
+                },
+                {
+                  "id": "tab-notif",
+                  "label": "Notificaciones",
+                  "media": null,
+                  "content": "Teams te avisa cuando alguien te menciona, responde un mensaje o comparte un archivo contigo.\n\n**Tipos de notificaciones:**\n\n- **@mención:** alguien te nombró directamente en un mensaje\n- **Respuesta:** alguien respondió a un mensaje tuyo\n- **Actividad:** novedades en los canales que sigues\n\nPuedes personalizar qué notificaciones recibes desde Configuración > Notificaciones."
+                }
+              ]
+            },
+            "rowId": "20505e4b-c5bb-4769-9422-b9c09e6c5cfb"
+          },
+          {
+            "id": "bbwtkezre",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p5",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "yfufdkuyy"
+          }
+        ]
+      },
+      {
+        "id": "270a4b1e-cce7-4e69-a2d9-e7c8f6126e85",
+        "title": "Tipos de comunicación en Teams",
+        "blocks": [
+          {
+            "id": "b6b5d570-893e-44d6-9ce4-2c76f4f1f6d4",
+            "type": "textTile",
+            "data": {
+              "text": "## **Tipos de comunicación en Teams**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "808eb7f5-fed9-4cc1-a34d-609a9e48afc9"
+          },
+          {
+            "id": "e54c44d5-6c43-41e6-8613-d5c97e83c80f",
+            "type": "textTile",
+            "data": {
+              "text": "Teams ofrece diferentes formas de comunicarte con tu equipo de trabajo. Conocer cada una te ayudará a elegir la más adecuada según la situación.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "9cf2bd5e-1531-42a8-a7e9-c8721180cd56"
+          },
+          {
+            "id": "b7301aa8-6326-467f-ae84-2763eeec9b6f",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "fc1",
+                  "back": "Conversación directa entre dos o más personas. Ideal para consultas rápidas o información que solo necesita un grupo pequeño.",
+                  "front": "**Chat privado** ¿Qué es?",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc2",
+                  "back": "Espacio de comunicación compartido por todos los miembros de un equipo o área. Los mensajes son visibles para todos.",
+                  "front": "**Canal de equipo** ¿Qué es?",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc3",
+                  "back": "Comunicación en tiempo real solo con audio. Útil para conversaciones rápidas sin necesidad de activar la cámara.",
+                  "front": "**Llamada de voz** ¿Qué es?",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc4",
+                  "back": "Comunicación en tiempo real con audio y video. Permite ver a las personas participantes, compartir pantalla y colaborar en vivo.",
+                  "front": "**Videollamada** ¿Qué es?",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc5",
+                  "back": "Evento creado desde el calendario de Teams. Se envía invitación a las personas participantes con fecha, hora y enlace de acceso.",
+                  "front": "**Reunión programada** ¿Qué es?",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ],
+              "backType": "text",
+              "frontType": "text",
+              "backJustify": "center",
+              "frontJustify": "center"
+            },
+            "rowId": "e629448a-359a-4f67-a49f-a25023bd0914"
+          },
+          {
+            "id": "hcnupoiti",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p6",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "kozmlbvkt"
+          }
+        ]
+      },
+      {
+        "id": "fb951925-1e9d-47c9-bb3a-77addfdccf70",
+        "title": "Cómo iniciar una videollamada",
+        "blocks": [
+          {
+            "id": "393e2a8b-e269-479b-89c9-0cce056fb590",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo iniciar una videollamada**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "0e4c36ff-5376-42a7-8c7a-582a759c3789"
+          },
+          {
+            "id": "1964fe59-7c2e-426b-a5a7-0ab2b0ef672b",
+            "type": "textTile",
+            "data": {
+              "text": "Iniciar una videollamada en Teams es muy sencillo. Sigue estos pasos para comunicarte cara a cara con tu equipo de trabajo sin importar dónde se encuentren.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "6f49a492-1c42-4308-84dd-815a1136119c"
+          },
+          {
+            "id": "5152477d-c33a-4c32-97aa-11be5aae7668",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "ps1",
+                  "media": {
+                    "data": {
+                      "alt": "Chat de Teams abierto con el ícono de videollamada",
+                      "source": "generated",
+                      "imageId": "5152477d-c33a-4c32-97aa-11be5aae7668:data.elements.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc6430168-76f0-4c46-baf7-37e62def2388%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Paso 1: Abre el chat\n\nEn el menú lateral izquierdo, haz clic en **Chat** y selecciona la conversación con la persona a quien quieres llamar.",
+                  "justify": null
+                },
+                {
+                  "id": "ps2",
+                  "media": {
+                    "data": {
+                      "alt": "Ícono de cámara de video destacado en el encabezado del chat",
+                      "source": "generated",
+                      "imageId": "5152477d-c33a-4c32-97aa-11be5aae7668:data.elements.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F94133bac-3239-4207-9073-869be5ae5ad1%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Paso 2: Haz clic en el ícono de video\n\nEn la esquina superior derecha del chat, verás un ícono de cámara de video. Haz clic en él para iniciar la llamada.",
+                  "justify": null
+                },
+                {
+                  "id": "ps3",
+                  "media": {
+                    "data": {
+                      "alt": "Pantalla de llamada saliente en Teams",
+                      "source": "generated",
+                      "imageId": "5152477d-c33a-4c32-97aa-11be5aae7668:data.elements.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F2a2aa6c6-4648-4d21-8a94-58fa36e968e7%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Paso 3: Espera que la otra persona acepte\n\nTeams mostrará que la llamada está sonando. La persona recibirá una notificación en su pantalla para aceptar.",
+                  "justify": null
+                },
+                {
+                  "id": "ps4",
+                  "media": {
+                    "data": {
+                      "alt": "Pantalla previa a la llamada con vista de la cámara y botón Unirse ahora",
+                      "source": "generated",
+                      "imageId": "5152477d-c33a-4c32-97aa-11be5aae7668:data.elements.3.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F21e2fb35-db0e-4792-8cf8-cb947daa2983%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Paso 4: Activa tu cámara y micrófono\n\nAntes de unirte, Teams te mostrará una pantalla previa donde puedes activar o desactivar tu cámara y micrófono. Haz clic en **Unirse ahora**.",
+                  "justify": null
+                },
+                {
+                  "id": "ps5",
+                  "media": {
+                    "data": {
+                      "alt": "Videollamada activa en Teams con la barra de controles en la parte inferior",
+                      "source": "generated",
+                      "imageId": "5152477d-c33a-4c32-97aa-11be5aae7668:data.elements.4.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ff13ede2e-b1f5-4ec1-8d51-f2cfa7a8a6ba%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Paso 5: ¡Ya estás en la llamada!\n\nPodrás ver y escuchar a la otra persona. Usa los controles en la parte inferior para silenciarte, apagar la cámara o finalizar la llamada.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "04869108-3990-4a48-9b90-dc64bf02c8eb"
+          },
+          {
+            "id": "zzujofkkz",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p7",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "uaqwcpiug"
+          }
+        ]
+      },
+      {
+        "id": "b7ae9a4d-efd7-4c3b-b86a-41015e4b7936",
+        "title": "Estados de disponibilidad en Teams",
+        "blocks": [
+          {
+            "id": "e1adab14-6a5c-4248-bf36-0d4da2396e7a",
+            "type": "textTile",
+            "data": {
+              "text": "## **Estados de disponibilidad en Teams**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "5428a546-99bc-4c08-aa32-688bc9c049f4",
+            "width": "lg"
+          },
+          {
+            "id": "2d90c3bd-a462-4a89-9cf7-c6db03e3f954",
+            "row": [
+              {
+                "id": "9c8f6b70-31b5-4d3b-9e60-ebf20978291e",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Indicadores de estado de Teams en colores verde, amarillo, rojo y morado",
+                    "source": "generated",
+                    "imageId": "9c8f6b70-31b5-4d3b-9e60-ebf20978291e:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F2aaa53d1-1b72-4a6d-aee1-89cee5036651%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.4
+              },
+              {
+                "id": "84cf2a25-c141-468c-ac08-b23e7fe97ab8",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">Tu **estado de disponibilidad** indica a tu equipo de trabajo si tienes tiempo para atender mensajes o llamadas.</span>\n\n**<span color=\"#040404\">Tipos de estado:</span>**\n\n- <span color=\"#040404\">**Disponible** (verde): puedes recibir mensajes y llamadas en este momento</span>\n- <span color=\"#040404\">**Ocupado** (rojo): tienes una reunión o llamada en curso</span>\n- <span color=\"#040404\">**No molestar** (morado): bloqueas las notificaciones temporalmente</span>\n- <span color=\"#040404\">**Ausente** (amarillo): tu equipo lleva un rato inactivo o te alejaste del computador</span>\n- <span color=\"#040404\">**Sin conexión** (gris): no tienes sesión iniciada en Teams</span>\n\n*<span color=\"#040404\">Para cambiar tu estado, haz clic en tu foto de perfil y selecciona el estado que deseas.</span>*",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.6
+              }
+            ],
+            "width": "lg",
+            "height": 422
+          },
+          {
+            "id": "zeermqvdb",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p8",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "preeapylj"
+          }
+        ]
+      },
+      {
+        "id": "6b982909-b868-4b2f-b216-c09a5db078ae",
+        "title": "Controles durante la videollamada",
+        "blocks": [
+          {
+            "id": "362c5d74-9e46-41cc-91be-d55c0c0a1560",
+            "type": "textTile",
+            "data": {
+              "text": "## **Controles durante la videollamada**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "0695fcad-0d03-4a2e-8681-be4d16541da9"
+          },
+          {
+            "id": "ef48921c-46ea-49ee-838e-9b731ecb99a3",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Cuando estás en una videollamada, Teams te ofrece una barra de controles en la parte inferior de la pantalla. Cada botón tiene una función específica que debes conocer.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "185bbbd4-c2c4-4213-a3f2-bc8fa4849f24"
+          },
+          {
+            "id": "a0540bb9-3d8d-4475-be7a-028c68d5fbec",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Barra de controles de una videollamada en Teams",
+                "source": "generated",
+                "imageId": "a0540bb9-3d8d-4475-be7a-028c68d5fbec:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe1eff445-425c-4f21-a188-5bcde1eb268a%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "items": [
+                {
+                  "x": 31,
+                  "y": 84,
+                  "id": "08ed7029-f7aa-4549-ad07-373106c638b0",
+                  "text": "Silencia o activa tu micrófono. Cuando está silenciado aparece tachado. Úsalo cuando no estés hablando para evitar ruido de fondo.",
+                  "image": null,
+                  "header": "Micrófono"
+                },
+                {
+                  "x": 39,
+                  "y": 84,
+                  "id": "ca9a6665-58db-4d7d-9455-050aae4a2ca1",
+                  "text": "Enciende o apaga tu cámara de video. Si la apagas, los demás verán tu foto de perfil en su lugar.",
+                  "image": null,
+                  "header": "Cámara"
+                },
+                {
+                  "x": 46.5,
+                  "y": 84,
+                  "id": "32d1b969-a873-4801-a58d-b34598c15106",
+                  "text": "Permite mostrar tu pantalla, una ventana específica o un archivo a las demás personas participantes de la llamada.",
+                  "image": null,
+                  "header": "Compartir pantalla"
+                },
+                {
+                  "x": 53.5,
+                  "y": 84,
+                  "id": "7402e4c8-3664-40d4-9b52-1928f34df147",
+                  "text": "Abre el chat lateral durante la llamada para enviar mensajes, enlaces o archivos sin interrumpir la conversación.",
+                  "image": null,
+                  "header": "Chat"
+                },
+                {
+                  "x": 60.5,
+                  "y": 84,
+                  "id": "6ac40ace-8383-43c4-8cfb-3f08691e5b56",
+                  "text": "Muestra la lista de todas las personas que están en la llamada y permite invitar a más personas.",
+                  "image": null,
+                  "header": "Participantes"
+                },
+                {
+                  "x": 75,
+                  "y": 84,
+                  "id": "5e19c045-facf-4319-a31a-c81a7e63efb4",
+                  "text": "Botón rojo que termina la llamada. Si organizaste la reunión, puedes finalizarla para todas las personas participantes.",
+                  "image": null,
+                  "header": "Finalizar llamada"
+                }
+              ]
+            },
+            "rowId": "857a1419-2e37-4384-a4b2-c0b4130e5fc5"
+          },
+          {
+            "id": "aiccflrnk",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p9",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "lylsdqlsk"
+          }
+        ]
+      },
+      {
+        "id": "2d7a3caa-7c3d-449f-9d06-49d59af2fa05",
+        "title": "Administrar contactos en Teams",
+        "blocks": [
+          {
+            "id": "ebc1433d-5f46-4548-88af-e5e19afbf861",
+            "type": "textTile",
+            "data": {
+              "text": "## **Administrar contactos en Teams**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "161b355a-eae8-4202-8e65-663c4548a84e",
+            "width": "lg"
+          },
+          {
+            "id": "cec3c448-4d90-4dde-92eb-0d2ba2ee07e4",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Conocer a tus contactos en Teams y organizarlos te permitirá comunicarte más rápido. Explora las siguientes secciones para aprender a gestionarlos.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "7b3c94df-fd10-4755-a4b7-06d5957b4c40",
+            "width": "lg"
+          },
+          {
+            "id": "ywxdpmkuw",
+            "type": "customTile",
+            "data": {
+              "file": {
+                "source": "https://storage.googleapis.com/mindsmith/custom-code-tiles/b556b781-886c-4ef1-84b5-8b9fdad2831b/processed/contactos-teams.html",
+                "fileName": "contactos-teams.html",
+                "fileSize": 56610
+              },
+              "autoHeight": false,
+              "requireCompletion": false
+            },
+            "rowId": "krwlxmxpa",
+            "width": "lg",
+            "height": 844
+          },
+          {
+            "id": "xvfhgavce",
+            "type": "textTile",
+            "data": {
+              "text": "### Resumen",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ldnzrikyt"
+          },
+          {
+            "id": "ef2d60b2-1e5d-4cff-b941-a174603c7322",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "acc1",
+                  "image": null,
+                  "media": null,
+                  "header": "¿Cómo buscar un contacto?",
+                  "content": "Ve a la **barra de búsqueda** en la parte superior y escribe el nombre o correo de la persona. Teams buscará en toda tu organización automáticamente.\n\nTambién puedes ir a **Llamadas > Contactos** para ver tu lista guardada.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "acc2",
+                  "image": null,
+                  "media": null,
+                  "header": "¿Cómo agregar un contacto favorito?",
+                  "content": "Abre un chat con la persona, haz clic en los tres puntos (**...**) que aparecen al pasar el mouse sobre su nombre y selecciona **Agregar a favoritos**. Así aparecerá siempre en la parte superior de tu lista de chats.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "acc3",
+                  "image": null,
+                  "media": null,
+                  "header": "¿Cómo ver el perfil de un contacto?",
+                  "content": "Haz clic sobre el nombre o la foto de perfil de cualquier persona en un chat. Verás su cargo, departamento, correo, número de teléfono y estado de disponibilidad.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "acc4",
+                  "image": null,
+                  "media": null,
+                  "header": "¿Cómo crear un grupo de chat?",
+                  "content": "Haz clic en el ícono de lápiz (nuevo chat) en la parte superior del panel de chat. Luego escribe los nombres de varias personas. Teams creará automáticamente un grupo donde todos pueden comunicarse al mismo tiempo.",
+                  "imageAlign": "start"
+                }
+              ],
+              "imageAlign": "start"
+            },
+            "rowId": "8102be31-5b6d-458e-85c1-a875b718c744"
+          },
+          {
+            "id": "peuaqnmpr",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p10",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "rnlyegvet"
+          }
+        ]
+      },
+      {
+        "id": "fddfc718-b33b-44cb-ba29-0075ea7d76e4",
+        "title": "Dispositivos para usar Teams",
+        "blocks": [
+          {
+            "id": "3fcba74c-c389-4fdb-b98e-ba4dc763a10e",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Desde qué dispositivo puedo usar Teams?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "bf560784-df79-4cd5-b9ff-b5d66ed1483d"
+          },
+          {
+            "id": "33d74296-634c-4399-9031-182c785d80f8",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Teams está disponible en múltiples dispositivos, lo que te permite mantenerte en línea desde donde estés. Navega el carrusel para conocer cada opción.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "1408b598-8805-43f1-b888-e94ad2c7a896"
+          },
+          {
+            "id": "19619d45-5022-4dce-9715-4d0106497bb6",
+            "type": "carouselTile",
+            "data": {
+              "images": [
+                {
+                  "id": "car1",
+                  "image": {
+                    "alt": "Computador de escritorio con Teams en una videollamada",
+                    "source": "generated",
+                    "imageId": "19619d45-5022-4dce-9715-4d0106497bb6:data.images.0.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc9c77540-26cb-4fec-bd0b-a5c1b8e9a4f4%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Computador de escritorio o portátil:** La versión completa de Teams con todas las funcionalidades. Ideal para el trabajo diario en oficina.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "car2",
+                  "image": {
+                    "alt": "Persona usando Teams en una tableta",
+                    "source": "generated",
+                    "imageId": "19619d45-5022-4dce-9715-4d0106497bb6:data.images.1.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F954c0760-d30f-4576-bea8-baad82654878%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Tableta:** Perfecta para reuniones en movimiento. Ofrece una pantalla cómoda para videollamadas y revisión de documentos.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "car3",
+                  "image": {
+                    "alt": "Teléfono móvil con la aplicación de Teams",
+                    "source": "generated",
+                    "imageId": "19619d45-5022-4dce-9715-4d0106497bb6:data.images.2.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fd9c84530-6fd9-4e44-af19-5f4a4b6b3bb3%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Teléfono móvil:** La aplicación móvil de Teams permite chatear, llamar y unirte a reuniones desde cualquier lugar.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "car4",
+                  "image": {
+                    "alt": "Persona con auriculares en una videollamada de Teams",
+                    "source": "generated",
+                    "imageId": "19619d45-5022-4dce-9715-4d0106497bb6:data.images.3.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ff09caa22-5eaf-44cc-a5fe-eac779ec7f8f%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Con auriculares y micrófono:** Para mayor calidad de audio en llamadas y reuniones, se recomienda usar auriculares con micrófono integrado.",
+                  "objectFit": "cover"
+                }
+              ],
+              "hasCaptions": true
+            },
+            "rowId": "7d22d0a1-1fef-4a5a-abd7-64ecf988c9d1",
+            "width": "sm",
+            "height": 337
+          },
+          {
+            "id": "pviecyzok",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p11",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "phlqyzkao"
+          }
+        ]
+      },
+      {
+        "id": "e808c3a1-d4ce-47a4-98be-e106ba8e3424",
+        "title": "Configurar audio y video",
+        "blocks": [
+          {
+            "id": "4268731f-307c-4e52-b630-04198332a879",
+            "type": "textTile",
+            "data": {
+              "text": "## **Configurar audio y video antes de una llamada**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "3642e289-2679-4246-9935-92f75d0ce77e",
+            "width": "lg"
+          },
+          {
+            "id": "2f55fe3c-203a-47b8-bc56-721c3c7431d5",
+            "row": [
+              {
+                "id": "a760d07e-ec10-457c-bd7f-e71c3c225f9c",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona ajustando sus auriculares y cámara antes de una videollamada",
+                    "source": "generated",
+                    "imageId": "a760d07e-ec10-457c-bd7f-e71c3c225f9c:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F70253abc-29b8-4ae7-9952-92a88d07651c%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "2fc2a02c-0ff8-40d1-807e-d5563a3ad095",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">Antes de unirte a una llamada o reunión, es fundamental verificar que tu micrófono, altavoces y cámara estén funcionando correctamente.</span>\n\n**<span color=\"#040404\">¿Cómo configurarlos en Teams?</span>**\n\n1. <span color=\"#040404\">Haz clic en tu **foto de perfil** (arriba a la derecha)</span>\n2. <span color=\"#040404\">Selecciona **Configuración**</span>\n3. <span color=\"#040404\">Ve a la sección **Dispositivos**</span>\n4. <span color=\"#040404\">Elige tu micrófono, altavoz y cámara de la lista</span>\n5. <span color=\"#040404\">Haz clic en **Hacer una llamada de prueba** para verificar que todo funcione</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 422
+          },
+          {
+            "id": "0cc0e539-75a5-404d-9969-117f45e36939",
+            "type": "noteTile",
+            "data": {
+              "content": "**Consejo práctico:** Siempre prueba tu audio y video unos minutos antes de reuniones importantes. Esto evitará interrupciones y mostrará una imagen profesional ante tu equipo de trabajo."
+            },
+            "rowId": "62337388-7e98-4496-b019-7702bb0f3301"
+          },
+          {
+            "id": "qhmyfsvwy",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p12",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "gkhgpjkyh"
+          }
+        ]
+      },
+      {
+        "id": "18a5dd5a-3a5f-4f06-90df-1dcb6c154277",
+        "title": "Fondos virtuales en Teams",
+        "blocks": [
+          {
+            "id": "4c5bbeec-09b2-40ad-a857-ba76c7b0cf1a",
+            "type": "textTile",
+            "data": {
+              "text": "## **Fondos virtuales: proyecta una imagen profesional**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "5d6c62f8-a457-43ee-bb74-9d18a02a73f6"
+          },
+          {
+            "id": "88b9e305-4faf-4f94-af86-2ec3e53e309d",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Teams te permite cambiar o difuminar el fondo de tu cámara durante una videollamada. Esto es útil para mantener una imagen profesional cuando estás en un lugar con distracciones visuales.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "5f9ded5d-829a-43d7-8ec8-7fea0146fb9d"
+          },
+          {
+            "id": "2bb4c15f-9da7-47c6-9f67-59e721a6ae7b",
+            "type": "processTile",
+            "data": {
+              "intro": {
+                "id": "zsiisnosm",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "outro": {
+                "id": "togxjyjfm",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "elements": [
+                {
+                  "id": "bg1",
+                  "media": null,
+                  "content": "## Antes de unirte a la reunión\n\nEn la pantalla previa de la llamada, busca el ícono de tres puntos (**...**) o el botón de **efectos de fondo**.",
+                  "justify": null
+                },
+                {
+                  "id": "bg2",
+                  "media": null,
+                  "content": "## Selecciona efectos de fondo\n\nHaz clic y se abrirá un panel lateral derecho con opciones: **Sin fondo**, **Difuminar** o fondos prediseñados.",
+                  "justify": null
+                },
+                {
+                  "id": "bg3",
+                  "media": null,
+                  "content": "## Elige tu fondo\n\n- **Difuminar:** borra el fondo sin mostrarlo completamente\n- **Fondos prediseñados:** imágenes de oficinas, salas de conferencia y paisajes\n- **Cargar imagen:** puedes subir tu propia imagen como fondo",
+                  "justify": null
+                },
+                {
+                  "id": "bg4",
+                  "media": null,
+                  "content": "## Aplica el cambio\n\nHaz clic en el fondo deseado y se activará de inmediato. Puedes previsualizar cómo te ve antes de unirte a la llamada.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "09145296-ff58-43d2-96a3-4e540cab5531"
+          },
+          {
+            "id": "2023a2a0-f259-4502-901a-0e98b2b4bc93",
+            "type": "noteTile",
+            "data": {
+              "content": "**Recomendación:** Si tu computador es antiguo o lento, el fondo virtual puede afectar el rendimiento. En ese caso, usa la opción de **difuminar** el fondo, que requiere menos recursos."
+            },
+            "rowId": "fb502e63-1065-492b-b265-83f836b9ea5f"
+          },
+          {
+            "id": "jafkjdtiw",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p13",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "pxffbehzg"
+          }
+        ]
+      },
+      {
+        "id": "4cc7397c-ff3d-4e1a-858e-6148212e9d41",
+        "title": "Grabar una reunión en Teams",
+        "blocks": [
+          {
+            "id": "c71f8270-8be5-4977-8d2a-4dfb66e7af9e",
+            "type": "textTile",
+            "data": {
+              "text": "## **Grabar una reunión en Teams**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "c7a2bc88-5a2b-4c77-9d14-bc6fbbfcb435"
+          },
+          {
+            "id": "449839aa-51ff-46df-812c-eb58ceb57603",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Teams permite grabar las reuniones para que quienes no pudieron asistir puedan verlas después, o para conservar un registro de lo tratado.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "f913209b-98a1-46ba-8c03-56ad7823064c"
+          },
+          {
+            "id": "bksvvsibz",
+            "type": "customTile",
+            "data": {
+              "file": {
+                "source": "https://storage.googleapis.com/mindsmith/custom-code-tiles/9d61f808-5e73-44eb-8015-fe675550eedc/processed/grabar-reunion-teams.html",
+                "fileName": "grabar-reunion-teams.html",
+                "fileSize": 43079
+              },
+              "autoHeight": false,
+              "requireCompletion": false
+            },
+            "rowId": "vnsjqhvnb",
+            "height": 802
+          },
+          {
+            "id": "uhtzxydyo",
+            "type": "textTile",
+            "data": {
+              "text": "### Resumen",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "oynatubsk"
+          },
+          {
+            "id": "807c131b-ce92-4c98-9418-16543592e17f",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "gr1",
+                  "image": null,
+                  "media": null,
+                  "header": "¿Cómo iniciar la grabación?",
+                  "content": "Durante la reunión, haz clic en los tres puntos (**...**) de la barra de controles y selecciona **Iniciar grabación**. Todas las personas participantes recibirán una notificación de que la reunión está siendo grabada.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "gr2",
+                  "image": null,
+                  "media": null,
+                  "header": "¿Dónde se guarda la grabación?",
+                  "content": "La grabación se guarda automáticamente en **Microsoft Stream** (la plataforma de video de Microsoft). También aparecerá en el chat de la reunión como un archivo de video listo para reproducir.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "gr3",
+                  "image": null,
+                  "media": null,
+                  "header": "¿Cómo detener la grabación?",
+                  "content": "Haz clic nuevamente en los tres puntos (**...**) y selecciona **Detener grabación**. El video tardará unos minutos en procesarse antes de estar disponible.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "gr4",
+                  "image": null,
+                  "media": null,
+                  "header": "¿Quién puede grabar?",
+                  "content": "Por defecto, solo quien organiza la reunión y las personas con rol de presentador pueden grabar. Las personas asistentes no tienen esta opción, a menos que quien organiza les otorgue permisos.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "gr5",
+                  "image": null,
+                  "media": null,
+                  "header": "¿Se avisa a las personas participantes?",
+                  "content": "Sí. Teams notifica automáticamente a todas las personas presentes cuando se inicia una grabación. No es posible grabar una reunión de Teams de forma oculta.",
+                  "imageAlign": "start"
+                }
+              ],
+              "imageAlign": "start"
+            },
+            "rowId": "wlblxhntw"
+          },
+          {
+            "id": "lbetdcwcr",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p14",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "cfcrdiqgf"
+          }
+        ]
+      },
+      {
+        "id": "5882bb98-3da2-491c-8d49-4cc56abfc51d",
+        "title": "Interactuar en una reunión",
+        "blocks": [
+          {
+            "id": "647853e9-905f-474e-b07f-5f1b17764088",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo interactuar durante una reunión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "635f4f10-38b8-4ba8-aa54-c970fb4887bc",
+            "width": "lg"
+          },
+          {
+            "id": "b0a1cb5c-18e6-44b7-82f8-cc73e554c8ee",
+            "row": [
+              {
+                "id": "9c3b97fa-9fc5-4ebc-9f9e-57dd29767cc2",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Videollamada en Teams con panel de reacciones",
+                    "source": "generated",
+                    "imageId": "9c3b97fa-9fc5-4ebc-9f9e-57dd29767cc2:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F3e27d047-a738-431b-9f25-a8b8f66f227f%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "wnefbznvd",
+                "type": "textTile",
+                "data": {
+                  "text": "Durante las reuniones puedes participar de varias formas sin necesidad de interrumpir. Haz clic en cada tarjeta para descubrir cómo.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "yxjftjoqu",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "fc-mano",
+                  "back": "Haz clic en el ícono de mano en la barra de controles. Quien presenta verá que deseas hablar y te dará el turno.",
+                  "front": "**Levantar la mano**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-reacciones",
+                  "back": "Envía emojis como aplauso, corazón o risa para expresar tu opinión sin hablar.",
+                  "front": "**Reacciones rápidas**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-chat",
+                  "back": "Escribe preguntas o comentarios en el chat lateral durante la reunión.",
+                  "front": "**Chat de la reunión**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-encuestas",
+                  "back": "Quien organiza puede lanzar preguntas en vivo para obtener respuestas del grupo.",
+                  "front": "**Encuestas**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ],
+              "backType": "text",
+              "frontType": "text",
+              "backJustify": "center",
+              "frontJustify": "center"
+            },
+            "rowId": "nzjuniiza"
+          },
+          {
+            "id": "kqfaezgnn",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p15",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "kagzhtyur"
+          }
+        ]
+      },
+      {
+        "id": "4d2a5755-e663-4de5-8359-ac41c8b9bbc9",
+        "title": "Roles en una reunión de Teams",
+        "blocks": [
+          {
+            "id": "9ad23f83-dae6-46f2-9e64-763a9685beeb",
+            "type": "textTile",
+            "data": {
+              "text": "## **Roles en una reunión de Teams**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "45897a5e-1d97-431d-baf1-1cd77eb3d15a"
+          },
+          {
+            "id": "50675047-d28e-4a6b-a7de-56eee59619d8",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">En una reunión de Teams existen diferentes roles con distintos niveles de control. Conocerlos te ayudará a saber qué puedes hacer según tu rol.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "807fdbe3-48eb-4d8a-aab6-f36b86e598c4"
+          },
+          {
+            "id": "05c7b575-dcdc-493b-8e4f-a4c92281fd5c",
+            "type": "listTile",
+            "data": {
+              "mode": "Staircase",
+              "items": [
+                {
+                  "id": "rol1",
+                  "text": "**Organizador** (quien crea la reunión): gestiona los permisos, puede silenciar o quitar a personas participantes, inicia y detiene grabaciones."
+                },
+                {
+                  "id": "rol2",
+                  "text": "**Presentador**: puede compartir pantalla, administrar a las personas participantes y hacer anotaciones. Lo asigna quien organiza la reunión."
+                },
+                {
+                  "id": "rol3",
+                  "text": "**Asistente:** Puede participar con audio y video, levantar la mano, usar el chat y ver el contenido compartido."
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "19230205-0115-4363-b42d-2806a6a46369"
+          },
+          {
+            "id": "210fb6d9-5460-4651-8147-d4b1fe9785aa",
+            "type": "noteTile",
+            "data": {
+              "content": "**¿Cómo cambia tu rol?** Quien organiza puede asignarte el rol de presentador durante la reunión. Ve a **Participantes**, busca tu nombre, haz clic en los tres puntos y selecciona **Convertir en presentador**."
+            },
+            "rowId": "3fa8540c-8f7a-4212-820f-0606951b88da"
+          },
+          {
+            "id": "wqafpbdus",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p16",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "zgjjfmwlj"
+          }
+        ]
+      },
+      {
+        "id": "rtlhuomxe",
+        "blocks": [
+          {
+            "id": "axzqcnncs",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "bjcgmkogs",
+            "width": "lg"
+          },
+          {
+            "id": "asugcpgvs",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre **Microsoft Teams**: su interfaz y navegación, los tipos de comunicación disponibles, cómo iniciar y controlar una videollamada, la gestión de contactos y estados de disponibilidad, la configuración de audio y video, el uso de fondos virtuales, la grabación de reuniones y los roles de cada participante.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "xawsnxhfj"
+          },
+          {
+            "id": "wlcrwqbwe",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona frente al computador concentrada resolviendo una tarea",
+                "source": "generated",
+                "imageId": "wlcrwqbwe:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "ydhewgdns",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "dxbbionzy",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas de selección múltiple basadas en situaciones prácticas del entorno laboral. Cada pregunta evalúa tu comprensión sobre los temas trabajados en la lección.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "qoqljusuc"
+          },
+          {
+            "id": "zghlpldka",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "tytvygeko"
+          }
+        ]
+      },
+      {
+        "id": "jupjqknab",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "vudjitgnb",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "cwekdyrfl",
+            "width": "lg"
+          },
+          {
+            "id": "wstogymdt",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "q1a",
+                  "text": "Crear presentaciones de PowerPoint de forma automática",
+                  "correct": false,
+                  "feedback": "Incorrecto. Crear presentaciones es una función de PowerPoint; Teams es una plataforma de comunicación y colaboración."
+                },
+                {
+                  "id": "q1b",
+                  "text": "Administrar el correo electrónico personal de cada persona",
+                  "correct": false,
+                  "feedback": "Incorrecto. El correo electrónico personal se administra desde Outlook, no desde Teams."
+                },
+                {
+                  "id": "q1c",
+                  "text": "Crear y editar hojas de cálculo en línea con fórmulas",
+                  "correct": false,
+                  "feedback": "Incorrecto. Las hojas de cálculo con fórmulas son una función de Excel; Teams se usa para comunicarse y colaborar."
+                },
+                {
+                  "id": "q1d",
+                  "text": "Hacer videollamadas y compartir archivos con tu equipo",
+                  "correct": true,
+                  "feedback": "¡Correcto! Teams permite hacer videollamadas y compartir archivos con tu equipo de trabajo desde cualquier lugar."
+                }
+              ],
+              "feedback": "Revisa el tema '¿Qué es Microsoft Teams?' para repasar sus funciones principales.",
+              "question": "¿Cuál de las siguientes opciones describe correctamente una función de Microsoft Teams?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Muy bien! Conoces para qué sirve Microsoft Teams."
+            },
+            "rowId": "owdhfgmcx",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "ddkdzvcns",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "emjoncbke",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "fpkbdqbmo",
+            "width": "lg"
+          },
+          {
+            "id": "ohgzmqqmr",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Puedes recibir mensajes y llamadas en este momento con tu equipo de trabajo",
+                  "choice": "Disponible"
+                },
+                {
+                  "id": "m2",
+                  "match": "Tienes una reunión o llamada en curso en ese momento",
+                  "choice": "Ocupado"
+                },
+                {
+                  "id": "m3",
+                  "match": "Tienes las notificaciones bloqueadas temporalmente",
+                  "choice": "No molestar"
+                },
+                {
+                  "id": "m4",
+                  "match": "Tu equipo lleva un rato inactivo o te alejaste del computador",
+                  "choice": "Ausente"
+                },
+                {
+                  "id": "m5",
+                  "match": "No tienes sesión iniciada en Teams a Teams en este momento",
+                  "choice": "Sin conexión"
+                }
+              ],
+              "title": "Relaciona cada estado de disponibilidad en Teams con su significado correcto.",
+              "contributingToScore": true
+            },
+            "rowId": "nteovgmic",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "rewsrulqw",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "njotnfmdv",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "zhizraezq",
+            "width": "lg"
+          },
+          {
+            "id": "mwmpfmhba",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Abre el Chat y selecciona la conversación con la persona a quien quieres llamar"
+                },
+                {
+                  "id": "r2",
+                  "text": "Haz clic en el ícono de cámara de video en la esquina superior derecha del chat"
+                },
+                {
+                  "id": "r3",
+                  "text": "Espera a que la otra persona acepte la llamada"
+                },
+                {
+                  "id": "r4",
+                  "text": "Activa tu cámara y micrófono en la pantalla previa"
+                },
+                {
+                  "id": "r5",
+                  "text": "Haz clic en 'Unirse ahora' para entrar a la llamada"
+                }
+              ],
+              "graded": true,
+              "feedback": "Recuerda: primero abre el chat, luego haz clic en el ícono de video, espera que acepten, ajusta tu cámara y micrófono, y finalmente únete.",
+              "question": "Ordena los pasos para iniciar correctamente una videollamada en Microsoft Teams (del primero al último).",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Excelente! Dominas los pasos para iniciar una videollamada en Teams."
+            },
+            "rowId": "crhkwzovn",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "pgxhjqrhe",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "opljdzetq",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "rkprxkvxu",
+            "width": "lg"
+          },
+          {
+            "id": "xtwslxfmq",
+            "type": "textTile",
+            "data": {
+              "text": "Lee cada acción y arrástrala a la columna del rol que corresponde: **Organizador**, **Presentador** o **Asistente**.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "msfwbeyej"
+          },
+          {
+            "id": "awrdgjnce",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat-org",
+                  "items": [
+                    {
+                      "id": "s1",
+                      "content": "Crea la reunión y gestiona los permisos"
+                    },
+                    {
+                      "id": "s2",
+                      "content": "Puede silenciar o quitar a personas participantes"
+                    },
+                    {
+                      "id": "s3",
+                      "content": "Inicia y detiene la grabación"
+                    }
+                  ],
+                  "content": "Organizador"
+                },
+                {
+                  "id": "cat-pre",
+                  "items": [
+                    {
+                      "id": "s4",
+                      "content": "Puede compartir su pantalla con todos"
+                    },
+                    {
+                      "id": "s5",
+                      "content": "Administra a las personas participantes de la reunión"
+                    }
+                  ],
+                  "content": "Presentador"
+                },
+                {
+                  "id": "cat-asi",
+                  "items": [
+                    {
+                      "id": "s6",
+                      "content": "Levanta la mano para pedir el turno de hablar"
+                    },
+                    {
+                      "id": "s7",
+                      "content": "Envía reacciones y mensajes en el chat"
+                    }
+                  ],
+                  "content": "Asistente"
+                }
+              ]
+            },
+            "rowId": "vispldcox",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "tslepfvky",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "rblpyitxz",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ziwjnogdl",
+            "width": "lg"
+          },
+          {
+            "id": "hlvmfejhf",
+            "type": "shortAnswerTile",
+            "data": {
+              "answer": "Micrófono, altavoces y cámara.",
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "bvjmveppf",
+                  "grade": "correct",
+                  "answer": "El micrófono, los altavoces y la cámara",
+                  "feedback": "Correcto, mencionas los tres dispositivos clave."
+                },
+                {
+                  "id": "maurrttlr",
+                  "grade": "partial",
+                  "answer": "La cámara y el micrófono",
+                  "feedback": "Correcto, pero también deberías verificar los altavoces."
+                },
+                {
+                  "id": "mvbfsyxod",
+                  "grade": "incorrect",
+                  "answer": "El internet",
+                  "feedback": "Respuesta insuficiente: la conexión a internet es importante, pero la pregunta pide los dispositivos que se configuran en Teams: micrófono, altavoces y cámara."
+                }
+              ],
+              "question": "¿Qué tres dispositivos debes verificar en la configuración de Teams antes de unirte a una reunión importante?",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "La persona participante debe mencionar al menos dos de los tres dispositivos: micrófono, altavoces y cámara. Aceptar variaciones como 'auriculares', 'parlantes' o 'webcam'."
+            },
+            "rowId": "uimtkthfk",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "piyicpguy",
+        "blocks": [
+          {
+            "id": "xtnbawpiy",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con confeti",
+                "source": "generated",
+                "imageId": "xtnbawpiy:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "jlnovrdoc",
+            "height": 506
+          },
+          {
+            "id": "ctjqqfgjy",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora sabes cómo usar **Microsoft Teams** para comunicarte, iniciar videollamadas, gestionar contactos, configurar tus dispositivos y participar activamente en reuniones.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "mckhlcaiq"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": true,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES-419",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

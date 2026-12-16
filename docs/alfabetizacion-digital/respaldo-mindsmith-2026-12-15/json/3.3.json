@@ -1,0 +1,1847 @@
+{
+  "lessonId": "cmp61jawz000e04joxlwugow3",
+  "title": "3.3 Redes sociales: de la interacción virtual a la ciudadanía digital",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp61jawz000e04joxlwugow3",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "8a4d0c3c-591b-4c5a-9261-9d1a7ee3c0fc",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:27:26.873Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo. Solo cambié la Pregunta 1 de la pantalla 14, tal como pediste:\n\n- **A)** Red social vertical… (incorrecta, con su retroalimentación original)\n- **B)** Red social horizontal, porque no tiene un tema ni un público específico. (**correcta**, con su retroalimentación «¡Correcto! Las redes horizontales como Instagram…» intacta)\n- **C)** Red social profesional… (incorrecta, con su retroalimentación original)\n- **D)** Red social de ocio… (incorrecta, con su retroalimentación original)\n\nLa retroalimentación granular por alternativa sigue activa y el orden aleatorio permanece desactivado. No toqué nada más de la lección ni publiqué nada."
+    ]
+  },
+  "lesson": {
+    "id": "cmp61jawz000e04joxlwugow3",
+    "title": "3.3 Redes sociales: de la interacción virtual a la ciudadanía digital",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "7a1eb54f-71b4-4e18-88e2-c5d7cee1e57c",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "b3cc2903-bcd8-4e45-a33c-af8ebfedac01",
+            "type": "textTile",
+            "data": {
+              "text": "## **Módulo 3: Internet básico e introducción a la IA**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "19e4bac1-b45d-4629-805f-a6bd95613739",
+            "width": "lg"
+          },
+          {
+            "id": "ec2b8a33-8d3a-46ef-bbfd-08a9b253f989",
+            "row": [
+              {
+                "id": "feb58925-85ef-47bb-89d3-2c8f3904f23c",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Redes sociales: de la interacción virtual a la ciudadanía digital**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "8f2da0e9-f2ee-4674-b7d8-a7f46fc1e6f4",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración de personas conectadas a través de redes sociales",
+                    "source": "generated",
+                    "imageId": "8f2da0e9-f2ee-4674-b7d8-a7f46fc1e6f4:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fbefe67e8-5cb3-47cd-aa99-533c72954b64%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 506
+          },
+          {
+            "id": "3bb11ca5-b625-459b-bb5c-8327d9079587",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "eb484e82-c759-4a19-91fc-bf43e71e419d",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "008a457e-2fe4-4f98-af04-15c6b4255cd5",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "6931f522-fff1-48da-88c8-ac5d33f807bc",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.65)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Ilustración con íconos de redes sociales conectados entre sí",
+                "source": "generated",
+                "imageId": "6931f522-fff1-48da-88c8-ac5d33f807bc:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F18fed6d0-212e-4547-8ef2-b41425589953%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "4e0d0871-8122-41ef-b640-f558f689a54b",
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "94c3b09c-3635-48eb-b92f-74f2c1362d8b",
+            "type": "textTile",
+            "data": {
+              "text": "Esta lección está diseñada para introducirte al fascinante mundo de las **Redes Sociales** y comprender cómo estas plataformas digitales han transformado nuestra forma de comunicarnos, informarnos y participar en la sociedad.\n\nA lo largo de las siguientes secciones explorarás:\n\n- **¿Qué son las Redes Sociales?** — Su definición, origen y por qué son tan relevantes hoy.\n- **Tipos de Redes Sociales** — Horizontales y verticales: cómo se clasifican y para qué sirve cada una.\n- **Algoritmos, Huella Digital y Privacidad** — Cómo funcionan las redes por dentro y qué rastro dejamos en ellas.\n- **Convivencia Digital y Netiqueta** — Las normas de comportamiento respetuoso en el entorno digital.\n- **Riesgos y Uso Responsable** — Cómo identificar y protegerte de Fake News, ciberacoso, grooming y uso excesivo.\n\nAl finalizar esta lección serás capaz de **navegar las redes sociales de forma consciente, segura y estratégica**, sabiendo elegir las plataformas adecuadas según tus objetivos y protegiendo tu identidad digital en cada paso.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e670af82-141f-434b-98c1-0d1bdc321816",
+            "width": "lg"
+          },
+          {
+            "id": "d0542c35-5aa8-4b03-822f-b87df2d769f7",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "d0542c35-5aa8-4b03-822f-b87df2d769f7",
+                  "label": "¡Comencemos este recorrido!",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ec932e26-b22b-42ef-86d6-3b4b26ccf4df",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "1d461a48-51a0-4036-91c9-4bcf2c173e61",
+        "blocks": [
+          {
+            "id": "dea277af-0983-4841-9472-52c00f2850b1",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#fdf2f2\">¿Qué son las Redes Sociales?</span>**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "6299da73-b14f-4b19-9759-fe02a17adb2b",
+            "width": "lg"
+          },
+          {
+            "id": "0a62a096-37e0-4a78-8d4d-18ffde6a48cb",
+            "row": [
+              {
+                "id": "9e38a205-c30d-45ce-aec1-f1b0c45c67fb",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#000000\">Las **redes sociales** son plataformas digitales formadas por comunidades de individuos que comparten intereses, actividades o relaciones en común, como amistad, trabajo o parentesco. A diferencia de los medios de comunicación tradicionales, estas permiten una **comunicación bidireccional**, donde tú no solo recibes información, sino que también opinas, creas contenido y eres escuchado o escuchada.</span>",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "874fa5bc-3c62-4c5d-b40f-c704e2758932",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración de una red de perfiles de personas conectadas por líneas de comunicación",
+                    "source": "generated",
+                    "imageId": "874fa5bc-3c62-4c5d-b40f-c704e2758932:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F3c730e67-1450-4785-bd4e-886b7eb42c50%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 337
+          },
+          {
+            "id": "672116a8-fa0a-41d2-8278-800a97096c80",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">En estas plataformas, la persona usuaria se sitúa en el **centro**, permitiendo romper esquemas de comunicación unidireccionales y facilitando que cualquier persona tenga voz y capacidad de influencia</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e3be02c5-3c84-4822-95c4-dd473caeb33f"
+          }
+        ]
+      },
+      {
+        "id": "f036e3e2-b9aa-4dad-840c-1a6efb97a083",
+        "blocks": [
+          {
+            "id": "fbf54267-1d27-4baf-91ce-262eafe36832",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#fdf2f2\">Tipos de Redes Sociales</span>**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ae2a6dd1-2212-408e-a796-57d129cb9b03",
+            "width": "lg"
+          },
+          {
+            "id": "271b3d5b-5a50-49c3-94d8-da5f42e2cb9a",
+            "row": [
+              {
+                "id": "b7927854-973b-4676-af10-87dd6567a8d0",
+                "type": "textTile",
+                "data": {
+                  "text": "No todas las redes sociales son iguales ni cumplen la misma función. Para comprender mejor el ecosistema digital en el que participamos, es fundamental entender que estas plataformas se clasifican principalmente según su **objetivo, funcionalidad y el tipo de público** al que se dirigen.\n\nEsta clasificación nos ayuda a identificar cuál es la red más adecuada para nuestras necesidades, ya sea conectar con amistades, buscar empleo, compartir contenido profesional o entretenernos. Podemos distinguir dos grandes categorías:",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "e0f9968a-9d27-42c4-87a5-43a819b4e502",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración de distintos tipos de redes sociales",
+                    "source": "generated",
+                    "imageId": "e0f9968a-9d27-42c4-87a5-43a819b4e502:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F28e451fc-f6d8-43d0-9015-0752b213e640%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 337
+          },
+          {
+            "id": "c079b2df-4028-4f3f-ab50-21f7e709b02b",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "93654ff3-1047-4665-90b9-dc8e277d1b4c",
+                  "back": "Abiertas a todo tipo de personas sin una temática definida.",
+                  "front": "**Redes Horizontales (Genéricas):**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "2c0cb4aa-2291-4c23-b962-a569091341de",
+                  "back": "Enfocadas en un tema, actividad o sector específico.",
+                  "front": "**Redes Verticales (Especializadas)**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "1c212209-35c6-401a-a961-b02ab28a5ed5"
+          },
+          {
+            "id": "5656c7ca-6374-426d-844c-2d18308fa358",
+            "type": "textTile",
+            "data": {
+              "text": "A continuación, exploraremos cada tipo en detalle para que puedas reconocerlas y aprovecharlas según tus intereses.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "20755e87-7243-4af8-961b-d4ce3d791924"
+          }
+        ]
+      },
+      {
+        "id": "a242afb9-893b-4c87-99f3-d5b9383700fd",
+        "title": "Redes Sociales Horizontales",
+        "blocks": [
+          {
+            "id": "6f8034a9-f9b3-47e9-9693-e48abbf2f0e1",
+            "type": "textTile",
+            "data": {
+              "text": "## **Redes Sociales Horizontales o Genéricas**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "68d1474b-9f0a-4c66-9578-a6bca928325b",
+            "width": "lg",
+            "height": 0
+          },
+          {
+            "id": "9727170c-1b69-41ab-9371-bd27d7adf694",
+            "row": [
+              {
+                "id": "cc33fd56-5a1d-44a5-b504-929fb2d37e49",
+                "type": "textTile",
+                "data": {
+                  "text": "Las **redes sociales horizontales**, también conocidas como **genéricas**, son aquellas plataformas que no tienen una temática específica y están dirigidas a todo tipo de personas. Su principal objetivo es facilitar la **interacción social** entre personas, sin importar sus intereses, profesión o ubicación geográfica.\n\nEstas redes permiten a las personas usuarias crear perfiles, compartir contenido variado (fotos, videos, textos), conectar con amistades, familiares y personas desconocidas, y participar en conversaciones sobre cualquier tema.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "57e1550a-9dd3-4126-b9d0-86ace4bad03d",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Personas diversas conectadas por líneas digitales entre íconos de redes sociales",
+                    "source": "generated",
+                    "imageId": "57e1550a-9dd3-4126-b9d0-86ace4bad03d:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ff58045f7-21cb-4b4c-95e3-5c331bb82fad%2Fgenerated-image.jpg",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 337
+          },
+          {
+            "id": "2fa1b3b9-f799-43b8-89b9-6bd4f3de915b",
+            "type": "textTile",
+            "data": {
+              "text": "### **Características Principales**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "f9d0ec82-d237-4815-a51f-9f122be4716e"
+          },
+          {
+            "id": "79149cdf-852d-40eb-9161-588a9836cadd",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "char1",
+                  "image": null,
+                  "media": null,
+                  "header": "Acceso Universal",
+                  "content": "Cualquier persona puede registrarse y participar sin necesidad de pertenecer a un grupo específico o tener conocimientos especializados. Solo necesitas un correo electrónico o número de teléfono para crear tu cuenta.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "char2",
+                  "image": null,
+                  "media": null,
+                  "header": "Contenido Diverso",
+                  "content": "Permiten compartir todo tipo de contenido: desde fotos familiares y videos de entretenimiento, hasta noticias, opiniones y memes. No existe una restricción temática sobre lo que puedes publicar.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "char3",
+                  "image": null,
+                  "media": null,
+                  "header": "Gran Alcance",
+                  "content": "Son las redes con mayor cantidad de personas usuarias a nivel mundial. Facebook, por ejemplo, supera los 3.000 millones de personas usuarias activas al mes, lo que las convierte en verdaderas plazas públicas digitales.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "char4",
+                  "image": null,
+                  "media": null,
+                  "header": "Múltiples Funciones",
+                  "content": "Integran diversas herramientas: mensajería privada, grupos temáticos, marketplace para compra-venta, eventos, historias efímeras, transmisiones en vivo y más. Son plataformas \"todo en uno\".",
+                  "imageAlign": "start"
+                }
+              ],
+              "imageAlign": "start"
+            },
+            "rowId": "224f24ad-1081-4468-8897-84c5b19da5d8"
+          },
+          {
+            "id": "ef1656ac-bb06-4e47-97b5-14990db1f9a2",
+            "row": [
+              {
+                "id": "5649aa00-68d3-491f-b907-b1a62b1d7d2a",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Pantalla de celular con un muro de publicaciones, fotos, videos y noticias",
+                    "source": "generated",
+                    "imageId": "5649aa00-68d3-491f-b907-b1a62b1d7d2a:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F80a5f46c-31c4-431f-af0b-d890fa5c7da2%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "c8d901dc-cd3d-49be-9f03-20407e00edbc",
+                "type": "textTile",
+                "data": {
+                  "text": "Las redes horizontales son las más populares del mundo porque **no tienen límites de temática ni de audiencia**. Cualquier persona, en cualquier lugar, puede unirse y participar.\n\nEn la siguiente página verás los ejemplos más conocidos y cómo cada una tiene su propio estilo.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 422
+          }
+        ]
+      },
+      {
+        "id": "5140bdf6-a7b0-451d-93dd-c63d98d0d41c",
+        "title": "Ejemplos de Redes Horizontales",
+        "blocks": [
+          {
+            "id": "a4ef57a0-2536-4fa4-99bc-82d52bff83b0",
+            "type": "textTile",
+            "data": {
+              "text": "## **Ejemplos de Redes Horizontales**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0,0,0,0.78)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Ilustración con los logos de Facebook, Instagram, TikTok y X",
+                "source": "generated",
+                "imageId": "a4ef57a0-2536-4fa4-99bc-82d52bff83b0:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F84b84eb5-b248-441b-9568-2a875e2cef1e%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "8f1fdaca-2abc-42c7-b74f-1319e083de38",
+            "width": "full",
+            "height": 506
+          },
+          {
+            "id": "f0a08541-6302-432f-9508-2c87b93878c3",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "ej1",
+                  "label": "Facebook",
+                  "media": null,
+                  "content": "La red social más grande del mundo. Permite conectar con amistades y familiares, unirse a grupos de interés, seguir páginas de marcas o personalidades, comprar y vender productos, y consumir noticias. Es especialmente popular entre adultos de 25 a 55 años."
+                },
+                {
+                  "id": "ej2",
+                  "label": "Instagram",
+                  "media": null,
+                  "content": "Centrada en contenido visual (fotos y videos). Ofrece funciones como Stories (contenido efímero de 24 horas), Reels (videos cortos), mensajes directos y compras integradas. Es muy popular entre jóvenes de 18 a 35 años."
+                },
+                {
+                  "id": "ej3",
+                  "label": "X (antes Twitter)",
+                  "media": null,
+                  "content": "Plataforma de microblogging donde las personas usuarias comparten mensajes cortos, noticias en tiempo real y opiniones. Es conocida por ser el espacio donde se generan tendencias y debates públicos sobre actualidad."
+                },
+                {
+                  "id": "ej4",
+                  "label": "TikTok",
+                  "media": null,
+                  "content": "Red social basada en videos cortos y creativos. Su algoritmo es altamente personalizado y puede hacer viral cualquier contenido. Aunque comenzó enfocada en entretenimiento, hoy abarca educación, noticias y todo tipo de temáticas."
+                }
+              ]
+            },
+            "rowId": "43e6384c-f14c-49a7-8a63-d741c0c2e4bd"
+          },
+          {
+            "id": "ce8fe9ae-cb8a-4e94-a0b9-31f5805efc5a",
+            "row": [
+              {
+                "id": "63d400f4-2d68-4d83-8e46-843e91e8b94f",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Grupo diverso de personas jóvenes usando celulares y portátiles en un café",
+                    "source": "generated",
+                    "imageId": "63d400f4-2d68-4d83-8e46-843e91e8b94f:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fa2c4466d-ac16-4428-b10f-ba7b665e02bc%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "66c2a8a6-ec75-437f-858e-0552c29eac0e",
+                "type": "textTile",
+                "data": {
+                  "text": "Estas redes son ideales para **mantenerte en contacto** con tu círculo social, **descubrir tendencias** e **informarte** sobre actualidad. Al ser tan amplias, es clave gestionar bien tu tiempo y la información que consumes.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 338
+          }
+        ]
+      },
+      {
+        "id": "4d0d0df5-a6b8-4812-a19f-be46d0045284",
+        "title": "Redes Sociales Verticales",
+        "blocks": [
+          {
+            "id": "76af87ae-22ab-41d4-80f3-87a3540746fe",
+            "type": "textTile",
+            "data": {
+              "text": "## **Redes Sociales Verticales o Especializadas**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "6e25cb1f-3650-447f-adc0-c22ec083e083",
+            "width": "lg",
+            "height": 127
+          },
+          {
+            "id": "c4e6b2fb-a871-4856-a59e-9ce561c77a0f",
+            "row": [
+              {
+                "id": "bffe5b03-74a9-4a08-99c6-1076eb7a9262",
+                "type": "textTile",
+                "data": {
+                  "text": "A diferencia de las redes horizontales, las **redes sociales verticales** están diseñadas para un **público específico** o giran en torno a una **temática concreta**. Estas plataformas reúnen a personas que comparten intereses profesionales, hobbies, estilos de vida o necesidades particulares.\n\nSu principal ventaja es que permiten crear **comunidades más enfocadas**, donde el contenido es altamente relevante para sus miembros y las conexiones suelen ser más significativas dentro de ese ámbito específico.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "e4b2666f-38b0-4025-9108-9adfe5ccb792",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración de redes sociales especializadas por profesión e interés",
+                    "source": "generated",
+                    "imageId": "e4b2666f-38b0-4025-9108-9adfe5ccb792:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fb571665b-8a63-461b-baa9-2d16d5de1c0b%2Fgenerated-image.jpg",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 337
+          },
+          {
+            "id": "e965df99-9d43-4f47-a55a-493492e285b2",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "289cbfe4-db93-4441-bf68-a9cfab77fadf"
+          },
+          {
+            "id": "ee0689a0-2d3f-41a1-b9e0-a2a098f5863d",
+            "type": "textTile",
+            "data": {
+              "text": "### **Tipos de Redes Verticales**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "da7b199e-4aed-4f1e-966b-3d62e3a9dc7b"
+          },
+          {
+            "id": "6f9897fb-b3d1-4902-8718-a622b2d81a40",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "tipo1",
+                  "image": null,
+                  "media": null,
+                  "header": "Profesionales",
+                  "content": "Orientadas al mundo laboral y los negocios. Permiten crear redes de contactos profesionales, buscar empleo, reclutar talento y compartir contenido relacionado con tu industria.\n\n**Ejemplo:** LinkedIn es la red profesional más grande del mundo, con más de 900 millones de personas usuarias.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "tipo2",
+                  "image": null,
+                  "media": null,
+                  "header": "De Ocio y Entretenimiento",
+                  "content": "Enfocadas en hobbies, pasatiempos y actividades recreativas. Conectan a personas con intereses comunes como videojuegos, música, cine o lectura.\n\n**Ejemplos:** Twitch (streaming de videojuegos), Goodreads (personas lectoras y libros), Letterboxd (cine).",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "tipo3",
+                  "image": null,
+                  "media": null,
+                  "header": "De Contenido Específico",
+                  "content": "<span color=\"#000000\">Plataformas donde el contenido gira en torno a un formato o temática particular, como fotografía profesional, diseño gráfico, arquitectura o arte.</span>\n\n<span color=\"#000000\">**Ejemplos:** Behance y Dribbble (diseño), Flickr (fotografía), Spotify (música), Relaciones personales/Amor: Tinder</span>",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "tipo4",
+                  "image": null,
+                  "media": null,
+                  "header": "De Estilo de Vida",
+                  "content": "Redes que reúnen a personas según su estilo de vida, creencias o situaciones particulares. Incluyen redes para deportistas, viajeros, padres, o comunidades con intereses específicos.\n\n**Ejemplos:** Strava (deportistas), TripAdvisor (viajeros), Untappd (cerveza artesanal).",
+                  "imageAlign": "start"
+                }
+              ],
+              "imageAlign": "start"
+            },
+            "rowId": "eb22eb33-a4ec-40a4-9dc7-38275a327dd3"
+          }
+        ]
+      },
+      {
+        "id": "e8c71efe-be99-4ece-8ca4-6c908140b115",
+        "title": "Ventajas de las Redes Verticales",
+        "blocks": [
+          {
+            "id": "6f4d7d19-1a6f-467f-91e9-896eca835b72",
+            "type": "textTile",
+            "data": {
+              "text": "## **Ventajas de las Redes Verticales**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "95a95f1d-48fc-4377-a699-2853648451ee",
+            "width": "lg",
+            "height": 84
+          },
+          {
+            "id": "7dcb79a3-c243-424d-bb8e-cb64fa0ca6ca",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "vent1",
+                  "image": null,
+                  "media": null,
+                  "header": "Contenido Relevante",
+                  "content": "Al estar enfocadas en un tema específico, el contenido que encuentras es directamente útil para tus intereses o profesión. Menos ruido, más valor.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "vent2",
+                  "image": null,
+                  "media": null,
+                  "header": "Networking Especializado",
+                  "content": "Las conexiones que haces son con personas de tu mismo campo o con intereses similares, lo que facilita colaboraciones, oportunidades laborales o aprendizaje.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "vent3",
+                  "image": null,
+                  "media": null,
+                  "header": "Comunidades más Comprometidas",
+                  "content": "Las personas usuarias suelen tener mayor participación y compromiso, ya que comparten una pasión o necesidad común.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "vent4",
+                  "image": null,
+                  "media": null,
+                  "header": "Menor Distracción",
+                  "content": "Al no tener contenido generalista, es más fácil mantenerse enfocado en lo que realmente te importa sin perderte en un mar de información irrelevante.",
+                  "imageAlign": "start"
+                }
+              ],
+              "imageAlign": "start"
+            },
+            "rowId": "517dec5e-3ac7-4afa-9c1c-48e8d75e1103"
+          },
+          {
+            "id": "0db03f67-d1b4-4752-9a6a-4c01fea85527",
+            "row": [
+              {
+                "id": "3800646c-e317-413a-8b86-1b49fa08999d",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Mujer revisando una red profesional en su portátil en una oficina",
+                    "source": "generated",
+                    "imageId": "3800646c-e317-413a-8b86-1b49fa08999d:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fdfaf81b5-1141-45fa-bbe4-5450d07cd0c2%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "1dea88b9-3bf0-43b3-bd0d-dbea1f2e155d",
+                "type": "textTile",
+                "data": {
+                  "text": "Las redes verticales son especialmente valiosas cuando buscas **desarrollarte profesionalmente**, **profundizar en un hobby** o **conectar con personas que comparten tu misma pasión**. Identifica cuáles son relevantes para ti y aprovecha al máximo el mundo digital.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 422
+          }
+        ]
+      },
+      {
+        "id": "fce464f6-0958-4311-9da1-c5d604d8f86d",
+        "title": "Aspectos Comunes en el Funcionamiento",
+        "blocks": [
+          {
+            "id": "b32ac9d8-1887-4ec6-9a48-737569cd571e",
+            "type": "textTile",
+            "data": {
+              "text": "## **Los Algoritmos de Personalización**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "da4ff6ce-f2b9-4fca-86be-bcb9ee12b6fe",
+            "width": "lg",
+            "height": 42
+          },
+          {
+            "id": "8f051a3d-0c1c-4e3f-8bd1-03b3b582cbd9",
+            "row": [
+              {
+                "id": "f7ef4320-ee6e-4b9e-bd06-77fe14ec054a",
+                "type": "textTile",
+                "data": {
+                  "text": "El **algoritmo** es el motor invisible de las redes sociales: decide qué ves y qué no ves cada vez que abres una app. No es magia — es matemática basada en tu comportamiento.",
+                  "align": "center",
+                  "justify": "center",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "d51ad57b-3a65-4c6c-a94b-c4a251078590",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración de engranajes y flujos de datos que representan los algoritmos",
+                    "source": "generated",
+                    "imageId": "d51ad57b-3a65-4c6c-a94b-c4a251078590:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc1e4681d-e46a-417e-8830-35cae47b9fc1%2Fgenerated-image.jpg",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 337
+          },
+          {
+            "id": "6b0ecabd-56b0-43c5-85a0-4fd2f802ef38",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "3bb9707f-b802-4a83-a95b-04883a210e52"
+          },
+          {
+            "id": "766c7af3-7cf5-40d5-95ba-892cc84c85db",
+            "type": "textTile",
+            "data": {
+              "text": "### **1. Algoritmos de Personalización**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "fa9930e2-87e5-47f1-b188-75516f7d532b"
+          },
+          {
+            "id": "8ad6dc30-8b63-485c-9a36-8c118319b428",
+            "type": "textTile",
+            "data": {
+              "text": "Las redes sociales utilizan **algoritmos** —conjuntos de instrucciones matemáticas— que analizan tu comportamiento para \"tomar decisiones\" sobre qué contenido mostrarte. Este proceso funciona como un ciclo constante:",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "b1f60b14-fd32-4a13-bd2e-d19ea90dca6f"
+          },
+          {
+            "id": "8829528c-2e7e-499e-8662-29f219c33956",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "algo1",
+                  "back": "%%**Tus acciones:** los videos que miras, las publicaciones que comentas, el tiempo que pasas en cada contenido, los perfiles que visitas y los \"me gusta\" que das.%%",
+                  "front": "**Input (Entrada)**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "algo2",
+                  "back": "%%El algoritmo analiza estos datos, identifica patrones y los compara con millones de otras personas usuarias con gustos similares a los tuyos para predecir qué te interesará.%%",
+                  "front": "**Procesamiento**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "algo3",
+                  "back": "%%El contenido que aparece en tu feed: publicaciones, anuncios, sugerencias de cuentas y notificaciones personalizadas según tu perfil de comportamiento.%%",
+                  "front": "**Output (Salida)**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ],
+              "backType": "text",
+              "frontType": "text",
+              "backJustify": "center",
+              "frontJustify": "center"
+            },
+            "rowId": "b4eb6519-aec6-43fa-9efb-4ed16e941b9b",
+            "width": "lg"
+          },
+          {
+            "id": "11dc87a7-a242-4c0a-af99-160a9ff04f73",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">**Ejemplo práctico:** Si interactúas frecuentemente con videos de cocina, el algoritmo procesará estos datos y comenzará a mostrarte más recetas, cuentas de chefs y anuncios de utensilios de cocina. Cuanto más interactúas, más \"aprende\" el sistema sobre tus preferencias.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "058bf73d-5c5d-4870-b908-ae040079bc69"
+          },
+          {
+            "id": "798b96e1-6c27-4ba1-bdd2-beb8bc3b9a57",
+            "type": "textTile",
+            "data": {
+              "text": "**Ejemplo práctico:** Interactúas con videos de cocina → el algoritmo lo detecta → te muestra más recetas, chefs y anuncios de utensilios. Cuanto más interactúas, más \"aprende\" el sistema.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "176f14c5-a725-4852-91cd-707a2470d55e"
+          }
+        ]
+      },
+      {
+        "id": "b89d6e48-e54c-4f55-afd6-0c4856832bb8",
+        "title": "Tu Huella Digital",
+        "blocks": [
+          {
+            "id": "dffdaa79-5db3-492e-9381-7b33c8881e22",
+            "type": "textTile",
+            "data": {
+              "text": "## **Tu Identidad y Huella Digital**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ce40906d-d363-48ee-9eaf-18578b6b4fcb",
+            "width": "lg",
+            "height": 84
+          },
+          {
+            "id": "e1a1c5c0-aa6a-4b68-9be0-073b8eaa28d5",
+            "row": [
+              {
+                "id": "869d0f1d-d0ba-487e-ba79-f6e97d8488f4",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona dejando huellas digitales formadas por íconos de aplicaciones",
+                    "source": "generated",
+                    "imageId": "869d0f1d-d0ba-487e-ba79-f6e97d8488f4:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F1a704b54-0e1b-44e7-baa9-48c0075f8b0a%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.4
+              },
+              {
+                "id": "58954648-93ef-4cb3-b949-e7ce2e78b20d",
+                "type": "textTile",
+                "data": {
+                  "text": "Cada acción que realizas en redes sociales —comentarios, fotos, \"me gusta\", búsquedas— construye tu **huella digital**: un rastro permanente que define quién eres en el mundo online.\n\nEsta huella puede **abrir o cerrar puertas** en tu vida real.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.6
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "b0e461e3-cd03-4f47-a4c5-98fffe8bc57b",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "h1",
+                  "image": null,
+                  "media": null,
+                  "header": "Es Permanente",
+                  "content": "Aunque elimines una publicación, puede haber sido capturada, compartida o almacenada en servidores. **Internet tiene memoria**, y lo que publicas puede perseguirte años después.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "h2",
+                  "image": null,
+                  "media": null,
+                  "header": "Afecta tu Vida Real",
+                  "content": "Empleadores, universidades y hasta parejas potenciales pueden buscar tu nombre en línea. Tu huella digital puede **abrir o cerrar puertas** en oportunidades laborales, académicas y personales.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "h3",
+                  "image": null,
+                  "media": null,
+                  "header": "Se Construye Activa y Pasivamente",
+                  "content": "No solo cuenta lo que publicas: también las fotos donde te etiquetan, los grupos a los que perteneces y los comentarios que otros dejan en tu perfil contribuyen a tu identidad digital.",
+                  "imageAlign": "start"
+                }
+              ],
+              "imageAlign": "start"
+            },
+            "rowId": "386fed54-ac65-4f66-a95a-3c74f6d6d0af"
+          }
+        ]
+      },
+      {
+        "id": "d0d7e4a3-0d0b-4d15-bb93-cc00f091125c",
+        "title": "Seguridad y Privacidad",
+        "blocks": [
+          {
+            "id": "8eddd054-82a1-4df2-a572-7e1dd006b7f5",
+            "type": "textTile",
+            "data": {
+              "text": "## **Seguridad y Privacidad en Redes Sociales**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "a973ff5d-7132-402b-a643-07fba8cbd90d",
+            "width": "lg",
+            "height": 84
+          },
+          {
+            "id": "df8eb4ff-923a-47d7-854e-e5cdf0993f61",
+            "type": "textTile",
+            "data": {
+              "text": "Todas las redes sociales ofrecen herramientas para controlar **quién puede verte, contactarte e interactuar contigo**. Conocerlas y configurarlas correctamente es el primer paso para proteger tu identidad digital.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "b75e0578-a670-4bda-bdd7-f693c9427503"
+          },
+          {
+            "id": "7b5c972b-8768-4313-8a93-9dcb9b1fbb94",
+            "type": "textTile",
+            "data": {
+              "text": "Haz clic en cada punto de la imagen para descubrir las **4 acciones clave** que debes tomar para mantener tu cuenta segura y tu privacidad bajo control.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "8ba33f67-ecbc-4f7a-9909-9fd928282cea"
+          },
+          {
+            "id": "300a7e49-1303-427f-9175-a58e89cbaf42",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Pantalla de celular con la configuración de privacidad de una red social",
+                "source": "generated",
+                "imageId": "300a7e49-1303-427f-9175-a58e89cbaf42:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F42489f91-afb3-464d-b24e-c84f5ba66e5a%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "items": [
+                {
+                  "x": 50,
+                  "y": 27,
+                  "id": "f176a2e4-5c73-4f41-ba26-99717ea0608c",
+                  "text": "Revisa quién puede ver tus publicaciones (público, amigos, solo yo) y limita la información personal visible en tu perfil.",
+                  "image": null,
+                  "header": "Configura tu Privacidad"
+                },
+                {
+                  "x": 50,
+                  "y": 41,
+                  "id": "f3d80149-ff00-431c-81ce-1e33341206d7",
+                  "text": "Activa la aprobación de etiquetas antes de que aparezcan en tu perfil. Evita que otros publiquen contenido asociado a ti sin tu permiso.",
+                  "image": null,
+                  "header": "Controla las Etiquetas"
+                },
+                {
+                  "x": 50.5,
+                  "y": 73,
+                  "id": "d187e2c4-f773-43a9-bec8-afbecc9d41e3",
+                  "text": "Revisa qué apps de terceros tienen acceso a tu cuenta. Muchas veces damos permisos sin leer que permiten acceso a tu información.",
+                  "image": null,
+                  "header": "Gestiona Aplicaciones"
+                },
+                {
+                  "x": 50,
+                  "y": 54,
+                  "id": "5cfacd64-d63d-49b8-9ca5-ea48e6c3b222",
+                  "text": "Activa el 2FA en todas tus cuentas. Añade una capa extra de seguridad que protege tu cuenta aunque alguien obtenga tu contraseña.",
+                  "image": null,
+                  "header": "Verificación en Dos Pasos"
+                }
+              ]
+            },
+            "rowId": "abe52b57-23ea-4265-82b4-f1f030c919c9",
+            "width": "sm"
+          },
+          {
+            "id": "6f81bf05-6921-434e-ab81-d490e435096e",
+            "type": "textTile",
+            "data": {
+              "text": "**Recuerda:** Conocer y usar las herramientas de privacidad de cada red es una **medida de protección vital**. Dedica unos minutos a revisar la configuración de tus cuentas hoy mismo.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "c197ad47-4747-47de-a44b-f6bee134c902",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "984675af-c91b-4bd9-b19f-a32a38474800",
+        "title": "Convivencia Digital y Uso Responsable",
+        "blocks": [
+          {
+            "id": "71928e31-2e1c-49dd-914e-370410b06934",
+            "type": "textTile",
+            "data": {
+              "text": "## **Convivencia Digital: La Netiqueta**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "20f91e6f-4eee-4be0-9d8e-d15e042ee0ca",
+            "width": "lg"
+          },
+          {
+            "id": "ad03edef-3440-4c92-90f5-04a75ccf46cc",
+            "type": "textTile",
+            "data": {
+              "text": "La **netiqueta** (del inglés *net* + *etiquette*) es el conjunto de normas que nos permiten comunicarnos de forma **respetuosa y constructiva** en internet. Así como existen reglas de cortesía en la vida presencial, el mundo digital también requiere códigos de conducta.\n\nHaz clic en cada personaje para descubrir las reglas fundamentales:",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "4c2e5780-3d9f-4a5f-8dda-12ab7ce61b62"
+          },
+          {
+            "id": "db126446-f785-4cce-b830-68f786421fa5",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Cuatro personas conversando con respeto desde sus dispositivos",
+                "source": "generated",
+                "imageId": "db126446-f785-4cce-b830-68f786421fa5:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fcb686454-349d-4738-93a1-1d2a8c3129f8%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "items": [
+                {
+                  "x": 75.5,
+                  "y": 32.5,
+                  "id": "219394ab-347e-4bdb-b080-1041fed3dc6d",
+                  "text": "Trata a los demás como quieres ser tratado. Detrás de cada pantalla hay una persona real con emociones y sensibilidades.",
+                  "image": null,
+                  "header": "Regla de Oro"
+                },
+                {
+                  "x": 26,
+                  "y": 78,
+                  "id": "ffbbf3ff-8a4d-4ed2-8b73-5b4bbd589358",
+                  "text": "Escribir en MAYÚSCULAS se interpreta como gritar. Úsalas solo para enfatizar palabras específicas, nunca párrafos completos.",
+                  "image": null,
+                  "header": "No Grites"
+                },
+                {
+                  "x": 78,
+                  "y": 77.5,
+                  "id": "7c366c7f-a192-4be5-a51c-7f5b0c459091",
+                  "text": "Nunca compartas fotos o información de otros sin su consentimiento explícito. Lo que para ti es gracioso puede ser vergonzoso para alguien más.",
+                  "image": null,
+                  "header": "Respeta la Privacidad"
+                },
+                {
+                  "x": 25,
+                  "y": 28,
+                  "id": "7a8dcc04-8941-4d15-908d-70b015f648c7",
+                  "text": "Evita malentendidos usando un lenguaje sencillo y directo. Sin el tono de voz, los mensajes escritos pueden malinterpretarse.",
+                  "image": null,
+                  "header": "Sé Claro y Conciso"
+                }
+              ]
+            },
+            "rowId": "5f61aa1e-7752-419e-8297-ec948087aeeb",
+            "width": "sm",
+            "height": 337
+          },
+          {
+            "id": "755fc969-5d68-4eb9-bb7e-a22d62232b1f",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "9479f34f-bc34-4ee6-9873-cbd9ea28f044"
+          },
+          {
+            "id": "eff6255b-667b-4059-981e-e53a18706cc5",
+            "type": "textTile",
+            "data": {
+              "text": "## **Riesgos y Uso Responsable**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "955b2160-37a8-4918-abd1-3c79e8ee201e",
+            "height": 42
+          },
+          {
+            "id": "35fd34b5-8ebf-4e9a-90da-856bca001640",
+            "type": "textTile",
+            "data": {
+              "text": "A continuación encontrarás los **4 riesgos más frecuentes** en el uso de redes sociales. Conocerlos te ayudará a reconocerlos a tiempo y saber cómo actuar ante cada situación:",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "d287d26f-a5bb-4b8a-b758-e086c37f7a5b"
+          },
+          {
+            "id": "9651798d-ab0c-41b3-a0eb-9bec60b02727",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "riesgo1",
+                  "label": "Fake News",
+                  "media": null,
+                  "content": "### Noticias Falsas\n\nInformación **engañosa o falsa** que se diseña para parecer legítima y se viraliza rápidamente gracias a los algoritmos.\n\n**Cómo detectarlas:**\n\n- Verifica siempre la **fuente original** de la información\n- Revisa la **fecha** de publicación (noticias viejas pueden presentarse como actuales)\n- Desconfía de **titulares sensacionalistas** o demasiado llamativos\n- Busca la misma noticia en **medios reconocidos** antes de compartir\n- Usa verificadores como Snopes, AFP Factual o Maldita.es"
+                },
+                {
+                  "id": "riesgo2",
+                  "label": "Ciberacoso",
+                  "media": null,
+                  "content": "### Cyberbullying\n\n**Agresión, maltrato o intimidación** sostenida entre personas a través de medios digitales. Puede incluir insultos, humillaciones, difusión de rumores o exclusión deliberada.\n\n**Qué hacer:**\n\n- **No respondas** a las provocaciones\n- **Guarda evidencia** (capturas de pantalla) de los mensajes\n- **Bloquea** al agresor y reporta su cuenta\n- **Habla con alguien de confianza** (familiar, docente o amistad)\n- Si es grave, **denuncia** ante las autoridades correspondientes"
+                },
+                {
+                  "id": "riesgo3",
+                  "label": "Grooming",
+                  "media": null,
+                  "content": "### Acoso a Menores\n\nPráctica donde un **adulto se hace pasar por alguien de confianza** para manipular a un menor de edad con fines de explotación. El agresor construye un vínculo emocional antes de abusar.\n\n**Señales de alerta:**\n\n- Adultos que piden **mantener la relación en secreto**\n- Solicitudes de **fotos íntimas** o información personal\n- Conversaciones que se vuelven **sexuales** progresivamente\n\n**Es un delito grave** que debe denunciarse inmediatamente ante las autoridades."
+                },
+                {
+                  "id": "riesgo4",
+                  "label": "Uso Excesivo",
+                  "media": null,
+                  "content": "### Adicción Digital\n\nCuando el tiempo en redes sociales **afecta negativamente** tus actividades cotidianas: dormir menos, descuidar estudios o trabajo, aislarte de relaciones presenciales.\n\n**Señales de alarma:**\n\n- Revisas el celular compulsivamente cada pocos minutos\n- Sientes **ansiedad** si no puedes acceder a tus redes\n- Descuidas responsabilidades por estar en línea\n- Tu estado de ánimo depende de las interacciones en línea\n\n**Consejos:**\n\n- Establece **horarios específicos** para usar redes\n- Activa los **controles de tiempo** de tu dispositivo\n- Practica el **detox digital** (períodos sin conexión)"
+                }
+              ]
+            },
+            "rowId": "071b8ccc-5151-4cd8-b0e4-d6db4d1f2ab6",
+            "width": "lg"
+          },
+          {
+            "id": "98df60b6-5c42-45fd-97c4-afedf8000107",
+            "type": "textTile",
+            "data": {
+              "text": "**La convivencia digital es responsabilidad de todas las personas.** Aplicar la netiqueta y conocer los riesgos te permite disfrutar de los beneficios de las redes sociales mientras te proteges y contribuyes a un entorno digital más seguro y respetuoso. Recuerda: en internet, tus acciones también tienen consecuencias reales.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": {
+                "alias": "body"
+              }
+            },
+            "rowId": "fa13db3d-29d8-4669-a949-2818b0848e06"
+          }
+        ]
+      },
+      {
+        "id": "7ae95b28-ef2f-4018-810e-b8d6c282cd3c",
+        "blocks": [
+          {
+            "id": "3af9ce29-a797-4f06-9c16-a048982efc20",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "40c48d41-575d-4147-8021-e7dc2b35aa6f"
+          },
+          {
+            "id": "d2c425ee-51c1-4169-a0fa-a317a8f738dd",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre las **Redes Sociales**, sus **tipos y clasificaciones**, el funcionamiento de los **algoritmos**, tu **huella digital**, la **privacidad y seguridad** en línea, la **netiqueta** y el **uso responsable** de las plataformas digitales.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "f742182f-c70d-4331-bc4c-5c6ab6503b97"
+          },
+          {
+            "id": "9acb0508-1569-4375-8d16-952b1337cb02",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona concentrada frente a la pantalla en una oficina luminosa",
+                "source": "generated",
+                "imageId": "9acb0508-1569-4375-8d16-952b1337cb02:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "aecd681e-e1f1-45f5-94f1-bd8751a85eed",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "7067df90-e290-423c-9423-44272ce8c148",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas basadas en los contenidos de la lección. Cada pregunta refleja situaciones prácticas del uso de las redes sociales en el ámbito personal y profesional.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos de la lección si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "52d1ab94-7f52-4828-bc7c-0c01048d7aa4"
+          },
+          {
+            "id": "84204de1-802f-4eb4-bc8a-061ef85cbd8a",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "905b5269-b7f7-40d0-aaf0-ff97da3009d1"
+          }
+        ]
+      },
+      {
+        "id": "2909d33f-4807-4125-8ee6-1d969aa59c98",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "cb39b86a-0370-402d-b2d3-e4798f6fd917",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#FFFFFF",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "0d0d308d-2ea5-4ad7-8fd6-37927e494dee"
+          },
+          {
+            "id": "d71fa361-06e6-4d4f-a741-4b2ac5c8b030",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "q1a",
+                  "text": "Red social vertical, porque se enfoca solo en el contenido visual.",
+                  "correct": false,
+                  "feedback": "No es correcto. Una red vertical está dirigida a un público específico con una temática definida. Instagram, aunque tiene énfasis visual, está abierta a todo tipo de personas y temáticas."
+                },
+                {
+                  "id": "q1b",
+                  "text": "Red social horizontal, porque no tiene un tema ni un público específico.",
+                  "correct": true,
+                  "feedback": "¡Correcto! Las redes horizontales como Instagram permiten compartir contenido variado sin restricción temática y son accesibles para cualquier persona."
+                },
+                {
+                  "id": "q1c",
+                  "text": "Red social profesional, porque permite seguir perfiles de personalidades.",
+                  "correct": false,
+                  "feedback": "Incorrecto. Las redes profesionales como LinkedIn están orientadas al ámbito laboral. Seguir personalidades no define una red como profesional."
+                },
+                {
+                  "id": "q1d",
+                  "text": "Red social de ocio, porque solo sirve para entretenerse en el tiempo libre.",
+                  "correct": false,
+                  "feedback": "No es correcto. Instagram es una red horizontal que abarca muchos usos: entretenimiento, noticias, comercio, educación y más. No se limita al tiempo libre."
+                }
+              ],
+              "feedback": "Recuerda: las redes horizontales están abiertas a cualquier persona y temática, mientras que las verticales se especializan en un área específica.",
+              "question": "Una persona utiliza Instagram para compartir fotos con amistades, seguir a artistas y descubrir noticias. ¿Qué tipo de red social está usando?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "Excelente. Las redes horizontales como Instagram, Facebook y TikTok son plataformas abiertas a todo público y sin temática definida."
+            },
+            "rowId": "0b520ff4-d187-4cd3-9a71-7d3dcfa3040c"
+          }
+        ]
+      },
+      {
+        "id": "8be7ad9c-1926-4c81-a2c2-3a17ffbbfbe5",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "92768a48-a5d4-4ac0-9639-b83c9319ea78",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#FFFFFF",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "0882e8e1-b54c-427f-b87d-2e73c165ba14",
+            "width": "sm"
+          },
+          {
+            "id": "3a3b12cf-8406-4691-a508-5c3c5cb8a58d",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Red vertical profesional para conectar con contactos laborales y buscar empleo.",
+                  "choice": "LinkedIn"
+                },
+                {
+                  "id": "m2",
+                  "match": "Sistema que analiza tu comportamiento para decidir qué contenido mostrarte.",
+                  "choice": "Algoritmo"
+                },
+                {
+                  "id": "m3",
+                  "match": "Rastro permanente de tus acciones en línea: comentarios, fotos y búsquedas.",
+                  "choice": "Huella Digital"
+                },
+                {
+                  "id": "m4",
+                  "match": "Delito donde un adulto gana la confianza de un menor con fines de explotación.",
+                  "choice": "Grooming"
+                },
+                {
+                  "id": "m5",
+                  "match": "Conjunto de normas para una comunicación respetuosa en internet.",
+                  "choice": "Netiqueta"
+                }
+              ],
+              "title": "Relaciona cada plataforma o concepto con su descripción correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "ac7a0320-e234-494e-856a-c731088105a1"
+          }
+        ]
+      },
+      {
+        "id": "634f77ec-27be-4bdd-b511-5f3ed6c49d0a",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "5a07df4a-0265-456e-bbdd-c526d83461f3",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#FFFFFF",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "bf7a4cd0-ee0a-4636-b9f6-6893fdbcdce1",
+            "width": "sm"
+          },
+          {
+            "id": "7b077ccf-2890-44de-a990-0f9a87c89810",
+            "type": "textTile",
+            "data": {
+              "text": "Arrastra cada plataforma a la categoría que le corresponde: **Redes Horizontales** (abiertas a todo público y sin temática definida) o **Redes Verticales** (especializadas en un tema o público específico).",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "6d66df60-eff8-4a7a-b4ec-55b7c2a628a2",
+            "width": "sm"
+          },
+          {
+            "id": "1a635f31-e99b-4c9a-a1db-c03b364cfe42",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "s1",
+                      "content": "Facebook"
+                    },
+                    {
+                      "id": "s2",
+                      "content": "TikTok"
+                    },
+                    {
+                      "id": "s3",
+                      "content": "X (Twitter)"
+                    }
+                  ],
+                  "content": "Redes Horizontales"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "s4",
+                      "content": "LinkedIn"
+                    },
+                    {
+                      "id": "s5",
+                      "content": "Strava"
+                    },
+                    {
+                      "id": "s6",
+                      "content": "Behance"
+                    }
+                  ],
+                  "content": "Redes Verticales"
+                }
+              ]
+            },
+            "rowId": "4e7294d4-8ed7-4861-98d3-1124a5b5d7b3",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "a74a622d-7b3c-482d-bfab-8b2d5e3ec332",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "b835397a-b942-4834-8af7-2ffa5ac34406",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#FFFFFF",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "85f60894-ff64-4c2d-92b7-3402f1d34deb"
+          },
+          {
+            "id": "de34310d-f33f-442e-a13b-5c2df4b56972",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Desconfía del titular si es demasiado llamativo o sensacionalista."
+                },
+                {
+                  "id": "r2",
+                  "text": "Identifica y verifica la fuente original de la información."
+                },
+                {
+                  "id": "r3",
+                  "text": "Revisa la fecha de publicación para confirmar que sea reciente."
+                },
+                {
+                  "id": "r4",
+                  "text": "Busca la misma noticia en medios reconocidos y confiables."
+                },
+                {
+                  "id": "r5",
+                  "text": "Decide si compartir o no la información según lo que encontraste."
+                }
+              ],
+              "graded": true,
+              "feedback": "El orden correcto es: primero desconfía del titular, luego verifica la fuente, revisa la fecha, contrasta en otros medios y finalmente decide si compartir. Este proceso te protege de difundir información falsa.",
+              "question": "Ordena los siguientes pasos para detectar una Fake News, desde el primero que debes realizar hasta el último.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Perfecto! Seguir este orden te ayuda a leer las noticias en redes con mirada crítica y responsable."
+            },
+            "rowId": "7eb02f7c-abd0-49d7-978b-9122ef06fcc0"
+          }
+        ]
+      },
+      {
+        "id": "28805349-528f-4135-bbab-808414739c8d",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "d1f3ab60-705d-4aca-b75c-0b636c25494d",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#FFFFFF",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "3c1ca4b8-c419-4896-a0ec-30c2334c22bc"
+          },
+          {
+            "id": "0ee94460-a632-401b-be59-d6927294acd2",
+            "type": "shortAnswerTile",
+            "data": {
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "891a373d-e5ef-4ade-a540-c87239dac01e",
+                  "grade": "correct",
+                  "answer": "La huella digital es el registro permanente de todo lo que hacemos en internet. Por ejemplo, cuando publico una foto o cuando comento en una publicación, eso queda guardado y forma mi identidad digital.",
+                  "feedback": "Excelente respuesta. Defines correctamente la huella digital e identificas dos acciones concretas."
+                },
+                {
+                  "id": "bdf83c25-37f6-4919-82fd-b4b466e52610",
+                  "grade": "partial",
+                  "answer": "Es lo que dejamos en internet cuando usamos redes sociales.",
+                  "feedback": "Tu respuesta es incompleta. Debes mencionar que es permanente y dar ejemplos específicos de acciones que la construyen."
+                },
+                {
+                  "id": "e8a24325-d856-40dc-b5e2-74a355e22bab",
+                  "grade": "incorrect",
+                  "answer": "Es cuando alguien te hackea la cuenta.",
+                  "feedback": "Incorrecto. La huella digital no tiene que ver con hackeos, sino con el rastro que generas con tus propias acciones en línea."
+                }
+              ],
+              "question": "Describe con tus propias palabras qué es la huella digital y menciona al menos dos acciones cotidianas en redes sociales que contribuyen a construirla.",
+              "closeMatch": true,
+              "allowPartial": true,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "La respuesta debe explicar que la huella digital es el rastro permanente que dejan las acciones de una persona en internet. Debe mencionar al menos dos ejemplos concretos de acciones que la construyen, como: publicar fotos, dar 'me gusta', hacer comentarios, realizar búsquedas, recibir etiquetas, unirse a grupos o enviar mensajes."
+            },
+            "rowId": "24f28a44-c4b5-4810-887f-7815cce94d83"
+          }
+        ]
+      },
+      {
+        "id": "9e603308-adcc-465b-903a-900700bb78d8",
+        "blocks": [
+          {
+            "id": "3fa5e6a0-9c8b-446d-98a1-e9e74c5a1242",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con confeti de celebración",
+                "source": "generated",
+                "imageId": "3fa5e6a0-9c8b-446d-98a1-e9e74c5a1242:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "5bdae7e2-2e2b-4815-9c11-62456ab94292",
+            "height": 506
+          },
+          {
+            "id": "30244ddc-d851-4aca-bb1e-504c3c54be76",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora comprendes qué son las redes sociales, cómo se clasifican, cómo funcionan los algoritmos, qué es la huella digital y cómo navegar de forma segura, respetuosa y responsable en el mundo digital.\n\n**¡Nos vemos en el siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "035ee514-9809-466f-8024-0513b3083772"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "logo": null,
+      "logoStyle": "white-background",
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "logoAspectRatio": null,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": false,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

@@ -1,0 +1,3164 @@
+{
+  "lessonId": "cmp60ml5i001c07ko03m5yf5c",
+  "title": "1.2 Dispositivos de ingreso, salida y almacenamiento de datos",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp60ml5i001c07ko03m5yf5c",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "eed0d19a-ecab-4d24-ac8c-5d30c8abe47a",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:34:47.716Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo. Cambié «Comercial Los Aromos» por «Distribuidora Cordillera» en los dos únicos lugares donde aparecía, ambos en la pantalla 16:\n\n1. En el ejemplo de oficina, la frase ahora dice: «Tomás Rivas trabaja como asistente administrativo en **«Distribuidora Cordillera»**, una empresa ficticia que distribuye abarrotes a almacenes de la zona.» El resto del bloque quedó igual.\n2. En la retroalimentación de la actividad de ordenar, ahora dice «tal como lo hace Tomás en «Distribuidora Cordillera»».\n\nBusqué el nombre en toda la lección y no hay ninguna otra aparición (ni en otras pantallas, ni en retroalimentaciones, ni en nombres de ejemplos), así que nada más tocó. No modifiqué la pantalla 12 ni las preguntas, ni agregué o borré pantallas."
+    ]
+  },
+  "lesson": {
+    "id": "cmp60ml5i001c07ko03m5yf5c",
+    "title": "1.2 Dispositivos de ingreso, salida y almacenamiento de datos",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "6c8d7168-3dcc-4f7e-8a3f-dc67d757862f",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "1ae591a6-3d3a-4abe-a745-3f9164b65306",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#fbf2f2\">Curso Alfabetización digital </span>**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "77c43984-c177-4259-97d6-ce7647945a4c",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "f4631a90-cc2f-44a5-9f46-657a79922ff1",
+            "row": [
+              {
+                "id": "ff1d569c-2d1d-497a-aaa1-3bde8e9e84a6",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Dispositivos de ingreso, salida y almacenamiento de datos**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "fqtjcpofa",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de un teclado, un monitor y otros periféricos de computador sobre un escritorio.",
+                    "source": "generated",
+                    "imageId": "fqtjcpofa:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc39d4ad6-fac5-48c7-ad49-28134363409e%2Fedited-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 422
+          },
+          {
+            "id": "8dba64ad-72a0-4d8d-8670-647487939cb6",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "7b7d12b0-545c-4b11-b42d-bf1582b730db",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "dad2df54-617f-4925-9cff-a2ba5fbec520",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "951512c5-8a6f-4c8a-8989-a22b9bd20848",
+            "type": "textTile",
+            "data": {
+              "text": "# **¡Te damos la bienvenida al mundo del computador!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.65)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Una ilustración moderna y acogedora de un ordenador de escritorio con monitor, teclado y ratón, simbolizando una introducción amigable al mundo digital.",
+                "source": "generated",
+                "imageId": "951512c5-8a6f-4c8a-8989-a22b9bd20848:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F21427716-b9a0-4e68-8579-bb2a31cc08c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "727bed54-cf12-4dae-8e2e-289580d8e401",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "full",
+            "height": 506
+          },
+          {
+            "id": "74b2b5da-53a2-4ea5-81f1-c3fc6c453cda",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás todo lo esencial para entender y usar un computador con confianza. Recorreremos los siguientes temas:\n\n- **Dispositivos de entrada, salida y almacenamiento:** conocerás los distintos tipos de dispositivos y para qué sirve cada uno, incluyendo los tipos de USB.\n- **Encendido y apagado seguro:** aprenderás la secuencia correcta para encender y apagar el equipo, protegiendo tu información y prolongando la vida del computador.\n- **Sistema operativo:** entenderás qué es, cuál es su rol fundamental y conocerás los sistemas operativos más utilizados.\n- **El escritorio:** reconocerás los elementos principales de la interfaz gráfica y cómo interactuar con ellos.\n- **Explorador de Windows:** aprenderás a navegar por tus archivos y carpetas de forma organizada y eficiente.\n- **Archivos y carpetas:** crear carpetas, guardar, renombrar y buscar archivos.\n\nAl finalizar, tendrás las bases para operar un computador de forma segura, organizada y eficiente en tu trabajo diario.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "d3bc9fc9-adf1-4617-8558-f730dd503e86",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          },
+          {
+            "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "09bdf953-b539-4573-87d1-82815a6afda6",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "65be9087-2e70-48e9-9174-6601865f806c",
+        "blocks": [
+          {
+            "id": "f5306e41-5275-4dd0-b2be-841f1a51c8ce",
+            "type": "textTile",
+            "data": {
+              "text": "## **Dispositivos de Entrada: Dando Instrucciones**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "18cecbb9-6f87-44ff-ace2-59a0bf5fb7ed",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "283640aa-96ea-447d-bf54-b16cce715234",
+            "row": [
+              {
+                "id": "7e24bb7c-9734-4f98-8b09-6fef731f3040",
+                "type": "textTile",
+                "data": {
+                  "text": "Los dispositivos de entrada son las herramientas que nos permiten comunicarnos con un computador. Su función principal es permitir que tú, como persona usuaria, introduzcas datos, comandos e instrucciones para que el sistema los procese. Piensa en ellos como el puente entre tus ideas y las acciones que el computador ejecuta.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "88720429-2432-4fa0-bdae-b97361906b89",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de un teclado, un ratón, un micrófono y un escáner dispuestos de forma ordenada sobre un escritorio moderno y bien iluminado.",
+                    "source": "generated",
+                    "imageId": "88720429-2432-4fa0-bdae-b97361906b89:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fdb863d47-fbed-4844-be63-6c2ef3385aa3%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "a156e0b2-77b8-4561-9f5f-f662966c9f4f",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "50f4e0eb-64d0-4c19-8e07-461fa5dee6f8",
+                  "back": "### Permite introducir texto, números y comandos directamente en el computador. Es esencial para escribir documentos o correos.",
+                  "front": "**Teclado**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fb81c520-f356-44b0-b724-aeebf870e8e7",
+                  "back": "### Facilita la navegación en la interfaz gráfica, permitiendo hacer clic, seleccionar y mover elementos en la pantalla.",
+                  "front": "**Ratón (Mouse)**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "f4b0a33d-97c0-4408-aeed-a17758ee2e01",
+                  "back": "### Captura sonido y voz, lo que posibilita desde grabar notas de voz hasta participar en reuniones virtuales.",
+                  "front": "**Micrófono**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ],
+              "frontColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "8e680426-732d-479e-ad31-b6448e083beb",
+            "backgroundColor": null,
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          },
+          {
+            "id": "7ece2455-ee66-4a2b-9c10-b7118a37ec23",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "c19d52b3-80f9-464d-aea3-06e0e93249be",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          }
+        ]
+      },
+      {
+        "id": "765ebd60-4057-4382-8b42-57f4762e30ce",
+        "blocks": [
+          {
+            "id": "25fa8239-6be0-4be6-ae69-358f05cb5ca4",
+            "type": "textTile",
+            "data": {
+              "text": "## **Dispositivos de Salida: Viendo los Resultados**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "b413a29f-c3e7-404e-943c-0b22e4ddef5f",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          },
+          {
+            "id": "5d619832-6460-45fc-a374-7e85c25d8da1",
+            "row": [
+              {
+                "id": "455928c7-cbeb-40bf-a46a-15dbfa70468e",
+                "type": "textTile",
+                "data": {
+                  "text": "El propósito de los dispositivos de salida es mostrar o entregar a la persona usuaria los resultados del procesamiento de datos realizado por el computador. En esencia, convierten la información digital, que está en un lenguaje de ceros y unos, a un formato que nosotros podemos entender fácilmente, ya sea visual, auditivo o impreso.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "ba52edde-f0a3-4f79-ac0e-b580add5c87f",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Una composición de varios dispositivos de salida en un entorno de oficina moderno y luminoso, incluyendo un monitor de alta resolución, una impresora multifuncional y un par de altavoces elegantes sobre un escritorio.",
+                    "source": "generated",
+                    "imageId": "ba52edde-f0a3-4f79-ac0e-b580add5c87f:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F36861ecc-fcd4-488d-a8fb-0352cf07f7e0%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "345ae9b7-19ca-4c5a-8aa3-f9b3227511d5",
+            "type": "accordionTile",
+            "elementColor": {
+              "alias": "header"
+            },
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "2500cd84-127f-46e0-bb12-309d60501616",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Fotografía de un monitor de computador.",
+                      "source": "upload",
+                      "imageId": "345ae9b7-19ca-4c5a-8aa3-f9b3227511d5:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fbf71d69b-f40d-404a-95a6-3de1ad16b984%2Fmonitor.webp",
+                      "aspectRatio": 1.406976744186047
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Monitor**",
+                  "content": "Es el dispositivo de salida visual más común. Su función principal es mostrar la interfaz gráfica del sistema operativo, los programas y todos los datos en formato de imagen y video. Sin el monitor, sería casi imposible interactuar con el computador en el día a día.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "eda3ca36-636d-4ead-897e-e213d2bb2e5e",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Fotografía de una impresora de escritorio.",
+                      "source": "upload",
+                      "imageId": "345ae9b7-19ca-4c5a-8aa3-f9b3227511d5:data.items.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F8415c342-7ba8-4147-a61d-2bc2ab1060ce%2Fimpresora.webp",
+                      "aspectRatio": 1.097222222222222
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Impresora**",
+                  "content": "Este dispositivo nos permite obtener una copia física y tangible de nuestros documentos digitales. Transfiere texto e imágenes desde el computador al papel, lo cual es fundamental para archivar, firmar o compartir información de manera no digital.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "24debcee-a065-49ad-9baa-9459745291c7",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Fotografía de un par de altavoces de computador.",
+                      "source": "upload",
+                      "imageId": "345ae9b7-19ca-4c5a-8aa3-f9b3227511d5:data.items.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fdde42d5c-bf92-4b9a-9be7-f166574ccfa3%2Fparlantes.webp",
+                      "aspectRatio": 1.301204819277108
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Altavoces o parlantes**",
+                  "content": "Los altavoces o parlantes son los encargados de convertir las señales de audio digitales en sonido audible. Gracias a ellos podemos escuchar música, ver videos con sonido, participar en videoconferencias y recibir notificaciones auditivas del sistema.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "410efdd7-86b6-4f33-9779-d52bad16c081",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Fotografía de un proyector multimedia.",
+                      "source": "upload",
+                      "imageId": "345ae9b7-19ca-4c5a-8aa3-f9b3227511d5:data.items.3.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F85448eeb-4064-4a89-9793-90f94c423a46%2Fproyector.webp",
+                      "aspectRatio": 1.364963503649635
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**Proyector**",
+                  "content": "Similar a un monitor, pero con la capacidad de mostrar la imagen del computador en una superficie mucho más grande, como una pared o una pantalla especial. Es la herramienta ideal para realizar presentaciones de informes, capacitaciones o proyectos a un grupo grande de personas.",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "9afc3155-0ce2-479c-8168-3ffdadae8604",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "da3184a3-5f36-4d6b-b0c9-2d822536870a",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "716ef859-901c-474a-9e7f-72374137a875",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          }
+        ]
+      },
+      {
+        "id": "927ea24d-b61c-4152-9f20-f0ba6629fc02",
+        "blocks": [
+          {
+            "id": "26d41911-9521-47fd-8b9b-e9e1a201464b",
+            "type": "textTile",
+            "data": {
+              "text": "## **Dispositivos de Almacenamiento de datos**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "99c808af-b7af-4bad-ade9-305c16017726",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          },
+          {
+            "id": "fb08ec66-9841-4105-96c5-644d4b0477da",
+            "row": [
+              {
+                "id": "e22fdab0-8f52-4a78-bd85-f8eafec8588c",
+                "type": "textTile",
+                "data": {
+                  "text": "Su función principal es guardar datos y programas de forma permanente o a largo plazo. A diferencia de la memoria RAM, que es un almacenamiento primario y volátil, los dispositivos de almacenamiento secundario no pierden la información cuando el computador se apaga.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "81b71ce9-81f8-4234-82f2-4451cf48ed79",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía realista y bien iluminada de varios dispositivos de almacenamiento: una unidad de estado sólido (SSD), una memoria USB y un DVD, dispuestos sobre una superficie limpia y moderna.",
+                    "source": "generated",
+                    "imageId": "81b71ce9-81f8-4234-82f2-4451cf48ed79:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F04fde4ef-3638-478f-967a-a6db5138ee3b%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "c7967d08-5af7-4e97-8d0c-782f71a24dfe",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "e0b64f50-8faf-43d9-8d81-3aae277f2bd8",
+            "padTop": 0,
+            "padBottom": 0
+          },
+          {
+            "id": "4caa17c9-4d99-4974-983f-b3d5218282a4",
+            "type": "textTile",
+            "data": {
+              "text": "### **Almacenamiento Interno: El archivo principal**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "99eb1bf9-9d38-4503-9a28-8729ca2b7290",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "1a04e035-01a1-4db6-9fd2-b692f47c1717",
+            "row": [
+              {
+                "id": "fada2891-f2ea-4549-bb3c-41838fc2d02d",
+                "type": "textTile",
+                "data": {
+                  "text": "Son los dispositivos que viven dentro de la torre o de tu laptop. Aquí es donde reside el Sistema Operativo (como Windows) y todos tus programas instalados.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "f2007936-bb4f-48b5-aa67-b451f42c2fdd",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de los dispositivos de almacenamiento interno de un computador, como un disco duro y una unidad SSD.",
+                    "source": "generated",
+                    "imageId": "f2007936-bb4f-48b5-aa67-b451f42c2fdd:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fb5d26780-48c9-4cbc-a52d-83e74ec2202c%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "height": 337
+          },
+          {
+            "id": "3574d502-ba65-45bc-a7da-c6ccfc64f8da",
+            "type": "accordionTile",
+            "elementColor": "#15141f",
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "b82b51f5-a32e-40eb-ba42-1e0ba93379a4",
+                  "image": null,
+                  "media": null,
+                  "header": "**HDD (Disco Duro Mecánico)**",
+                  "content": "Es la tecnología clásica. Imagina un tocadiscos con platos que giran a gran velocidad. Una aguja lee la información. Son económicos y tienen mucha capacidad, pero son más lentos y sensibles a los golpes.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "e1d54456-3b0f-4fea-8269-764249dedc08",
+                  "image": null,
+                  "media": null,
+                  "header": "**SSD (Unidad de Estado Sólido)**",
+                  "content": "Es la tecnología moderna. No tiene piezas móviles; guarda la información en chips (como una memoria USB gigante). Son muchísimo más rápidos y resistentes que los HDD.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "60c70eea-1794-4c91-909e-d917aedee5de",
+                  "image": null,
+                  "media": null,
+                  "header": "**NVMe (M.2)**",
+                  "content": "Es la versión más avanzada del SSD. Es una tarjeta pequeña y delgada que se conecta directamente al \"cerebro\" del computador. Es la opción ideal si buscas que el PC encienda en segundos.",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "bce943cf-4176-43e2-883d-7b05fed0b277",
+            "backgroundColor": null,
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "6e9381e4-78f1-4add-888d-dac44d343c59",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "2bf83989-0ebd-4c64-b4d6-fa5ad26084ff",
+            "padTop": 0,
+            "padBottom": 0
+          },
+          {
+            "id": "468f1b24-ea02-4656-9fc2-e5865329c03a",
+            "type": "textTile",
+            "data": {
+              "text": "### **Almacenamiento Externo y Extraíble: La maleta de datos**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "f1ee8af9-cb2e-4368-a534-b2bce663fad0",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "56babcef-fb5e-49bc-87b6-688c3f5ca9a2",
+            "row": [
+              {
+                "id": "fae5bae2-0a75-46ee-9c46-6a76e82fbff0",
+                "type": "textTile",
+                "data": {
+                  "text": "Son dispositivos que puedes conectar y desconectar para llevar tu información de un lugar a otro o para hacer copias de seguridad.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "03574b8e-439d-4485-b761-c800a47adbf2",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de dispositivos de almacenamiento externo y extraíble, como memorias USB y un disco duro externo.",
+                    "source": "generated",
+                    "imageId": "03574b8e-439d-4485-b761-c800a47adbf2:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fda58b78c-9585-49f5-9ca6-4927b9df7641%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "height": 337
+          },
+          {
+            "id": "0281159d-a51d-4aea-adb5-46cab9da0135",
+            "type": "accordionTile",
+            "elementColor": "#15141f",
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "f719d755-1dbf-4df9-a9e8-fd6e426abf4f",
+                  "image": null,
+                  "media": null,
+                  "header": "**Pendrives (Memorias USB)**",
+                  "content": "Pequeños, resistentes y portátiles. Se conectan a los puertos USB. Son ideales para documentos y archivos ligeros.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "ad6416ba-d5cb-4114-a499-8823d1e2a9a6",
+                  "image": null,
+                  "media": null,
+                  "header": "**Discos Externos**",
+                  "content": "Son como los internos, pero protegidos por una carcasa y conectados por un cable USB. Se usan para guardar carpetas muy pesadas, como colecciones de fotos o películas.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "6e98500a-2690-413d-9cb4-4bcc3181d90d",
+                  "image": null,
+                  "media": null,
+                  "header": "**Tarjetas de Memoria (SD / Micro SD)**",
+                  "content": "Son las que usas en cámaras fotográficas o celulares. Son diminutas y sirven para expandir el espacio de dispositivos pequeños.",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "bd632135-d523-451d-87db-6271881ad960",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "6055ab5c-42fb-4914-8986-2ea5036a8e78",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "99933f5b-22f6-44f4-89b2-d0a131065893",
+            "padTop": 0,
+            "padBottom": 0
+          },
+          {
+            "id": "7339f3e7-9446-42a6-aa65-0455b2408b64",
+            "type": "textTile",
+            "data": {
+              "text": "### **Almacenamiento en la Nube: El archivo invisible**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "320ac4a8-6b16-4748-bf2a-50201937f5bf",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "6b4b086e-60c8-4f28-b4a2-2b896c880e1c",
+            "row": [
+              {
+                "id": "f0fa7922-e9ba-4f92-9cbb-c4bd69ca2201",
+                "type": "textTile",
+                "data": {
+                  "text": "Aunque físicamente tus datos terminan en un disco duro en algún lugar del mundo, para ti funcionan a través de internet.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "92dc02f7-b3d6-4944-82f0-f7e64d4d77cd",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía que representa el almacenamiento en la nube, con archivos guardados en servicios en línea.",
+                    "source": "generated",
+                    "imageId": "92dc02f7-b3d6-4944-82f0-f7e64d4d77cd:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fef799ea7-f2db-47da-84d2-40237817343e%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "height": 337
+          },
+          {
+            "id": "2d903dad-1dc5-4d5c-8b4d-221e67f3c914",
+            "type": "accordionTile",
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "7791c93a-17cc-4ecb-bea9-444c349e60eb",
+                  "image": null,
+                  "media": null,
+                  "header": "**¿Cómo funciona?**",
+                  "content": "Subes tus archivos a servicios como Google Drive, OneDrive o Dropbox.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "1d8e56a4-05a6-40b2-8799-42976b0446e9",
+                  "image": null,
+                  "media": null,
+                  "header": "**Ventaja**",
+                  "content": "No ocupan espacio físico en tu casa y puedes acceder a ellos desde cualquier computador o celular con solo tu contraseña.",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "5919b006-8995-479d-ac8b-95a4425fe528",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "61959ff9-76c0-476c-9656-dea0be589c8a",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "db6b671a-e4ca-4b06-adbb-89399a54e401",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          }
+        ]
+      },
+      {
+        "id": "f825b5f9-de26-43f3-ac52-432bab77ac04",
+        "blocks": [
+          {
+            "id": "634d1e33-f401-421a-a3af-c97796b2ecb3",
+            "type": "textTile",
+            "data": {
+              "text": "## **Tipos de USB según su Velocidad y Versión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "f1fbb609-f9d3-4463-a104-abafc419d7f4",
+            "width": "lg"
+          },
+          {
+            "id": "05e8a09f-9ba0-4359-a515-ae72918d89af",
+            "row": [
+              {
+                "id": "d58999ce-2104-465f-8743-faabff450134",
+                "type": "textTile",
+                "data": {
+                  "text": "No todos los puertos USB son iguales, aunque se parezcan por fuera. Se diferencian principalmente por la rapidez con la que mueven los datos:",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "3d3a79d9-3c9d-480c-9c34-707daa3b076c",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de distintos puertos y conectores USB.",
+                    "source": "generated",
+                    "imageId": "3d3a79d9-3c9d-480c-9c34-707daa3b076c:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ffdb1a720-28f6-47a9-a60c-e66f377bd8df%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 211
+          },
+          {
+            "id": "56e16d34-1527-4871-8ea5-54af90f499ad",
+            "type": "accordionTile",
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "e6a685e5-7944-4ae3-8ace-311e8e1cb0cb",
+                  "image": null,
+                  "media": null,
+                  "header": "**USB 2.0 (High Speed)**",
+                  "content": "Es el estándar \"antiguo\" pero aún muy usado. Transfiere datos a unos **480 Mbps**.\n\n- **Uso:** Ideal para teclados, ratones e impresoras, que no necesitan mover mucha información.\n- **Identificación:** Generalmente, el plástico interno del conector es de color **negro o blanco**.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "d8f3de7c-d118-4d2c-b566-cee600a0e63e",
+                  "image": null,
+                  "media": null,
+                  "header": "**USB 3.0 / 3.1 (SuperSpeed):**",
+                  "content": "Es mucho más rápido, alcanzando los **5 Gbps** (unas 10 veces más rápido que el 2.0).\n\n- **Uso:** Perfecto para discos duros externos o transferir archivos pesados (como películas en 4K).\n- **Identificación:** Normalmente, el plástico interno es de color **azul**.\n\n**Nota:** Si conectas un pendrive USB 3.0 en un puerto 2.0, funcionará, pero a la velocidad lenta del 2.0. ¡El puerto manda!",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "6f3fdbc0-0c32-42fb-a753-75d27e2968fa",
+                  "image": null,
+                  "media": null,
+                  "header": "**USB Tipo C: El estándar moderno**",
+                  "content": "El **USB-C** es la revolución de los conectores. A diferencia de los anteriores (que son rectangulares y solo entran de un lado), el Tipo C tiene características únicas:\n\n1. **Reversible:** No importa de qué lado lo intentes conectar, ¡siempre entra! No tiene \"arriba\" ni \"abajo\".\n2. **Multifunción:** No solo sirve para datos. Puede transmitir **video** (sustituyendo al HDMI), **audio** y **energía** de alta potencia para cargar computadores portátiles.\n3. **Forma:** Es pequeño, ovalado y más delgado, ideal para celulares modernos y laptops ultra delgadas.",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "c50c2c4c-4be0-446a-bf69-16083f927f15"
+          },
+          {
+            "id": "aba043bb-f182-4b3f-a9e8-8870aad560d6",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "04fd4ba9-4ae1-4142-a2aa-0f38344ce40f"
+          },
+          {
+            "id": "419e8123-129b-466c-8dcb-242b7916ac18",
+            "type": "textTile",
+            "data": {
+              "text": "### **Tabla Comparativa**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "c8f65e8c-8986-49ba-835b-8cd1399a30ab"
+          },
+          {
+            "id": "3e840c75-6d22-48df-9014-9c015c85a6a7",
+            "type": "tableTile",
+            "data": {
+              "content": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph"
+                  }
+                ]
+              },
+              "table": "| **Característica** | **USB 2.0** | **USB 3.0** | **USB Tipo C** |\n| --- | --- | --- | --- |\n| Velocidad | Lenta (480 Mbps) | Rápida (5 Gbps) | Muy Rápida (hasta 40 Gbps) |\n| Color común | Negro / Blanco | Azul | Metálico (forma ovalada) |\n| Reversible | No | No | Sí |\n| Uso Principal | Accesorios simples | Discos de datos | Todo: Carga, Video y Datos |",
+              "hasHeaderRow": true,
+              "hasHeaderColumn": false
+            },
+            "rowId": "8382275d-c380-4072-b025-b7b7854c47d2"
+          },
+          {
+            "id": "fc009648-bb16-49b6-8fce-baca08eff0ca",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "6424dd9b-fb21-489e-9996-f925b69d8ee7"
+          }
+        ]
+      },
+      {
+        "id": "856ddd7c-1efb-4d25-9d3c-871c6739de7a",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "1f1756b0-1532-4366-8e38-5787f5327b7f",
+            "row": [
+              {
+                "id": "b45ffb7a-907b-46f0-bc86-091adebb2295",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Encendido y apagado del computador**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "b0d9b522-1d5a-4115-b506-e00eed1cdd14",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración de dispositivos de ingreso, salida y almacenamiento de datos junto a un computador.",
+                    "source": "generated",
+                    "imageId": "b0d9b522-1d5a-4115-b506-e00eed1cdd14:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fa4dcc451-fbb8-4319-b95c-a2652525f04b%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 506
+          },
+          {
+            "id": "6f26e480-173a-4b4e-bd54-a6c1aa0cc988",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "68d3c339-eb9a-4e26-8aff-268110024dc6",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "46c331c1-8320-482d-bf2a-50293a30a579",
+        "blocks": [
+          {
+            "id": "ceaf742a-fac5-47e9-8c33-40bbc6603fd7",
+            "type": "textTile",
+            "data": {
+              "text": "## **Encendiendo tu Computador: Un Escenario Práctico**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "68e7021d-d4c7-4365-a994-6fd7fa6f1aeb",
+            "width": "lg"
+          },
+          {
+            "id": "73f92ff2-0a36-48ee-a366-b752b3acc58e",
+            "row": [
+              {
+                "id": "dcdb68b7-709d-4d11-b355-35c7280ad77d",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Pasos para Encender tu Computador**\n\nDominar el encendido de tu computador es el primer paso hacia la alfabetización digital. Siguiendo estos sencillos pasos, garantizarás un inicio seguro y eficiente de tu equipo.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "a12d8d6e-6d9d-438f-b1a5-8b435eaccbdb",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de una mano presionando el botón de encendido de un computador de escritorio, con el monitor encendiéndose al fondo.",
+                    "source": "generated",
+                    "imageId": "a12d8d6e-6d9d-438f-b1a5-8b435eaccbdb:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F27585d04-7fe6-43ab-ae2f-a45cca207be8%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "978e38ae-68de-4549-90be-0f5447ecd743",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2F82743fbd-a34a-4174-bf5b-e45514ffbd61%2Fvideo-1.mp4",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.777777777777778
+              }
+            },
+            "rowId": "e634a471-5fd1-4055-ba3f-884ec59338f8",
+            "width": "sm"
+          },
+          {
+            "id": "e3bac15a-2dec-4aa1-9793-35c0f2285460",
+            "type": "textTile",
+            "data": {
+              "text": "### Resumen",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "eba412ca-74b9-4754-8869-16787cccd379",
+            "width": "lg"
+          },
+          {
+            "id": "4b1a0183-82aa-44a0-ae57-35d43a0860d2",
+            "type": "processTile",
+            "elementColor": {
+              "alias": "accent-1"
+            },
+            "data": {
+              "intro": {
+                "id": "1471e719-8cbe-4c2a-ba7f-aba009efcd0a",
+                "media": null,
+                "content": "### ¿Por qué seguir un orden?\n\nPara garantizar un arranque sin problemas y proteger los componentes de tu equipo, es importante seguir una secuencia específica. A continuación, te mostramos el procedimiento paso a paso.",
+                "justify": null
+              },
+              "outro": {
+                "id": "153d0e69-c3fd-478a-bd44-25af71e8c031",
+                "media": null,
+                "content": "### ¡Equipo preparado!\n\nUna vez que visualices el escritorio con sus íconos y la barra de tareas, tu computador está encendido correctamente y puedes comenzar a trabajar.",
+                "justify": null
+              },
+              "elements": [
+                {
+                  "id": "bede3323-fa08-427a-9cf3-bc662d684e02",
+                  "media": null,
+                  "content": "### Paso 1: Conexión a la Energía\n\nAntes de cualquier otra cosa, asegúrate de que tanto la torre (CPU) como el monitor estén correctamente conectados a una fuente de energía, como una toma de corriente o un regulador de voltaje.",
+                  "justify": null
+                },
+                {
+                  "id": "18ea73ae-3812-4453-aa9a-f52b72ac1de6",
+                  "media": null,
+                  "content": "### Paso 2: Encendido de la Torre (CPU)\n\nLocaliza y presiona el botón de encendido en la torre del computador. Generalmente, está en la parte frontal y puede tener un símbolo de encendido (un círculo con una línea vertical).",
+                  "justify": null
+                },
+                {
+                  "id": "46905d12-09a2-4dd7-b552-ca8da8b517c9",
+                  "media": null,
+                  "content": "### Paso 3: Encendido del Monitor\n\nSi el monitor no se enciende automáticamente junto con la torre, presiona su propio botón de encendido. Usualmente se encuentra en la parte frontal o inferior del marco de la pantalla.",
+                  "justify": null
+                },
+                {
+                  "id": "c811ddca-9f90-43e8-9de8-3edc5799fb63",
+                  "media": null,
+                  "content": "### Paso 4: Carga del Sistema Operativo\n\nEspera pacientemente mientras el sistema operativo se carga. Este proceso puede tardar desde unos segundos hasta un par de minutos. Sabrás que ha terminado cuando aparezca el escritorio en la pantalla.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": true,
+              "hasOutro": true
+            },
+            "rowId": "4e43e217-f512-4f19-b6c9-cf5e7299eb50",
+            "width": "lg"
+          },
+          {
+            "id": "200a9d7e-228e-4002-a49e-7594dd8d4452",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "98305dd0-a5ef-4083-9cca-0493010b021d",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "5c4225a0-0503-4eeb-a774-6592425b7567",
+        "blocks": [
+          {
+            "id": "2197954b-bd27-4857-b85c-c208017a6168",
+            "type": "textTile",
+            "data": {
+              "text": "## **Apagando el Computador Correctamente**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "ffa13be6-bc0e-4256-a0ab-ce2bfe70f925",
+            "width": "lg"
+          },
+          {
+            "id": "055a52ff-c2eb-4ff1-be88-1230280df2ef",
+            "row": [
+              {
+                "id": "ad2c46c1-1382-4d04-ad77-0b6558cf8b46",
+                "type": "textTile",
+                "data": {
+                  "text": "### Apagado Seguro del Sistema\n\nApagar el computador de forma correcta es un paso esencial para mantener su buen funcionamiento y proteger su información. Al seguir los pasos adecuados, se asegura que todos los programas se cierren de manera ordenada y que no haya pérdida de datos.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "08ff0762-eda8-4ac5-9a30-319b33743b7c",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de varias computadoras de escritorio con teclados y monitores en un espacio de trabajo.",
+                    "source": "upload",
+                    "imageId": "08ff0762-eda8-4ac5-9a30-319b33743b7c:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F2f015f2e-b05d-4464-81b4-c2eb3c3d192a%2F1.png",
+                    "aspectRatio": 1
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "ea8f0941-84a0-47d9-a5e8-c9ac5721b78c",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "4af56c98-2503-4515-9a32-a7d048c9f69a"
+          },
+          {
+            "id": "d9d0c429-f038-4f8c-899b-5e5224e95a42",
+            "type": "textTile",
+            "data": {
+              "text": "### **Pasos para apagar correctamente un computador**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "dec15017-5c74-46c0-b1da-da69f89fd76a",
+            "width": "lg"
+          },
+          {
+            "id": "62552e7f-5cfe-4f0f-8c85-88eb080b0e15",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "63dbdb22-03f0-480d-abb8-395e76bf385f",
+                  "image": null,
+                  "media": null,
+                  "header": "Guarda tu trabajo",
+                  "content": "- Antes de apagar, asegúrate de guardar los documentos, hojas de cálculo, presentaciones o cualquier archivo que tengas abierto.\n- Cierra los programas que ya no estés utilizando.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "8b528691-690e-409c-a51b-f263935d649d",
+                  "image": null,
+                  "media": null,
+                  "header": "Ubica el botón de inicio",
+                  "content": "En la esquina inferior izquierda de la pantalla (Windows) haz clic en el **ícono de Windows (Inicio)**.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "358fca7e-01cb-46ae-a047-11c3025bf69c",
+                  "image": null,
+                  "media": null,
+                  "header": "Selecciona la opción de apagado",
+                  "content": "- Dentro del menú de inicio, busca el botón de **Encendido/Apagado** (normalmente representado con el símbolo de un círculo con una línea arriba).\n- Haz clic sobre él.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "f0b5fb2b-4eb0-4251-a0d2-c76106ec0667",
+                  "image": null,
+                  "media": null,
+                  "header": "Haz clic en “Apagar”",
+                  "content": "- Aparecerán varias opciones: *Suspender, Reiniciar, Apagar*.\n- Selecciona **Apagar**.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "919ddce4-45bb-4303-b879-e6bc56ba7306",
+                  "image": null,
+                  "media": null,
+                  "header": "Espera el cierre completo",
+                  "content": "- El computador comenzará a cerrar todos los procesos y se apagará la pantalla.\n- Espera a que las luces indicadoras del equipo estén apagadas por completo.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "52682717-28e1-4069-81f4-9ddc052dbae5",
+                  "image": null,
+                  "media": null,
+                  "header": "Apaga los periféricos (si corresponde)",
+                  "content": "Si estás en un computador de escritorio, apaga también el monitor, impresora u otros dispositivos conectados.",
+                  "imageAlign": "start"
+                }
+              ]
+            },
+            "rowId": "1a057634-5aaa-4738-b487-f35b44bb8784",
+            "width": "lg"
+          },
+          {
+            "id": "932c950e-08d2-4129-b7ba-f6cdee819ba0",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "2307ffb6-4434-47fa-9f61-4063bb0cfe80",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "d8e55cd2-7841-4b65-a466-0c40a2d46a87",
+        "blocks": [
+          {
+            "id": "87f4d5f6-6b85-49a8-b675-215381e5c7d2",
+            "type": "textTile",
+            "data": {
+              "text": "## **Apagando el Computador Correctamente**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "d5311031-dae5-4ccb-9449-a8dd34c7f070",
+            "width": "lg"
+          },
+          {
+            "id": "070d532a-4d67-470c-b72f-3ff1f792fc79",
+            "type": "textTile",
+            "data": {
+              "text": "En esta actividad práctica pondrás a prueba lo que has aprendido sobre cómo apagar el computador de manera correcta y segura.\n\nSigue las indicaciones del personaje y elige la opción que consideres más adecuada en cada paso. Recuerda que un apagado ordenado protege tus archivos y garantiza el buen funcionamiento del equipo.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 700,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "580e3c10-963c-454f-a644-b0cfc3681726"
+          },
+          {
+            "id": "86561fc1-38b8-4d02-a36c-e1e5aba6bab2",
+            "type": "experienceTile",
+            "data": {
+              "root": {
+                "id": "ed64a59e-0184-4eb9-a67a-9a83d8dd2b20",
+                "type": "node"
+              }
+            },
+            "children": [
+              {
+                "id": "0e8b4452-6be4-4f21-90c9-65608b267af1",
+                "type": "textNode",
+                "data": {
+                  "next": {
+                    "id": "e425e8bc-6a0b-463f-b05e-1b97b58ca1a1",
+                    "type": "node"
+                  },
+                  "text": "Recuerda que simplemente presionar el botón de encendido puede dañar tus archivos y el sistema operativo. Necesitamos permitir que el computador cierre todos los programas de forma ordenada. Intenta de nuevo.",
+                  "scene": {
+                    "id": "a5cc5769-5827-44b1-9655-8d8f8431ce08"
+                  },
+                  "characterPose": {
+                    "type": "preset",
+                    "emotion": "disappointed",
+                    "characterId": "sophia"
+                  }
+                }
+              },
+              {
+                "id": "5a6a5191-4b62-4a3b-99b3-2deb2f3ec50e",
+                "type": "dialogueNode",
+                "data": {
+                  "text": "Perfecto, has seleccionado \"Apagar\". Ahora, ¿por qué es tan importante seguir estos pasos para apagar el computador de forma ordenada y no simplemente desconectarlo o forzar el apagado?",
+                  "scene": {
+                    "id": "a5cc5769-5827-44b1-9655-8d8f8431ce08"
+                  },
+                  "options": [
+                    {
+                      "id": "50bdf1a3-bf65-4d4f-ac3b-9ea00a8cc65f",
+                      "next": {
+                        "id": "b1ca0b44-8a7d-4ebe-b65a-0c8de682fa63",
+                        "type": "node"
+                      },
+                      "text": "Solo es para que el computador descanse y no se caliente.",
+                      "feedback": "Aunque el descanso es un beneficio, la razón principal va más allá de la temperatura. Piensa en la integridad de tu información.",
+                      "characterReaction": {
+                        "type": "preset",
+                        "emotion": "thinking",
+                        "characterId": "sophia"
+                      }
+                    },
+                    {
+                      "id": "81dff9fc-8e95-4652-a760-6f3442d7afe1",
+                      "next": {
+                        "id": "5d72d558-2d5d-4fd5-9a7e-8cabb3b7a3c3",
+                        "type": "node"
+                      },
+                      "text": "Para evitar la pérdida de información y daños a los archivos esenciales del sistema.",
+                      "feedback": "¡Absolutamente! Un apagado ordenado es fundamental para proteger tus datos y el buen funcionamiento del sistema operativo.",
+                      "characterReaction": {
+                        "type": "preset",
+                        "emotion": "happy",
+                        "characterId": "sophia"
+                      }
+                    }
+                  ],
+                  "characterPose": {
+                    "type": "preset",
+                    "emotion": "asking",
+                    "characterId": "sophia"
+                  },
+                  "randomizeOptions": true,
+                  "showMessageHistory": true,
+                  "showReactionWithoutFeedback": true
+                }
+              },
+              {
+                "id": "5d72d558-2d5d-4fd5-9a7e-8cabb3b7a3c3",
+                "type": "textNode",
+                "data": {
+                  "next": {
+                    "type": "restart"
+                  },
+                  "text": "¡Excelente! Has demostrado una comprensión clara de cómo apagar el computador correctamente y por qué es tan importante hacerlo. ¡Esto te ayudará a mantener tu equipo en óptimas condiciones!",
+                  "scene": {
+                    "id": "a5cc5769-5827-44b1-9655-8d8f8431ce08"
+                  },
+                  "characterPose": {
+                    "type": "preset",
+                    "emotion": "happy",
+                    "characterId": "sophia"
+                  }
+                }
+              },
+              {
+                "id": "996d1b9f-e312-458d-84cc-088f0652b424",
+                "type": "textNode",
+                "data": {
+                  "next": {
+                    "id": "5a6a5191-4b62-4a3b-99b3-2deb2f3ec50e",
+                    "type": "node"
+                  },
+                  "text": "Es fácil confundir las opciones. \"Reiniciar\" es útil para instalar actualizaciones o solucionar problemas temporales, pero no apaga el equipo. Vuelve a intentarlo.",
+                  "scene": {
+                    "id": "a5cc5769-5827-44b1-9655-8d8f8431ce08"
+                  },
+                  "characterPose": {
+                    "type": "preset",
+                    "emotion": "confused",
+                    "characterId": "sophia"
+                  }
+                }
+              },
+              {
+                "id": "a5cc5769-5827-44b1-9655-8d8f8431ce08",
+                "type": "sceneNode",
+                "data": {
+                  "name": "Scene 1",
+                  "order": "a0",
+                  "background": {
+                    "alt": "Fotografía de un espacio de trabajo con un computador portátil y una libreta sobre el escritorio.",
+                    "source": "upload",
+                    "imageId": "a5cc5769-5827-44b1-9655-8d8f8431ce08:data.background",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F97dfa894-e1c7-46bd-975a-2eb9c6499be1%2Fnastuh-abootalebi-ZtC4_rPCRXA-unsplash.jpg",
+                    "aspectRatio": 1.498046875
+                  }
+                }
+              },
+              {
+                "id": "b1ca0b44-8a7d-4ebe-b65a-0c8de682fa63",
+                "type": "textNode",
+                "data": {
+                  "next": {
+                    "id": "5d72d558-2d5d-4fd5-9a7e-8cabb3b7a3c3",
+                    "type": "node"
+                  },
+                  "text": "La principal preocupación de un apagado incorrecto es la posibilidad de corromper archivos del sistema o perder datos que no se hayan guardado. Es un riesgo que debemos evitar. Intenta de nuevo.",
+                  "scene": {
+                    "id": "a5cc5769-5827-44b1-9655-8d8f8431ce08"
+                  },
+                  "characterPose": {
+                    "type": "preset",
+                    "emotion": "worried",
+                    "characterId": "sophia"
+                  }
+                }
+              },
+              {
+                "id": "e425e8bc-6a0b-463f-b05e-1b97b58ca1a1",
+                "type": "dialogueNode",
+                "data": {
+                  "text": "¡Excelente! Una vez que haces clic en el botón de Inicio, se abre un menú con varias opciones. ¿Qué opción buscarías específicamente para apagar el computador?",
+                  "scene": {
+                    "id": "a5cc5769-5827-44b1-9655-8d8f8431ce08"
+                  },
+                  "options": [
+                    {
+                      "id": "f79f1eec-60cf-42e3-a973-13cf1ebbcaee",
+                      "next": {
+                        "id": "5a6a5191-4b62-4a3b-99b3-2deb2f3ec50e",
+                        "type": "node"
+                      },
+                      "text": "La opción \"Apagar\" para cerrar el sistema completamente.",
+                      "feedback": "¡Así es! \"Apagar\" es la opción correcta para finalizar la sesión y desconectar el equipo de forma segura.",
+                      "characterReaction": {
+                        "type": "preset",
+                        "emotion": "happy",
+                        "characterId": "sophia"
+                      }
+                    },
+                    {
+                      "id": "1939f373-4ad4-4781-b75f-a0f570f278c4",
+                      "next": {
+                        "id": "996d1b9f-e312-458d-84cc-088f0652b424",
+                        "type": "node"
+                      },
+                      "text": "La opción \"Reiniciar\" para que se actualice.",
+                      "feedback": "\"Reiniciar\" es para que el computador se apague y se encienda de nuevo inmediatamente. Para un apagado completo, hay otra opción.",
+                      "characterReaction": {
+                        "type": "preset",
+                        "emotion": "thinking",
+                        "characterId": "sophia"
+                      }
+                    }
+                  ],
+                  "characterPose": {
+                    "type": "preset",
+                    "emotion": "talking",
+                    "characterId": "sophia"
+                  },
+                  "randomizeOptions": true,
+                  "showMessageHistory": true,
+                  "showReactionWithoutFeedback": true
+                }
+              },
+              {
+                "id": "ed64a59e-0184-4eb9-a67a-9a83d8dd2b20",
+                "type": "dialogueNode",
+                "data": {
+                  "text": "¡Hola! Después de terminar de trabajar, es crucial apagar el computador correctamente. ¿Cuál crees que es el primer paso para iniciar el proceso de apagado?",
+                  "scene": {
+                    "id": "a5cc5769-5827-44b1-9655-8d8f8431ce08"
+                  },
+                  "options": [
+                    {
+                      "id": "531fc9c0-bdf6-47ee-a27c-8c2d598d1b72",
+                      "next": {
+                        "id": "0e8b4452-6be4-4f21-90c9-65608b267af1",
+                        "type": "node"
+                      },
+                      "text": "Presionar el botón de encendido/apagado directamente en la torre.",
+                      "feedback": "Presionar el botón de encendido directamente puede causar problemas. Es importante que el sistema operativo cierre todo de manera segura para evitar daños.",
+                      "characterReaction": {
+                        "type": "preset",
+                        "emotion": "confused",
+                        "characterId": "sophia"
+                      }
+                    },
+                    {
+                      "id": "ade4541f-c204-4e17-b462-725b7ab1b986",
+                      "next": {
+                        "id": "e425e8bc-6a0b-463f-b05e-1b97b58ca1a1",
+                        "type": "node"
+                      },
+                      "text": "Hacer clic en el botón de Inicio en la esquina inferior izquierda de la pantalla.",
+                      "feedback": "¡Correcto! Identificar el botón de Inicio es el primer paso para un apagado seguro.",
+                      "characterReaction": {
+                        "type": "preset",
+                        "emotion": "happy",
+                        "characterId": "sophia"
+                      }
+                    }
+                  ],
+                  "characterPose": {
+                    "type": "preset",
+                    "emotion": "neutral",
+                    "characterId": "sophia"
+                  },
+                  "randomizeOptions": true,
+                  "showMessageHistory": true,
+                  "showReactionWithoutFeedback": true
+                }
+              }
+            ],
+            "rowId": "e7b5fe85-d486-4b92-adb0-a7e938f8ddc3",
+            "width": "lg"
+          },
+          {
+            "id": "a0c3cf4a-f3f8-4831-b957-aaeae06aa92e",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ac9523ed-76af-4d4a-8c1a-46b3e3e1c355"
+          }
+        ]
+      },
+      {
+        "id": "9c406127-320c-42cc-bc2e-26b01a1d1aef",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "9f9b7b01-b297-4130-a970-d86679aab505",
+            "row": [
+              {
+                "id": "2688b9d7-6256-4ebe-b37c-cbe72c696b87",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Sistema Operativo: conceptos de trabajo básicos**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "266f0570-c2ba-43a8-9a0d-392088e0fb03",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración digital de un núcleo brillante sobre una placa de circuitos, rodeado de ventanas e íconos de aplicaciones, que representa la interfaz de un sistema operativo",
+                    "source": "generated",
+                    "imageId": "266f0570-c2ba-43a8-9a0d-392088e0fb03:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F6bf6d7dc-7b65-410b-b386-1e670f356d29%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 506
+          },
+          {
+            "id": "3ed4e609-ea12-4f4a-ac68-5ce9f9a001fc",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "bcb30bca-eec9-4d65-95b0-41700abea967",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "68100f87-6a44-41dc-9433-53fb1f80e978",
+        "blocks": [
+          {
+            "id": "0c947ba7-ba1b-41fd-b059-0c88ddc6e151",
+            "type": "textTile",
+            "data": {
+              "text": "## **El Sistema Operativo**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "4fc93121-029b-4e9e-b1b4-3552cc798a9b",
+            "width": "lg"
+          },
+          {
+            "id": "29f1aa83-3460-4ef1-a97e-cb0420aa0322",
+            "row": [
+              {
+                "id": "b6a8c98f-69ec-43de-83ea-dd91dd2c2422",
+                "type": "textTile",
+                "data": {
+                  "text": "El **sistema operativo** es el programa principal del computador. Se pone en marcha cuando enciendes el equipo y permite que funcionen todos los demás programas. El más usado en los computadores de oficina es **Microsoft Windows**.\n\nWindows trae varias herramientas. Una de ellas es el **Explorador de archivos** (también llamado Explorador de Windows), que sirve para **ver, organizar y administrar los archivos y carpetas** guardados en el computador o en dispositivos externos, como pendrives o discos duros externos. Funciona como un **organizador digital**, parecido a un archivador físico, donde cada carpeta guarda información específica.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "c38e2fc1-0abd-4b28-ad0a-559789a964fa",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración digital de un globo terráqueo luminoso rodeado de ventanas y datos, con un cursor, que representa la gestión de archivos y programas en el computador",
+                    "source": "generated",
+                    "imageId": "c38e2fc1-0abd-4b28-ad0a-559789a964fa:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fef21e800-66f1-4ccd-a448-ef9b155f84e0%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 337
+          },
+          {
+            "id": "742ec963-18bb-4358-9dee-67b995f70e13",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "19702411-1fec-4f19-a70c-df93071a36eb"
+          },
+          {
+            "id": "79752b64-0e5e-4b6b-9aa7-96cbe69cab2c",
+            "type": "textTile",
+            "data": {
+              "text": "### **¿Para qué sirve el sistema operativo?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "0a2561fb-7936-4a6c-8bc3-8221be821ac7"
+          },
+          {
+            "id": "da5be2ce-412e-49bc-a169-c1567891f4dc",
+            "type": "textTile",
+            "data": {
+              "text": "El sistema operativo cumple varias funciones esenciales para el uso diario del computador:",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "b2d2031e-1cf9-4996-836c-32920c136b46"
+          },
+          {
+            "id": "931e75df-87fe-4f08-b8d5-f0c6b78d3537",
+            "type": "processTile",
+            "data": {
+              "intro": {
+                "id": "411f43e2-4755-453c-9d36-803723aa3a9e",
+                "media": null,
+                "content": "##",
+                "justify": "center"
+              },
+              "outro": {
+                "id": "87a9c3ca-2994-4695-b65d-d614403b0bf2",
+                "media": null,
+                "content": "##",
+                "justify": "center"
+              },
+              "elements": [
+                {
+                  "id": "bfbb0171-7b51-4c56-8b59-05ef091abd0e",
+                  "media": null,
+                  "content": "## Permite **encender y utilizar el computador**.",
+                  "justify": "left"
+                },
+                {
+                  "id": "9300d538-a991-4e61-9849-ef883e4cbf20",
+                  "media": null,
+                  "content": "## Organiza y controla el funcionamiento del hardware.",
+                  "justify": "left"
+                },
+                {
+                  "id": "898289d4-773e-4bd2-bd20-887ad7726e20",
+                  "media": null,
+                  "content": "## Permite abrir, cerrar y usar programas.",
+                  "justify": null
+                },
+                {
+                  "id": "55b049a8-dda5-46fc-96e2-253cecb9e59d",
+                  "media": null,
+                  "content": "## Administra los archivos y carpetas.",
+                  "justify": null
+                },
+                {
+                  "id": "dfce177b-b1eb-42cc-b66a-87c43c2000f5",
+                  "media": null,
+                  "content": "## Facilita la interacción entre la persona usuaria y el equipo.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "a64f001a-fff2-4d6d-be4c-1fdbbb1d6f0c"
+          },
+          {
+            "id": "f3b3c0e7-7686-401a-abfd-e3e4815620bd",
+            "type": "textTile",
+            "data": {
+              "text": "Gracias al sistema operativo, podemos realizar tareas cotidianas como escribir documentos, navegar por internet o escuchar música.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "0f1b7883-cd30-4805-a0c5-824508a859fc"
+          },
+          {
+            "id": "875b4d12-65b6-458d-8fdd-71cbe1474755",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "6fd07344-1cd0-4be7-9bfd-034dc0d24e27"
+          },
+          {
+            "id": "067facdd-5cef-4d44-9a5e-cabfbb458c17",
+            "type": "textTile",
+            "data": {
+              "text": "### Ejemplos de sistemas operativos",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "173460f8-216d-4535-8c32-14678850c369"
+          },
+          {
+            "id": "9afe34db-79ae-4a4c-9d9f-bc9fdfac26ee",
+            "type": "listTile",
+            "data": {
+              "mode": "Pyramid",
+              "items": [
+                {
+                  "id": "3a9c0e0f-df05-4c0a-b8c4-8134ef02fe9d",
+                  "text": "**Microsoft Windows:** El sistema operativo más utilizado en computadores de escritorio y portátiles en todo el mundo."
+                },
+                {
+                  "id": "0ddbabb2-6ead-42b6-be26-8445e164a73d",
+                  "text": "**macOS:** El sistema operativo exclusivo de los computadores de Apple, conocido por su diseño elegante y su facilidad de uso."
+                },
+                {
+                  "id": "e20d8df5-07b8-4f67-99cb-811e1b76d767",
+                  "text": "**Linux:** Un sistema operativo de código abierto y gratuito, popular por su flexibilidad, seguridad y por ser la base de muchos otros sistemas, como Android."
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "4d69bf5c-f4db-496b-90ca-772dbe24bf68"
+          },
+          {
+            "id": "8d219c1c-305a-4e5e-a7c0-95ca5646b524",
+            "type": "textTile",
+            "data": {
+              "text": "Cada uno tiene una apariencia distinta, pero el modo de trabajo es parecido: todos permiten acceder a programas, archivos y configuraciones del computador.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "6c0d647e-281b-49cd-b7ba-5355c8a14fdf"
+          },
+          {
+            "id": "15abf790-2a62-461f-b97a-a7d49264f227",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "64f2d46f-2ded-45f5-b369-4ac3a1ed0117"
+          }
+        ]
+      },
+      {
+        "id": "e2b86b0b-e341-4617-8487-b8c95755a093",
+        "blocks": [
+          {
+            "id": "9ef74a60-94a8-4b53-8189-6da04a03df5b",
+            "type": "textTile",
+            "data": {
+              "text": "## **Explorador de Windows**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "4a890c90-d7d0-4aa3-a3a0-0cb8dfbd8509",
+            "width": "lg"
+          },
+          {
+            "id": "3a02487c-f438-45f8-975b-cec0cec38d86",
+            "type": "textTile",
+            "data": {
+              "text": "El Explorador de Windows está compuesto por distintas áreas, y cada una cumple una función específica. Conocerlas permite **buscar, organizar y guardar información de forma más ordenada y segura**, facilitando el uso diario del computador.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "ba3686c8-6f1d-42a2-b331-77850e007963"
+          },
+          {
+            "id": "baa6f804-a68d-4478-9430-a5817c28ef9f",
+            "type": "textTile",
+            "data": {
+              "text": "Haz clic en cada punto para explorar los componentes de la ventana del Explorador de Windows.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "4a29f9dc-73ac-45cb-80e6-88376ec2c446"
+          },
+          {
+            "id": "c15f2fd1-ad18-4ee1-850d-2b9c6f2d6d0f",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Captura de pantalla de una ventana del Explorador de Windows con señalamientos sobre sus componentes principales.",
+                "source": "upload",
+                "imageId": "c15f2fd1-ad18-4ee1-850d-2b9c6f2d6d0f:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe1e0f27d-e3fa-4845-aab3-229b17bb6169%2Fmen-windows.webp",
+                "aspectRatio": 1.777777777777778
+              },
+              "items": [
+                {
+                  "x": 54.66744457409568,
+                  "y": 61.61825726141079,
+                  "id": "5f7afd7f-e569-4390-815e-b8ca3dde065e",
+                  "text": "%%Es el punto de partida para encontrar casi todo en tu computador. Desde aquí puedes abrir programas, acceder a las configuraciones del sistema, buscar archivos y apagar o reiniciar el equipo de forma segura.%%",
+                  "image": null,
+                  "header": "Menú Inicio"
+                },
+                {
+                  "x": 51.34189031505251,
+                  "y": 7.94190871369294,
+                  "id": "a2de95ef-a2b0-4b87-b246-c6618d7c5706",
+                  "text": "%%Muestran las **carpetas o ubicaciones que están abiertas** en ese momento. Permiten trabajar con **varias carpetas al mismo tiempo** y cambiar rápidamente entre ellas.%%\n\n%%*Ejemplo: tener abierta una carpeta de documentos y otra de imágenes al mismo tiempo.*%%",
+                  "image": null,
+                  "header": "Ventanas abiertas"
+                },
+                {
+                  "x": 81.33022170361727,
+                  "y": 14.42167669905666,
+                  "id": "51c1acc5-fa21-499c-8489-b63928a0dda5",
+                  "text": "%%Indica **en qué ubicación del computador nos encontramos**. Muestra el recorrido o ruta de las carpetas (por ejemplo: *Este equipo > Documentos*).%%\n\n%%Sirve para:%%\n\n%%Saber dónde está guardada la información%%\n\n%%Volver a carpetas anteriores%%\n\n%%Cambiar de ubicación rápidamente%%",
+                  "image": null,
+                  "header": "Barra de direcciones"
+                },
+                {
+                  "x": 80.28004667444576,
+                  "y": 47.82416632561268,
+                  "id": "c93d2354-94e3-4a72-b125-cf67db495fd8",
+                  "text": "Contiene las **opciones principales para trabajar con archivos y carpetas**.\n\nDesde aquí se pueden realizar acciones como:\n\n- Crear carpetas nuevas\n- Copiar, pegar o eliminar archivos\n- Cambiar la forma de visualización (íconos, lista, detalles)\n- Ordenar archivos",
+                  "image": null,
+                  "header": "Barra de herramientas"
+                },
+                {
+                  "x": 53.90898483080513,
+                  "y": 81.64159687722868,
+                  "id": "e420cfb5-8aab-481f-93d0-863271da9053",
+                  "text": "%%Es el espacio central donde se **muestran los archivos y carpetas** de la ubicación seleccionada.%%\n\n%%Aquí podemos:%%\n\n%%Ver documentos, imágenes o carpetas%%\n\n%%Abrir archivos%%\n\n%%Seleccionar uno o varios elementos%%\n\n%%*Es la zona donde \"vemos\" el contenido del computador.*%%",
+                  "image": null,
+                  "header": "Lista de archivos"
+                },
+                {
+                  "x": 27.01688555347092,
+                  "y": 47.25416056315105,
+                  "id": "65e9d984-e572-40ce-b6db-2c3c6480c25c",
+                  "text": "###",
+                  "image": null
+                }
+              ]
+            },
+            "rowId": "f689063c-0656-4209-b68d-69c27d1e0047",
+            "width": "sm"
+          },
+          {
+            "id": "b3923853-3a56-4dde-8b0c-0854c9de7db8",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "9e3c7570-9043-4b9d-b45c-a7879d29f451"
+          },
+          {
+            "id": "b883d979-5eda-4ba6-ac3b-536847d2f6d1",
+            "type": "textTile",
+            "data": {
+              "text": "### Recorrido por el Explorador de Windows",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "363774fa-e930-461b-afe6-a68bcf67c5a9"
+          },
+          {
+            "id": "b397ad8c-913e-4f81-9115-cdda8b4fd054",
+            "type": "textTile",
+            "data": {
+              "text": "Observa el siguiente video para ver cómo funciona el Explorador de Windows en la práctica. Presta atención a cada componente: cómo navegar entre carpetas, usar la barra de herramientas y localizar tus archivos fácilmente.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "50cfce51-036c-4a33-95cd-268cbe6e73f9"
+          },
+          {
+            "id": "ac0252d4-0aff-4a2f-821c-3cf2d126e106",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2Fc98d2493-7592-4315-8f09-c35dfa5f809c%2Fvideo-explirador-de-window.mp4",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.777777777777778
+              }
+            },
+            "rowId": "e538e7d8-418e-4e53-b454-4d5fbab98c56",
+            "width": "sm"
+          },
+          {
+            "id": "ce3a2cac-3382-46df-8e72-fd8f4ad13f13",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "8f4cfb50-1bc3-41e9-8326-96dc6632f536",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "f223f6c4-5880-41a8-b467-c8dbca35c72e",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "d91ab42a-8e3b-4612-a29a-791c9adf057d",
+            "row": [
+              {
+                "id": "da9b926d-f062-453d-9713-b11ad1959499",
+                "type": "textTile",
+                "data": {
+                  "text": "# **Explorando el Entorno del Escritorio**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "f8314ac4-0469-4ab5-9490-139f6d61f7a9",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de un escritorio de computador con íconos de aplicaciones y una ventana abierta.",
+                    "source": "generated",
+                    "imageId": "f8314ac4-0469-4ab5-9490-139f6d61f7a9:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F6370e336-6c9e-4fb8-bdba-1f8fd8ecf361%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 506
+          },
+          {
+            "id": "be7754a9-f992-480e-a018-c6300c0a727e",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "a054f2c5-4fc7-4901-95ca-84915cb46027"
+          }
+        ]
+      },
+      {
+        "id": "dd9f1c55-c34b-4074-b9c9-44eeb42aa722",
+        "blocks": [
+          {
+            "id": "76c2b5db-dfaf-4839-8a64-1c1d03aa89dc",
+            "type": "textTile",
+            "data": {
+              "text": "## **El Escritorio: Tu Espacio de Trabajo Digital**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "42494b26-a451-468f-87ed-8748464cc43b",
+            "width": "lg"
+          },
+          {
+            "id": "a3fbf6db-f668-4801-9950-bdfddc6a3b9d",
+            "row": [
+              {
+                "id": "aa60921a-651a-4269-8367-e89ebbeb813e",
+                "type": "textTile",
+                "data": {
+                  "text": "El escritorio es la primera pantalla que ves después de que tu computador se enciende y el sistema operativo se carga por completo. Funciona como tu área de trabajo principal, desde donde puedes acceder a todos tus programas, archivos y funciones. Su diseño visual, compuesto por iconos y un fondo de pantalla, se conoce como **interfaz gráfica (GUI, por su sigla en inglés)**, y está pensado para que interactuar con el sistema sea fácil e intuitivo para cualquier persona.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "14ed184e-220a-4cba-af7a-4bae6d047a7f",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de un escritorio de computador moderno con iconos, barra de tareas y fondo de pantalla.",
+                    "source": "generated",
+                    "imageId": "14ed184e-220a-4cba-af7a-4bae6d047a7f:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F7f9d5859-ddf6-46b3-99ba-cade72851f1f%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "dd4539b5-2921-4ff0-98c5-2b8f1e7e77ca",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "796668b3-0cbe-4692-80ac-0c7d714c30b0"
+          },
+          {
+            "id": "dc2bb133-e7f3-4716-8880-bbb403f2f356",
+            "type": "textTile",
+            "data": {
+              "text": "Haz clic en cada punto para conocer los componentes principales del escritorio.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e5ea3aaa-838b-4a10-a0eb-d1be6ee94e84"
+          },
+          {
+            "id": "9286a492-8ffe-4a3c-b0d2-88d4f01cf090",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Escritorio de Windows 11 con fondo de pantalla azul, barra de tareas inferior, menú de inicio abierto, íconos en el escritorio, papelera de reciclaje y área de notificación en la esquina inferior derecha",
+                "source": "upload",
+                "imageId": "9286a492-8ffe-4a3c-b0d2-88d4f01cf090:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F5a807994-cb70-40fb-ac4c-e1a73ff661de%2Fconos-escritorio-.webp",
+                "aspectRatio": 1.78
+              },
+              "items": [
+                {
+                  "x": 37.22287047841306,
+                  "y": 14.0644477955269,
+                  "id": "39e48114-9b7c-48a2-8bdc-43714eb92ee8",
+                  "text": "Son representaciones gráficas que te dan acceso directo a programas, archivos o carpetas. Hacer doble clic en un ícono generalmente abre el elemento que representa, facilitando el inicio de tareas.",
+                  "image": null,
+                  "header": "Íconos"
+                },
+                {
+                  "x": 38.38973162193699,
+                  "y": 36.85031185031185,
+                  "id": "7d634562-1dc1-498b-bbb0-1fd5e9ef1fdd",
+                  "text": "Cuando eliminas un archivo, no desaparece de inmediato. Se mueve a la Papelera de Reciclaje, una ubicación temporal que te permite recuperar archivos borrados por accidente.",
+                  "image": null,
+                  "header": "Papelera de Reciclaje"
+                },
+                {
+                  "x": 51.45857642940489,
+                  "y": 61.38253638253638,
+                  "id": "da04e473-623c-45ba-8e85-06ebffc41d3b",
+                  "text": "Es el punto de partida para encontrar casi todo en tu computador. Desde aquí puedes abrir programas, acceder a las configuraciones del sistema, buscar archivos y apagar o reiniciar el equipo de forma segura.",
+                  "image": null,
+                  "header": "Menú de Inicio / Menú Apple"
+                },
+                {
+                  "x": 34.88914819136523,
+                  "y": 83.83575883575884,
+                  "id": "14cc635d-46df-4bfa-8722-88170d0dc2d9",
+                  "text": "Esta barra, ubicada en la parte inferior de la pantalla, muestra los programas que están abiertos. También te permite anclar tus aplicaciones favoritas para un acceso rápido y directo.",
+                  "image": null,
+                  "header": "Barra de Tareas / Dock"
+                },
+                {
+                  "x": 82.49708284714119,
+                  "y": 79.46985446985447,
+                  "id": "7ed493e0-6545-4eae-ade2-dfbfd4ea2651",
+                  "text": "Ubicada en la esquina inferior derecha de la barra de tareas, muestra pequeños íconos que indican el estado del sistema (como la conexión a internet, el volumen o la batería) y te avisa de notificaciones importantes.",
+                  "image": null,
+                  "header": "Área de Notificación"
+                },
+                {
+                  "x": 74.9124854142357,
+                  "y": 49.32432432432432,
+                  "id": "eeac85e5-e07f-4c02-b633-37fb6802be5e",
+                  "text": "Es la imagen de fondo de tu escritorio. Puedes personalizarla con una foto personal o cualquier imagen que prefieras para darle un toque personal a tu espacio de trabajo digital.",
+                  "image": null,
+                  "header": "Fondo de Pantalla (Wallpaper)"
+                }
+              ],
+              "pendingSpots": [
+                {
+                  "id": "c55b9595-bfca-4263-95ce-2a62b33922bf",
+                  "text": "Son representaciones gráficas que te dan acceso directo a programas, archivos o carpetas. Hacer doble clic en un ícono generalmente abre el elemento que representa, facilitando el inicio de tareas.",
+                  "header": "Íconos",
+                  "imageDescription": "the desktop icons in the upper left corner of the screen (documento, Brochure, Papelera, Zoom)"
+                },
+                {
+                  "id": "beb007a2-a16c-496e-9c04-9daf15bd913d",
+                  "text": "Esta barra, ubicada en la parte inferior de la pantalla, muestra los programas que están abiertos. También te permite anclar tus aplicaciones favoritas para un acceso rápido y directo.",
+                  "header": "Barra de Tareas / Dock",
+                  "imageDescription": "the taskbar at the very bottom of the screen with app icons"
+                },
+                {
+                  "id": "ea84aad6-162d-4636-9497-b9aaebc3e956",
+                  "text": "Es el punto de partida para encontrar casi todo en tu computador. Desde aquí puedes abrir programas, acceder a las configuraciones del sistema, buscar archivos y apagar o reiniciar el equipo de forma segura.",
+                  "header": "Menú Inicio / Menú Apple",
+                  "imageDescription": "the Start menu open in the lower left area of the screen showing pinned apps"
+                },
+                {
+                  "id": "8e038004-eeea-4fc6-a08a-ea5796d9cc48",
+                  "text": "Es la imagen de fondo de tu escritorio. Puedes personalizarla con una foto personal o cualquier imagen que prefieras para darle un toque personal a tu espacio de trabajo digital.",
+                  "header": "Fondo de Pantalla (Wallpaper)",
+                  "imageDescription": "the blue Windows 11 wallpaper background in the upper right area of the screen"
+                },
+                {
+                  "id": "000de045-5c2d-4007-ab24-72adad4f5a92",
+                  "text": "Cuando eliminas un archivo, no desaparece de inmediato. Se mueve a la Papelera de Reciclaje, una ubicación temporal que te permite recuperar archivos borrados por accidente.",
+                  "header": "Papelera de Reciclaje",
+                  "imageDescription": "the Recycle Bin icon (Papelera de reciclaje) in the upper left desktop area"
+                },
+                {
+                  "id": "13c07030-caa1-4a4d-90d6-2486f77f669e",
+                  "text": "Ubicada en la esquina inferior derecha de la barra de tareas, muestra pequeños íconos que indican el estado del sistema (como la conexión a internet, el volumen o la batería) y te avisa de notificaciones importantes.",
+                  "header": "Área de Notificación",
+                  "imageDescription": "the notification area in the bottom right corner showing ESP LAA, time 10:58, wifi, and battery icons"
+                }
+              ]
+            },
+            "rowId": "d80f238d-eded-490f-943e-d8f4c3880d40",
+            "width": "sm"
+          },
+          {
+            "id": "c92003b6-ddb5-41f8-ba36-1c36a07acea9",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "a3e4f02b-7de2-47ba-bdf5-75dbe8531173",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "eazayvnle",
+        "title": "Archivos y carpetas",
+        "blocks": [
+          {
+            "id": "enguqxpxg",
+            "type": "textTile",
+            "data": {
+              "text": "## **Archivos y carpetas**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "eibexgksl"
+          },
+          {
+            "id": "row-fdsmkusyv",
+            "row": [
+              {
+                "id": "fdsmkusyv",
+                "type": "textTile",
+                "data": {
+                  "text": "Un **archivo** es un documento, una imagen o una planilla que guardas en el computador. Una **carpeta** es un contenedor que sirve para agrupar archivos y mantenerlos ordenados, como un archivador de oficina.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none"
+                },
+                "columnWidth": 0.6
+              },
+              {
+                "id": "tsrkmajee",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Pantalla de un computador mostrando carpetas organizadas en el Explorador de archivos de Windows.",
+                    "source": "generated",
+                    "imageId": "tsrkmajee:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F2421ab78-4af1-40b6-aafd-a29b8bc75b4e%2Fgenerated-image.png",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.4
+              }
+            ],
+            "height": 450
+          },
+          {
+            "id": "qenmsddqa",
+            "type": "textTile",
+            "data": {
+              "text": "### Ejemplo de oficina\n\nTomás Rivas trabaja como asistente administrativo en **«Distribuidora Cordillera»**, una empresa ficticia que distribuye abarrotes a almacenes de la zona. A fin de mes debe ordenar las cotizaciones que envió a sus clientes: crear la carpeta del mes, guardar cada cotización con un nombre claro y poder encontrarla en segundos cuando un cliente llame. Veamos cómo lo hace en Windows, paso a paso.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-qenmsddqa"
+          },
+          {
+            "id": "sojffjwxk",
+            "type": "processTile",
+            "data": {
+              "intro": {
+                "id": "jeepakiga",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "outro": {
+                "id": "ubspyeovf",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "elements": [
+                {
+                  "id": "idogfdjji",
+                  "media": null,
+                  "content": "### 1. Crear una carpeta\n\nAbre el **Explorador de archivos** y entra a **Documentos**. Haz clic derecho sobre un espacio vacío, elige **Nuevo > Carpeta**, escribe «Cotizaciones marzo» y presiona **Enter**.",
+                  "justify": null
+                },
+                {
+                  "id": "jbutjkidk",
+                  "media": null,
+                  "content": "### 2. Guardar un archivo\n\nEn el programa donde creaste la cotización, ve a **Archivo > Guardar como**, elige la carpeta **Cotizaciones marzo**, escribe el nombre «Cotizacion\\_cliente\\_Andes» y haz clic en **Guardar**.",
+                  "justify": null
+                },
+                {
+                  "id": "rsukvxula",
+                  "media": null,
+                  "content": "### 3. Cambiar el nombre\n\nSelecciona el archivo, presiona **F2** (o haz clic derecho y elige **Cambiar nombre**), escribe «Cotizacion\\_Andes\\_2026» y presiona **Enter**.",
+                  "justify": null
+                },
+                {
+                  "id": "sifppibfj",
+                  "media": null,
+                  "content": "### 4. Buscar un archivo\n\nEscribe parte del nombre (por ejemplo, «Andes») en el cuadro de búsqueda de la esquina superior derecha del Explorador, o en la búsqueda de la barra de tareas.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "row-sojffjwxk"
+          },
+          {
+            "id": "fxqojodua",
+            "type": "textTile",
+            "data": {
+              "text": "### Consejo\n\nUsa **nombres claros** que indiquen el contenido y la fecha, y evita símbolos especiales como / : * ? \" < > |. Así encontrarás cualquier archivo en segundos y evitarás confusiones.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-fxqojodua"
+          },
+          {
+            "id": "mgrxglrjs",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "hmmzhvdei",
+                  "text": "Abrir el Explorador de archivos y entrar a Documentos."
+                },
+                {
+                  "id": "xigleyvgc",
+                  "text": "Hacer clic derecho en un espacio vacío y elegir Nuevo > Carpeta."
+                },
+                {
+                  "id": "lubftokey",
+                  "text": "Escribir «Cotizaciones marzo» y presionar Enter."
+                },
+                {
+                  "id": "xudluygab",
+                  "text": "En el programa, ir a Archivo > Guardar como y elegir la carpeta «Cotizaciones marzo»."
+                },
+                {
+                  "id": "ovmrushak",
+                  "text": "Escribir «Cotizacion\\_cliente\\_Andes» y hacer clic en Guardar."
+                }
+              ],
+              "graded": true,
+              "feedback": "Casi. El orden correcto es: primero abre el Explorador y entra a Documentos; después crea la carpeta con clic derecho > Nuevo > Carpeta y nómbrala «Cotizaciones marzo»; luego, desde el programa, usa Archivo > Guardar como y elige esa carpeta; y finalmente escribe el nombre del archivo y haz clic en Guardar.",
+              "question": "### Práctica: ordena los pasos\n\nOrdena las acciones para crear la carpeta y guardar en ella la cotización de Tomás.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": false,
+              "feedbackWhenCorrect": "¡Muy bien! Primero creaste la carpeta y luego guardaste la cotización dentro de ella, tal como lo hace Tomás en «Distribuidora Cordillera»."
+            },
+            "rowId": "row-mgrxglrjs"
+          },
+          {
+            "id": "spjrgozck",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "iduldfpkf",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "center",
+              "fullWidth": false
+            },
+            "rowId": "row-spjrgozck"
+          }
+        ]
+      },
+      {
+        "id": "fc7fc99a-40fe-4bc6-9910-09b07c715b51",
+        "blocks": [
+          {
+            "id": "767ae1ac-ac3c-4626-9aab-f28fdb0d6827",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "3b66f56e-7c53-4202-9acf-be95666824f9",
+            "width": "lg"
+          },
+          {
+            "id": "f0164675-4345-4db8-a594-07a108cf16ac",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre los **dispositivos de entrada, salida y almacenamiento**, el **encendido y apagado seguro del computador**, el **sistema operativo**, los **elementos del escritorio** y la **navegación en el Explorador de Windows**.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "ea25c5d7-01e1-4980-9e50-359eeb713992"
+          },
+          {
+            "id": "e34982e8-f7fc-4b9a-a7a8-fcdaa4110355",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Fotografía de una persona concentrada frente a la pantalla de su computador en una oficina luminosa y ordenada.",
+                "source": "generated",
+                "imageId": "e34982e8-f7fc-4b9a-a7a8-fcdaa4110355:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "510f3de2-784b-493a-b151-c9711c976751",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "930be8d5-9aac-41a2-9ad5-9101ec0b0b15",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas de selección múltiple, ordenamiento y relación de conceptos. Cada pregunta está basada en situaciones prácticas del uso del computador.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "0f5db1fc-177b-42bd-803a-1572470ad5e0"
+          },
+          {
+            "id": "a60657f7-1d92-4bf5-a10b-ac43f7c7f70a",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "20ab2e6c-92f9-4d68-8575-e4179e38aaba"
+          }
+        ]
+      },
+      {
+        "id": "7e8ae1ea-d24d-485d-bf05-f52e196cc879",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "d8a44358-ecb7-4f39-8d85-7f8cb6b4e944",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f8f0f0\">Pregunta 1</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": {
+                "alias": "page"
+              },
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "7de8797f-7926-47a2-8e01-ebbefcc7418e"
+          },
+          {
+            "id": "59267ffc-b5d0-42c9-82dd-c56422b1f432",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "q1-a",
+                  "text": "Teclado",
+                  "correct": true,
+                  "feedback": "¡Correcto! El teclado es un dispositivo de entrada, permite introducir datos e instrucciones al computador."
+                },
+                {
+                  "id": "q1-b",
+                  "text": "Monitor",
+                  "correct": false,
+                  "feedback": "El monitor es un dispositivo de salida, ya que muestra los resultados del procesamiento."
+                },
+                {
+                  "id": "q1-c",
+                  "text": "Impresora",
+                  "correct": false,
+                  "feedback": "La impresora es un dispositivo de salida, entrega información en formato físico."
+                },
+                {
+                  "id": "q1-d",
+                  "text": "Altavoces",
+                  "correct": false,
+                  "feedback": "Los altavoces son dispositivos de salida, reproducen el audio procesado por el computador."
+                }
+              ],
+              "feedback": "Recuerda: los dispositivos de entrada permiten introducir datos al computador (teclado, ratón, micrófono).",
+              "question": "¿Cuál de los siguientes dispositivos es un dispositivo de **entrada**?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Muy bien! El teclado permite introducir datos e instrucciones al computador."
+            },
+            "rowId": "e39c95e2-938a-401a-b1c2-78fbd3cca34f"
+          }
+        ]
+      },
+      {
+        "id": "c171f2e3-7d1e-4393-9884-159faaca739b",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "23162c72-7277-444b-86bd-b3191d5095b3",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f8f0f0\">Pregunta 2</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": {
+                "alias": "page"
+              },
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "cd73fdc9-7893-4128-91d2-aa3ca021ccdc"
+          },
+          {
+            "id": "c3580ec0-ec5a-4303-8873-72ce63f44c91",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Guardar todos los archivos y cerrar los programas abiertos."
+                },
+                {
+                  "id": "r2",
+                  "text": "Hacer clic en el botón de Inicio en la esquina inferior izquierda."
+                },
+                {
+                  "id": "r3",
+                  "text": "Seleccionar el botón de Encendido/Apagado."
+                },
+                {
+                  "id": "r4",
+                  "text": "Hacer clic en la opción \"Apagar\"."
+                },
+                {
+                  "id": "r5",
+                  "text": "Esperar a que el equipo se apague completamente."
+                }
+              ],
+              "graded": true,
+              "feedback": "Recuerda: siempre guarda tu trabajo primero, luego usa el menú de Inicio para apagar el equipo de forma segura.",
+              "question": "Ordena los pasos para apagar el computador correctamente:",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Excelente! Seguir esta secuencia protege tus archivos y prolonga la vida del computador."
+            },
+            "rowId": "bd2420ec-f356-48c3-af1e-34765d6e8973"
+          }
+        ]
+      },
+      {
+        "id": "fcb44f9a-7257-4054-820b-2e6e91fb9055",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "af7cff96-b1fb-48eb-836f-b6b8509e0918",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f8f0f0\">Pregunta 3</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": {
+                "alias": "page"
+              },
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "0249caec-00e1-4562-bf39-b72d578f9534",
+            "width": "sm"
+          },
+          {
+            "id": "fc3da78f-2191-44e9-b6cc-41271a087731",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Dispositivo de entrada",
+                  "choice": "Teclado"
+                },
+                {
+                  "id": "m2",
+                  "match": "Dispositivo de salida",
+                  "choice": "Monitor"
+                },
+                {
+                  "id": "m3",
+                  "match": "Dispositivo de almacenamiento",
+                  "choice": "Pendrive (USB)"
+                },
+                {
+                  "id": "m4",
+                  "match": "Dispositivo de entrada",
+                  "choice": "Micrófono"
+                },
+                {
+                  "id": "m5",
+                  "match": "Dispositivo de salida",
+                  "choice": "Impresora"
+                }
+              ],
+              "title": "Relaciona cada dispositivo con su categoría correcta:",
+              "contributingToScore": true
+            },
+            "rowId": "13a1c797-932c-4a34-acd8-b30fc48654e3"
+          }
+        ]
+      },
+      {
+        "id": "de14b667-cd69-4ab1-84d3-2ecd3eb281d4",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "0e982c08-f631-4a3f-b10d-ae03b9e142dd",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f8f0f0\">Pregunta 4</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": {
+                "alias": "page"
+              },
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "655a17de-4d5f-48b0-b634-14c7eec971fd"
+          },
+          {
+            "id": "6aab6c57-8fb8-487c-a744-bf5878cc2fa9",
+            "type": "textTile",
+            "data": {
+              "text": "Lee cada elemento y arrástralo a la columna correcta: **Funciones del Sistema Operativo** o **Ejemplos de Sistemas Operativos**.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 700,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "xxbjxjrrp"
+          },
+          {
+            "id": "b26bc2b1-dc41-45ff-876d-6235b2560ded",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "s1",
+                      "content": "Administrar los archivos y carpetas del computador."
+                    },
+                    {
+                      "id": "s2",
+                      "content": "Permitir abrir, cerrar y usar programas."
+                    },
+                    {
+                      "id": "s3",
+                      "content": "Facilitar la interacción entre la persona usuaria y el equipo."
+                    }
+                  ],
+                  "content": "Funciones del Sistema Operativo"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "s4",
+                      "content": "Windows"
+                    },
+                    {
+                      "id": "s5",
+                      "content": "macOS"
+                    },
+                    {
+                      "id": "s6",
+                      "content": "Linux"
+                    }
+                  ],
+                  "content": "Ejemplos de Sistemas Operativos"
+                }
+              ]
+            },
+            "rowId": "c15a9004-dbe0-4497-8416-42a2a27da089",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "46a5522b-ad63-449c-989a-661362874797",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "752f5ecc-ff19-4876-97f1-2b480e05e3da",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f8f0f0\">Pregunta 5</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": {
+                "alias": "page"
+              },
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "7bf45042-33fa-452c-8a12-6a770bc6d6d4",
+            "width": "lg"
+          },
+          {
+            "id": "d40a31d8-c9cc-432a-8c32-294d3fb0b59e",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "q5-a",
+                  "text": "Mostrar los archivos y las carpetas de la ubicación seleccionada en el área central de la ventana.",
+                  "correct": false,
+                  "feedback": "Esa es la función de la Lista de archivos, el área central del Explorador de Windows."
+                },
+                {
+                  "id": "q5-b",
+                  "text": "Indicar en qué ubicación del computador nos encontramos mostrando la ruta de carpetas recorrida.",
+                  "correct": false,
+                  "feedback": "Esa es la función de la Barra de direcciones, que muestra la ruta como 'Este equipo > Documentos'."
+                },
+                {
+                  "id": "q5-c",
+                  "text": "Permitir moverse rápidamente por el computador desde el lado izquierdo de la ventana.",
+                  "correct": true,
+                  "feedback": "¡Correcto! El Panel de navegación se ubica a la izquierda y permite acceder rápidamente al escritorio, documentos, descargas y dispositivos conectados."
+                },
+                {
+                  "id": "q5-d",
+                  "text": "Contener las opciones para crear, copiar, pegar, organizar y eliminar archivos y carpetas.",
+                  "correct": false,
+                  "feedback": "Esa es la función de la Barra de herramientas, ubicada en la parte superior del Explorador."
+                }
+              ],
+              "feedback": "Recuerda: el Panel de navegación está en el lado izquierdo del Explorador y facilita el desplazamiento por el computador sin perderse.",
+              "question": "¿Cuál es la función del **Panel de navegación** en el Explorador de Windows?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Excelente! El Panel de navegación es tu guía rápida para moverte por todas las ubicaciones del computador."
+            },
+            "rowId": "73b21d46-7680-41df-a430-8028bb30613e"
+          }
+        ]
+      },
+      {
+        "id": "6ca65d00-6760-46fa-a067-43b8cfffeef2",
+        "blocks": [
+          {
+            "id": "606e68fe-cd75-484f-b592-644208ef83ec",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Ilustración de un trofeo dorado con una estrella y confeti de celebración.",
+                "source": "generated",
+                "imageId": "606e68fe-cd75-484f-b592-644208ef83ec:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "41c224c4-8303-421b-8110-865e487f1a02",
+            "height": 506
+          },
+          {
+            "id": "0ddf62b2-3eb1-4e0d-856b-83387d3a267e",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora identificas los dispositivos de entrada, salida y almacenamiento, sabes cómo encender y apagar el computador de forma segura, conoces el sistema operativo y sus funciones, sabes crear carpetas y guardar, renombrar y buscar archivos, y puedes navegar por el escritorio y el Explorador de Windows con confianza.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "1b88afaa-537d-4e92-8d7a-43a999108443"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "logo": null,
+      "logoStyle": "white-background",
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "logoAspectRatio": null,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": false,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

@@ -1,0 +1,1515 @@
+{
+  "lessonId": "cmliahuv2018nlg043m76rcge",
+  "title": "3.2 ¿Qué es la inteligencia artificial (IA)?",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmliahuv2018nlg043m76rcge",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "604a3973-2e16-4b0d-801b-e9bb32ad004b",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:27:27.395Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Hecho, solo en la Pregunta 1: las alternativas quedaron A) red de computadoras, B) cálculos matemáticos, C) la correcta acortada («Un campo de la informática que crea sistemas capaces de aprender.») y D) robots industriales. Cada una conserva su retroalimentación original, la correcta mantiene su «¡Correcto! La IA es un campo de la informática…» intacto.\n\nLa retroalimentación granular por alternativa y el orden aleatorio desactivado ya estaban configurados así, así que no hizo falta tocarlos. No cambié nada más de la lección ni publiqué."
+    ]
+  },
+  "lesson": {
+    "id": "cmliahuv2018nlg043m76rcge",
+    "title": "3.2 ¿Qué es la inteligencia artificial (IA)?",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "7a1eb54f-71b4-4e18-88e2-c5d7cee1e57c",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "b3cc2903-bcd8-4e45-a33c-af8ebfedac01",
+            "type": "textTile",
+            "data": {
+              "text": "## **Módulo 3: Internet básico e introducción a la IA**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "19e4bac1-b45d-4629-805f-a6bd95613739",
+            "width": "lg"
+          },
+          {
+            "id": "ec2b8a33-8d3a-46ef-bbfd-08a9b253f989",
+            "row": [
+              {
+                "id": "feb58925-85ef-47bb-89d3-2c8f3904f23c",
+                "type": "textTile",
+                "data": {
+                  "text": "## **¿Qué es la Inteligencia Artificial (IA)?**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.55
+              },
+              {
+                "id": "67b3d86c-af97-45d9-81e0-d7ecce2c3e8b",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Cerebro formado por circuitos de luz que representa la inteligencia artificial",
+                    "source": "generated",
+                    "imageId": "67b3d86c-af97-45d9-81e0-d7ecce2c3e8b:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F730d9812-2396-4d16-8975-1c123066f38b%2Fgenerated-image.webp",
+                    "aspectRatio": 0.9
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              }
+            ],
+            "width": "lg",
+            "height": 380
+          },
+          {
+            "id": "3bb11ca5-b625-459b-bb5c-8327d9079587",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "eb484e82-c759-4a19-91fc-bf43e71e419d",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "008a457e-2fe4-4f98-af04-15c6b4255cd5",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "6931f522-fff1-48da-88c8-ac5d33f807bc",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.65)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Un entorno de oficina moderno y profesional con una persona utilizando un ordenador portátil. En el fondo, de forma sutil, se aprecian iconos digitales y líneas de conexión que simbolizan el acceso a internet y a las herramientas digitales.",
+                "source": "generated",
+                "imageId": "6931f522-fff1-48da-88c8-ac5d33f807bc:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F45e337b5-b98b-43b0-b466-8bd19a0ddbf3%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "4e0d0871-8122-41ef-b640-f558f689a54b",
+            "width": "lg",
+            "height": 211
+          },
+          {
+            "id": "94c3b09c-3635-48eb-b92f-74f2c1362d8b",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección darás tus primeros pasos en el mundo de la **inteligencia artificial**, comprendiendo qué es, cómo funciona y cómo puedes aprovecharla en tu vida profesional.\n\nA lo largo de esta lección abordaremos los siguientes temas:\n\n- **Introducción a la Inteligencia Artificial en Internet:** Qué es la IA, cómo funciona y cuáles son sus tipos.\n- **¿Qué es ChatGPT y para qué se utiliza?:** Conocerás esta herramienta de IA generativa y sus principales aplicaciones.\n- **Uso básico de ChatGPT:** Aprenderás a interactuar con la herramienta usando prompts efectivos para obtener los mejores resultados.\n- **Uso responsable de la IA:** Descubrirás los principios éticos y prácticos para utilizar la IA de forma segura y consciente.\n\nTe invitamos a recorrer cada sección con atención, ya que los conocimientos que adquieras aquí te permitirán incorporar la inteligencia artificial como una herramienta poderosa en tu trabajo diario. ¿Comenzamos?",
+              "align": "start",
+              "justify": "left",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e670af82-141f-434b-98c1-0d1bdc321816",
+            "width": "lg"
+          },
+          {
+            "id": "d0542c35-5aa8-4b03-822f-b87df2d769f7",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "d0542c35-5aa8-4b03-822f-b87df2d769f7",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ec932e26-b22b-42ef-86d6-3b4b26ccf4df",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "1d461a48-51a0-4036-91c9-4bcf2c173e61",
+        "blocks": [
+          {
+            "id": "dea277af-0983-4841-9472-52c00f2850b1",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué es la Inteligencia Artificial (IA)?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "6299da73-b14f-4b19-9759-fe02a17adb2b",
+            "width": "lg"
+          },
+          {
+            "id": "0a62a096-37e0-4a78-8d4d-18ffde6a48cb",
+            "row": [
+              {
+                "id": "9e38a205-c30d-45ce-aec1-f1b0c45c67fb",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#000000\">La **inteligencia artificial** es un campo de la informática que busca crear sistemas capaces de realizar tareas que, normalmente, requieren de la **inteligencia humana**. Esto incluye actividades como reconocer nuestra voz, tomar decisiones, resolver problemas matemáticos o comprender el lenguaje natural.</span>",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "874fa5bc-3c62-4c5d-b40f-c704e2758932",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración digital de una cabeza humana formada por circuitos luminosos y manos robóticas que representa la inteligencia artificial",
+                    "source": "generated",
+                    "imageId": "874fa5bc-3c62-4c5d-b40f-c704e2758932:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F009eb2f7-c927-4239-b036-9e13d1ae7f44%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 337
+          },
+          {
+            "id": "672116a8-fa0a-41d2-8278-800a97096c80",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">En el contexto de Internet, la IA funciona como un **cerebro digital** que ha sido entrenado con cantidades masivas de información (libros, artículos, páginas web) para aprender patrones y ayudarnos de forma personalizada. Es importante distinguir dos tipos:</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e3be02c5-3c84-4822-95c4-dd473caeb33f"
+          },
+          {
+            "id": "e31242e5-8d3d-46ad-983b-fbc597646c5e",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "a0d6f855-11ec-4d50-b270-d63d4f8c7053",
+                  "back": "<span color=\"#00000\">Diseñada para tareas específicas, como los filtros de correo no deseado o los asistentes como Siri y Alexa</span>",
+                  "front": "**IA Débil**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "b9f7b5ff-c1d8-4f51-91bb-e99b0ec8c3eb",
+                  "back": "<span color=\"#00000\">Un concepto teórico de una máquina que podría pensar y aprender cualquier cosa como un humano; actualmente **no existe**</span>",
+                  "front": "**IA Fuerte**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "e33e3936-2d65-4146-a197-d511e6fd6847"
+          }
+        ]
+      },
+      {
+        "id": "b083c6cf-df53-4c8a-ad74-aa943a474dd2",
+        "blocks": [
+          {
+            "id": "5a8cf05d-7f3a-4a73-b132-7ef7fbb17302",
+            "type": "textTile",
+            "data": {
+              "text": "## **De la IA a la IA Generativa y ChatGPT**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "db6f8a8a-89e3-44db-b7fe-0aa604c47a72",
+            "width": "lg"
+          },
+          {
+            "id": "bfba9bfc-8d6c-4829-9d21-deb825c26c35",
+            "row": [
+              {
+                "id": "bdc327fa-7dbe-46e7-82da-dc22a33daaae",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"rgb(48, 48, 48)\">Aquí es donde la tecnología da un salto emocionante. Hasta hace poco, la IA servía principalmente para clasificar cosas (como decir si un correo era spam o no). Pero ahora tenemos la </span>**IA Generativa.**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "9714605d-f770-4bb2-a747-997eb06c1894",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración sobre la IA generativa y los asistentes de chat",
+                    "source": "generated",
+                    "imageId": "9714605d-f770-4bb2-a747-997eb06c1894:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fa7fb58fa-c1d4-47f1-9bdc-63b50cad5f1d%2Fgenerated-image.jpg",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 211
+          },
+          {
+            "id": "a6308aff-a505-421d-aad0-517466bd7100",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">A diferencia de la IA tradicional, la **generativa puede crear contenido nuevo**: textos, imágenes, códigos de programación o música, basándose en lo que ha aprendido de datos ya existentes.</span>\n\n<span color=\"#000000\">El ejemplo más famoso es **ChatGPT**, desarrollado por la empresa OpenAI. Es un modelo de lenguaje que utiliza una arquitectura llamada **Transformer.**</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "b4c7b5c3-d082-4e3b-8f31-6a9c482284fa"
+          },
+          {
+            "id": "ea8b20be-5210-4a33-9a01-a23c67cb437d",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "f58708e5-5ad5-4a6c-8c37-80091e533640",
+                  "back": "<span color=\"#000000\">sobre casi cualquier tema</span>",
+                  "front": "**Responder dudas**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "9f0f22c8-3dd2-4728-a018-340e320d5c87",
+                  "back": "<span color=\"#000000\">de correos, ensayos o cartas de presentación profesional</span>",
+                  "front": "**Ayudar en la redacción**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "e0741a7c-f68f-492b-9676-e96a51df749e",
+                  "back": "<span color=\"#000000\">como crear menús de cocina basados en lo que tienes en el refrigerador o planificar tus gastos mensuales</span>",
+                  "front": "**Organizar tareas**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "b5994604-b2ff-48bb-ab47-d18e6e2dc251",
+                  "back": "<span color=\"#000000\">entre diferentes idiomas de manera fluida</span>",
+                  "front": "**Traducir textos**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "d63326c6-e483-449e-b0cc-5ea09d280b90",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "b079f1ed-396d-4c51-8521-59d6421def92",
+        "blocks": [
+          {
+            "id": "7f77ed1b-fe6f-48f4-a3b5-0b1314d07da6",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f0eded\">Resumen </span>**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "a73c0bba-976c-442a-ad9d-00e637ee5d30"
+          },
+          {
+            "id": "a32b0296-1625-44b6-8537-cf6bc82e9510",
+            "type": "textTile",
+            "data": {
+              "text": "En el siguiente video encontrarás un resumen de los principales conceptos abordados en esta lección: qué es la inteligencia artificial, cómo funciona ChatGPT, cómo utilizarlo con prompts efectivos y de qué manera aplicar un uso responsable y ético de estas herramientas en tu vida profesional.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "1e7ad338-80b3-4e00-ac44-a749c555b184"
+          },
+          {
+            "id": "efea8005-a902-4dd5-a979-27868e975290",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://vimeo.com/1164361796?share=copy&fl=sv&fe=ci",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.777777777777778
+              }
+            },
+            "rowId": "320e3db8-ce40-432f-90e3-161b186428ff",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "62369377-14b5-473e-b654-d683602bf29d",
+        "blocks": [
+          {
+            "id": "0724b2bc-498b-4ef1-beaa-8faf64a65cb6",
+            "type": "textTile",
+            "data": {
+              "text": "## **Uso Básico de ChatGPT: ¿Cómo empezar?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "629565a3-75ac-4696-b5a8-2b5e542c4af1",
+            "width": "lg"
+          },
+          {
+            "id": "45822617-9c10-49f8-bfd6-f2f0500a9ec2",
+            "row": [
+              {
+                "id": "423199e3-7b06-46ee-bce2-6f647a0ba818",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#000000\">Ahora que comprendemos su naturaleza, pasemos a la acción. Para utilizar este sistema, no necesitas ser especialista en tecnología; solo necesitas saber comunicarte.</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "30456233-980f-46bf-a058-b72091266b89",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración de un cerebro de circuitos con el logotipo de OpenAI",
+                    "source": "generated",
+                    "imageId": "30456233-980f-46bf-a058-b72091266b89:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe6319328-3dbe-409c-aae2-32df7cfa4030%2Fgenerated-image.jpg",
+                    "aspectRatio": 1.78
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 211
+          },
+          {
+            "id": "2fdf8021-d93b-4588-afbd-4ecf50f27b7c",
+            "type": "accordionTile",
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "00f07b6c-3371-43fd-a362-26c4e52bbc5c",
+                  "image": null,
+                  "media": null,
+                  "header": "Acceso y Registro",
+                  "content": "<span color=\"#000000\">Lo primero es entrar al sitio oficial de **OpenAI** ([chat.openai.com](http://chat.openai.com)). Puedes crear una cuenta gratuita usando tu correo electrónico o vinculando directamente tus cuentas de Google o Microsoft para una conexión rápida. Existe una versión gratuita (actualmente basada en modelos como GPT-3.5 o 4o-mini) y una versión de pago (ChatGPT Plus) que ofrece mayor velocidad y funciones avanzadas.</span>",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "9cfa6d49-9aac-49f9-8970-be1bf8132833",
+                  "image": null,
+                  "media": null,
+                  "header": "La Interfaz del Chat",
+                  "content": "<span color=\"#000000\">Una vez dentro, verás una pantalla minimalista con dos elementos clave:</span>\n\n1. **Campo de entrada de texto:** Ubicado en la parte inferior, es donde escribes tus peticiones.\n\n 2. **Historial de conversaciones:** En el lateral izquierdo, el sistema guarda tus chats anteriores para que puedas retomarlos o renombrarlos más tarde.",
+                  "imageAlign": "start"
+                }
+              ]
+            },
+            "rowId": "2221aa7e-d2d4-487b-8750-638be48aac0d"
+          },
+          {
+            "id": "0987f876-9aaa-42d7-a14d-8b093fc42256",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "f42686bb-d4aa-4f99-9caf-51da9c5372e3"
+          },
+          {
+            "id": "68a082fc-b9cc-47cd-b2a5-363fa053b86e",
+            "type": "textTile",
+            "data": {
+              "text": "### **El Arte de Conversar: El Uso de Prompts**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "05a0154b-5688-4916-9de4-4a2968f60c69"
+          },
+          {
+            "id": "485e5343-57f6-4f83-9ab3-ca67a4f6567a",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">Para que la IA sea realmente útil, debemos aprender a hablarle. A la instrucción o pregunta que le damos se le llama **\"Prompt\"**. Un prompt vago da una respuesta vaga. Para ser efectivos, usaremos la siguiente formula.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "067bf22f-a170-4d45-99aa-1afd04ef6b46"
+          },
+          {
+            "id": "0c1135a8-1056-49a5-a161-08aaf725b954",
+            "type": "textTile",
+            "data": {
+              "text": "**Contexto + Información Específica + Propósito + Formato**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": {
+                "alias": "body"
+              }
+            },
+            "rowId": "8a5e1ed5-4a71-473f-a0be-34f274235a1e"
+          },
+          {
+            "id": "38208d0f-533e-4dc9-834a-87c58c9225b5",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#00000\">Para que veas cómo este \"cerebro digital\" puede facilitarte la vida hoy mismo, revisemos estos cinco casos de uso:</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e5d1a81f-314a-4331-b9af-2991ac51af3a"
+          },
+          {
+            "id": "43f23d6c-58a9-40ea-94c8-f0848165926c",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "937ced17-1dfb-4266-86cd-4c6c2a3a1571",
+                  "label": "Chef",
+                  "media": null,
+                  "content": "<span color=\"#00000\">Imagina que abres tu refrigerador y no sabes qué cocinar. Puedes tomarle una **fotografía al interior de tu refri** o simplemente listarle los ingredientes que tienes.</span>\n\n<span color=\"#00000\">***Ejemplo:*** \"Tengo pollo, calabacitas y un poco de queso (Información específica). Actúa como un chef (Contexto) y dame tres opciones de recetas nutritivas y rápidas (Propósito) presentadas en una lista de pasos (Formato)\". La IA es capaz incluso de detectar ingredientes en tu foto que tú no habías notado, como un poco de ajo o perejil en el fondo</span>"
+                },
+                {
+                  "id": "499a29fb-c33d-4965-8204-79178d60163c",
+                  "label": "Sommelier",
+                  "content": "<span color=\"#00000\">Si tienes una cena y quieres quedar bien, puedes pedirle recomendaciones de vinos basadas en tu ubicación y presupuesto.</span>\n\n<span color=\"#00000\">***Ejemplo:*** \"Voy a tener una carne asada (Contexto). Recomiéndame un vino tinto de sabor maderoso que pueda encontrar en la tienda X de mi ciudad (Información específica) y que cueste entre $10.000 y $20.0000 Pesos Chilenos (Propósito)</span>"
+                },
+                {
+                  "id": "e01de7cb-10b6-468a-a255-7800bbe4ef4c",
+                  "label": "Diseñador de Marcas",
+                  "content": "Si estás emprendiendo, ChatGPT es excelente para la **lluvia de ideas**.\n\n***Ejemplo:*** \"Tengo un negocio de búsqueda de calcetines perdidos (Información específica). Ayúdame a crear un nombre creativo y un eslogan divertido (Propósito)\". Así han nacido nombres ingeniosos como *\"Media Naranja\"* con el eslogan *\"Tu calcetín también merece encontrar a su media naranja\"*"
+                },
+                {
+                  "id": "20978aad-1332-4591-96f9-f225cf83c2b4",
+                  "label": "Asistente ",
+                  "content": "<span color=\"#00000\">Es ideal para redactar correos, currículums o cartas de presentación. Un truco avanzado es compartirle un enlace a tu perfil de LinkedIn o textos anteriores tuyos para que la IA **aprenda tu estilo de escritura** y la respuesta no suene genérica.</span>\n\nImagina que necesitas postularte a un empleo y no sabes cómo empezar tu carta. Un prompt efectivo sería:\n\n\"Actúa como especialista en recursos humanos (Contexto). Voy a postularme para el puesto de Diseñador Industrial en la empresa 'Apple' (Información específica). Basándote en mi experiencia previa en empresas de tecnología y con mi tono de voz profesional pero cercano, ayúdame a redactar una carta de presentación (Propósito) que no supere las 300 palabras y esté lista para ser enviada por correo electrónico (Formato)"
+                },
+                {
+                  "id": "6fde32e9-a367-4b42-a45e-a78b7c07bbcd",
+                  "label": "Finanzas ",
+                  "content": "<span color=\"#00000\">Puedes usarlo como un asistente contable gratuito.</span>\n\n<span color=\"#00000\">*Ejemplo:* \"Gano X cantidad y mis gastos son renta, comida y transporte (Información específica). Crea una **tabla mensual** que muestre qué porcentaje de mi sueldo se va a cada rubro y dame un plan de ahorro (Propósito)</span>"
+                }
+              ]
+            },
+            "rowId": "a8d2b65c-5c4f-4845-a7f0-cb3d0f30b393"
+          },
+          {
+            "id": "c70584c0-a5a1-423e-b0d3-1ffee3d3dba8",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#00000\">Como puedes ver, cuanto más uses la herramienta, más aprenderá de tus intereses y estilo de vida, adaptándose para ser cada vez más eficaz en sus respuestas. Por tanto, el límite es tu creatividad al momento de preguntar.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "2967a41b-d173-4fe5-a479-d0d0b83dee7b"
+          }
+        ]
+      },
+      {
+        "id": "736175c9-e2ab-4343-8110-98579849e4ff",
+        "blocks": [
+          {
+            "id": "95113a09-ede3-4b62-b150-03b7862d1bba",
+            "type": "textTile",
+            "data": {
+              "text": "## **Uso Responsable de la IA: Actuar con Sabiduría**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "da69a1bc-681c-4ac3-977d-857f661123d8",
+            "width": "lg"
+          },
+          {
+            "id": "77eb0233-7bba-4624-99ab-6b76eae9b6aa",
+            "row": [
+              {
+                "id": "11df4ba8-a2d6-40a8-b8b7-395d91cf9efc",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#000000\">Para avanzar en este recorrido de aprendizaje, es fundamental detenerse en un aspecto crítico: **la ética y la responsabilidad**. La inteligencia artificial no es una entidad infalible; es una herramienta poderosa que requiere de un criterio humano sólido para ser utilizada con éxito. Actuar con sabiduría implica comprender que, aunque la IA puede realizar tareas asombrosas, no posee principios morales, empatía ni sentido común.</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "f9866764-99c3-480e-af93-39f5afd85bef",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración sobre la ética y la responsabilidad en el uso de la IA",
+                    "source": "generated",
+                    "imageId": "f9866764-99c3-480e-af93-39f5afd85bef:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F156fa3d7-6e94-4afe-a335-281d818da7e0%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 337
+          },
+          {
+            "id": "c9b7a521-b0f0-4214-bd8b-1e8f754619b7",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">A continuación, exploraremos los pilares para un uso responsable:</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "50b0dfcd-7a4d-47dd-94c3-51ad485afe85"
+          },
+          {
+            "id": "99958bd0-1bda-4c0e-a730-f7252e07f942",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "980458f2-d938-4e0e-bf6f-2dbcb7a43d32"
+          },
+          {
+            "id": "802f4f05-935d-4f86-adf7-cee9d2d67d28",
+            "type": "textTile",
+            "data": {
+              "text": "### **1. El fenómeno de las \"Alucinaciones\"**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "2aaf2953-f004-4bfd-b303-f5f8a92d3b9a"
+          },
+          {
+            "id": "dac87a3e-faf0-4797-bbb0-ced4babf1ab7",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">Uno de los errores más comunes de la IA generativa son las llamadas **alucinaciones**. Este término se refiere a situaciones donde el sistema genera información que parece muy convincente y lógica, pero que es **totalmente falsa, inventada o inexistente.**</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "9de9bd4c-de68-4a70-b3db-2261a7b11623"
+          },
+          {
+            "id": "369cc887-8880-4852-bc0c-19b4403fe4c7",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "70edb93b-a317-4088-8068-7546cff3bdb6",
+                  "back": "<span color=\"#000000\">La IA puede inventar citas bibliográficas, estadísticas, fechas o incluso leyes que no existen en la realidad</span>",
+                  "front": "**El riesgo**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "0202328a-b1a7-47da-a090-de174cf1ade8",
+                  "back": "%%<span color=\"#000000\">Nunca tomes una respuesta de la IA como una verdad absoluta. Es obligatorio contrastar cualquier dato importante con **fuentes académicas y bibliográficas confiables** antes de utilizarlo.</span>%%",
+                  "front": "**La acción**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "2d20331f-31c9-4131-aa52-70d637c6f59d"
+          }
+        ]
+      },
+      {
+        "id": "938db6d8-58ee-45f8-9217-30f72a087bbc",
+        "blocks": [
+          {
+            "id": "3cd02de1-93e7-4c65-8c28-a9a54dd1b2c2",
+            "type": "textTile",
+            "data": {
+              "text": "## **Uso Responsable de la IA: Actuar con Sabiduría**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "71cf4d85-b48d-4076-b20e-d3f640c95620",
+            "width": "lg"
+          },
+          {
+            "id": "505ba92f-427c-42af-b3c1-d965422a1cbc",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "99a1f078-f160-4afe-90fc-659234b2fedf"
+          },
+          {
+            "id": "c0a0cf9f-fff2-47fb-bcd2-ae1df355c1fc",
+            "type": "textTile",
+            "data": {
+              "text": "### **2. Privacidad y Seguridad de Datos**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "dbd1e809-bd36-4b70-b3cd-c75ad8cd124b"
+          },
+          {
+            "id": "d560163b-c979-4965-86e7-54baa86efe4e",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">Es vital recordar que la mayoría de estas herramientas funcionan bajo un modelo de aprendizaje continuo. Esto significa que las conversaciones que mantienes pueden ser registradas y utilizadas por los desarrolladores para seguir entrenando al sistema.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "b0a92871-7f8d-455f-b2d0-6ab22031c9f3"
+          },
+          {
+            "id": "2e4751b4-af0c-41a3-9f44-2bd3e01ac266",
+            "type": "processTile",
+            "data": {
+              "intro": {
+                "id": "49d6c704-4826-4e16-ad2e-6f76e159a0f9",
+                "media": null,
+                "content": "##",
+                "justify": "center"
+              },
+              "outro": {
+                "id": "d157d046-bb87-4ecd-845e-88911f2ac01a",
+                "media": null,
+                "content": "##",
+                "justify": "center"
+              },
+              "elements": [
+                {
+                  "id": "f45a3032-abe3-4395-80a3-9f65a18995f1",
+                  "media": null,
+                  "content": "## **<span color=\"#fdf2f2\">La regla de oro:</span>**\n\n<span color=\"#fdf2f2\">No ingreses nunca **información personal, datos financieros, secretos comerciales** o cualquier contenido sensible. Una vez que la información entra en el chat, dejas de tener control total sobre ella</span>",
+                  "justify": "left"
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "5c039ff1-7307-44f6-91c5-140c3ae75726"
+          }
+        ]
+      },
+      {
+        "id": "ee66fd23-54e6-4789-86b1-ea771d4a39bf",
+        "blocks": [
+          {
+            "id": "683fc43e-5bfe-4933-bd42-94badcac0f0f",
+            "type": "textTile",
+            "data": {
+              "text": "## **Uso Responsable de la IA: Actuar con Sabiduría**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "bb105581-e0bb-445e-a066-6582365927e1",
+            "width": "lg"
+          },
+          {
+            "id": "0fad65eb-c732-40b6-ab64-f61e4e74e234",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "abc0770a-8be1-446d-b547-8b9dd4da5cde"
+          },
+          {
+            "id": "4f9f9bb2-f100-4010-b6d1-cef615362b6a",
+            "type": "textTile",
+            "data": {
+              "text": "### **3. Sesgos e Imprecisiones**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "45f340d6-1308-430c-b9a9-5a09dcc5d7ba"
+          },
+          {
+            "id": "fe5e67f5-d003-4235-b54f-b4d53ca05b61",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">La inteligencia artificial se entrena con volúmenes masivos de datos provenientes de Internet, los cuales reflejan los prejuicios de la sociedad humana.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "09063c2b-a13a-4d79-aa4f-50865e1b6eb9"
+          },
+          {
+            "id": "fc797c41-e2d3-47b6-aea5-72ee2b08e7e5",
+            "type": "timelineTile",
+            "data": {
+              "events": [
+                {
+                  "id": "8a450624-8212-4d47-90c6-ba98709849fe",
+                  "date": null,
+                  "media": null,
+                  "content": "### **<span color=\"#000000\">Sesgo Algorítmico:</span>**\n\n%%<span color=\"#000000\">La IA puede perpetuar **estereotipos de género, culturales o raciales** en sus respuestas</span>%%",
+                  "alignment": "center"
+                },
+                {
+                  "id": "d65717e7-eff5-4eb8-8ce1-2792a8c2bb2a",
+                  "date": null,
+                  "media": null,
+                  "content": "### **<span color=\"#000000\">Conocimiento limitado</span>**\n\n%%<span color=\"#000000\">Muchas versiones gratuitas, como ChatGPT-3.5, tienen una fecha de corte de conocimiento (enero de 2022). Esto significa que no están conectadas a Internet en tiempo real y desconocen eventos ocurridos después de esa fecha</span>%%",
+                  "alignment": null
+                }
+              ],
+              "cyclical": false,
+              "alignment": "center",
+              "showDates": true
+            },
+            "rowId": "daa08a57-8594-4a4a-9d0b-ce0a94a962e3",
+            "height": 422
+          }
+        ]
+      },
+      {
+        "id": "8a66f4e7-c52a-4eca-9933-4b259c38af75",
+        "blocks": [
+          {
+            "id": "0d5f92d6-09c7-4bfe-9511-4a0c9e65e206",
+            "type": "textTile",
+            "data": {
+              "text": "## **Uso Responsable de la IA: Actuar con Sabiduría**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "166ef1a3-781d-4da5-929a-c5bd6f4757c6",
+            "width": "lg"
+          },
+          {
+            "id": "5b8b7d16-c6cc-4af2-aeda-38f2fc05004c",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "f2addc37-6ee1-4040-8931-f50a43bf6bb9"
+          },
+          {
+            "id": "ee252698-0d37-43b5-8b31-c08aab7e7946",
+            "type": "textTile",
+            "data": {
+              "text": "### **4. Integridad Académica y Profesional**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "8a9c313a-532b-4781-8a00-d35aca2074da"
+          },
+          {
+            "id": "0b001995-1bcd-497e-8d61-274c06710e2f",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">El uso de la IA debe potenciar tu trabajo, no reemplazar tu pensamiento original. Presentar un texto generado íntegramente por IA como si fuera de autoría propia se considera **deshonestidad académica o plagio.**</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "59242736-ab0c-4e31-8cf2-7f3294ce213f"
+          },
+          {
+            "id": "cae89183-e699-4004-a36e-87a23dd95995",
+            "type": "accordionTile",
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "3df227ab-3ade-4406-b7a4-9b09df4445f5",
+                  "image": null,
+                  "media": null,
+                  "header": " Transparencia",
+                  "content": "<span color=\"#000000\">Si utilizas la IA para estructurar un informe o generar ideas, lo correcto es declarar su uso. Se recomienda citar la herramienta como una consulta a un algoritmo, detallando qué partes fueron asistidas por la tecnología</span>",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "160177f6-e0d9-44c2-a7eb-8eff126358ae",
+                  "image": null,
+                  "media": null,
+                  "header": "Pensamiento Crítico",
+                  "content": "<span color=\"#000000\">La IA puede ayudarte a vencer el \"bloqueo del escritor\" o resumir documentos largos, pero la decisión final, la revisión de estilo y la validación de la calidad siempre deben ser **responsabilidad tuya.**</span>",
+                  "imageAlign": "start"
+                }
+              ]
+            },
+            "rowId": "28d66457-5fdb-4edc-ab88-219436ab8d1e"
+          },
+          {
+            "id": "bb911364-fa04-4fc9-8d85-c10fdd42c74a",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">Como puedes ver la sabiduría en la era digital no consiste en saber usar todas las herramientas, sino en saber **cuándo y cómo confiar en ellas**. Utiliza la inteligencia artificial como un aliado estratégico o un asistente creativo, manteniendo siempre una postura crítica y vigilante. El futuro del aprendizaje no está en que la máquina piense por nosotros, sino en cómo nosotros usamos la máquina para llegar más lejos.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "c693b9e0-2cb9-45de-85a9-f3174d188fd3"
+          }
+        ]
+      },
+      {
+        "id": "9a9e38b8-18ea-4b54-9bd5-0cd37999938b",
+        "blocks": [
+          {
+            "id": "19b47f3d-f998-4d3e-8717-d6712926f19e",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "1f56642a-a8dd-4398-8ae9-619533d25b9b"
+          },
+          {
+            "id": "1e14841d-bdee-4177-96be-d751d5098554",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre la **inteligencia artificial en Internet**, **qué es ChatGPT y para qué se utiliza**, el uso de **prompts efectivos** y los principios de **uso responsable y ético de la IA**.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "fd66585e-dd77-4de1-b903-160cc3767645"
+          },
+          {
+            "id": "0d034787-0fb7-46a1-8cc5-0a82618d586f",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona concentrada frente a la pantalla en una oficina luminosa",
+                "source": "generated",
+                "imageId": "0d034787-0fb7-46a1-8cc5-0a82618d586f:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "da2c498c-43aa-47e6-ab46-70d3d39e375b",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "71bec47e-4275-4775-a598-1ad9f14c6c7d",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas basadas en los contenidos de la lección. Cada pregunta refleja situaciones prácticas del uso de la inteligencia artificial en el ámbito profesional.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos de la lección si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "7cc66e8f-6b03-43e4-8162-a4f6e26b8a89"
+          },
+          {
+            "id": "0e1495be-b016-4abc-a3af-70ce54e5d082",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "dab4a307-b2b3-4c48-928b-2d6a11c2cd61"
+          }
+        ]
+      },
+      {
+        "id": "840ace3e-22f8-4137-89f3-c69adf353d39",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "98571b02-5df6-4c40-a3a0-46f688c75198",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "70447c0a-adea-42fc-b6a8-dfbe281fb106"
+          },
+          {
+            "id": "07e5dfb4-6b9f-4065-be65-b987e8c22ec7",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "opt1c",
+                  "text": "Una red de computadoras conectadas a Internet para compartir información.",
+                  "correct": false,
+                  "feedback": "Incorrecto. Eso describe Internet, no la inteligencia artificial. La IA es un campo de la informática enfocado en simular inteligencia humana."
+                },
+                {
+                  "id": "opt1b",
+                  "text": "Un programa que solo puede realizar cálculos matemáticos simples y rápidos.",
+                  "correct": false,
+                  "feedback": "Incorrecto. Los programas de cálculo siguen reglas fijas; la IA va más allá, porque aprende de los datos para reconocer patrones, comprender lenguaje y tomar decisiones."
+                },
+                {
+                  "id": "opt1a",
+                  "text": "Un campo de la informática que crea sistemas capaces de aprender.",
+                  "correct": true,
+                  "feedback": "¡Correcto! La IA es un campo de la informática que crea sistemas capaces de aprender y resolver tareas, como el razonamiento, la comprensión del lenguaje y la toma de decisiones."
+                },
+                {
+                  "id": "opt1d",
+                  "text": "Un sistema exclusivo para los robots industriales que trabajan en fábricas.",
+                  "correct": false,
+                  "feedback": "Incorrecto. Aunque la IA se aplica en robótica, su alcance es mucho más amplio e incluye asistentes virtuales, generación de texto, traducción y más."
+                }
+              ],
+              "question": "¿Cuál de las siguientes opciones describe mejor qué es la inteligencia artificial?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Muy bien! Comprendes el concepto central de la inteligencia artificial."
+            },
+            "rowId": "e9d3a413-6428-4d8c-805e-e772fad21894"
+          }
+        ]
+      },
+      {
+        "id": "54489e2c-edcd-4245-86ad-47911e1cdbf8",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "a85b962e-20d9-432f-9423-9e0abf895dfa",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "a59170a0-9272-4f4a-8a64-39d9927cb43b"
+          },
+          {
+            "id": "2988f9e3-2e47-403d-a6bf-38f866a88b29",
+            "type": "shortAnswerTile",
+            "data": {
+              "answer": "Un prompt es la instrucción o pregunta que le damos a ChatGPT. Formularlo de forma clara y específica es importante porque una instrucción vaga genera respuestas imprecisas, mientras que un prompt detallado produce resultados más útiles y relevantes.",
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "fb1ce8b4-efa6-4c2c-b41f-4037a536af40",
+                  "grade": "partial",
+                  "answer": "Un prompt es lo que le escribes a ChatGPT. Si es claro, la respuesta es mejor.",
+                  "feedback": "Respuesta parcialmente correcta. Mencionas lo esencial, pero podrías explicar por qué la claridad mejora la calidad de la respuesta."
+                },
+                {
+                  "id": "6bb36285-cf2f-488d-8f7a-e7dd695abfa1",
+                  "grade": "correct",
+                  "answer": "El prompt es la instrucción que das a ChatGPT. Debe ser específico e incluir contexto, información e intención para que la IA entienda exactamente qué necesitas y genere una respuesta útil y precisa.",
+                  "feedback": "Excelente respuesta. Describes con claridad qué es un prompt y la importancia de estructurarlo bien."
+                },
+                {
+                  "id": "c43a0ba8-1052-40ae-aa4e-3a70f2419828",
+                  "grade": "incorrect",
+                  "answer": "Es un mensaje para hablar con la IA.",
+                  "feedback": "Respuesta incompleta. Falta explicar por qué es importante que el prompt sea claro y específico."
+                }
+              ],
+              "question": "Escribe con tus propias palabras: ¿para qué sirve un \"prompt\" al usar ChatGPT y por qué es importante formularlo de manera clara y específica?",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "La persona participante debe mencionar que un prompt es la instrucción o pregunta que se le da a ChatGPT, y que mientras más específico y claro sea, mejores y más útiles serán las respuestas obtenidas."
+            },
+            "rowId": "7fac5325-2f4e-48d5-b2b3-78a3b4b04f04"
+          }
+        ]
+      },
+      {
+        "id": "4de45eda-3c32-4067-a41f-4510664f3fa9",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "d09a16a1-0a09-4e46-8d8f-13c85225ef33",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d364ae9e-3501-4e11-b030-850c5acd39f7",
+            "width": "sm"
+          },
+          {
+            "id": "2ce72c8a-e65c-4321-822d-fa9673722f6a",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Diseñada para tareas específicas como filtros de spam o asistentes virtuales.",
+                  "choice": "IA Débil"
+                },
+                {
+                  "id": "m2",
+                  "match": "Capaz de crear contenido nuevo como textos, imágenes o código a partir de datos aprendidos.",
+                  "choice": "IA Generativa"
+                },
+                {
+                  "id": "m3",
+                  "match": "Cuando la IA genera información que parece convincente pero es falsa o inventada.",
+                  "choice": "Alucinación de la IA"
+                },
+                {
+                  "id": "m4",
+                  "match": "Modelo de lenguaje desarrollado por OpenAI que usa arquitectura Transformer para interactuar en lenguaje natural.",
+                  "choice": "ChatGPT"
+                },
+                {
+                  "id": "m5",
+                  "match": "Instrucción o pregunta que le damos a la IA para obtener una respuesta.",
+                  "choice": "Prompt"
+                }
+              ],
+              "title": "Une cada concepto con su descripción correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "8971ea17-a2e2-417c-9832-45aa8d8bfcc1"
+          }
+        ]
+      },
+      {
+        "id": "010578f4-55db-4514-b911-321ea5e36a79",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "3905a778-d6a2-4a07-b19e-4b93d74b178e",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "7f71749c-b69b-47dc-a8e1-f8ab2545ebb7"
+          },
+          {
+            "id": "81017ba6-e858-4b21-8327-fe44e325977e",
+            "type": "textTile",
+            "data": {
+              "text": "Clasifica cada acción en la categoría correcta: **Uso responsable de la IA** o **Uso irresponsable de la IA**.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "5368c9da-94ee-471d-a087-bde7b9b1c69b"
+          },
+          {
+            "id": "d236abcf-3b06-41da-a750-4977c81fac50",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "item1",
+                      "content": "Verificar los datos generados por la IA con fuentes confiables antes de usarlos."
+                    },
+                    {
+                      "id": "item2",
+                      "content": "Declarar cuando un informe fue asistido por inteligencia artificial."
+                    },
+                    {
+                      "id": "item3",
+                      "content": "No compartir información confidencial de la empresa en herramientas de IA públicas."
+                    }
+                  ],
+                  "content": "Uso responsable de la IA"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "item4",
+                      "content": "Presentar un texto generado íntegramente por IA como si fuera de autoría propia."
+                    },
+                    {
+                      "id": "item5",
+                      "content": "Ingresar datos financieros sensibles en el chat de ChatGPT."
+                    },
+                    {
+                      "id": "item6",
+                      "content": "Aceptar como verdad absoluta todas las respuestas de la IA sin revisarlas."
+                    }
+                  ],
+                  "content": "Uso irresponsable de la IA"
+                }
+              ]
+            },
+            "rowId": "b8a382cf-0cd6-4df8-befd-c940178a7d9f"
+          }
+        ]
+      },
+      {
+        "id": "5867e069-0cc4-4231-b740-9ef21315e521",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "242ca3ca-c15c-4ab1-8f98-0e1ab7b8f6de",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "42a29f2b-6bf9-4ce8-95ed-226359fec3c4"
+          },
+          {
+            "id": "a095a8cd-c39a-4291-8827-35483f784f82",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Definir el contexto: ¿quién soy y en qué situación estoy?"
+                },
+                {
+                  "id": "r2",
+                  "text": "Agregar la información específica necesaria para la tarea."
+                },
+                {
+                  "id": "r3",
+                  "text": "Indicar el propósito: ¿qué quiero lograr con la respuesta?"
+                },
+                {
+                  "id": "r4",
+                  "text": "Especificar el formato deseado para la respuesta (lista, tabla, párrafo, etc.)."
+                }
+              ],
+              "graded": true,
+              "feedback": "El orden correcto sigue la fórmula: Contexto → Información específica → Propósito → Formato. Comenzar con el contexto le da a la IA el marco necesario para entender la situación antes de recibir los detalles y el objetivo.",
+              "question": "Ordena los siguientes pasos para crear un prompt efectivo en ChatGPT, desde el primero al último.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Excelente! Dominas la fórmula para construir prompts efectivos: Contexto + Información específica + Propósito + Formato."
+            },
+            "rowId": "0b568d22-9f88-4ecf-ad54-2e6e9e018032"
+          }
+        ]
+      },
+      {
+        "id": "084bcfee-faaf-4ec6-b1e2-adedfc398b2c",
+        "blocks": [
+          {
+            "id": "95c32197-6908-4b8c-b418-cde42b91e49a",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con confeti de celebración",
+                "source": "generated",
+                "imageId": "95c32197-6908-4b8c-b418-cde42b91e49a:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "5dabe06e-c52a-4651-9156-1ad25b12b9e5",
+            "height": 506
+          },
+          {
+            "id": "1ac6f438-67ed-4bde-bd47-36c48b5a88f7",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora comprendes qué es la inteligencia artificial, cómo usar ChatGPT con prompts efectivos y cómo aplicarla de forma responsable y ética en tu vida profesional.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "17d0ebb1-43b5-47f5-97aa-b993b1c829af"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "logo": null,
+      "logoStyle": "white-background",
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "logoAspectRatio": null,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": false,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

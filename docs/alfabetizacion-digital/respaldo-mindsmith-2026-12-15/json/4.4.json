@@ -1,0 +1,2745 @@
+{
+  "lessonId": "cmxh456l4000002nm06trdrot",
+  "title": "4.4 Reenviar un mensaje y Calendario",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmxh456l4000002nm06trdrot",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "1a828d29-0758-4fbc-9e98-7e6ccad5ac89",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:35:14.121Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo, los seis ajustes quedaron aplicados y verifiqué el resultado:\n\n1. **Pantalla 7**: título y encabezado ahora dicen «¿Cuándo reenviar y cuándo no?» (cambié también el encabezado visible dentro de la pantalla para que coincida), y el acordeón dice «Sí reenviar: escalar a la jefatura».\n2. **Pantalla 8**: en la tabla, el correo original ahora dice «**Para:** Carmen Araya (carmen.araya@cordillera.cl)» y «**Asunto:** Hoja de ruta semana 12». Agregué la nota sobre **RV:** / **FW:** debajo de la tabla.\n3. **Pantalla 15**: pestañas Aceptar y Provisional con las redacciones pedidas.\n4. **Pantalla 17**: texto inicial con «en horarios en que ya tienes compromisos», acordeón «¿Cómo comparto mi calendario?» ahora con los 5 pasos numerados, «La otra persona puede agregar…» y el carrusel con «sin preguntar persona por persona cuándo tienen tiempo libre».\n5. **Pantalla 16**: «llamadas rápidas o conversaciones breves con tu equipo».\n6. **Pantalla 13**: «en el campo de personas invitadas».\n\nConfirmaciones: la lección sigue con **25 pantallas** (no agregué ni borré pantallas, solo el bloque de nota en la 8) y la **Pregunta 1 (pantalla 20)** mantiene «Reenviar» como la **tercera alternativa (C), marcada como correcta**. El control de calidad no arrojó errores nuevos; las únicas advertencias son de contraste en fichas que ya existían antes. No publiqué nada."
+    ]
+  },
+  "lesson": {
+    "id": "cmxh456l4000002nm06trdrot",
+    "title": "4.4 Reenviar un mensaje y Calendario",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "pixkeiion",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "aoqeenpbz",
+            "type": "textTile",
+            "data": {
+              "text": "## **Módulo 4: Correo electrónico y organización de agenda**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "dmsqctinr",
+            "width": "lg"
+          },
+          {
+            "id": "ntwwtifft",
+            "row": [
+              {
+                "id": "oxlfjvsjm",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Reenviar un mensaje y Calendario**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "hayibrzgj",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona en una oficina revisando el correo de Outlook en el computador",
+                    "source": "generated",
+                    "imageId": "hayibrzgj:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/dae01ec1-dc8c-48e0-8b3e-72920850744a/generated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 422
+          },
+          {
+            "id": "gyfjhuotw",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "vvqyxtclp",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "yhgdyugph",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "sftgomsnr",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.78)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Ilustración de herramientas digitales de trabajo en pantalla",
+                "source": "generated",
+                "imageId": "sftgomsnr:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/e8e1547b-24d1-44dc-913d-c3c88f46385d/generated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "vumnziuvk",
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "qluggsucd",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás a utilizar dos herramientas clave de **Microsoft Outlook** para comunicarte y organizarte en tu trabajo diario.\n\n**Reenviar un mensaje:**\n\n- Qué significa reenviar y en qué se diferencia de responder\n- Cómo reenviar un correo paso a paso\n- Cuándo es correcto reenviar y cuándo no\n- Cómo agregar una nota antes de reenviar\n\n**Calendario de Outlook:**\n\n- Qué es el Calendario y cómo cambiar sus vistas\n- Cómo crear eventos y configurar recordatorios\n- Cómo invitar a personas a una reunión\n- Cómo responder a una invitación desde el calendario\n- Cómo compartir tu calendario\n\nRevisa cada sección con atención. Los temas están diseñados para que puedas aplicarlos desde el primer día en tu trabajo.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "vayhpxgmy",
+            "width": "lg"
+          },
+          {
+            "id": "zoycvvxwq",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+                  "label": "¡Comencemos!",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "mnkpvhihj",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "xpmisjmbm",
+        "title": "Una mañana en Distribuidora Cordillera",
+        "blocks": [
+          {
+            "id": "ghlifylra",
+            "type": "textTile",
+            "data": {
+              "text": "### **Una mañana en Distribuidora Cordillera**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "row-ghlifylra"
+          },
+          {
+            "id": "row-tpcdajods",
+            "row": [
+              {
+                "id": "tpcdajods",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona mayor trabajando en un computador de oficina con el correo de Outlook en pantalla",
+                    "source": "generated",
+                    "imageId": "tpcdajods:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F498b722e-7ce7-4e9c-a607-8c5140e6cb8f%2Fgenerated-image.png",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "fbeqkytub",
+                "type": "textTile",
+                "data": {
+                  "text": "Carmen Araya es secretaria de gerencia de **Distribuidora Cordillera**. En la mañana recibe un correo de Hernán Pizarro, de la **jefatura de administración**, con la hoja de ruta de reparto adjunta: el archivo **Hoja\\_de\\_ruta\\_semana\\_12.xlsx**.\n\nMatías Leiva, operario de reparto recién ingresado, no estaba en ese correo, pero necesita esa hoja de ruta. Carmen lo reenvía a Matías con una **nota breve**, sin borrar el adjunto.\n\nDespués, Carmen agenda en el **Calendario de Outlook** una **reunión de equipo** para el jueves a las 9:00, de 30 minutos, en la sala de reuniones. Invita a Matías Leiva, Rosa Quispe y Tomás Rivas, y configura un **recordatorio de 15 minutos**.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "height": 450
+          },
+          {
+            "id": "uyvxwtmdj",
+            "type": "noteTile",
+            "data": {
+              "content": "**En esta lección aprenderás a hacer lo mismo que Carmen.**"
+            },
+            "rowId": "row-uyvxwtmdj"
+          },
+          {
+            "id": "dfdxazbgh",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "cwheyqnzf",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "row-dfdxazbgh"
+          }
+        ]
+      },
+      {
+        "id": "zixbeqctx",
+        "title": "¿Qué es reenviar un correo?",
+        "blocks": [
+          {
+            "id": "gzltfazds",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué es reenviar un correo?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "wiukhzedo",
+            "width": "lg"
+          },
+          {
+            "id": "djpshsevq",
+            "type": "textTile",
+            "data": {
+              "text": "**Reenviar** un correo significa tomar un mensaje que ya recibiste y enviárselo a otra persona que no estaba incluida originalmente. La persona que recibe el correo obtiene el contenido completo del mensaje original, incluyendo los archivos adjuntos, si los hay.\n\nEs una herramienta muy útil para **compartir información relevante** con personas de tu equipo o con la jefatura, sin tener que escribir el mismo mensaje desde cero.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "jxuwjxyoq",
+            "width": "lg"
+          },
+          {
+            "id": "foyilaolv",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "shsfjglqo"
+          },
+          {
+            "id": "zkyedxirt",
+            "type": "textTile",
+            "data": {
+              "text": "### **¿Para qué se usa reenviar?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "nogbxwwpe",
+            "width": "lg"
+          },
+          {
+            "id": "mksziowjb",
+            "row": [
+              {
+                "id": "hccyowxxx",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona explicando un correo en el computador a otra persona en la oficina",
+                    "source": "generated",
+                    "imageId": "hccyowxxx:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/e10919ef-3f47-4bff-a3ff-74b518dfcd73/generated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "sskdfdqgg",
+                "type": "listTile",
+                "data": {
+                  "mode": "Staircase",
+                  "items": [
+                    {
+                      "id": "ftozpuccn",
+                      "text": "Compartir una información que recibiste con alguien de tu equipo"
+                    },
+                    {
+                      "id": "bjagvupvh",
+                      "text": "Escalar un correo a la jefatura"
+                    },
+                    {
+                      "id": "xpxznrzuf",
+                      "text": "Enviar una instrucción o comunicado a personas que no la recibieron"
+                    },
+                    {
+                      "id": "ubcgsbswi",
+                      "text": "Compartir documentos adjuntos sin volver a adjuntarlos manualmente"
+                    },
+                    {
+                      "id": "gaktbqpyi",
+                      "text": "Dar continuidad a una conversación con una persona nueva"
+                    }
+                  ],
+                  "columns": "1"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 422
+          },
+          {
+            "id": "rhttdxqsf",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-zix",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "rfddzwgos"
+          }
+        ]
+      },
+      {
+        "id": "ulgwysydt",
+        "title": "Responder vs. Reenviar: ¿cuál usar?",
+        "blocks": [
+          {
+            "id": "xhzxwrqvk",
+            "type": "textTile",
+            "data": {
+              "text": "## **Responder vs. Reenviar: ¿cuál usar?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "qntbluilf",
+            "width": "lg"
+          },
+          {
+            "id": "yvhzmeamo",
+            "type": "textTile",
+            "data": {
+              "text": "Muchas personas confunden estas dos opciones. Aunque parecen similares, tienen propósitos muy distintos. Conocer la diferencia te ayudará a comunicarte con mayor precisión y profesionalismo.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "onjjgukyo",
+            "width": "lg"
+          },
+          {
+            "id": "yzknytnuh",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "tab-responder",
+                  "label": "Responder",
+                  "media": null,
+                  "content": "### ¿Qué hace Responder?\n\nAl hacer clic en **Responder**, el correo se dirige automáticamente a quien te escribió.\n\n**Cuándo usarlo:**\n\n- Cuando quieres contestar una pregunta que te hicieron\n- Cuando necesitas confirmar que recibiste la información\n- Cuando debes dar seguimiento a una conversación existente\n\n**Ejemplo:** La jefatura te pregunta el estado de un informe → usas Responder para contestar directamente.\n\n**Importante:** Al responder, el campo **Para** viene lleno con el remitente y los **archivos adjuntos no se envían**. El asunto cambia a **RE:**."
+                },
+                {
+                  "id": "tab-reenviar",
+                  "label": "Reenviar",
+                  "media": null,
+                  "content": "### ¿Qué hace Reenviar?\n\nAl hacer clic en **Reenviar**, el correo se prepara para enviarse a una persona nueva que tú eliges, alguien que no recibió el mensaje originalmente.\n\n**Cuándo usarlo:**\n\n- Cuando recibes una información que otra persona del equipo necesita saber\n- Cuando debes escalar un correo a otra área o a la jefatura\n- Cuando quieres compartir un adjunto que ya venía en el correo\n\n**Ejemplo:** Recibes una instrucción de gerencia que debes transmitir a tu equipo → usas Reenviar.\n\n**Importante:** El asunto cambia a **RV:** o **FW:**, el campo **Para queda vacío** para que escribas a la persona nueva y los **archivos adjuntos se conservan**."
+                },
+                {
+                  "id": "tab-diferencias",
+                  "label": "Diferencias Clave",
+                  "media": null,
+                  "content": "### Comparación rápida\n\n**¿A quién llega?**\n\n- Responder → quien te escribió\n- Reenviar → una persona nueva que tú eliges\n\n**Campo Para**\n\n- Responder → viene lleno con el remitente\n- Reenviar → queda vacío para que escribas a la persona nueva\n\n**Adjuntos**\n\n- Responder → NO se envían\n- Reenviar → SÍ se conservan\n\n**Asunto**\n\n- Responder → agrega **RE:** al inicio\n- Reenviar → agrega **RV:** o **FW:** al inicio"
+                }
+              ]
+            },
+            "rowId": "zxnumzwin"
+          },
+          {
+            "id": "mjbofcvoo",
+            "type": "noteTile",
+            "data": {
+              "content": "**Regla práctica:** Si la persona ya está en la conversación → usa **Responder**. Si es alguien nuevo que necesita ver el correo → usa **Reenviar**."
+            },
+            "rowId": "hkzwgbojm"
+          },
+          {
+            "id": "yfuyphqre",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-ulg",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "mympuulsk"
+          }
+        ]
+      },
+      {
+        "id": "cruizvikl",
+        "title": "Cómo reenviar un correo paso a paso",
+        "blocks": [
+          {
+            "id": "gekwyildj",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo reenviar un correo paso a paso**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "msepwvajt",
+            "width": "full"
+          },
+          {
+            "id": "wicuzvwfq",
+            "type": "textTile",
+            "data": {
+              "text": "Reenviar un correo en Outlook es un proceso sencillo. Sigue estos pasos y lo harás correctamente desde la primera vez.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "ohovvnpbz",
+            "width": "full"
+          },
+          {
+            "id": "mkxzhvtjv",
+            "type": "customTile",
+            "data": {
+              "file": {
+                "source": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/df0ee581-4e2c-46ed-8023-ae5b4000659f/custom-code-tiles/c98ba895-99a1-4f97-a1c7-2766746414c4/processed/reenviar-correo.html",
+                "fileName": "reenviar-correo.html",
+                "fileSize": 47441
+              },
+              "autoHeight": false,
+              "requireCompletion": false
+            },
+            "rowId": "clbdsbacw",
+            "height": 844
+          },
+          {
+            "id": "jtxwgunws",
+            "type": "textTile",
+            "data": {
+              "text": "Resumen:",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "remxvexcs"
+          },
+          {
+            "id": "javhvncaf",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "paso-renv-1",
+                  "back": "%%En tu **Bandeja de Entrada**, haz clic sobre el correo que deseas reenviar.%%\n\n%%El contenido del mensaje aparecerá en el **Panel de Lectura**.%%",
+                  "front": "%%**Paso 1**%%\n\n%%**Selecciona el correo**%%\n\n%%¿Qué hago primero para reenviar un mensaje?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "paso-renv-2",
+                  "back": "%%En la barra de herramientas superior, busca el botón **Reenviar** (ícono de flecha hacia adelante).%%\n\n%%Atajo de teclado: **Ctrl + F**%%",
+                  "front": "%%**Paso 2**%%\n\n%%**Haz clic en Reenviar**%%\n\n%%¿Dónde encuentro el botón para reenviar?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "paso-renv-3",
+                  "back": "%%En el campo **Para:**, escribe el nombre o correo de la persona o personas que deben recibir el mensaje.%%\n\n%%Puedes agregar varias direcciones separadas por punto y coma (;) o usar **CC** para quien solo debe estar informado.%%",
+                  "front": "%%**Escribe quién lo recibirá**%%\n\n%%¿A quién le envío el correo reenviado?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "paso-renv-4",
+                  "back": "%%Antes del mensaje original, escribe una nota corta que explique **por qué reenvías el correo**.%%\n\n%%Esto le da contexto a la persona que recibe y demuestra profesionalismo. Es opcional pero muy recomendado.%%",
+                  "front": "%%**Paso 4**%%\n\n%%**Agrega un comentario**%%\n\n%%¿Debo escribir algo antes de reenviar?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "paso-renv-5",
+                  "back": "%%**Antes de enviar, verifica:**%%\n\n%%Que el **archivo adjunto siga en la línea de adjuntos** y no lo borres%%\n\n%%Que la **dirección sea correcta** y tu **nota sea clara**%%\n\n%%Luego haz clic en **Enviar**. El correo llegará con el contenido original y tu nota.%%",
+                  "front": "%%**Paso 5**%%\n\n%%**Haz clic en Enviar**%%\n\n%%¿Qué verifico antes de enviar?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "vzdexsrpk",
+            "width": "full"
+          },
+          {
+            "id": "jlvsyxsrx",
+            "type": "noteTile",
+            "data": {
+              "content": "**Atajo útil:** Selecciona el correo y presiona **Ctrl + F** en tu teclado para abrir la ventana de reenvío directamente, sin buscar el botón en la barra."
+            },
+            "rowId": "jzfhzdwek",
+            "width": "full"
+          },
+          {
+            "id": "rtqwgioek",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-cru",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "vysrnlggj"
+          }
+        ]
+      },
+      {
+        "id": "vpwsxplrr",
+        "title": "¿Cuándo reenviar y cuándo no?",
+        "blocks": [
+          {
+            "id": "wjfarpulp",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Cuándo reenviar y cuándo no?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ezrblvodm",
+            "width": "full"
+          },
+          {
+            "id": "cajtmzrkh",
+            "row": [
+              {
+                "id": "jzdjxodga",
+                "type": "textTile",
+                "data": {
+                  "text": "No todo correo debe ser reenviado. Saber cuándo hacerlo — y cuándo no — es parte de una comunicación profesional responsable. Revisa los siguientes casos:",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "kcvrnmsrj",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona revisando un correo en el computador con atención",
+                    "source": "generated",
+                    "imageId": "kcvrnmsrj:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/438f7633-44b9-4532-8351-9020bd78f378/generated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "full",
+            "height": 295
+          },
+          {
+            "id": "jxxdgzjmj",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "acc-si1",
+                  "image": null,
+                  "media": null,
+                  "header": "**Sí reenviar: Información relevante para otra persona**",
+                  "content": "Si recibes un correo con **instrucciones, cambios de política o comunicados** que afectan a otra persona o equipo que no fue incluido, reenvíalo para mantenerlos informados.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "acc-si2",
+                  "image": null,
+                  "media": null,
+                  "header": "**Sí reenviar: escalar a la jefatura**",
+                  "content": "Si recibes un correo que requiere la atención o decisión de la jefatura, reenvíaselo con una nota explicando por qué lo escalas. Esto es parte del flujo normal de trabajo.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "acc-no1",
+                  "image": null,
+                  "media": null,
+                  "header": "**No reenviar: Correos confidenciales**",
+                  "content": "Nunca reenvíes correos que contengan **información privada, datos personales o documentos confidenciales** sin autorización expresa. Hacerlo puede ser una falta grave o un problema legal.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "acc-no2",
+                  "image": null,
+                  "media": null,
+                  "header": "**No reenviar: Cadenas de correos largas sin contexto**",
+                  "content": "Si el correo tiene muchas respuestas encadenadas y la información no es clara, no lo reenvíes sin antes **resumir o aclarar** lo que la persona necesita saber.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "acc-no3",
+                  "image": null,
+                  "media": null,
+                  "header": "**No reenviar: Correos de origen dudoso o spam**",
+                  "content": "Si recibes un correo sospechoso, con enlaces desconocidos o de remitentes que no reconoces, **no lo reenvíes**. Podría ser phishing o malware que se propagaría a otros.",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "wzgztvpyu",
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "antuejquo",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-vpw",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "jlisspqko"
+          }
+        ]
+      },
+      {
+        "id": "cpzknejtw",
+        "title": "Reenviar con una nota",
+        "blocks": [
+          {
+            "id": "ntncbykve",
+            "type": "textTile",
+            "data": {
+              "text": "## **Reenviar con una nota**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "tdlsrurav",
+            "width": "full"
+          },
+          {
+            "id": "zullhtolg",
+            "type": "textTile",
+            "data": {
+              "text": "Cuando reenvías un correo, es una buena práctica agregar un comentario al inicio del mensaje para explicar por qué lo estás compartiendo. Esto le da contexto a la persona que recibe el correo y demuestra profesionalismo.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "ykabkdexj",
+            "width": "full"
+          },
+          {
+            "id": "fcoabxpih",
+            "type": "textTile",
+            "data": {
+              "text": "### ¿Cómo se ve un reenvío con nota?",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "slvzpmxmt",
+            "width": "full"
+          },
+          {
+            "id": "seimxuyph",
+            "type": "tableTile",
+            "data": {
+              "content": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": []
+                  }
+                ]
+              },
+              "table": "| **Sección** | **Contenido** |\n| --- | --- |\n| **Cuerpo del correo** (la nota de Carmen) | Hola, Matías:<br><br>Te reenvío la hoja de ruta de esta semana que envió Hernán Pizarro. Va adjunta en el archivo Excel. Revísala antes del jueves.<br><br>Saludos,  <br>**Carmen** |\n| **Mensaje reenviado** (correo original) | ---- Mensaje reenviado ----  <br>**De:** Hernán Pizarro (hernan.pizarro@cordillera.cl)  <br>**Para:** Carmen Araya (carmen.araya@cordillera.cl)  <br>**Asunto:** Hoja de ruta semana 12  <br>**Adjunto:** Hoja\\_de\\_ruta\\_semana\\_12.xlsx |",
+              "hasHeaderRow": true,
+              "hasHeaderColumn": false
+            },
+            "rowId": "rcbutrodp",
+            "width": "full"
+          },
+          {
+            "id": "oktvzoghp",
+            "type": "textTile",
+            "data": {
+              "text": "El asunto del correo que envía Carmen empieza con **RV:** (o **FW:**), que indica que es un reenvío.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-oktvzoghp"
+          },
+          {
+            "id": "mlxrjomgf",
+            "type": "textTile",
+            "data": {
+              "text": "### **Frases útiles para iniciar un reenvío**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "avmbnvact",
+            "width": "full"
+          },
+          {
+            "id": "xgodrpppx",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "fc-renv-1",
+                  "back": "%%Úsala cuando compartes información general que otra persona debe conocer, aunque no requiera acción inmediata.%%",
+                  "front": "%%**Quiero que estés al tanto de esta información...**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-renv-2",
+                  "back": "%%Úsala cuando la acción depende de la persona que recibe el correo. Le dejas claro que debe hacer algo con esa información.%%",
+                  "front": "%%**Te reenvío este correo para tu gestión...**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-renv-3",
+                  "back": "%%Úsala cuando reenvías una instrucción de la jefatura y quieres que la persona que recibe preste atención especial.%%",
+                  "front": "%%**Por favor toma nota de lo indicado por...**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-renv-4",
+                  "back": "%%Úsala cuando reenvías algo a la jefatura que requiere su autorización o punto de vista antes de continuar.%%",
+                  "front": "%%**Escalo este correo para tu conocimiento y decisión...**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "mbhxzphty",
+            "width": "full"
+          },
+          {
+            "id": "imtttzqjc",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-cpz",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "wueiqccfw"
+          }
+        ]
+      },
+      {
+        "id": "kizdxecvk",
+        "title": "Práctica: reenviar",
+        "blocks": [
+          {
+            "id": "sjijrlsmk",
+            "type": "textTile",
+            "data": {
+              "text": "### **Práctica: reenviar**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "row-sjijrlsmk"
+          },
+          {
+            "id": "dhhfoedyd",
+            "type": "textTile",
+            "data": {
+              "text": "Pon a prueba lo que aprendiste sobre reenviar. **Esta práctica no cuenta para tu nota**: sirve para que te asegures de entender bien la diferencia antes de la evaluación.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "row-dhhfoedyd"
+          },
+          {
+            "id": "yggascqmw",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "lixmmyvnl",
+                  "text": "Reenviar el correo a Valentina con una nota breve",
+                  "correct": true,
+                  "feedback": "Correcto. Reenviar envía el mensaje a una persona nueva, conserva el archivo adjunto y la nota explica por qué se lo envías."
+                },
+                {
+                  "id": "wrjgirfcr",
+                  "text": "Responder el correo y escribir el nombre de Valentina",
+                  "correct": false,
+                  "feedback": "Responder solo devuelve el correo a quien lo envió y el adjunto no se envía. Valentina no recibiría la lista de precios."
+                },
+                {
+                  "id": "lfsieepst",
+                  "text": "Escribir un correo nuevo sin el archivo adjunto",
+                  "correct": false,
+                  "feedback": "Sin el adjunto, Valentina no recibiría la lista de precios, y se perdería el mensaje original. Reenviar lo resuelve en un paso."
+                },
+                {
+                  "id": "ilsucekje",
+                  "text": "Imprimir la lista y dejarla en su escritorio",
+                  "correct": false,
+                  "feedback": "Imprimir no es necesario: Valentina necesita el archivo en su correo para poder usarlo. Reenviar es más rápido y práctico."
+                }
+              ],
+              "feedback": "",
+              "question": "### Rosa Quispe recibió un correo con la lista de precios adjunta y Valentina Soto, de ventas, también la necesita. ¿Qué debe hacer Rosa?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": false,
+              "feedbackWhenCorrect": ""
+            },
+            "rowId": "row-yggascqmw"
+          },
+          {
+            "id": "gdrbgorqh",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "hnxjiqxgc",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "row-gdrbgorqh"
+          }
+        ]
+      },
+      {
+        "id": "fxdkpeztw",
+        "title": "Calendario en Outlook",
+        "blocks": [
+          {
+            "id": "chctxrysg",
+            "type": "textTile",
+            "data": {
+              "text": "## **Calendario en Outlook**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "poqsdbdzm",
+            "width": "full",
+            "height": 506
+          },
+          {
+            "id": "njgnsaqoy",
+            "type": "textTile",
+            "data": {
+              "text": "En este tema aprenderás a utilizar el **Calendario de Outlook** para organizar tu tiempo, crear eventos, invitar a personas de tu equipo, configurar recordatorios y coordinar reuniones.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "zpdnnvunz",
+            "width": "full"
+          },
+          {
+            "id": "hshckmhgo",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-fxd",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ioqwwoifd"
+          }
+        ]
+      },
+      {
+        "id": "pejizwhqi",
+        "title": "¿Qué es el Calendario de Outlook?",
+        "blocks": [
+          {
+            "id": "bvaejukfk",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué es el Calendario de Outlook?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "bqhispiwj",
+            "width": "full"
+          },
+          {
+            "id": "dccsnihib",
+            "row": [
+              {
+                "id": "rvditzmbk",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Vista de la semana del Calendario de Outlook con reuniones de colores",
+                    "source": "generated",
+                    "imageId": "rvditzmbk:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/074cb1fe-22ab-44a0-8fda-31ff30c030b3/generated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "tmsxornxj",
+                "type": "textTile",
+                "data": {
+                  "text": "### El Calendario de Outlook\n\nEs una herramienta integrada dentro de Outlook que te permite **organizar tu tiempo de trabajo** de manera visual. Funciona como una agenda digital donde puedes:\n\n- Crear eventos, reuniones y citas\n- Programar recordatorios automáticos\n- Ver tu agenda por día, semana o mes\n- Invitar a personas de tu equipo a reuniones\n- Compartir tu disponibilidad con otros\n\nAccedes a él desde la barra de navegación izquierda de Outlook, haciendo clic en el ícono de **Calendario**.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 464
+          },
+          {
+            "id": "pbqfzaivf",
+            "type": "textTile",
+            "data": {
+              "text": "### **¿Por qué es importante usar el Calendario?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "tetwjmyzj",
+            "width": "full"
+          },
+          {
+            "id": "pubgcnixm",
+            "type": "listTile",
+            "data": {
+              "mode": "Bulleted",
+              "items": [
+                {
+                  "id": "wtdzhzbum",
+                  "text": "Evitas olvidar reuniones o compromisos importantes"
+                },
+                {
+                  "id": "sxpxrwsin",
+                  "text": "Coordinas con tu equipo sin conflictos de horario"
+                },
+                {
+                  "id": "ushhlpmki",
+                  "text": "Recibes alertas automáticas antes de cada evento"
+                },
+                {
+                  "id": "vaecdbjwc",
+                  "text": "Tienes una visión clara de tu semana de trabajo"
+                },
+                {
+                  "id": "rmvfiffro",
+                  "text": "Puedes ver la disponibilidad de las personas de tu equipo"
+                },
+                {
+                  "id": "kcsdrwuhu",
+                  "text": "Mejora tu productividad y puntualidad"
+                }
+              ],
+              "columns": "2"
+            },
+            "rowId": "gfamqeyjv",
+            "width": "full"
+          },
+          {
+            "id": "gcogydhxi",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-pej",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "bifadynmh"
+          }
+        ]
+      },
+      {
+        "id": "boqjtyzre",
+        "title": "Las vistas del Calendario",
+        "blocks": [
+          {
+            "id": "bxninbgvu",
+            "type": "textTile",
+            "data": {
+              "text": "## **Las vistas del Calendario**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "fmdgbnzjs",
+            "width": "full"
+          },
+          {
+            "id": "fxoptzrvi",
+            "type": "textTile",
+            "data": {
+              "text": "Outlook te permite ver tu calendario de distintas maneras según tus necesidades del momento. Puedes cambiar la vista en cualquier momento con los botones **Día**, **Semana** y **Mes** de la pestaña **Inicio** o **Vista** de la barra de herramientas, y el botón **Hoy** te lleva de vuelta al día actual.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "jsogicepy",
+            "width": "full"
+          },
+          {
+            "id": "xnmovhgsb",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "vista-dia",
+                  "label": "Día",
+                  "media": {
+                    "data": {
+                      "alt": "Vista Día del calendario de Outlook con actividades por horas",
+                      "source": "generated",
+                      "imageId": "xnmovhgsb:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/ead63806-6cf8-4c0c-8cb9-9c2060b0d24c/generated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image"
+                  },
+                  "content": "### Vista Día\n\nMuestra todas las actividades programadas para **un solo día**, divididas por horas desde la mañana hasta la noche.\n\n**Cuándo usarla:**\n\n- Cuando tienes un día muy cargado de reuniones\n- Para ver en detalle cada hora de tu jornada\n- Para identificar tiempo libre disponible\n\n**Cómo acceder:** Clic en **Día** en la pestaña **Inicio** o **Vista** de la barra de herramientas."
+                },
+                {
+                  "id": "vista-sem-laborable",
+                  "label": "Semana laborable",
+                  "media": {
+                    "data": {
+                      "alt": "Vista Semana laborable del calendario de Outlook, de lunes a viernes",
+                      "source": "generated",
+                      "imageId": "xnmovhgsb:data.items.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/3dd05e48-e68d-4c69-bd23-c4730752534b/generated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image"
+                  },
+                  "content": "### Vista Semana laborable\n\nMuestra de **lunes a viernes**, sin los días de fin de semana. Es la vista más utilizada en el trabajo.\n\n**Cuándo usarla:**\n\n- Para planificar tu semana laboral de un vistazo\n- Para coordinar reuniones sin chocar horarios\n- Para visualizar tu carga de trabajo\n\n**Cómo acceder:** Clic en **Semana laborable** en la pestaña **Inicio** o **Vista**."
+                },
+                {
+                  "id": "vista-semana",
+                  "label": "Semana",
+                  "media": {
+                    "data": {
+                      "alt": "Vista Semana del calendario de Outlook, de lunes a domingo",
+                      "source": "generated",
+                      "imageId": "xnmovhgsb:data.items.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/3dd05e48-e68d-4c69-bd23-c4730752534b/generated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image"
+                  },
+                  "content": "### Vista Semana\n\nMuestra todos los días de la **semana completa**, de **lunes a domingo**, en columnas paralelas.\n\n**Cuándo usarla:**\n\n- Cuando también necesitas ver tus actividades del fin de semana\n- Para revisar tu semana completa de un vistazo\n- Para planificar compromisos fuera del horario laboral\n\n**Cómo acceder:** Clic en **Semana** en la pestaña **Inicio** o **Vista**."
+                },
+                {
+                  "id": "vista-mes",
+                  "label": "Mes",
+                  "media": {
+                    "data": {
+                      "alt": "Vista Mes del calendario de Outlook con el mes completo en cuadrícula",
+                      "source": "generated",
+                      "imageId": "xnmovhgsb:data.items.3.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/a523d083-4ebc-41b6-aed0-ad9b69629841/generated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image"
+                  },
+                  "content": "### Vista Mes\n\nMuestra todos los días del **mes en una cuadrícula**, similar a un calendario físico de pared.\n\n**Cuándo usarla:**\n\n- Para tener una perspectiva general del mes\n- Para identificar semanas con más o menos actividad\n- Para planificar con anticipación eventos o vacaciones\n\n**Cómo acceder:** Clic en **Mes** en la pestaña **Inicio** o **Vista** de la barra de herramientas."
+                }
+              ]
+            },
+            "rowId": "zvmhovtwx",
+            "width": "full"
+          },
+          {
+            "id": "ltodonuuj",
+            "type": "noteTile",
+            "data": {
+              "content": "**Recomendación:** Usa la **Vista Semana laborable** como tu vista principal del día a día. Te muestra de lunes a viernes con suficiente detalle para planificar sin abrumarte."
+            },
+            "rowId": "jrcckvbai",
+            "width": "full"
+          },
+          {
+            "id": "wuacwmhsr",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-boq",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "jmtaoztrk"
+          }
+        ]
+      },
+      {
+        "id": "atshicxqn",
+        "title": "Cómo crear un evento en el Calendario",
+        "blocks": [
+          {
+            "id": "qxgxroela",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo crear un evento en el Calendario**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ousqrqrem",
+            "width": "full"
+          },
+          {
+            "id": "nycfcncyj",
+            "type": "textTile",
+            "data": {
+              "text": "Crear un evento en el Calendario de Outlook es muy sencillo. Puede ser una reunión, una cita personal, un recordatorio de entrega o cualquier actividad que quieras registrar en tu agenda.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "ecmfedhum",
+            "width": "full"
+          },
+          {
+            "id": "wgxwuyuau",
+            "type": "customTile",
+            "data": {
+              "file": {
+                "source": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/589fc321-da7d-4b4b-9de1-c430f8761e13/custom-code-tiles/0bfafb65-1a1c-4f40-bee0-4058fd97ef74/processed/calendario-evento.html",
+                "fileName": "calendario-evento.html",
+                "fileSize": 49036
+              },
+              "autoHeight": false,
+              "requireCompletion": false
+            },
+            "rowId": "iowyoqkxi",
+            "width": "full",
+            "height": 886
+          },
+          {
+            "id": "tbweuhbdd",
+            "type": "textTile",
+            "data": {
+              "text": "### Resumen",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "qcqwxcshw",
+            "width": "full"
+          },
+          {
+            "id": "mkcawczob",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "cal-paso-1",
+                  "media": null,
+                  "content": "## Abre el Calendario\n\nEn la barra de navegación izquierda de Outlook, haz clic en el ícono de **Calendario** (ícono de cuadrícula o agenda). Esto abrirá la vista de tu calendario.",
+                  "justify": null
+                },
+                {
+                  "id": "cal-paso-2",
+                  "media": null,
+                  "content": "## Haz clic en \"Nuevo evento\"\n\nEn la esquina superior izquierda, haz clic en **+ Nuevo evento** o **Nueva cita**. También puedes hacer doble clic directamente sobre el día y hora que deseas en la vista del calendario.",
+                  "justify": null
+                },
+                {
+                  "id": "cal-paso-3",
+                  "media": null,
+                  "content": "## Completa los detalles\n\nSe abrirá un formulario donde puedes escribir el **título del evento**, la **fecha**, la **hora de inicio y fin**, y la **ubicación** (presencial o en línea).",
+                  "justify": null
+                },
+                {
+                  "id": "cal-paso-4",
+                  "media": null,
+                  "content": "## Agrega una descripción\n\nEn el cuerpo del evento puedes agregar **notas, materiales o instrucciones** que las personas invitadas deben conocer antes de la reunión. Esta información también les llegará con la invitación.",
+                  "justify": null
+                },
+                {
+                  "id": "cal-paso-5",
+                  "media": null,
+                  "content": "## Guarda o envía\n\nSi es solo para ti, haz clic en **Guardar**. Si quieres invitar a personas, haz clic en **Enviar** después de agregar sus correos en el campo de personas invitadas.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "usiononuh",
+            "width": "full"
+          },
+          {
+            "id": "kpgbstffl",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-ats",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ussftdkkf"
+          }
+        ]
+      },
+      {
+        "id": "kugquxtfo",
+        "title": "Invitar a personas a una reunión",
+        "blocks": [
+          {
+            "id": "yvogfvlyo",
+            "type": "textTile",
+            "data": {
+              "text": "## **Invitar a personas a una reunión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ddpcgsrbq",
+            "width": "full"
+          },
+          {
+            "id": "rfayxpfgo",
+            "row": [
+              {
+                "id": "ashhelhne",
+                "type": "textTile",
+                "data": {
+                  "text": "Una de las funciones más útiles del Calendario de Outlook es la posibilidad de **enviar invitaciones de reunión** directamente desde la agenda. Las personas invitadas recibirán un correo con todos los detalles y podrán aceptar, rechazar o proponer otro horario.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "fvlqagdkm",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona enviando una invitación de reunión desde el calendario de Outlook",
+                    "source": "generated",
+                    "imageId": "fvlqagdkm:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/bff782e4-8b10-4d32-bc38-b0949cf5bb0b/generated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "full",
+            "height": 338
+          },
+          {
+            "id": "xluggehnd",
+            "type": "textTile",
+            "data": {
+              "text": "### **¿Cómo invito personas a una reunión?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "wvxplgqwu",
+            "width": "lg"
+          },
+          {
+            "id": "pfttaqmhj",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "inv-1",
+                  "image": null,
+                  "media": null,
+                  "header": "**Campo 'Invitar personas' o 'Para:'**",
+                  "content": "Al crear la reunión, encontrarás un campo llamado **Invitar personas** o **Para:**. Escribe el nombre o correo de la persona que deseas invitar. Outlook buscará automáticamente en tus contactos.\n\nCon el campo **Opcional** puedes diferenciar a las personas cuya presencia es obligatoria de las que solo deben estar informadas.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "inv-2",
+                  "image": null,
+                  "media": null,
+                  "header": "**Verificar disponibilidad con el Asistente de programación**",
+                  "content": "Outlook incluye el **Asistente de programación** que muestra, en una cuadrícula, los horarios libres y ocupados de las personas invitadas. Así puedes elegir un horario donde todas estén disponibles sin necesidad de preguntar.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "inv-3",
+                  "image": null,
+                  "media": null,
+                  "header": "**¿Qué recibe la persona invitada?**",
+                  "content": "La persona invitada recibirá un **correo de invitación** con el título, la fecha, la hora y la descripción de la reunión. Desde ese correo puede responder con **Aceptar**, **Provisional**, **Rechazar** o **Proponer nueva hora**.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "inv-4",
+                  "image": null,
+                  "media": null,
+                  "header": "**Ver quién aceptó la reunión**",
+                  "content": "Una vez enviada la invitación, puedes abrir el evento en tu calendario para ver el **estado de respuesta** de cada persona invitada: si aceptó, rechazó o aún no ha respondido.",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "qzcjzjluo",
+            "width": "lg",
+            "height": 127
+          },
+          {
+            "id": "ldnxcrytg",
+            "type": "noteTile",
+            "data": {
+              "content": "**Importante:** Antes de programar una reunión, usa el Asistente de programación para verificar que todas las personas invitadas tengan el horario disponible. Evitarás conflictos y reprogramaciones innecesarias."
+            },
+            "rowId": "cqunvqcwu",
+            "width": "lg"
+          },
+          {
+            "id": "dkshaklxg",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-kug",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "yhpkusupl"
+          }
+        ]
+      },
+      {
+        "id": "lfkefyveo",
+        "title": "Responder a una invitación desde el calendario",
+        "blocks": [
+          {
+            "id": "riafkukxg",
+            "type": "textTile",
+            "data": {
+              "text": "## **Responder a una invitación**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "row-riafkukxg"
+          },
+          {
+            "id": "nsfftgcue",
+            "type": "textTile",
+            "data": {
+              "text": "Cuando alguien te invita a una reunión, la invitación llega a tu correo y también aparece en tu calendario. Mientras no respondas, el evento se muestra en **gris claro** o con **rayas**.\n\nAbre el evento en el calendario y elige una de estas opciones:",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "row-nsfftgcue"
+          },
+          {
+            "id": "fwbirgdxm",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "inv-aceptar",
+                  "label": "Aceptar",
+                  "media": null,
+                  "content": "### Aceptar\n\nLa reunión queda **confirmada en tu agenda**, con su hora y sus detalles.\n\nEs la respuesta correcta cuando sabes que podrás asistir."
+                },
+                {
+                  "id": "inv-provisional",
+                  "label": "Provisional",
+                  "media": null,
+                  "content": "### Provisional\n\nMarcas que **quizás asistas**: todavía no lo sabes o esperas confirmar otra cosa.\n\nEl evento queda en tu calendario, pero quien organiza la reunión sabe que tu asistencia no está garantizada."
+                },
+                {
+                  "id": "inv-rechazar",
+                  "label": "Rechazar",
+                  "media": null,
+                  "content": "### Rechazar\n\nEl evento **se quita de tu calendario** y quien organiza la reunión sabe que no podrás asistir.\n\nSi puedes, agrega un comentario breve explicando el motivo."
+                },
+                {
+                  "id": "inv-nueva-hora",
+                  "label": "Proponer nueva hora",
+                  "media": null,
+                  "content": "### Proponer nueva hora\n\nSugieres **otro horario** a quien organiza la reunión.\n\nÚsala cuando el horario te queda mal pero quieres asistir. Quien organizó la reunión decide si acepta el cambio."
+                }
+              ]
+            },
+            "rowId": "row-fwbirgdxm"
+          },
+          {
+            "id": "qxezbfifm",
+            "type": "noteTile",
+            "data": {
+              "content": "**Al responder puedes:** enviar la respuesta con un comentario, enviarla sin comentario o solo guardarla sin enviarla.\n\n**Consejo:** responde pronto, así quien organiza la reunión sabe con cuántas personas cuenta."
+            },
+            "rowId": "row-qxezbfifm"
+          },
+          {
+            "id": "cezwictih",
+            "type": "noteTile",
+            "data": {
+              "content": "**Ejemplo:** Matías Leiva recibe la invitación a la reunión del jueves que le envió Carmen Araya. Abre el evento en su calendario y hace clic en **Aceptar**. La reunión queda confirmada en su agenda."
+            },
+            "rowId": "row-cezwictih"
+          },
+          {
+            "id": "edxyapbdm",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "rpihclxba",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "row-edxyapbdm"
+          }
+        ]
+      },
+      {
+        "id": "evtdblgna",
+        "title": "Configurar un recordatorio",
+        "blocks": [
+          {
+            "id": "xvleahyil",
+            "type": "textTile",
+            "data": {
+              "text": "## **Configurar un recordatorio**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "helgqfhyo",
+            "width": "full"
+          },
+          {
+            "id": "bfddxvhfp",
+            "type": "textTile",
+            "data": {
+              "text": "Los **recordatorios** son alertas automáticas que Outlook te envía antes de que comience un evento. Son clave para asegurarte de llegar puntual a las reuniones y no olvidar compromisos importantes.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "arzihmubg",
+            "width": "full"
+          },
+          {
+            "id": "meqcfesto",
+            "type": "textTile",
+            "data": {
+              "text": "### **¿Cuánto tiempo de anticipación configurar?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "trduiydjp",
+            "width": "full"
+          },
+          {
+            "id": "nkzgqbvss",
+            "type": "timelineTile",
+            "data": {
+              "events": [
+                {
+                  "id": "rec-1",
+                  "date": "5 minutos antes",
+                  "media": null,
+                  "content": "### Reuniones cortas o internas\n\nIdeal para llamadas rápidas o conversaciones breves con tu equipo. Te da tiempo suficiente para abrir la aplicación o sala de reunión.",
+                  "alignment": null
+                },
+                {
+                  "id": "rec-2",
+                  "date": "15 minutos antes",
+                  "media": null,
+                  "content": "### Reuniones de trabajo habituales\n\nEl tiempo estándar recomendado. Te permite cerrar lo que estás haciendo, revisar la agenda de la reunión y llegar puntual.",
+                  "alignment": null
+                },
+                {
+                  "id": "rec-3",
+                  "date": "1 hora antes",
+                  "media": null,
+                  "content": "### Reuniones con preparación requerida\n\nIdeal cuando debes preparar una presentación, reunir datos o revisar documentos antes de la reunión.",
+                  "alignment": null
+                },
+                {
+                  "id": "rec-4",
+                  "date": "1 día antes",
+                  "media": null,
+                  "content": "### Fechas de entrega o eventos importantes\n\nPerfecto para no olvidar una fecha límite, un evento especial o una tarea que debe estar lista al día siguiente.",
+                  "alignment": null
+                }
+              ],
+              "cyclical": false,
+              "alignment": "center",
+              "showDates": true
+            },
+            "rowId": "ahuepufuk",
+            "width": "full"
+          },
+          {
+            "id": "sjifzgvtf",
+            "type": "textTile",
+            "data": {
+              "text": "### **¿Cómo elegir el recordatorio?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "row-sjifzgvtf"
+          },
+          {
+            "id": "zwgxwyedj",
+            "row": [
+              {
+                "id": "rfbgoxpgi",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Formulario de evento de Outlook con el menú de recordatorio abierto",
+                    "source": "generated",
+                    "imageId": "rfbgoxpgi:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/96955eed-fe76-4fb4-9d19-8509f504feff/generated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "fwtsltrfa",
+                "type": "listTile",
+                "data": {
+                  "mode": "Numbered",
+                  "items": [
+                    {
+                      "id": "ejkeakugq",
+                      "text": "Abre el evento que ya creaste en el Calendario"
+                    },
+                    {
+                      "id": "bcurhukkv",
+                      "text": "Busca el campo **Recordatorio** (usualmente muestra \"15 minutos\" por defecto)"
+                    },
+                    {
+                      "id": "pbfsqdurz",
+                      "text": "Haz clic en el menú desplegable y elige el tiempo de anticipación que necesitas"
+                    },
+                    {
+                      "id": "iyphjilyx",
+                      "text": "Guarda o actualiza el evento. El recordatorio quedará activado automáticamente"
+                    }
+                  ],
+                  "columns": "1"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "full",
+            "height": 506
+          },
+          {
+            "id": "izabsajbr",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-evt",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ixloeauly"
+          }
+        ]
+      },
+      {
+        "id": "vamintttz",
+        "title": "Compartir tu calendario",
+        "blocks": [
+          {
+            "id": "uopxdavuy",
+            "type": "textTile",
+            "data": {
+              "text": "## **Compartir tu calendario**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "whkcyirpz",
+            "width": "full"
+          },
+          {
+            "id": "ddvhicgng",
+            "row": [
+              {
+                "id": "kfuritljg",
+                "type": "textTile",
+                "data": {
+                  "text": "Outlook te permite **compartir tu calendario** con personas de tu equipo para que puedan ver tu disponibilidad. Esto facilita la coordinación de reuniones y evita que se programen eventos en horarios en que ya tienes compromisos.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "jncvieotu",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Dos personas del equipo revisando un calendario compartido en el computador",
+                    "source": "generated",
+                    "imageId": "jncvieotu:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/d233a546-ee24-4aa1-a2a8-0cd368c76894/generated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "full",
+            "height": 253
+          },
+          {
+            "id": "hjvyppeli",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "comp-1",
+                  "image": null,
+                  "media": null,
+                  "header": "**¿Cómo comparto mi calendario?**",
+                  "content": "1. Abre el **Calendario**.\n2. Haz clic en **Compartir** (o clic derecho sobre tu calendario y **Compartir**).\n3. Escribe el nombre o correo de la persona.\n4. Elige el nivel de permiso, por ejemplo **Puede ver cuando estoy ocupado**.\n5. Haz clic en **Compartir** o **Enviar**.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "comp-2",
+                  "image": null,
+                  "media": null,
+                  "header": "**¿Qué niveles de permiso puedo dar?**",
+                  "content": "Outlook ofrece distintos niveles al compartir:\n\n- **Puede ver cuando estoy ocupado:** Básico, solo libre/ocupado\n- **Puede ver los títulos y las ubicaciones:** Nivel intermedio\n- **Puede ver todos los detalles:** Acceso completo\n- **Puede editar:** La otra persona puede agregar o modificar eventos en tu calendario",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "comp-3",
+                  "image": null,
+                  "media": null,
+                  "header": "**¿Cómo veo el calendario de otra persona?**",
+                  "content": "Si una persona de tu equipo compartió su calendario contigo, encontrarás su agenda en la sección **Otros calendarios** en el panel izquierdo del Calendario de Outlook. Puedes activarlo o desactivarlo con un clic para comparar horarios.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "comp-4",
+                  "image": null,
+                  "media": null,
+                  "header": "**Buenas prácticas al compartir**",
+                  "content": "- Solo comparte tu calendario con las personas que necesitan coordinarse contigo\n- Usa el nivel de permiso mínimo necesario para proteger tu privacidad\n- Mantén los títulos de tus eventos claros para que las demás personas puedan interpretar tu disponibilidad correctamente",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "kwqngatzr",
+            "width": "lg"
+          },
+          {
+            "id": "cwtznwmhc",
+            "type": "textTile",
+            "data": {
+              "text": "### **Carrusel: Usos frecuentes del Calendario compartido**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "tlbupayee",
+            "width": "full"
+          },
+          {
+            "id": "snklbxvzj",
+            "type": "carouselTile",
+            "data": {
+              "images": [
+                {
+                  "id": "car-cal-1",
+                  "image": {
+                    "alt": "Jefatura revisando un calendario compartido en el computador para coordinar una reunión",
+                    "source": "generated",
+                    "imageId": "snklbxvzj:data.images.0.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/0c418322-98e5-4a67-a24a-7d9efe0e53a5/generated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Coordinar reuniones de equipo** sin preguntar persona por persona cuándo tienen tiempo libre.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "car-cal-2",
+                  "image": {
+                    "alt": "Equipo de trabajo viendo el calendario de la semana proyectado en la sala de reuniones",
+                    "source": "generated",
+                    "imageId": "snklbxvzj:data.images.1.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/2c1ef0a7-4591-4393-85fc-fc99bdd2e546/generated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Planificar la semana del equipo** identificando días con menos carga de eventos.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "car-cal-3",
+                  "image": {
+                    "alt": "Persona bloqueando tiempo de trabajo en su calendario de Outlook",
+                    "source": "generated",
+                    "imageId": "snklbxvzj:data.images.2.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/696b2684-e165-4d1c-b52d-bad16c865b89/generated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Bloquear tiempo de trabajo** para que otros sepan que no estás disponible en ese horario.",
+                  "objectFit": "cover"
+                }
+              ],
+              "hasCaptions": true
+            },
+            "rowId": "abpijhxur",
+            "height": 380
+          },
+          {
+            "id": "umtymgdqd",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-vam",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "zpsdhmuyz"
+          }
+        ]
+      },
+      {
+        "id": "lyakiizwu",
+        "title": "Práctica: Calendario",
+        "blocks": [
+          {
+            "id": "ekpcvfrks",
+            "type": "textTile",
+            "data": {
+              "text": "### **Práctica: Calendario**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "row-ekpcvfrks"
+          },
+          {
+            "id": "hzhhgdquz",
+            "type": "textTile",
+            "data": {
+              "text": "Pon a prueba lo que aprendiste sobre el Calendario. **Esta práctica no cuenta para tu nota**: sirve para que llegues con seguridad a la evaluación.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "row-hzhhgdquz"
+          },
+          {
+            "id": "irjdhopsh",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "cqagcnlvv",
+                  "text": "Anotarlo en un papel pegado en la pantalla",
+                  "correct": false,
+                  "feedback": "Un papel se puede perder o pasar por alto. El Calendario tiene una función pensada justo para avisarte antes de cada evento."
+                },
+                {
+                  "id": "lrlzgxlxq",
+                  "text": "Pedir a alguien del equipo que se lo recuerde",
+                  "correct": false,
+                  "feedback": "Depender de otra persona es arriesgado: esa persona también puede olvidarse. Outlook puede avisarte solo."
+                },
+                {
+                  "id": "jyimipwil",
+                  "text": "Revisar el calendario cada cinco minutos",
+                  "correct": false,
+                  "feedback": "Revisar cada cinco minutos interrumpe tu trabajo y no es necesario: el recordatorio aparece solo a la hora que elijas."
+                },
+                {
+                  "id": "bfrchojyx",
+                  "text": "Configurar un recordatorio en el evento",
+                  "correct": true,
+                  "feedback": "Correcto. El recordatorio del evento envía un aviso con la anticipación que elijas, por ejemplo 15 minutos antes, para preparar los documentos con calma."
+                }
+              ],
+              "feedback": "",
+              "question": "### Tomás Rivas tiene una reunión el lunes a las 10:00 y quiere que Outlook le avise antes para preparar sus documentos. ¿Qué debe hacer?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": false,
+              "feedbackWhenCorrect": ""
+            },
+            "rowId": "row-irjdhopsh"
+          },
+          {
+            "id": "wpemeeibt",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "xjveixmal",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "row-wpemeeibt"
+          }
+        ]
+      },
+      {
+        "id": "onfkwsmps",
+        "blocks": [
+          {
+            "id": "ajmbinbzh",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "xnlulpvbx",
+            "width": "lg"
+          },
+          {
+            "id": "aothvnybm",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar lo que aprendiste **en esta lección**. Pondrás a prueba tus conocimientos sobre el **reenvío de mensajes** — cuándo usarlo, cómo hacerlo con una nota y su archivo adjunto — y el **Calendario de Outlook** — sus vistas, la creación de eventos, los recordatorios, las invitaciones y cómo responder a una invitación.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "plppwoery"
+          },
+          {
+            "id": "kofacytma",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona concentrada frente al computador en una oficina",
+                "source": "generated",
+                "imageId": "kofacytma:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/3561a192-c71d-4aa4-bb0f-3d90e5b5bec2/generated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "qszuttzvf",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "mqqdbrmoj",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación tiene **5 preguntas** basadas en situaciones prácticas del trabajo: una de **opción múltiple**, una de **relacionar**, una de **clasificar**, una de **ordenar** y una de **respuesta corta**.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.\n- Cada pregunta incluye una retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "yczyoobjs"
+          },
+          {
+            "id": "tahdvcqzx",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "duyemcwaa"
+          }
+        ]
+      },
+      {
+        "id": "hgdvfqijq",
+        "title": "Evaluación: Pregunta 1",
+        "blocks": [
+          {
+            "id": "fsxncshlh",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "rzmxftmxy"
+          },
+          {
+            "id": "imjascyzo",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "e1-a",
+                  "text": "Responder",
+                  "correct": false,
+                  "feedback": "La respuesta solo vuelve a quien envió el correo y no incluye el adjunto. Matías no recibiría el archivo."
+                },
+                {
+                  "id": "e1-b",
+                  "text": "Responder a todos",
+                  "correct": false,
+                  "feedback": "Solo llega a quienes ya estaban en el correo original, y Matías no estaba. No le llegaría nada."
+                },
+                {
+                  "id": "e1-c",
+                  "text": "Reenviar",
+                  "correct": true,
+                  "feedback": "Reenviar permite escribir a una persona nueva y conserva el archivo adjunto del mensaje original."
+                },
+                {
+                  "id": "e1-d",
+                  "text": "Nuevo correo",
+                  "correct": false,
+                  "feedback": "Habría que adjuntar otra vez el archivo y se perdería el mensaje original. Reenviar lo hace todo en un paso."
+                }
+              ],
+              "feedback": "Revisa la sección «Responder vs. Reenviar: ¿cuál usar?» de esta lección.",
+              "question": "### Carmen recibió un correo de la jefatura con un archivo adjunto. Matías no estaba en ese correo y necesita el archivo. ¿Qué opción debe usar Carmen?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": ""
+            },
+            "rowId": "oqbbukdsb"
+          }
+        ]
+      },
+      {
+        "id": "abofuycoe",
+        "title": "Evaluación: Pregunta 2",
+        "blocks": [
+          {
+            "id": "kjghbbnvc",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "cipflwrly",
+            "width": "sm"
+          },
+          {
+            "id": "htllgwkbv",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Envía un correo recibido a una persona nueva",
+                  "choice": "Reenviar"
+                },
+                {
+                  "id": "m2",
+                  "match": "Muestra tus actividades de lunes a domingo",
+                  "choice": "Vista Semana"
+                },
+                {
+                  "id": "m3",
+                  "match": "Aviso que aparece antes de un evento",
+                  "choice": "Recordatorio"
+                },
+                {
+                  "id": "m4",
+                  "match": "Respuesta a una invitación cuando quizás asistas",
+                  "choice": "Provisional"
+                },
+                {
+                  "id": "m5",
+                  "match": "Muestra los horarios libres y ocupados de las personas invitadas",
+                  "choice": "Asistente de programación"
+                }
+              ],
+              "title": "### Relaciona cada función con su descripción correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "ydposnvew"
+          }
+        ]
+      },
+      {
+        "id": "rjitahayx",
+        "title": "Evaluación: Pregunta 3",
+        "blocks": [
+          {
+            "id": "mlwgkpaja",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ehltzdopr"
+          },
+          {
+            "id": "ddquhwjki",
+            "type": "textTile",
+            "data": {
+              "text": "Clasifica cada acción según corresponda a **Reenviar un mensaje** o al **Calendario**. Arrastra cada elemento a la categoría correcta.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "gjawehxyu"
+          },
+          {
+            "id": "tmnfjxkkc",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat-reenviar",
+                  "items": [
+                    {
+                      "id": "s1",
+                      "content": "Escribir una nota arriba del mensaje original"
+                    },
+                    {
+                      "id": "s2",
+                      "content": "Conservar el archivo adjunto"
+                    },
+                    {
+                      "id": "s3",
+                      "content": "Agregar un nuevo destinatario en Para"
+                    }
+                  ],
+                  "content": "Reenviar un mensaje"
+                },
+                {
+                  "id": "cat-calendario",
+                  "items": [
+                    {
+                      "id": "s4",
+                      "content": "Elegir la vista Mes"
+                    },
+                    {
+                      "id": "s5",
+                      "content": "Configurar un recordatorio de 15 minutos"
+                    },
+                    {
+                      "id": "s6",
+                      "content": "Aceptar una invitación de reunión"
+                    }
+                  ],
+                  "content": "Calendario"
+                }
+              ]
+            },
+            "rowId": "heoknvgsi"
+          }
+        ]
+      },
+      {
+        "id": "rgbmzseiw",
+        "title": "Evaluación: Pregunta 4",
+        "blocks": [
+          {
+            "id": "bkjhfvzyn",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ekwikthyq"
+          },
+          {
+            "id": "bdokfabog",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Abrir el Calendario"
+                },
+                {
+                  "id": "r2",
+                  "text": "Hacer clic en Nuevo evento"
+                },
+                {
+                  "id": "r3",
+                  "text": "Escribir el título, la fecha y la hora"
+                },
+                {
+                  "id": "r4",
+                  "text": "Agregar a las personas invitadas"
+                },
+                {
+                  "id": "r5",
+                  "text": "Elegir el recordatorio y hacer clic en Enviar"
+                }
+              ],
+              "graded": true,
+              "feedback": "El orden correcto es: abrir el Calendario → Nuevo evento → escribir título, fecha y hora → agregar a las personas invitadas → elegir el recordatorio y enviar. Revisa la sección «Cómo crear un evento en el Calendario».",
+              "question": "### Ordena los siguientes pasos para **crear una reunión en el Calendario** de Outlook, del primero al último, arrastrando cada elemento a su posición correcta.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Muy bien! Conoces el proceso completo para crear una reunión en el Calendario."
+            },
+            "rowId": "gbercefko"
+          }
+        ]
+      },
+      {
+        "id": "tdtlphdjy",
+        "title": "Evaluación: Pregunta 5",
+        "blocks": [
+          {
+            "id": "pxblwwybq",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ygzuokgmp"
+          },
+          {
+            "id": "inselmlmr",
+            "type": "shortAnswerTile",
+            "data": {
+              "answer": "Hola, Rosa: te reenvío el inventario adjunto para que lo revises antes del viernes. Saludos. Agrego la nota para que sepa por qué le llega el correo y qué debe hacer con el archivo.",
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "xvroaeolc",
+                  "grade": "correct",
+                  "answer": "Hola, Rosa: te reenvío el inventario adjunto para que lo revises antes del viernes. Saludos. La nota sirve para que sepa por qué le llega el correo y qué debe hacer.",
+                  "feedback": "¡Muy bien! Escribiste una nota clara, con saludo, motivo y tarea, y explicaste que la nota da contexto a la persona que recibe el correo."
+                },
+                {
+                  "id": "jmwxcomil",
+                  "grade": "partial",
+                  "answer": "Hola Rosa, te lo reenvío.",
+                  "feedback": "Tu nota tiene saludo, pero falta decir por qué reenvías el correo o qué debe hacer Rosa con el adjunto. Además, falta explicar por qué la nota es útil: da contexto a quien recibe."
+                },
+                {
+                  "id": "wjtujfhcz",
+                  "grade": "incorrect",
+                  "answer": "No hace falta escribir nada.",
+                  "feedback": "Sin nota, la persona que recibe el correo no tiene contexto: no sabe por qué le llega ni qué debe hacer con el adjunto. Escribe una nota breve con saludo y motivo."
+                }
+              ],
+              "question": "### Escribe la nota breve que agregarías al reenviar a Rosa Quispe un correo con el inventario adjunto, y explica por qué es útil agregar esa nota.",
+              "closeMatch": true,
+              "allowPartial": true,
+              "feedbackMode": "ai",
+              "allowMultiline": true,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "La respuesta debe incluir dos partes: (1) una nota de reenvío con saludo, el motivo del reenvío o lo que la persona debe hacer con el archivo adjunto (por ejemplo, revisarlo antes de una fecha), y (2) una explicación de que la nota da contexto a la persona que recibe: le dice por qué le llega el correo y qué debe hacer. Califica CORRECTO si la respuesta incluye ambas partes. Califica PARCIAL si la nota está bien pero falta la explicación de por qué es útil, o si la explicación existe pero la nota es muy incompleta. Califica INCORRECTO si no incluye nota, dice que no hace falta escribir nada, o no explica la utilidad de la nota."
+            },
+            "rowId": "itxgumdvn"
+          }
+        ]
+      },
+      {
+        "id": "tmtctkpvr",
+        "blocks": [
+          {
+            "id": "vyhvplyif",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con confeti celebrando el logro alcanzado",
+                "source": "generated",
+                "imageId": "vyhvplyif:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/lesson-copies/cmxh456l4000002nm06trdrot/40f365e0-b535-4b1b-aa82-8a1e143b4e2e/generated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "lmcusmjnk",
+            "height": 506
+          },
+          {
+            "id": "ywgwkfwpt",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora sabes reenviar un correo con una nota y su archivo adjunto, y usar el Calendario de Outlook para cambiar de vista, crear eventos, poner recordatorios, invitar a otras personas y responder invitaciones.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "cspdcekak"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": true,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES-419",
+    "backgroundInfo": null,
+    "newTileLook": false
+  }
+}

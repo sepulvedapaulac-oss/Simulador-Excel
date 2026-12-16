@@ -1,0 +1,1657 @@
+{
+  "lessonId": "cmp614xct003n06i8dpwgyzsn",
+  "title": "2.2 Planilla de cálculo: Excel",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp614xct003n06i8dpwgyzsn",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "253b9c15-b97c-4b12-ab21-23afb2caf321",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:26:46.687Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo. La Pregunta 1 quedó exactamente como pediste:\n\n- **A)** La pestaña de hoja de cálculo (incorrecta, con su retroalimentación original)\n- **B)** El encabezado de columna (incorrecta, con su retroalimentación original)\n- **C)** La Barra de Fórmulas (**CORRECTA**, con su retroalimentación original)\n- **D)** La cinta de opciones (incorrecta, con su retroalimentación original)\n\nSolo intercambié las posiciones C y D; los textos, retroalimentaciones, el modo granular y el orden aleatorio (sigue desactivado) quedaron intactos, y no toqué nada más de la lección. No se publicó nada."
+    ]
+  },
+  "lesson": {
+    "id": "cmp614xct003n06i8dpwgyzsn",
+    "title": "2.2 Planilla de cálculo: Excel",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "59f1c524-3c94-49d4-8bcf-b0cb415ac5b3",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "c5291f56-3ce1-4097-864b-92b1aaec5356",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"rgb(245, 243, 243)\">Módulo 2: </span>Herramientas Básicas De Microsoft 365**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "54ea75e1-65ed-49b5-aff4-ce839529d563",
+            "width": "lg"
+          },
+          {
+            "id": "4c0e579f-e06a-49d0-8f73-aed37b149b78",
+            "row": [
+              {
+                "id": "956923d6-ce21-4177-bcf6-f34dbc043c0f",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Planilla de Cálculo**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "grlfugrbq",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona trabajando con una hoja de cálculo de Excel en su computador",
+                    "source": "generated",
+                    "imageId": "grlfugrbq:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F9644214f-74ec-4d6f-a63e-be7d7925f1b8%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 380
+          },
+          {
+            "id": "2be17f76-d5c0-49b4-b23c-e24f0c10fea1",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "bbc9a63e-dab7-4642-925b-03d164a46b86",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "31184934-2e07-4581-8c0c-79c84f64dba9",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "ad734574-afd8-4fed-bf30-4c6c60f577c2",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.65)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Un escritorio de oficina moderno y minimalista con una computadora que muestra los íconos de Microsoft Word, Excel y PowerPoint en la pantalla.",
+                "source": "generated",
+                "imageId": "ad734574-afd8-4fed-bf30-4c6c60f577c2:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F9f08eac1-1d3e-418c-b21e-1bcf753e2905%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "76c9f1f7-b85d-416d-9455-c8ae8ed8769c",
+            "width": "full",
+            "height": 338
+          },
+          {
+            "id": "52325810-c728-4990-8f17-670f8235dbf3",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás a usar **Microsoft Excel**, una herramienta esencial para organizar información y realizar cálculos de forma automática.\n\nRecorrerás los siguientes temas:\n\n- **La interfaz de Excel:** celdas, filas, columnas, hojas de cálculo y barra de fórmulas.\n- **Entrada y formato de datos:** cómo ingresar texto y números, seleccionar celdas y aplicar formatos como moneda o porcentaje.\n- **Fórmulas y funciones:** operaciones aritméticas básicas y el uso de SUMA, PROMEDIO y Autosuma.\n- **Organización de datos:** cómo ordenar y filtrar información para encontrar lo que necesitas.\n- **Guardar y cerrar:** cómo conservar tu trabajo de forma segura.\n\nPuedes avanzar a tu propio ritmo y volver a revisar cualquier sección cuando lo necesites. Aprovecha cada ejemplo y explora los elementos interactivos: son la mejor forma de afianzar lo aprendido.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "8084976a-7891-4c2b-987f-da37e0771cd2",
+            "width": "lg"
+          },
+          {
+            "id": "70218914-d735-4da7-9647-d08c4f15a34b",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "70218914-d735-4da7-9647-d08c4f15a34b",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "cffb43a7-34df-4471-9492-5247117d7eec",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "cb6c4654-7e21-4edc-afb7-91b7e35b4b15",
+        "blocks": [
+          {
+            "id": "dfd29563-8f52-4d1f-a8b6-ab12de816bd4",
+            "type": "textTile",
+            "data": {
+              "text": "## **Conociendo la Interfaz de Excel**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "2a64ecdc-722f-4260-ba38-57c6c3ff820f",
+            "width": "lg"
+          },
+          {
+            "id": "330ecf2d-0ab6-41a0-89e0-e7a79e40c940",
+            "row": [
+              {
+                "id": "038d85fb-a54d-4fbc-b5ae-11511cf47a1e",
+                "type": "textTile",
+                "data": {
+                  "text": "Dominar el espacio de trabajo de Excel es el primer paso para gestionar tus datos de forma eficaz. La interfaz está diseñada para que puedas organizar, calcular y analizar información de manera intuitiva. Comprender sus componentes clave te permitirá trabajar más rápido y con mayor precisión, convirtiendo los datos en decisiones informadas.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "7414a278-ef6c-42f4-918f-9d078cd1445f",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Interfaz de Excel en un monitor, con la cuadrícula, las pestañas de hojas y la barra de fórmulas",
+                    "source": "generated",
+                    "imageId": "7414a278-ef6c-42f4-918f-9d078cd1445f:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F05a4d957-5a9a-4dae-bb30-b1b07ed54869%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "f834c27a-5630-44e6-9f70-5eec07a40d8b",
+            "type": "textTile",
+            "data": {
+              "text": "Antes de comenzar a trabajar con datos y números, es importante conocer **cómo es Excel y cómo se organiza su espacio de trabajo**.  \nExcel puede parecer complejo al principio, pero al igual que otros programas de Office, su funcionamiento se basa en elementos simples que se repiten.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "b0dc89ae-85c4-408c-85ed-5ca96925b5b3"
+          },
+          {
+            "id": "8d379f0b-e6e3-47e6-abfe-0061aa7db7a3",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "492e1675-82fa-4c00-94ae-54eb632aa98d"
+          },
+          {
+            "id": "10f81445-234d-4543-9edc-64c1b8b80c86",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p3",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "b53052aa-2990-4b42-abb8-7fbfe5f1b850",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "60be018d-3ff9-4a82-8c84-a5fe2ace3eb0",
+        "blocks": [
+          {
+            "id": "fc5b778d-ac9d-46b4-881c-0e108084af1a",
+            "type": "textTile",
+            "data": {
+              "text": "## **Primeros Pasos en Excel**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "19f27dc3-87b3-4c89-aa88-4c866ba05a65"
+          },
+          {
+            "id": "18f71fca-9fc5-4663-925d-b39429689c93",
+            "type": "textTile",
+            "data": {
+              "text": "En este video conocerás **qué es Excel y para qué se utiliza**.  \nVerás cómo abrir el programa y comprenderás su función principal como herramienta para **organizar información y realizar cálculos automáticos**.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "98d31d86-c9de-48df-a36e-f7ac96bb35bb"
+          },
+          {
+            "id": "e1ee92c7-26b2-443b-8be6-9f0a90b5a1df",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2F7a9424ed-47bd-4de4-9599-f7888489ce16%2Fprimeros-pasos.mp4",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.5
+              }
+            },
+            "rowId": "067368fc-0e83-4c15-a727-a5efdebb2347",
+            "width": "sm"
+          },
+          {
+            "id": "6cc94ce4-a1c5-4db3-a3d9-b4ccbf4f3b3b",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p4",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "cfe8afc2-4fc4-4331-ad7e-549d45fe9635",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "e97e49f7-96e9-416a-b509-146c9c5658ee",
+        "blocks": [
+          {
+            "id": "3b744e88-3ef4-4723-93d1-00a99c83998f",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pantalla principal en Excel**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "4459bbda-528b-4970-a9b9-62794e01f79a"
+          },
+          {
+            "id": "e0e8eb07-46f4-4392-92f5-97b3e7178e5d",
+            "type": "textTile",
+            "data": {
+              "text": "En este video se explica la **pantalla principal de Excel**.  \nAprenderás a identificar los elementos básicos de la interfaz, como filas, columnas y celdas, que son la base para trabajar dentro de una planilla.\n\nReconocer estos elementos es fundamental, ya que **todo el trabajo en Excel se realiza dentro de esta estructura**.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e3a653a6-4c79-41f6-ad95-1249f22a397d"
+          },
+          {
+            "id": "0c71196f-08dd-48a9-b95f-3c5880be8743",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2F9a9f68e9-2d50-4a30-9c9b-d6b0d3c56f20%2Fpantalla-principal.mp4",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.5
+              }
+            },
+            "rowId": "b2a7121d-d490-4303-b6f7-063e656ca106",
+            "width": "sm"
+          },
+          {
+            "id": "842834ca-cea3-4ba1-832a-0b7a0ce552c1",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p5",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "eb0e4123-00c9-4629-912b-48d16cefcc2a",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "f1e631e4-da19-4ef6-8753-41c714bfb84f",
+        "blocks": [
+          {
+            "id": "a01b02ab-c273-453b-9697-30c9091e5453",
+            "type": "textTile",
+            "data": {
+              "text": "## **Resumen: Conociendo Excel**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "22457d71-7319-4a3d-9de6-7e906270fba0",
+            "width": "lg"
+          },
+          {
+            "id": "9fa54e84-1565-442a-a87e-da0d01840ec8",
+            "row": [
+              {
+                "id": "0c5ce66d-489b-40ff-acd1-486ad3d135aa",
+                "type": "textTile",
+                "data": {
+                  "text": "En las páginas anteriores aprendiste los fundamentos de Microsoft Excel: cómo está organizada su interfaz, qué son las celdas, filas y columnas, y cómo la barra de fórmulas te ayuda a ver y editar el contenido de cada celda. También exploraste cómo Excel organiza los datos dentro de hojas de cálculo que forman un libro de trabajo.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.58
+              },
+              {
+                "id": "07cbc583-ea4d-4c58-8bf6-d81d8be11e63",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Notebook con Excel abierto junto a un cuaderno con notas y un lápiz, sobre un escritorio blanco",
+                    "source": "generated",
+                    "imageId": "07cbc583-ea4d-4c58-8bf6-d81d8be11e63:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F68100c70-66e4-41ed-86f6-cf9b2b05ab4d%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.42
+              }
+            ],
+            "width": "lg",
+            "height": 211
+          },
+          {
+            "id": "a282f7eb-bb2d-46a3-a960-40bd9e6fb074",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "700e67dc-de6b-4317-a541-b19d0aa66916"
+          },
+          {
+            "id": "356b3e68-a671-4be5-b19d-e9baef700b2a",
+            "type": "textTile",
+            "data": {
+              "text": "### Este resumen te ayudará a consolidar todo lo aprendido antes de continuar.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "1a446fa2-cf55-4d2c-a3b9-07c34c6e44e4",
+            "width": "lg"
+          },
+          {
+            "id": "72dbbcb4-4173-4298-94ba-bad6c99e0b7e",
+            "row": [
+              {
+                "id": "d1203948-10fe-445a-a287-2de716548f50",
+                "type": "textTile",
+                "data": {
+                  "text": "### La cuadrícula de Excel\n\nTodo en Excel ocurre dentro de una cuadrícula formada por **filas**, **columnas** y **celdas**. Las columnas se identifican con letras (A, B, C...) y las filas con números (1, 2, 3...). Cada celda tiene una dirección única —como **B3**— y es el lugar donde ingresas tus datos.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.55
+              },
+              {
+                "id": "806dd15e-8f13-45b5-ab68-f3aca69036dc",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Cuadrícula de Excel con la celda B3 destacada",
+                    "source": "generated",
+                    "imageId": "806dd15e-8f13-45b5-ab68-f3aca69036dc:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F6e5e53fb-7b9b-4a2c-9780-53591c3f291a%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              }
+            ],
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "b9ab69ec-52b1-4a28-bcbc-fc620963068f",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "3ec7a223-4994-4799-8427-f4f914be8724"
+          },
+          {
+            "id": "e9d695a0-627d-4b50-bf21-0dd11a408d60",
+            "row": [
+              {
+                "id": "e5540683-2ccb-40f9-a875-0343b5125310",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Barra de fórmulas de Excel con la fórmula =SUMA(B2:B5)",
+                    "source": "generated",
+                    "imageId": "e5540683-2ccb-40f9-a875-0343b5125310:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fd4df1399-701a-4c0e-b4c1-7d9240f33de7%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "2ea13f5b-13bf-4235-b4a7-e62e89d7b379",
+                "type": "textTile",
+                "data": {
+                  "text": "### La Barra de Fórmulas\n\nUbicada sobre la cuadrícula, la **Barra de Fórmulas** muestra el contenido real de la celda activa. Si una celda muestra **150**, la barra puede revelar que en realidad contiene `=100+50`. Es aquí donde escribes y editas todas tus fórmulas.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 338
+          },
+          {
+            "id": "809135a5-6573-4ae2-b3b2-1d33befb5b0b",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "c26d2d1f-c515-4d1f-ba0c-d907888ad5bb"
+          },
+          {
+            "id": "c4727f0d-fc6c-4a03-ad28-8d95b4c2830b",
+            "row": [
+              {
+                "id": "5950f8a6-6a76-40b9-9036-3d081c92b6c8",
+                "type": "textTile",
+                "data": {
+                  "text": "### Hojas y Libros de Trabajo\n\nUn archivo de Excel se llama **libro de trabajo** y puede contener varias **hojas de cálculo**, cada una visible como una pestaña en la parte inferior. Esto te permite organizar distintos conjuntos de datos en un mismo archivo sin mezclarlos.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.55
+              },
+              {
+                "id": "817c16b9-509a-4a52-9dd4-918d37d040c1",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Pestañas de hojas Enero, Febrero y Marzo en la parte inferior de la ventana de Excel",
+                    "source": "generated",
+                    "imageId": "817c16b9-509a-4a52-9dd4-918d37d040c1:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F0d6caca7-1ce2-4687-a4bf-8a8d84e49de2%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              }
+            ],
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "10941fc2-fb0c-4f50-ad94-60fa856364f1",
+            "type": "noteTile",
+            "data": {
+              "content": "**¿Para qué sirve Excel?** Registrar datos, ordenar listas, controlar gastos y realizar cálculos automáticos. Si modificas un valor, Excel actualiza todos los resultados de inmediato."
+            },
+            "rowId": "8dce4b2b-05d1-44a2-9f1e-a3c2d5852045",
+            "width": "lg"
+          },
+          {
+            "id": "03752783-2c34-4f23-911f-2bdbc0c901df",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p6",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "0d83468d-b25f-418a-961c-a8825b4b7770",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "970b5598-542c-43d7-9d73-83d902615a30",
+        "blocks": [
+          {
+            "id": "079717f2-3ddf-4234-8d87-c2fe153eea28",
+            "type": "textTile",
+            "data": {
+              "text": "## **Explora la interfaz de Excel**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 700,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "daf66d88-75b8-4434-aa45-8830e46d9616"
+          },
+          {
+            "id": "044c07be-8859-4efc-9206-7ded35ec0b19",
+            "type": "textTile",
+            "data": {
+              "text": "Haz clic en cada punto para conocer los elementos principales de la pantalla.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 700,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "acdfbb76-77e3-45b4-802e-85e7a8fb9834"
+          },
+          {
+            "id": "0c2581da-aacb-44d2-a114-d1fd9f845275",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Ventana de Excel con la cinta de opciones, la barra de fórmulas y la cuadrícula con datos de ejemplo",
+                "source": "generated",
+                "imageId": "0c2581da-aacb-44d2-a114-d1fd9f845275:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ff0e52862-5013-4321-bb8e-c9d7190cbcf9%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "items": [
+                {
+                  "x": 74.12077012835472,
+                  "y": 17.08419958419958,
+                  "id": "dc019f4e-770b-4e12-8552-e810221160ef",
+                  "text": "La **Cinta de opciones** contiene todas las herramientas organizadas en pestañas como Inicio, Insertar y Datos. Desde aquí accedes a formatos, fórmulas y opciones de visualización.",
+                  "image": null,
+                  "header": "Cinta de opciones (Ribbon)"
+                },
+                {
+                  "x": 91.85705950991832,
+                  "y": 23.62889812889813,
+                  "id": "5aa55734-0f4f-4992-8d5b-882506f57145",
+                  "text": "Muestra el contenido real de la celda activa. Si la celda muestra un número, aquí puedes ver la fórmula que lo genera, como `=SUMA(A1:A5)`.",
+                  "image": null,
+                  "header": "Barra de Fórmulas"
+                },
+                {
+                  "x": 73.95390898483082,
+                  "y": 30.95530145530145,
+                  "id": "4e16d814-c86e-4947-8f6e-ab64fae65a4e",
+                  "text": "Las letras **A, B, C...** identifican cada columna vertical de la cuadrícula. Son parte de la dirección de cada celda.",
+                  "image": null,
+                  "header": "Encabezados de Columnas"
+                },
+                {
+                  "x": 9.430571761960332,
+                  "y": 37.20790020790021,
+                  "id": "c9fe4536-d03b-441e-bff6-f87b94a88b37",
+                  "text": "Los números **1, 2, 3...** identifican cada fila horizontal. Junto con la letra de la columna forman la dirección única de cada celda, como **C4**.",
+                  "image": null,
+                  "header": "Números de Fila"
+                },
+                {
+                  "x": 60.30163360560095,
+                  "y": 38.91580041580042,
+                  "id": "93857a26-1425-4c6e-a8fb-bd2ff2815809",
+                  "text": "La cuadrícula principal donde ingresas y visualizas tus datos: texto, números o fórmulas. Cada celda es una unidad independiente. Ej: 20%",
+                  "image": null,
+                  "header": "Área de Celdas"
+                }
+              ]
+            },
+            "rowId": "3a522faf-9379-4f35-9f59-89b945f8cc43"
+          },
+          {
+            "id": "a41547af-fc2e-4674-bda0-31ca2ac27fb7",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p7",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "1420bf80-7b73-4d85-a5ee-d514a4b91c63",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "a73ff8ca-1592-4c6d-8c00-8b8211512912",
+        "blocks": [
+          {
+            "id": "c2bf0cff-0e67-4045-9be5-fd286e5157b4",
+            "type": "textTile",
+            "data": {
+              "text": "## **Entrada y Formato de Datos en Excel**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "a278118a-8a52-414e-98de-616e9164333e",
+            "width": "lg"
+          },
+          {
+            "id": "60d39154-3497-44e9-b61f-7ce4c54a3608",
+            "row": [
+              {
+                "id": "a4e4dbbe-3778-4375-95fe-37eb4c2421bd",
+                "type": "textTile",
+                "data": {
+                  "text": "Trabajar con datos en Excel implica tres habilidades básicas que usarás constantemente: **ingresar la información** correctamente en cada celda, **seleccionar** las celdas que necesitas para aplicar cambios, y **darles formato** para que tus datos sean más claros y fáciles de leer.\n\nExplora cada pestaña para aprender cómo hacerlo paso a paso.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "7508847e-4694-4a70-bb0f-5a4c5f0b34c7",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Hoja de cálculo de Excel con celdas resaltadas y valores en formato de moneda y porcentaje",
+                    "source": "generated",
+                    "imageId": "7508847e-4694-4a70-bb0f-5a4c5f0b34c7:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fd7981a25-f151-4d0e-b81f-91d114ea275e%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "8c9eba1c-d1a9-4152-8336-f001c7dcbaf4",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "4569a641-2010-40aa-b2cc-0804b8238f2c",
+                  "label": "Ingresar Datos",
+                  "media": null,
+                  "content": "### ¿Cómo ingresar datos?\n\nIngresar información en Excel es tan simple como hacer clic en una celda y comenzar a escribir. Puedes introducir **texto**, **números**, **fechas** o **fórmulas**.\n\n- **Texto:** Para etiquetas como nombres, descripciones o categorías.\n- **Números:** Para cualquier valor cuantitativo como ventas, cantidades o precios.\n\nUna vez que hayas escrito tu dato, presiona la tecla **Enter** para confirmar y moverte a la celda de abajo, o presiona **Tab** para moverte a la celda de la derecha."
+                },
+                {
+                  "id": "dcb63a72-ae61-4898-9fa4-28bd20ee16ef",
+                  "label": "Seleccionar Celdas",
+                  "media": null,
+                  "content": "### Métodos de Selección\n\nSeleccionar las celdas correctas es el primer paso para aplicar cualquier formato, fórmula o función.\n\n- **Seleccionar una celda:** Simplemente haz clic en la celda que te interesa.\n- **Seleccionar un rango de celdas:** Haz clic en la primera celda del rango, mantén presionado el botón del ratón y arrástralo hasta la última celda que quieras incluir.\n- **Seleccionar celdas no contiguas:** Mantén presionada la tecla **Ctrl** (o **Cmd** en Mac) mientras haces clic en cada una de las celdas que deseas seleccionar."
+                },
+                {
+                  "id": "32753486-892e-4283-a4d1-6e91abd5661c",
+                  "label": "Formato de Celdas",
+                  "media": null,
+                  "content": "### Da vida a tus datos\n\nEl formato adecuado hace que tus datos no solo se vean mejor, sino que también sean más fáciles de entender. Desde la pestaña **Inicio**, puedes acceder a las herramientas de formato más comunes.\n\n- **Color de Relleno:** Usa el ícono del bote de pintura para cambiar el color de fondo de las celdas y así destacar información clave, como un resultado positivo o una advertencia.\n- **Bordes:** Aplica bordes para estructurar visualmente tus datos, creando tablas claras y definidas.\n- **Formato de Número:** Convierte números simples en formatos específicos para darles contexto, como **Moneda ($)** para un informe de gastos o **Porcentaje (%)** para mostrar el crecimiento de las ventas."
+                }
+              ]
+            },
+            "rowId": "82e75738-3938-4ded-880e-3c39f6c600a6"
+          },
+          {
+            "id": "c1653674-4c08-4599-a463-4fb91667faf2",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p8",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ed0e35a7-3656-48c9-90c4-4b3e795d9b53",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "2492144c-2586-4604-87b0-d0e0ff36f030",
+        "blocks": [
+          {
+            "id": "a42604fa-8689-490a-8ed7-6e70fbe4cd96",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cálculos Simples con Fórmulas**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "8e1ae338-9900-4500-a52d-7725af53f87f",
+            "width": "lg"
+          },
+          {
+            "id": "c59b0c2f-1e98-4c34-a2d0-34c1266171db",
+            "row": [
+              {
+                "id": "2c6a2087-3d44-475b-acc7-74ef724a03d5",
+                "type": "textTile",
+                "data": {
+                  "text": "Una de las funciones más importantes de Excel es la posibilidad de **realizar cálculos de forma automática**. Para esto se utilizan las **fórmulas**, que son instrucciones simples que le indican al programa qué operación debe realizar.\n\nUna fórmula en Excel **siempre comienza con el signo igual (=)**.  \nEste signo le dice al programa que no se trata solo de un texto o un número, sino de un cálculo.\n\nPor ejemplo, si en una celda escribimos `=2+2` y presionamos Enter, Excel mostrará el resultado del cálculo en lugar de la operación escrita.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "d5d1b516-06f6-4f56-9217-e6e20ca3bf30",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Celdas de Excel con números y fórmulas, y un gráfico de barras de fondo",
+                    "source": "generated",
+                    "imageId": "d5d1b516-06f6-4f56-9217-e6e20ca3bf30:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F5aa7fcbf-e4cd-4192-a37d-fe42fae1dcc0%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 464
+          },
+          {
+            "id": "62d51170-ab5d-4f3c-8d5d-5a4d142ba565",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "4d5fee07-d23b-42ad-97b2-a174724774c3",
+                  "label": "Operaciones Aritméticas",
+                  "media": null,
+                  "content": "### Realiza cálculos directos en cualquier celda.\n\nPuedes usar Excel como una calculadora. Simplemente escribe el signo de igual (=) seguido de tu cálculo.\n\n**Ejemplos prácticos:**\n\n- Para sumar dos números: `=15+28`\n- Para calcular un descuento: `=150*0.20`\n- Para encontrar la diferencia: `=C4-D4`\n\nEsto es ideal para cálculos rápidos que no involucran grandes conjuntos de datos."
+                },
+                {
+                  "id": "91cbafd7-5f2d-4f64-8f91-0ca043d71df0",
+                  "label": "Funciones SUMA y PROMEDIO",
+                  "media": null,
+                  "content": "### Analiza rangos de datos de forma eficiente.\n\nLas funciones te permiten realizar cálculos complejos en un rango de celdas rápidamente.\n\n- **Función `SUMA`:** Se usa para sumar todos los números en un rango. Por ejemplo, `=SUMA(B2:B50)` sumará todos los valores desde la celda B2 hasta la B50. Es perfecta para totalizar ventas mensuales o gastos.\n- **Función `PROMEDIO`:** Calcula el promedio de los números en un rango. Por ejemplo, `=PROMEDIO(C2:C12)` te dará la calificación promedio de una lista de exámenes."
+                },
+                {
+                  "id": "37f9ab58-8055-42bc-bba9-570efa6750d6",
+                  "label": "La Herramienta Autosuma",
+                  "media": null,
+                  "content": "### Ahorra tiempo y reduce errores.\n\nLa herramienta **Autosuma** (representada por el símbolo griego sigma: **Σ**) es un atajo increíblemente útil.\n\n1. Selecciona la celda vacía justo debajo de una columna de números o a la derecha de una fila.\n2. Haz clic en el botón **Autosuma** en la pestaña \"Inicio\".\n3. Excel insertará automáticamente la función `SUMA` con el rango correcto. ¡Solo presiona Enter!\n\nEsta herramienta simplifica la tarea de sumar columnas o filas enteras con un solo clic."
+                }
+              ]
+            },
+            "rowId": "dd1bb5e4-8a09-4080-ad31-85230eef2144"
+          },
+          {
+            "id": "a36168df-be1b-4a1b-9f15-fb79bebe32b6",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p9",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "f12272ff-ee17-442f-ac91-e075296ff5c7",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "2f3ed6ce-b895-4633-a00f-157efad9b943",
+        "blocks": [
+          {
+            "id": "8d4b03e2-065f-4dfe-940f-f0645082d109",
+            "type": "textTile",
+            "data": {
+              "text": "## **Organizando y Guardando en Excel**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "1dc881bb-0cab-494b-a7a1-2a1cc130c1de",
+            "width": "lg"
+          },
+          {
+            "id": "8c19f0f9-6207-4e48-ad47-f2521dfcf4ac",
+            "row": [
+              {
+                "id": "7d02041a-8c01-42ff-a5ad-46bb6d4abe80",
+                "type": "textTile",
+                "data": {
+                  "text": "Saber cómo organizar tus datos en Excel es tan crucial como introducirlos correctamente. Cuando trabajas con grandes conjuntos de datos, ordenarlos y filtrarlos te permite encontrar información específica, identificar tendencias y analizar subconjuntos de datos de manera eficiente. Además, guardar tu trabajo de forma adecuada asegura que no pierdas tu progreso y puedas volver a él en cualquier momento.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "f5df3eb1-280f-4e9d-a72a-b7a4901d5b70",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Cinta de opciones de Excel con la pestaña Datos y los botones Ordenar y Filtro",
+                    "source": "generated",
+                    "imageId": "f5df3eb1-280f-4e9d-a72a-b7a4901d5b70:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fcec8b3f7-aced-4ba8-bde4-7ab73cd776de%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "a15e8304-f266-41d6-8ebc-1a02bb72f8bb",
+            "type": "accordionTile",
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "5287b1ca-0620-4ae4-8bea-25d23bba5b66",
+                  "image": null,
+                  "media": null,
+                  "header": "Ordenar Datos",
+                  "content": "### ¿Qué es?\n\nLa función de ordenar te permite reorganizar filas de datos basándose en el contenido de una o más columnas. Puedes ordenar en orden **ascendente** (A a Z, del 1 al 100) o **descendente** (Z a A, del 100 al 1).\n\n**¿Por qué es útil?** Es ideal para clasificar rápidamente una lista, como organizar al personal por apellido, productos por precio o fechas en orden cronológico.\n\n**¿Cómo se usa?**\n\n1. Selecciona una celda en la columna que deseas ordenar.\n2. Ve a la pestaña **Datos**.\n3. Haz clic en el icono **AZ** para ordenar de forma ascendente o **ZA** para ordenar de forma descendente.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "a838cdff-6b3a-46d7-9809-07c3e71ba551",
+                  "image": null,
+                  "media": null,
+                  "header": "Filtros Básicos",
+                  "content": "### ¿Qué es?\n\nLos filtros te permiten ocultar temporalmente las filas que no cumplen con ciertos criterios que estableces, mostrando solo el subconjunto de datos que te interesa analizar.\n\n**¿Por qué es útil?** Es perfecto para enfocarte en datos específicos sin eliminar el resto. Por ejemplo, puedes filtrar para ver solo las ventas de una región particular o los productos de una categoría específica.\n\n**¿Cómo se usa?**\n\n1. Selecciona el rango de datos que quieres filtrar.\n2. Ve a la pestaña **Datos** y haz clic en **Filtro**.\n3. Aparecerán flechas desplegables en cada encabezado de columna. Haz clic en una flecha para seleccionar los criterios de filtrado.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "72cb1d42-d85d-49b5-b1dc-e449f80ee537",
+                  "image": null,
+                  "media": null,
+                  "header": "Guardar Libros de Trabajo",
+                  "content": "### ¿Qué es?\n\nGuardar es el proceso de almacenar tu libro de trabajo de Excel como un archivo en tu computadora o en la nube (como OneDrive) para poder acceder a él más tarde.\n\n**¿Por qué es útil?** Evita la pérdida de datos por un cierre inesperado y te permite compartir tu trabajo con otros, así como continuar editándolo en el futuro. Es una acción fundamental.\n\n**¿Cómo se usa?**\n\n1. Ve a la pestaña **Archivo**.\n2. Selecciona **Guardar** o **Guardar como**.\n3. Elige una ubicación, dale un nombre a tu archivo y haz clic en **Guardar**.",
+                  "imageAlign": "start"
+                }
+              ]
+            },
+            "rowId": "2d48e367-91f7-4653-8022-ec4e25ba9927"
+          },
+          {
+            "id": "c6ddd54a-bc85-4ab2-9dda-7438a764cc5c",
+            "type": "textTile",
+            "data": {
+              "text": "### El Arte de Guardar: Guardar vs. Guardar Como\n\nAunque parecen similares, **Guardar** y **Guardar como** tienen propósitos distintos y es clave conocer la diferencia.\n\n- **Guardar (Ctrl + G):** Utiliza este comando para actualizar el archivo existente con los últimos cambios que has realizado. Si es la primera vez que guardas el documento, actuará como \"Guardar como\".\n- **Guardar como (F12):** Utiliza este comando cuando necesites crear una nueva copia del archivo, cambiarle el nombre, guardarlo en una ubicación diferente o cambiar el tipo de archivo (por ejemplo, de .xlsx a .pdf).",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "d376af78-c937-4643-b5a5-c630adc8ebb6"
+          },
+          {
+            "id": "56db5e49-5533-4bfd-ab5b-e4c42f774b3b",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p10",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "c21948a3-3724-4822-bcc1-3cd72d545237",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "1361aa9e-1bf9-4f07-a465-0f8aea15f581",
+        "blocks": [
+          {
+            "id": "3f5da6da-6eb4-4af9-9598-7d7b9102ab56",
+            "type": "textTile",
+            "data": {
+              "text": "## **Guardar y cerrar un libro**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "63164fdb-d984-4d2c-905f-4340409dfe4f"
+          },
+          {
+            "id": "23a20cdd-ada2-4f85-b24c-08db229c6d9f",
+            "type": "textTile",
+            "data": {
+              "text": "Guardar correctamente tu trabajo es uno de los hábitos más importantes al usar Excel. En este video aprenderás a **guardar un libro de trabajo** para conservar todos los datos y cambios realizados, y a **cerrarlo** de forma segura una vez que hayas terminado.\n\nConocer la diferencia entre **Guardar** y **Guardar como** te permitirá mantener tus archivos organizados y evitar la pérdida de información.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "a7665195-09a3-4a12-a92a-16ce724909dd"
+          },
+          {
+            "id": "76a3a8c5-6262-45c1-b56e-c3e581ed20f3",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2Fe7c1633c-c89d-4f73-831c-dda223824de0%2Fguardar-y-cerrar-un-libro.mp4",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.777777777777778
+              }
+            },
+            "rowId": "393f1023-95a5-493d-8d97-ff87ecef0167",
+            "width": "sm"
+          },
+          {
+            "id": "7fef7ee1-e920-4bff-aa22-f2afef7d0246",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p11",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "4e91900a-1ae3-4038-ad21-e910fd546138",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "3bd0c90f-6c33-4bbe-af79-8507c4ec0591",
+        "blocks": [
+          {
+            "id": "bbc04e6f-af75-4917-aca2-1705c8850a32",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "1812bcb9-c6ab-4202-bb0c-6dfbf5e21987",
+            "width": "lg"
+          },
+          {
+            "id": "475e7932-70d4-4526-a504-46f3fa63abf4",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre la **interfaz de Excel**, el **ingreso y formato de datos**, el uso de **fórmulas y funciones**, la **organización de información** con filtros y ordenamiento, y cómo **guardar y cerrar un libro de trabajo**.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "dbcb03b8-1450-4fd6-a2bb-b8a4dff9550b"
+          },
+          {
+            "id": "889a2ac9-76cf-4ff3-acbc-8a51bb521dea",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona frente a un computador, concentrada en resolver una tarea",
+                "source": "generated",
+                "imageId": "889a2ac9-76cf-4ff3-acbc-8a51bb521dea:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "f10a7da2-71af-4bc2-9127-e6b7879e4ed2",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "3d4b5534-8d6d-4af0-b68b-08c967d6e01f",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas basadas en los contenidos de la lección. Cada pregunta refleja situaciones prácticas del uso de Excel en el día a día.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos de la lección si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "26ca9569-19ef-4b09-b5fa-1261d60b3787"
+          },
+          {
+            "id": "4ff1952b-be0d-43ee-9b33-8afffecbbead",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "be2b0990-bb97-46fc-be17-3522710596c2"
+          }
+        ]
+      },
+      {
+        "id": "58b29256-8193-4971-951f-4766a4629bee",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "aca3f839-2d96-47fc-8428-7e01f9d1a07b",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "65bd7e12-9fac-4544-800c-c095771ca4e7"
+          },
+          {
+            "id": "3b1a50c0-edcc-485c-86e1-f07509c4c943",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "p1-a",
+                  "text": "La pestaña de hoja de cálculo",
+                  "correct": false,
+                  "feedback": "Las pestañas permiten navegar entre hojas, pero no muestran el contenido de una celda."
+                },
+                {
+                  "id": "p1-c",
+                  "text": "El encabezado de columna",
+                  "correct": false,
+                  "feedback": "Los encabezados de columna solo muestran las letras que identifican cada columna (A, B, C...), no el contenido de las celdas."
+                },
+                {
+                  "id": "p1-b",
+                  "text": "La Barra de Fórmulas",
+                  "correct": true,
+                  "feedback": "Correcto. La Barra de Fórmulas muestra el contenido real de la celda activa, incluyendo las fórmulas como =SUMA(A1:A5)."
+                },
+                {
+                  "id": "p1-d",
+                  "text": "La cinta de opciones",
+                  "correct": false,
+                  "feedback": "La cinta de opciones contiene las herramientas del programa organizadas en pestañas, no muestra el contenido de las celdas."
+                }
+              ],
+              "feedback": "Recuerda: la Barra de Fórmulas está ubicada sobre la cuadrícula y revela lo que realmente contiene cada celda.",
+              "question": "¿Qué elemento de la interfaz de Excel muestra el contenido real de una celda, incluyendo las fórmulas que generan un resultado?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "Excelente. La Barra de Fórmulas es clave para trabajar con datos y fórmulas en Excel."
+            },
+            "rowId": "e9e7c100-dfa1-4877-aba2-fa6774e14031"
+          }
+        ]
+      },
+      {
+        "id": "d52e2bec-487c-4dec-9b2d-cf9990b7043c",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "6d2e7da9-97ef-48f8-a07c-fe356459bddf",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "b7b57f00-0e56-43bd-8a86-098273f19b01",
+            "width": "sm"
+          },
+          {
+            "id": "adca0b3d-1077-4035-8fcb-65af34b69fae",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m3",
+                  "match": "Calcula el total de un rango de valores, ej: =SUMA(B2:B10)",
+                  "choice": "Función SUMA"
+                },
+                {
+                  "id": "m1",
+                  "match": "Unidad básica de Excel con dirección única como A1 o B3",
+                  "choice": "Celda"
+                },
+                {
+                  "id": "m5",
+                  "match": "Atajo que inserta automáticamente la función SUMA en el rango correcto",
+                  "choice": "Autosuma"
+                },
+                {
+                  "id": "m2",
+                  "match": "Archivo de Excel que puede contener múltiples hojas de cálculo",
+                  "choice": "Libro de trabajo"
+                },
+                {
+                  "id": "m4",
+                  "match": "Oculta temporalmente filas que no cumplen un criterio seleccionado",
+                  "choice": "Filtro"
+                }
+              ],
+              "title": "Relaciona cada concepto de Excel con su descripción correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "4a05d12b-f5f2-4acf-8c1e-e9aa510d7584"
+          }
+        ]
+      },
+      {
+        "id": "ae8c85a2-292a-4e47-8fc9-d83c75dd225c",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "23746e35-09cb-43d5-832a-815df6bd5762",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "af9580af-a407-4778-a31e-ce6c6149d8bc",
+            "width": "sm"
+          },
+          {
+            "id": "109191fa-2c03-4137-b876-2670c544d0a1",
+            "type": "textTile",
+            "data": {
+              "text": "Lee cada acción y arrástrala a la categoría que corresponde: **Ingresar datos** o **Formatear celdas**. Cuando hayas clasificado todas, haz clic en comprobar para ver tu resultado.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "9e0db8bb-ab5b-48ec-ad81-6034b7f93298",
+            "width": "sm"
+          },
+          {
+            "id": "cf64c356-c462-4f04-8b15-7479269ce46b",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "s1",
+                      "content": "Hacer clic en una celda y escribir texto"
+                    },
+                    {
+                      "id": "s2",
+                      "content": "Presionar Enter para confirmar y bajar a la celda siguiente"
+                    },
+                    {
+                      "id": "s3",
+                      "content": "Presionar Tab para moverse a la celda de la derecha"
+                    }
+                  ],
+                  "content": "Ingresar datos"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "s4",
+                      "content": "Aplicar color de relleno para destacar información clave"
+                    },
+                    {
+                      "id": "s5",
+                      "content": "Cambiar el formato de número a Moneda ($) o Porcentaje (%)"
+                    },
+                    {
+                      "id": "s6",
+                      "content": "Agregar bordes para estructurar visualmente los datos"
+                    }
+                  ],
+                  "content": "Formatear celdas"
+                }
+              ]
+            },
+            "rowId": "d33fe730-9769-492a-9486-ea95c0484a0a"
+          }
+        ]
+      },
+      {
+        "id": "b2d5a4bf-a2b8-4e87-b188-02765fb8e508",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "e338037d-e6ad-4337-ae52-cdbb2f7e39d1",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "a9c7ca39-06b7-4e6e-a572-bcbd2f94423d"
+          },
+          {
+            "id": "761e5330-341a-487d-8768-f5e529d3408b",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r3",
+                  "text": "Elegir la ubicación donde se guardará el archivo"
+                },
+                {
+                  "id": "r1",
+                  "text": "Ir a la pestaña Archivo en la cinta de opciones"
+                },
+                {
+                  "id": "r5",
+                  "text": "Hacer clic en el botón Guardar"
+                },
+                {
+                  "id": "r2",
+                  "text": "Seleccionar la opción Guardar como"
+                },
+                {
+                  "id": "r4",
+                  "text": "Escribir un nombre para el archivo"
+                }
+              ],
+              "graded": true,
+              "feedback": "El orden correcto es: Archivo → Guardar como → elegir ubicación → nombrar el archivo → Guardar. Seguir este proceso asegura que el archivo quede almacenado correctamente.",
+              "question": "Ordena los siguientes pasos para guardar un libro de trabajo en Excel por primera vez, desde el primero hasta el último.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "Perfecto. Conocer el proceso completo de guardado te evitará perder tu trabajo en el futuro."
+            },
+            "rowId": "fb6a2130-15c1-4a77-9038-de13941cbdc2"
+          }
+        ]
+      },
+      {
+        "id": "294a3188-dc71-4ec2-8b34-5493dc4d5f35",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "1a3f6278-b0b0-446a-b83e-ecf763241557",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ee666883-f952-425c-9009-7e822192339b"
+          },
+          {
+            "id": "c3a9cbae-dfb2-4912-9ff4-1c641f6557b3",
+            "type": "shortAnswerTile",
+            "data": {
+              "answer": "La función PROMEDIO calcula el valor medio de un rango de celdas. Por ejemplo, =PROMEDIO(C2:C10) calcula el promedio de los valores entre C2 y C10.",
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "cf3eb2fd-0b33-4d43-9ae7-d5911cc4c36d",
+                  "grade": "correct",
+                  "answer": "PROMEDIO sirve para calcular el promedio de un rango. Por ejemplo =PROMEDIO(A1:A5) suma todos los valores y los divide entre la cantidad.",
+                  "feedback": "Respuesta completa con definición y ejemplo correcto."
+                },
+                {
+                  "id": "ffda3a8b-3afc-49fe-9485-00888b68cbf4",
+                  "grade": "incorrect",
+                  "answer": "Sirve para sumar números en Excel.",
+                  "feedback": "Confunde PROMEDIO con SUMA. PROMEDIO calcula el valor medio, no la suma total."
+                },
+                {
+                  "id": "342944b8-1191-4506-9c78-f552662dea00",
+                  "grade": "partial",
+                  "answer": "Calcula el promedio de celdas como =PROMEDIO(B1:B10).",
+                  "feedback": "Incluye un buen ejemplo pero no explica qué significa calcular el promedio."
+                }
+              ],
+              "question": "Explica con tus propias palabras para qué sirve la función PROMEDIO en Excel y escribe un ejemplo de cómo se usaría.",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "El estudiante debe mencionar que PROMEDIO calcula el valor medio o promedio de un conjunto de datos, e incluir un ejemplo con la sintaxis correcta usando un rango de celdas."
+            },
+            "rowId": "8618a9af-c489-48ad-83df-fffef076ec2d"
+          }
+        ]
+      },
+      {
+        "id": "416d91ff-4511-494f-9ed3-39dc0c848bc4",
+        "blocks": [
+          {
+            "id": "87e1c049-c408-409a-824a-88a989c67c45",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con una estrella y confeti",
+                "source": "generated",
+                "imageId": "87e1c049-c408-409a-824a-88a989c67c45:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "89697118-8b88-4925-8c1d-4a6f11024756",
+            "height": 506
+          },
+          {
+            "id": "6ea664ba-126e-4a51-8609-fefb91fa5f41",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora conoces la interfaz de Excel, sabes ingresar y formatear datos, puedes realizar cálculos con fórmulas y funciones, organizar información con filtros, y guardar tus libros de trabajo con confianza.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "c87d669e-3735-452a-8048-1c960510a37a"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "logo": null,
+      "logoStyle": "white-background",
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "logoAspectRatio": null,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": false,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

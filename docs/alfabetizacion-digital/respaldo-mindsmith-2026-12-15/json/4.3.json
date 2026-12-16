@@ -1,0 +1,2272 @@
+{
+  "lessonId": "cmp61twd0007z04jogxz0mjc7",
+  "title": "4.3 Responder un mensaje en Outlook",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp61twd0007z04jogxz0mjc7",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "be64ed6d-3920-44cd-babf-39d8829b30fe",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:12:57.005Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo. Actualicé los cuatro textos alternativos del carrusel de la pantalla 14 «Situaciones Comunes al Responder Correos» con las descripciones en español que indicaste (correo urgente, consulta, reclamo y sala de reuniones). Las imágenes y los pies de foto quedaron intactos y la lección conserva sus 23 pantallas."
+    ]
+  },
+  "lesson": {
+    "id": "cmp61twd0007z04jogxz0mjc7",
+    "title": "4.3 Responder un mensaje en Outlook",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "mqhozrynr",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "giekyvylu",
+            "type": "textTile",
+            "data": {
+              "text": "## **Módulo 4: Correo electrónico y organización de agenda**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "rfpivixov",
+            "width": "lg"
+          },
+          {
+            "id": "owagnknfw",
+            "row": [
+              {
+                "id": "ipqppqdmh",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Responder un mensaje en Outlook**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "nkmbefhvw",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Hombre leyendo un correo y escribiendo una respuesta en su portátil",
+                    "source": "generated",
+                    "imageId": "nkmbefhvw:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F4a2ffca5-d4fb-4431-84c7-2325e36138b0%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 506
+          },
+          {
+            "id": "ygovkodlg",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "myirameuw",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "uzpvwnocj",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "guwzhbgfc",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.78)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Flat design illustration of a colorful digital world with a large monitor screen glowing with light, surrounded by floating geometric shapes and circuit lines.",
+                "source": "generated",
+                "imageId": "guwzhbgfc:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F245f8f17-7b19-467a-9e5c-7158bcd34093%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "vcbthhrgl",
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "woqsgxyra",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás a responder correos electrónicos de forma profesional y efectiva en **Microsoft Outlook**. Los temas que cubriremos son:\n\n- Cuándo y cómo usar el botón Responder\n- Diferencia entre Responder y Responder a todos\n- Cómo manejar el historial de mensajes en las respuestas\n- Estructura y redacción de una respuesta profesional\n- Respuestas rápidas, acuse de recibo y confirmación de lectura\n- Gestión de conversaciones con múltiples respuestas\n- Configuración de respuesta automática por ausencia\n- Netiqueta y buenas prácticas al responder correos\n\nRevisa cada sección con atención. Los temas están diseñados para construir tu conocimiento paso a paso.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "almsahlch",
+            "width": "lg"
+          },
+          {
+            "id": "hfuqkudag",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+                  "label": "¡Comencemos!",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "pvngxbzpo",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "44132149-9760-4e36-b81e-1e478becbffa",
+        "title": "La Importancia de Responder Correos",
+        "blocks": [
+          {
+            "id": "1be9966d-e5db-4579-8c59-f4f2cf0e7791",
+            "type": "textTile",
+            "data": {
+              "text": "## **La Importancia de Responder los Correos Oportunamente**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "7f0b8701-84de-4f35-b384-8e56ce931f8b",
+            "width": "lg"
+          },
+          {
+            "id": "7f32fdd9-9955-4f14-9fe3-d821e2fc110b",
+            "row": [
+              {
+                "id": "d1f7d84c-67b8-4947-be1d-39d1491858c5",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Mujer respondiendo con seguridad un correo en su portátil",
+                    "source": "generated",
+                    "imageId": "d1f7d84c-67b8-4947-be1d-39d1491858c5:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F717e59e6-ca4a-42f6-818b-bf457e124351%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "d5a6845d-1ed1-469c-ab04-df24c991bdf2",
+                "type": "textTile",
+                "data": {
+                  "text": "### ¿Por qué es crucial responder a tiempo?\n\nResponder correos de manera oportuna es una de las **responsabilidades profesionales más básicas** en el entorno laboral. Cuando alguien te escribe, espera tu respuesta para poder continuar con su trabajo.\n\nUna respuesta a tiempo demuestra:\n\n- **Responsabilidad** y compromiso con tu trabajo\n- **Respeto** hacia el tiempo de tu equipo de trabajo y tu clientela\n- **Profesionalismo** en tu desempeño laboral\n- **Eficiencia** en los procesos de comunicación de la empresa\n\nEn general, se recomienda responder dentro de las **24 horas hábiles** siguientes a la recepción del correo.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "wwgjnmwts",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn3",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "lsfxwyjfs"
+          }
+        ]
+      },
+      {
+        "id": "bdff3086-5da0-44b8-9e47-113b815a738f",
+        "title": "Cómo Usar el Botón Responder",
+        "blocks": [
+          {
+            "id": "09d9eefa-b3b8-4c5b-849d-13d305bdc8ae",
+            "type": "textTile",
+            "data": {
+              "text": "## **El Botón Responder: Tu Herramienta Principal**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "2c67a3e4-1767-4a82-8699-0c0301bb384b",
+            "width": "lg"
+          },
+          {
+            "id": "rwqapquoq",
+            "type": "textTile",
+            "data": {
+              "text": "Revisa nuestro simulador interactivo para ver cómo responder a un correo directamente desde Outlook.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "lufzzizjy"
+          },
+          {
+            "id": "cpxxwpetf",
+            "type": "customTile",
+            "data": {
+              "file": {
+                "source": "https://storage.googleapis.com/mindsmith/custom-code-tiles/9c4311e6-c8d8-421b-b235-316ad3f18c44/processed/responder_correo_outlook.html",
+                "fileName": "responder_correo_outlook.html",
+                "fileSize": 64032
+              },
+              "autoHeight": false,
+              "requireCompletion": false
+            },
+            "rowId": "fskplkuvm",
+            "height": 928
+          },
+          {
+            "id": "bnyvkddxk",
+            "type": "textTile",
+            "data": {
+              "text": "### Resumen",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "pdajgojgs"
+          },
+          {
+            "id": "b689c432-5066-4cf7-8068-f9e8352836f7",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "1885d601-e639-4620-a655-1ebc0f1dabf3",
+                  "media": null,
+                  "content": "### Paso 1: Selecciona el correo\n\nEn tu bandeja de entrada, haz clic en el correo al que deseas responder para seleccionarlo y leer su contenido.",
+                  "justify": null
+                },
+                {
+                  "id": "8e3637a0-aac1-4758-ada4-bdb51e857912",
+                  "media": null,
+                  "content": "### Paso 2: Haz clic en Responder\n\nUbica el botón **Responder** en la barra de herramientas superior, o el botón de respuesta rápida que aparece directamente en el panel de lectura. También puedes usar el atajo **Ctrl + R**.",
+                  "justify": null
+                },
+                {
+                  "id": "978d5545-063a-4aac-bdb0-46d255fc0a4f",
+                  "media": null,
+                  "content": "### Paso 3: Se abre la ventana de respuesta\n\nOutlook abrirá una ventana con el campo **PARA** ya completado con el correo del remitente, y el **Asunto** con el prefijo RE: Escribe tu respuesta en el espacio en blanco arriba del mensaje original.",
+                  "justify": null
+                },
+                {
+                  "id": "e13a58ff-4284-483b-b81b-dc726cf1488d",
+                  "media": null,
+                  "content": "### Paso 4: Escribe y envía tu respuesta\n\nRedacta tu mensaje de respuesta (con saludo y despedida), verifica que esté completo y haz clic en **Enviar** o usa el atajo **Ctrl + Enter**.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "7d6f00f3-eb82-4240-9f57-06be420c7ad0"
+          },
+          {
+            "id": "7b16835d-e9ee-42dc-b219-5208d28cb388",
+            "type": "noteTile",
+            "data": {
+              "content": "Atajo de teclado: Ctrl + R abre la ventana de respuesta al remitente del correo seleccionado."
+            },
+            "rowId": "30f9fb46-ac85-465b-a7bd-008cbc158c9a"
+          },
+          {
+            "id": "xslrlajia",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn4",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "mbmhoydfj"
+          }
+        ]
+      },
+      {
+        "id": "0c532c18-a5ea-430b-9fd7-5df7739db04d",
+        "title": "Responder vs Responder a Todos",
+        "blocks": [
+          {
+            "id": "4c1b9d41-51c3-4d5d-b7ed-49f35f3b1df9",
+            "type": "textTile",
+            "data": {
+              "text": "## **Responder vs Responder a Todos: ¿Cuál Usar?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "4fc0ffab-a8b5-4564-a8e0-1026c4bfbf8d",
+            "width": "full"
+          },
+          {
+            "id": "4469e947-07d7-478b-a042-0bb21ffb9903",
+            "row": [
+              {
+                "id": "0dd164fe-b8cc-435c-bcef-d3c2b83c3a3c",
+                "type": "textTile",
+                "data": {
+                  "text": "Esta es una de las decisiones más importantes al responder un correo. Elegir la opción incorrecta puede generar interrupciones innecesarias en las bandejas de tu equipo de trabajo.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "9cfbfb49-63a6-4319-9283-80bdcc95a592",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Tres personas del equipo conversando frente a un portátil",
+                    "source": "generated",
+                    "imageId": "9cfbfb49-63a6-4319-9283-80bdcc95a592:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F31b14483-a45b-465c-aca9-b020f5bb8dd7%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "full",
+            "height": 295
+          },
+          {
+            "id": "b9de6e59-3741-4269-9ea3-cf0dbc99e4e1",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "2c74c952-d897-4884-ad8d-365d74569c5c",
+                  "label": "Responder (Ctrl+R)",
+                  "media": null,
+                  "content": "### Cuándo usar Responder\n\nUsa **Responder** cuando tu respuesta es **solo para el remitente** del correo. Solo esa persona recibirá tu mensaje.\n\n**Ejemplos de cuándo usarlo:**\n\n- El remitente te hace una consulta personal o sobre tu trabajo\n- Estás confirmando una cita o reunión solo con quien la propuso\n- Tu respuesta contiene información confidencial que no debe ver todo el equipo\n- No hay necesidad de que los demás destinatarios sigan la conversación\n\n**Regla de oro:** Cuando en duda, usa Responder."
+                },
+                {
+                  "id": "d9a1db6e-a44e-4e83-8ad3-9f7e17308afd",
+                  "label": "Responder a Todos (Ctrl+May+R)",
+                  "media": null,
+                  "content": "### Cuándo usar Responder a Todos\n\nUsa **Responder a todos** cuando tu respuesta es **relevante para todos** los que recibieron el correo original (PARA y CC).\n\n**Ejemplos de cuándo usarlo:**\n\n- Se está coordinando una reunión grupal y todos deben conocer tu disponibilidad\n- Se comparte información de equipo y tu respuesta contiene datos que el grupo necesita\n- El remitente expresamente pide que todos respondan (confirmaciones de asistencia, encuestas internas)\n\n**Precaución:** Evita usarlo para respuestas simples como OK o Recibido que no aportan nada a los demás."
+                }
+              ]
+            },
+            "rowId": "639a009e-a3ef-4930-8edf-ea5569638b61",
+            "width": "full"
+          },
+          {
+            "id": "bicfgtcby",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn5",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "cligqrfra"
+          }
+        ]
+      },
+      {
+        "id": "af12df30-bfc8-43d6-a7fc-e4c9f5e48c08",
+        "title": "El Historial de Mensajes en las Respuestas",
+        "blocks": [
+          {
+            "id": "304aa913-4846-45df-9e32-8c56e997b725",
+            "type": "textTile",
+            "data": {
+              "text": "## **El Historial de Mensajes en las Respuestas**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "page"
+              }
+            },
+            "rowId": "wyacaxklv",
+            "width": "lg"
+          },
+          {
+            "id": "86f14c85-5f47-486c-9cf7-a4d745d41db8",
+            "row": [
+              {
+                "id": "87f23eff-5caa-4d45-8e65-753bacf7c817",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona revisando el hilo de mensajes de un correo",
+                    "source": "generated",
+                    "imageId": "87f23eff-5caa-4d45-8e65-753bacf7c817:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F5080e9f5-ba27-4c4c-91dc-877811493525%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "3eeb9111-3c1e-4f6b-867f-1c7d228f916f",
+                "type": "textTile",
+                "data": {
+                  "text": "### ¿Qué es el historial de mensajes?\n\nCuando respondes un correo, Outlook **incluye automáticamente el mensaje original** al final de tu respuesta. Esto se llama **historial o hilo de conversación**.\n\n### ¿Para qué sirve?\n\nEl historial permite que tanto tú como el destinatario puedan ver **todo el contexto de la conversación** sin necesidad de buscar correos anteriores.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "pegaxfjbr",
+            "type": "textTile",
+            "data": {
+              "text": "### ¿Debo eliminarlo?",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "zkxctzbnz",
+            "width": "lg"
+          },
+          {
+            "id": "kabiojczq",
+            "type": "textTile",
+            "data": {
+              "text": "En la mayoría de los casos, **NO lo elimines**. Es una referencia valiosa. Solo considera eliminarlo si:",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "fglaixual"
+          },
+          {
+            "id": "zgkpcysjv",
+            "type": "listTile",
+            "data": {
+              "mode": "Circle",
+              "items": [
+                {
+                  "id": "item-1",
+                  "text": "El correo original contiene información confidencial irrelevante para la respuesta"
+                },
+                {
+                  "id": "item-2",
+                  "text": "La cadena de mensajes se ha vuelto excesivamente larga y confusa"
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "qzhoprsym"
+          },
+          {
+            "id": "pnewdhjve",
+            "type": "textTile",
+            "data": {
+              "text": "### ¿Cómo identificar el historial?",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "uvfxxlrte"
+          },
+          {
+            "id": "ystghmuxr",
+            "type": "textTile",
+            "data": {
+              "text": "El texto del historial aparece debajo de tu respuesta, generalmente precedido por una línea divisoria y el encabezado **De: [remitente original]**.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "bydndreru"
+          },
+          {
+            "id": "duhnomeiy",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn6",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "wlshudsuj"
+          }
+        ]
+      },
+      {
+        "id": "9ccaf90d-7ee2-42ac-b34e-7e4c4de99654",
+        "title": "Estructura de una Respuesta Profesional",
+        "blocks": [
+          {
+            "id": "d86e35f9-78fa-4dea-b34b-0f82b71e6a07",
+            "type": "textTile",
+            "data": {
+              "text": "## **Estructura de una Respuesta Profesional**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "07b0dcfe-1514-4e8b-aca7-f1224c0979c5",
+            "width": "full"
+          },
+          {
+            "id": "b0b35b61-2975-4cef-b81d-3fee3005b21a",
+            "type": "textTile",
+            "data": {
+              "text": "Aunque estés respondiendo un correo que ya tiene un contexto previo, **tu respuesta sigue necesitando estructura y profesionalismo**. Aquí te mostramos cómo hacerlo bien:",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "5517f971-ed29-4ecc-a3fa-b2c8fb43d07d",
+            "width": "full"
+          },
+          {
+            "id": "5e41227b-e42f-4226-b211-56bf5a48db64",
+            "type": "processTile",
+            "data": {
+              "intro": {
+                "id": "vgltirsfl",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "outro": {
+                "id": "hmkkgwfth",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "elements": [
+                {
+                  "id": "cdb77b09-a58a-41e0-8653-df2997eb5397",
+                  "media": null,
+                  "content": "### Saluda brevemente\n\nIncluso en respuestas, un saludo breve es apropiado:\n\n- *Estimado/a [Nombre]:*\n- *Buen día:*\n- *Gracias por tu mensaje:*\n\nEn intercambios rápidos entre colegas cercanos, el saludo puede ser más informal, pero nunca omitirlo del todo.",
+                  "justify": null
+                },
+                {
+                  "id": "6a8829ef-32bb-4880-aa27-d7b038bcd8ad",
+                  "media": null,
+                  "content": "### Responde directamente a lo que se te preguntó\n\nSe claro y directo. Si te hicieron varias preguntas, **respóndelas todas** en el mismo orden en que se plantearon. Usa el formato de lista si son múltiples puntos.",
+                  "justify": null
+                },
+                {
+                  "id": "0d27511b-aaa0-4554-9d45-d98dc09ca44b",
+                  "media": null,
+                  "content": "### Proporciona contexto adicional si es necesario\n\nSi tu respuesta requiere explicación, agrégala de forma concisa. **Evita dar información innecesaria** que no se solicitó.",
+                  "justify": null
+                },
+                {
+                  "id": "e20a0a1d-bef8-4697-bf29-4aa78032e98b",
+                  "media": null,
+                  "content": "### Indica próximos pasos o acción esperada\n\nSi hay una acción que el destinatario debe tomar después de leer tu respuesta, indícala claramente: *Quedo pendiente de su confirmación para el día 15.*",
+                  "justify": null
+                },
+                {
+                  "id": "3311f737-30e4-4bd7-b4fd-0fdf091b1d0e",
+                  "media": null,
+                  "content": "### Cierra profesionalmente\n\nUsa una despedida apropiada y asegúrate de que tu **firma esté incluida** automáticamente.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "49423359-df51-495e-8e22-d805c480d1c0",
+            "width": "full"
+          },
+          {
+            "id": "qcpvtmque",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn7",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "dmitlcbrb"
+          }
+        ]
+      },
+      {
+        "id": "41ca541e-a64d-4482-858d-a12957107e36",
+        "title": "Ejemplo de Respuesta Profesional",
+        "blocks": [
+          {
+            "id": "6e8de582-2b91-45e5-b20e-ba32530dfff7",
+            "type": "textTile",
+            "data": {
+              "text": "## **Ejemplo: Cómo Responder un Correo Profesionalmente**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "0a7e38e8-00ff-4235-92f0-04d15741eb9a",
+            "width": "lg"
+          },
+          {
+            "id": "1e83e4c1-c918-4434-8fe5-6d7cc893d1b9",
+            "type": "textTile",
+            "data": {
+              "text": "Observa cómo se ve una respuesta bien estructurada. Nota el prefijo RE: en el asunto y la forma clara de responder:",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "45a5c422-fe82-4be8-9848-8487420259dd",
+            "width": "lg"
+          },
+          {
+            "id": "glfrvzdux",
+            "type": "tableTile",
+            "data": {
+              "content": {
+                "type": "doc",
+                "content": []
+              },
+              "table": "| **Campo** | **Detalle** |\n| --- | --- |\n| **Para:** | Laura |\n| **CC:** | — |\n| **Asunto:** | RE: Solicitud de materiales de oficina — Mayo 2025 |\n| **Cuerpo:** | Estimada Laura: Gracias por tu solicitud. Me permito informarte que la compra de los materiales ha sido **aprobada**. Por favor, procede con el pedido al proveedor según la cotización adjunta. Ten en cuenta que el pedido debe realizarse antes del **viernes 9 de mayo**. Cualquier inconveniente, no dudes en escribirme. <br><br>Cordialmente, <br><br><br><br>**Ana Rodríguez** — <br><br>Coordinadora Administrativa |",
+              "hasHeaderRow": true,
+              "hasHeaderColumn": false
+            },
+            "rowId": "lbxeuftrb",
+            "width": "lg"
+          },
+          {
+            "id": "b4986fd3-bae8-4cab-a1a9-f599ad5dc085",
+            "type": "noteTile",
+            "data": {
+              "content": "Observa: El RE: en el asunto indica que es una respuesta. La respuesta es directa (aprueba o rechaza), da instrucciones claras (fecha límite) y cierra con opciones de contacto."
+            },
+            "rowId": "668c427b-b846-430f-b891-bc0e4e479125",
+            "width": "lg"
+          },
+          {
+            "id": "imuyvwrve",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn8",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ysnyuhwqu"
+          }
+        ]
+      },
+      {
+        "id": "edeaa9e5-a681-4d96-8e0d-221e7f1bc8c5",
+        "title": "Respuestas Rápidas y Confirmaciones",
+        "blocks": [
+          {
+            "id": "7e684241-27e7-4e22-8e85-7a9e442e3138",
+            "type": "textTile",
+            "data": {
+              "text": "## **Respuestas Cortas: Cuándo y Cómo Usarlas**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "037d2cb9-354c-482d-ac95-9102112efcb5",
+            "width": "lg"
+          },
+          {
+            "id": "c12d421d-e41a-4dda-b2f4-08f44c02eba3",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona escribiendo una respuesta breve en su celular en el escritorio",
+                "source": "generated",
+                "imageId": "c12d421d-e41a-4dda-b2f4-08f44c02eba3:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc68cc161-5821-4d4e-bbfa-5c800d2f2478%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "cover"
+            },
+            "rowId": "bbb43db1-8472-4d44-8d57-abf9b49d9804",
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "lcrnbekyf",
+            "type": "textTile",
+            "data": {
+              "text": "No siempre es necesario redactar un correo extenso. En muchas situaciones del entorno laboral, una respuesta breve y bien redactada es suficiente para confirmar, agradecer o acusar recibo. A continuación, explora cuándo usarlas, qué frases puedes aplicar y qué errores evitar.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "highlight",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "gdopttjti"
+          },
+          {
+            "id": "e3d0b6af-e0f8-4bf3-bf0f-2adccd0fef2d",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "f2908b7d-5911-4631-901a-b14627d7a31c",
+                  "image": null,
+                  "media": null,
+                  "header": "**¿Cuándo es válido responder brevemente?**",
+                  "content": "Cuando el correo solo requiere una **confirmación simple**, una respuesta breve es completamente válida y profesional. Ejemplo: *Recibido. Estaré en la reunión.* No es necesario escribir un correo largo para confirmar asistencia.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "1a72027b-06bb-423d-89ab-dc3cfc11dbd0",
+                  "image": null,
+                  "media": null,
+                  "header": "**Sugerencias de frases cortas y profesionales**",
+                  "content": "- *Recibido con gracias. Procederé según las instrucciones.*\n- *Confirmado. Estaré presente en la reunión del jueves.*\n- *Gracias por la información. Lo tendré en cuenta.*\n- *Entendido. Realizaré el ajuste antes del viernes.*\n- *Correcto. Quedo atento a su confirmación.*",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "71debf63-0d4d-4fd4-8398-e59a36cdc4b3",
+                  "image": null,
+                  "media": null,
+                  "header": "**¿Qué evitar en respuestas cortas?**",
+                  "content": "- Evita responder solo con **OK** o **Listo** sin ningún saludo o contexto\n- Evita respuestas que puedan interpretarse como **secas o descorteses**: *Ya lo haré*\n- Evita usar abreviaciones informales: *ok, sí, vale*\n- Aun en respuestas breves, incluye un saludo inicial y una despedida mínima",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "tfcfassbp"
+          },
+          {
+            "id": "raylzunpo",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn9",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "xsqxpcpqu"
+          }
+        ]
+      },
+      {
+        "id": "fc83ff5d-8669-4316-a7f6-8dca20005f4c",
+        "title": "Acuse de Recibo y Confirmación de Lectura",
+        "blocks": [
+          {
+            "id": "7f3570e8-b649-47d2-a338-f18bc2d03fc8",
+            "type": "textTile",
+            "data": {
+              "text": "## **Acuse de Recibo y Confirmación de Lectura**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "04b8ba05-7945-4d99-8d8e-eee7c8b47140",
+            "width": "lg"
+          },
+          {
+            "id": "405bf1a9-bcb4-47ee-8642-3b05c301cbd2",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Aviso en pantalla que confirma la entrega de un correo",
+                "source": "generated",
+                "imageId": "405bf1a9-bcb4-47ee-8642-3b05c301cbd2:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F352a847b-ae83-44b6-a475-7b77578a791b%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "cover"
+            },
+            "rowId": "3ee05d6d-ac23-4fe0-ae76-7f7dfae9b100",
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "akrvdaqvm",
+            "type": "textTile",
+            "data": {
+              "text": "El acuse de recibo es una herramienta de Outlook que te permite saber si tu correo fue entregado o leído. Es especialmente útil en comunicaciones formales donde necesitas confirmar que el mensaje llegó a su destino. Explora a continuación cómo funciona, cuándo usarlo y cómo hacerlo manualmente.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "nqklhsauc"
+          },
+          {
+            "id": "hywivcyxz",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "ab473edd-1a99-4aef-8267-7833b46cc03d",
+                  "back": "%%Es una notificación automática que se envía al remitente cuando el destinatario **abre o recibe el correo**. Outlook puede configurarse para solicitarla al enviar. Al destinatario le aparecerá un mensaje preguntando si desea enviar el acuse.%%",
+                  "front": "**¿Qué es un acuse de recibo?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "94085993-2bfa-4e96-b891-8b98d351d463",
+                  "back": "%%Es útil cuando envías correos de **alta importancia** y necesitas confirmar que llegaron: comunicados oficiales, solicitudes urgentes, documentos contractuales. No lo uses en todos los correos porque puede resultar intrusivo.%%",
+                  "front": "**¿Cuándo solicitar acuse de recibo?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "e49e91fa-f61c-4be3-8054-42cb407f0eda",
+                  "back": "%%En la ventana de redacción:%%\n\n%%Ve a la pestaña **Opciones**%%\n\n%%Marca la opción **Solicitar confirmación de entrega** y/o **Solicitar confirmación de lectura**%%\n\n%%Envía el correo normalmente%%",
+                  "front": "**¿Cómo activarlo en Outlook?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "16ac4a55-eb2c-4e2c-988c-bb7df9905d11",
+                  "back": "%%Puedes **confirmar la recepción manualmente** enviando una respuesta breve: *Estimado/a [Nombre]: Confirmo la recepción de su correo del [fecha]. Quedo atento.* Este es el método más profesional y no depende de la configuración del destinatario.%%",
+                  "front": "**¿Y si no activo el acuse de recibo?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                }
+              ]
+            },
+            "rowId": "fccuavger",
+            "width": "lg"
+          },
+          {
+            "id": "umfmmibrp",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn10",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ljefwpcup"
+          }
+        ]
+      },
+      {
+        "id": "7fe3a387-4d87-4578-a32c-20c4675d5ad2",
+        "title": "Gestionar Conversaciones y Respuestas Múltiples",
+        "blocks": [
+          {
+            "id": "283672f7-537a-4e8e-9613-b5a5817a14bc",
+            "type": "textTile",
+            "data": {
+              "text": "## **Gestionar Conversaciones y Respuestas Múltiples**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "743bbfc0-e0e4-4aea-b181-f36b97718025",
+            "width": "full"
+          },
+          {
+            "id": "80a5820a-9e91-4cd0-9c84-aeb39e8b966f",
+            "row": [
+              {
+                "id": "600390d2-cd1d-43f4-b8f9-ed6c8965733b",
+                "type": "textTile",
+                "data": {
+                  "text": "Cuando varios correos forman parte de la misma conversación, Outlook los **agrupa en hilos** para que puedas seguir el intercambio de mensajes de forma ordenada. Aprender a navegar estos hilos te ahorrará tiempo.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "04bf5609-5cc4-4808-8e20-f8c293c32862",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Bandeja de entrada con conversaciones agrupadas",
+                    "source": "generated",
+                    "imageId": "04bf5609-5cc4-4808-8e20-f8c293c32862:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F597b8d7f-e3bd-4e97-ab7b-510ce8035486%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "full",
+            "height": 253
+          },
+          {
+            "id": "lrbgsppgk",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "6e1ad707-11c2-415d-b23f-44c3bff75f93",
+                  "back": "%%Es el **conjunto de correos** relacionados bajo el mismo asunto. Outlook los muestra agrupados en la bandeja de entrada. Puedes expandir o contraer el hilo haciendo clic en la flecha que aparece junto al mensaje.%%",
+                  "front": "%%**¿Qué es un hilo de conversación?**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "c6aa13fc-10be-4bc6-9db5-835f0e944cdb",
+                  "back": "%%Expande el hilo haciendo clic en el número que aparece (ej: 3 mensajes). Selecciona el **último mensaje** de la conversación y haz clic en Responder. Así tu respuesta se añade al final de la cadena de forma ordenada.%%",
+                  "front": "%%**¿Cómo responder al mensaje más reciente de un hilo?**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "c1dd8e0c-c9bf-481c-b0eb-4069cb6cb9c4",
+                  "back": "%%Sí. Al expandir el hilo, puedes seleccionar **cualquier mensaje individual** y responderlo. Esto es útil cuando quieres retomar un punto específico de la conversación que quedó sin respuesta.%%",
+                  "front": "%%**¿Puedo responder a un mensaje específico dentro del hilo?**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "232cf4fb-b32a-445b-b171-4385e22fcbe0",
+                  "back": "%%**No cambies el asunto** a menos que el tema del correo haya cambiado completamente%%\n\n%%**Responde dentro del mismo hilo**, no crees un correo nuevo para la misma conversación%%\n\n%%Si el tema ha cambiado, crea un **nuevo correo con un nuevo asunto** para mantener la claridad%%",
+                  "front": "%%**¿Cómo evitar que los hilos se vuelvan confusos?**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                }
+              ]
+            },
+            "rowId": "d042cedf-9ed8-4bf7-947e-a29f2a5c28af",
+            "width": "full"
+          },
+          {
+            "id": "umjqbysnj",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn11",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ozrhgdltd"
+          }
+        ]
+      },
+      {
+        "id": "3474a153-187a-4a9e-b0d1-1297d1aa2aa7",
+        "title": "Configurar Respuesta Automática por Ausencia",
+        "blocks": [
+          {
+            "id": "d031be2d-8c6c-487a-8bd2-71d784ce5eab",
+            "type": "textTile",
+            "data": {
+              "text": "## **Respuesta Automática: Cuando Estás Fuera de la Oficina**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "de7cf409-e5d8-4739-8bef-4c93010fcf51",
+            "width": "lg"
+          },
+          {
+            "id": "29a8e641-01e9-4369-afdc-563f2f8d75c4",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona guardando sus cosas con un mensaje de ausencia en la pantalla",
+                "source": "generated",
+                "imageId": "29a8e641-01e9-4369-afdc-563f2f8d75c4:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F297f583b-8520-4607-a56e-2503098f9cc4%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "cover"
+            },
+            "rowId": "c1212770-e486-42ca-918f-cbe68bd4f1f7",
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "tdgtruuwa",
+            "type": "textTile",
+            "data": {
+              "text": "Cuando te ausentas de la oficina, es importante que quienes te escriban sepan que no podrás responder de inmediato. La respuesta automática de Outlook te permite gestionar esto de forma profesional. A continuación encontrarás qué es, cómo configurarla y qué información debe incluir tu mensaje.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "jznmlxrao"
+          },
+          {
+            "id": "187b60ef-fe03-4ad6-b96a-f537a93ece22",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "4a22b8e3-72ac-400d-8e98-66524435cfaa",
+                  "media": null,
+                  "content": "### ¿Qué es la respuesta automática?\n\nEs un mensaje que Outlook envía **automáticamente** a quienes te escriben mientras estás de vacaciones, licencia o en una reunión prolongada.",
+                  "justify": null
+                },
+                {
+                  "id": "c2263718-5fea-4d89-9dff-d62830f68a39",
+                  "media": null,
+                  "content": "### ¿Cómo configurarla?\n\n1. Ve a **Archivo > Respuestas automáticas**\n2. Selecciona **Enviar respuestas automáticas**\n3. Configura las fechas de inicio y fin (opcional)\n4. Escribe el mensaje de ausencia y haz clic en **Aceptar**",
+                  "justify": null
+                },
+                {
+                  "id": "1ad1c045-de77-42e3-bfab-201de522f871",
+                  "media": null,
+                  "content": "### ¿Qué debe decir tu mensaje de ausencia?\n\n- Las **fechas** en que estarás fuera\n- Cuándo regresarás\n- A quién pueden contactar **en tu ausencia** (nombre y correo de tu reemplazo)\n- Ejemplo: *Me encontraré fuera de la oficina del 10 al 15 de mayo. Para asuntos urgentes, contactar a Carlos López: carlos.lopez@empresa.com*",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "gdmexqhbg"
+          },
+          {
+            "id": "auyefnsre",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn12",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "jejrjvznn"
+          }
+        ]
+      },
+      {
+        "id": "1f8282f3-f26f-46ca-ac39-84c3f9fd4dce",
+        "title": "Netiqueta: Reglas de Cortesía al Responder",
+        "blocks": [
+          {
+            "id": "6b10647f-a0bf-4216-971d-53619f43f003",
+            "type": "textTile",
+            "data": {
+              "text": "## **Netiqueta: Reglas de Cortesía al Responder Correos**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "2c8b91ce-152e-46e2-adab-9dacff2d6e24",
+            "width": "full"
+          },
+          {
+            "id": "8c73b843-7e52-4d71-a858-ce62bd485c13",
+            "type": "textTile",
+            "data": {
+              "text": "La **netiqueta** es el conjunto de reglas de comportamiento y cortesía que se aplican en las comunicaciones digitales. Seguirlas te ayuda a mantener relaciones profesionales saludables.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "653e7f6d-d3da-48d9-9694-e9ebfc5ceea4",
+            "width": "full"
+          },
+          {
+            "id": "4cf1a1af-1be5-4a74-b475-f777fad7a7c1",
+            "type": "listTile",
+            "data": {
+              "mode": "Staircase",
+              "items": [
+                {
+                  "id": "200539bb-723a-43d9-a88d-7db53fdf2bb5",
+                  "text": "**Responde dentro de 24 horas hábiles.** Si no puedes dar una respuesta completa, al menos confirma la recepción del correo."
+                },
+                {
+                  "id": "22791efa-7cf2-4371-b0fa-dfef3a4a6936",
+                  "text": "**No respondas en caliente.** Si un correo te genera una reacción emocional fuerte, espera unos minutos antes de responder para evitar escribir algo que puedas lamentar."
+                },
+                {
+                  "id": "442c302f-4d8a-4165-924d-b81030426378",
+                  "text": "**Mantén el hilo original.** No inicies un nuevo correo si se trata de la misma conversación. Usa siempre el botón Responder."
+                },
+                {
+                  "id": "a8b8ab0f-3f85-4449-a5e7-b08b88614993",
+                  "text": "**Sé conciso.** Una respuesta larga cuando se necesita una corta es tan problemática como una muy corta cuando se necesita detalle."
+                },
+                {
+                  "id": "6792cd59-8135-4d2b-b833-5be7013e1867",
+                  "text": "**Verifica el tono.** El texto escrito puede interpretarse de múltiples formas. Lee tu respuesta como si fueras el destinatario antes de enviarla."
+                },
+                {
+                  "id": "6a1a379f-9e33-4d80-a0eb-361cd74bb400",
+                  "text": "**No respondas a correos masivos innecesariamente.** Si recibes un correo enviado a toda la organización, tu respuesta de solo OK no debe ir a todas las personas destinatarias."
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "54fea486-6440-4c5e-8dcc-59ec61feb9ae",
+            "width": "full"
+          },
+          {
+            "id": "uyoejiwob",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn13",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "orzyypanq"
+          }
+        ]
+      },
+      {
+        "id": "f21dfd97-30f6-416b-8843-73358269196a",
+        "title": "Situaciones Comunes al Responder Correos",
+        "blocks": [
+          {
+            "id": "1819cd4f-68a0-4655-9157-8517ae94cb62",
+            "type": "textTile",
+            "data": {
+              "text": "## **Situaciones Comunes al Responder Correos**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "9178fde8-c709-44cb-aade-6b0f55208448"
+          },
+          {
+            "id": "1e666b9b-c51e-4852-9583-61106613d216",
+            "type": "textTile",
+            "data": {
+              "text": "Reconoce las situaciones más frecuentes que encontrarás en tu trabajo diario al responder correos. Observa cada escenario y la recomendación para manejarlo correctamente.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "0080057f-9b2d-41dc-8f03-f8e8f03f9a34"
+          },
+          {
+            "id": "07de184d-d96a-4dc0-a81a-ab90beff255e",
+            "type": "carouselTile",
+            "data": {
+              "images": [
+                {
+                  "id": "5bd2ab6b-298d-4080-819e-88c2af84df61",
+                  "image": {
+                    "alt": "Persona leyendo en su portátil un aviso de correo urgente",
+                    "source": "generated",
+                    "imageId": "07de184d-d96a-4dc0-a81a-ab90beff255e:data.images.0.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ff3613cc0-d2a5-4fbc-ba71-52cb51d40602%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Correo urgente:** Responde lo antes posible. Si no tienes la información completa, envía un acuse breve indicando cuándo tendrás la respuesta definitiva.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "cbc764d9-21f9-42e9-b743-84d8eb9bea7e",
+                  "image": {
+                    "alt": "Persona pensativa antes de responder un correo con una consulta",
+                    "source": "generated",
+                    "imageId": "07de184d-d96a-4dc0-a81a-ab90beff255e:data.images.1.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fa178f597-a7c6-4ec8-bf31-b3519f5e6fff%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Correo con consultas múltiples:** Responde cada pregunta por separado, en el mismo orden en que fueron planteadas. Usa numeración o viñetas para mayor claridad.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "72c420db-b835-459b-99aa-9848cd2ac0b9",
+                  "image": {
+                    "alt": "Persona respondiendo con calma un correo de reclamo en su escritorio",
+                    "source": "generated",
+                    "imageId": "07de184d-d96a-4dc0-a81a-ab90beff255e:data.images.2.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fa4a2d5d1-c346-4237-a313-1619c9e711c9%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Correo de queja o reclamo:** Mantén siempre la calma y el profesionalismo. Agradece la retroalimentación, reconoce el problema si aplica y explica los pasos para solucionarlo.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "8a1aac40-d9cf-4fa9-91aa-51c9c0b759a0",
+                  "image": {
+                    "alt": "Persona respondiendo correos en su portátil en una sala de reuniones",
+                    "source": "generated",
+                    "imageId": "07de184d-d96a-4dc0-a81a-ab90beff255e:data.images.3.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe018706f-702c-494a-ac65-2f95be094b69%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Correo fuera de tu área:** Si el correo llegó a ti por error o no es de tu competencia, redirígelo cordialmente a la persona o área correcta. No lo ignores.",
+                  "objectFit": "cover"
+                }
+              ],
+              "hasCaptions": true
+            },
+            "rowId": "d85422ae-3886-47a3-9bcc-005d96a0c96b",
+            "width": "sm",
+            "height": 337
+          },
+          {
+            "id": "owejdcpiv",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn14",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "qxezteyfz"
+          }
+        ]
+      },
+      {
+        "id": "096b8313-4790-4b7e-aa1f-9d3de0b00ac9",
+        "title": "Repaso: Responder un Mensaje",
+        "blocks": [
+          {
+            "id": "2d0d6b8b-ce64-42c4-a121-12d8ea33d1b0",
+            "type": "textTile",
+            "data": {
+              "text": "## **Repaso: Conceptos Clave para Responder Correos**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "7cf0606b-fb33-4fa9-a074-5c9c61613ec7",
+            "width": "full"
+          },
+          {
+            "id": "7bc69e6d-3d9d-433d-a53c-c947c2c9ba79",
+            "type": "textTile",
+            "data": {
+              "text": "Refuerza lo aprendido con estas tarjetas de repaso. Haz clic en cada tarjeta para ver la respuesta.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "e34cb08c-4b7d-41fd-934a-b32d6d1121e6",
+            "width": "full"
+          },
+          {
+            "id": "d447bcbf-a2d6-478c-8920-b434b95b23c2",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "de424db6-eedc-4b14-9ba2-6c6d9848d04f",
+                  "back": "%%**Ctrl + R** abre la ventana de respuesta solo al remitente. **Ctrl + Mayús + R** abre la respuesta a todos los destinatarios.%%",
+                  "front": "%%**¿Cuál es el atajo de teclado para responder un correo?**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "0b2c6afc-bc80-4658-9fa2-3147a3038d81",
+                  "back": "%%Es el prefijo que Outlook agrega automáticamente al asunto cuando respondes un correo. Indica que el mensaje es una **respuesta** al correo original.%%",
+                  "front": "%%**¿Qué significa RE: en el asunto de un correo?**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "5ad308c6-45da-4d20-be34-9d3a1c78c892",
+                  "back": "%%Cuando tu respuesta es relevante para **todos los destinatarios** del correo original. Evítalo para confirmaciones simples o respuestas personales.%%",
+                  "front": "%%**¿Cuándo debes usar Responder a todos?**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "46a3e443-47a7-404d-b0cf-35f041909d46",
+                  "back": "%%Es un mensaje que Outlook envía automáticamente a quienes te escriben cuando estás fuera de la oficina. Se configura en **Archivo > Respuestas automáticas**.%%",
+                  "front": "%%**¿Qué es la respuesta automática de ausencia?**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "2980a6db-46e3-438b-a381-a00644672f27",
+                  "back": "%%Son las **reglas de cortesía y comportamiento** en las comunicaciones digitales: responder a tiempo, mantener un tono profesional, no usar Responder a todos innecesariamente, etc.%%",
+                  "front": "%%**¿Qué es la netiqueta en el correo electrónico?**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "29797d3c-e91b-452d-b47d-8cae2e995ae9",
+            "width": "full"
+          },
+          {
+            "id": "jsdtjnkjk",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn15",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "kcxhfthqo"
+          }
+        ]
+      },
+      {
+        "id": "fmfkvcrpd",
+        "title": "Antes de responder: correos fraudulentos",
+        "blocks": [
+          {
+            "id": "grqpaewve",
+            "type": "textTile",
+            "data": {
+              "text": "## **Antes de responder: reconoce correos fraudulentos**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-grqpaewve"
+          },
+          {
+            "id": "vytdcomjt",
+            "type": "textTile",
+            "data": {
+              "text": "No todo correo merece respuesta. Antes de contestar, detente un momento: si el correo no es confiable, responder puede ser justamente lo que busca quien estafa.\n\nEl **phishing** es un correo que se hace pasar por alguien de confianza —un banco, el área de TI o una jefatura— para robar datos o instalar programas dañinos en tu equipo. Aprender a detectarlo es parte de responder con responsabilidad.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-vytdcomjt"
+          },
+          {
+            "id": "row-uaykxnejc",
+            "row": [
+              {
+                "id": "uaykxnejc",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona desconfiando de un correo sospechoso en su portátil",
+                    "source": "generated",
+                    "imageId": "uaykxnejc:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fefc27b4a-86bb-4e2f-bb6a-80cc48ba7d90%2Fgenerated-image.png",
+                    "aspectRatio": 0.75
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "hkisgcqpy",
+                "type": "textTile",
+                "data": {
+                  "text": "### Señales de alerta\n\n- **Remitente extraño**: la dirección es levemente distinta a la real, por ejemplo soporte@micr0soft-ayuda.com\n- **Urgencia o amenazas**: «tu cuenta se bloqueará hoy»\n- **Enlaces engañosos**: el destino no coincide con el texto; pasa el mouse por encima sin hacer clic para verificarlo\n- **Adjuntos inesperados**: archivos .zip, .exe o documentos que piden habilitar macros\n- **Pedidos de datos sensibles**: contraseñas, códigos o datos bancarios; ninguna área seria los pide por correo",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "height": 600
+          },
+          {
+            "id": "hjkyvimpd",
+            "type": "noteTile",
+            "data": {
+              "content": "### ¿Qué hacer ante un correo sospechoso?\n\nNo respondas, no hagas clic ni abras adjuntos. Repórtalo al **área de TI** —o usa el botón **«Informar»** / **«Reportar phishing»** de Outlook si tu organización lo tiene— y luego elimínalo.\n\nSi ya hiciste clic o entregaste datos, avisa de inmediato al área de TI y cambia tu contraseña."
+            },
+            "rowId": "row-hjkyvimpd"
+          },
+          {
+            "id": "bmsvxaozo",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "ph_a",
+                  "text": "Responder con su contraseña para evitar el bloqueo de la cuenta",
+                  "correct": false,
+                  "feedback": "Incorrecto. Ninguna área legítima pide contraseñas por correo; responder entregaría tus datos directamente al estafador."
+                },
+                {
+                  "id": "ph_b",
+                  "text": "No responder, no abrir el enlace y reportarlo al área de TI",
+                  "correct": true,
+                  "feedback": "¡Correcto! Es la reacción segura: ignorar el correo, reportarlo al área de TI y luego eliminarlo."
+                },
+                {
+                  "id": "ph_c",
+                  "text": "Hacer clic en el enlace para revisar si el sitio parece real",
+                  "correct": false,
+                  "feedback": "Incorrecto. Un sitio falso puede imitar al original con gran detalle; hacer clic puede instalar programas dañinos o robar tus datos."
+                },
+                {
+                  "id": "ph_d",
+                  "text": "Reenviarlo a su equipo de trabajo para preguntar si es real",
+                  "correct": false,
+                  "feedback": "Incorrecto. Reenviarlo propaga el posible phishing y genera confusión; el canal correcto es reportarlo al área de TI."
+                }
+              ],
+              "feedback": "",
+              "question": "### Actividad rápida\n\nTomás recibe un correo de «Soporte TI» desde una dirección externa que le pide confirmar su contraseña hoy o su cuenta se bloqueará. ¿Qué debe hacer?",
+              "feedbackMode": "granular",
+              "optionMarker": {
+                "kind": "letter"
+              },
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": false,
+              "feedbackWhenCorrect": ""
+            },
+            "rowId": "row-bmsvxaozo"
+          },
+          {
+            "id": "jwepmlvvn",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "igsexkonk",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "row-jwepmlvvn"
+          }
+        ]
+      },
+      {
+        "id": "hqiswlbxw",
+        "blocks": [
+          {
+            "id": "rwoagflar",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "jtsdyxota",
+            "width": "lg"
+          },
+          {
+            "id": "ecetkepnf",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre cómo **responder correos de forma profesional en Outlook**: el uso correcto del botón **Responder** y **Responder a todos**, la **estructura de una respuesta profesional**, el manejo del **historial de mensajes**, el **acuse de recibo**, la **respuesta automática por ausencia** y las reglas de **netiqueta** al responder.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "zdvpcgnxe"
+          },
+          {
+            "id": "byfdceofn",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona concentrada frente a la pantalla en una oficina luminosa",
+                "source": "generated",
+                "imageId": "byfdceofn:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "bcppxpysx",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "ffmkynssj",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas de selección múltiple, ordenamiento y relación de conceptos. Cada pregunta está basada en situaciones prácticas de respuesta de correos en el entorno laboral.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "osphdvlce"
+          },
+          {
+            "id": "ayatjtgrg",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "gpicaxnvy"
+          }
+        ]
+      },
+      {
+        "id": "wyipanbnq",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "yudnihoik",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "fvlolkehk",
+            "width": "lg"
+          },
+          {
+            "id": "wwqdnjtzf",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "p1o1",
+                  "text": "Responder",
+                  "correct": false,
+                  "feedback": "Con esta opción solo la jefatura recibiría tu confirmación; el resto del equipo de trabajo no se enteraría. Recuerda: Responder a todos mantiene informadas a todas las personas del hilo."
+                },
+                {
+                  "id": "p1o3",
+                  "text": "Reenviar el correo",
+                  "correct": false,
+                  "feedback": "Reenviar no es la herramienta adecuada para confirmar asistencia en un hilo grupal. Recuerda: Responder a todos mantiene informadas a todas las personas del hilo."
+                },
+                {
+                  "id": "p1o4",
+                  "text": "Crear un nuevo correo",
+                  "correct": false,
+                  "feedback": "Crear un nuevo correo rompe el hilo de conversación y es innecesario en este caso. Recuerda: Responder a todos mantiene informadas a todas las personas del hilo."
+                },
+                {
+                  "id": "p1o2",
+                  "text": "Responder a todos",
+                  "correct": true,
+                  "feedback": "¡Correcto! Responder a todos garantiza que cada persona del hilo vea tu confirmación de asistencia. Úsalo cuando todas las personas destinatarias deben conocer tu respuesta."
+                }
+              ],
+              "question": "Recibes un correo enviado a ti y a cuatro personas de tu equipo de trabajo, donde la jefatura solicita confirmar asistencia a una reunión. ¿Qué opción de respuesta debes usar para que todas las personas destinatarias queden informadas?",
+              "ifCorrect": "",
+              "ifIncorrect": "",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true
+            },
+            "rowId": "nhospwnvw"
+          }
+        ]
+      },
+      {
+        "id": "yvcrpthec",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "ejvayuynf",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "hzdyfhvmx",
+            "width": "lg"
+          },
+          {
+            "id": "lkpljdevw",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Envía tu respuesta únicamente al remitente del correo",
+                  "choice": "Responder"
+                },
+                {
+                  "id": "m2",
+                  "match": "Envía tu respuesta a todos los destinatarios del hilo",
+                  "choice": "Responder a todos"
+                },
+                {
+                  "id": "m3",
+                  "match": "Notificación que confirma que el correo fue entregado o leído",
+                  "choice": "Acuse de recibo"
+                },
+                {
+                  "id": "m4",
+                  "match": "Mensaje que Outlook envía mientras estás fuera de la oficina",
+                  "choice": "Respuesta automática"
+                },
+                {
+                  "id": "m5",
+                  "match": "Normas de cortesía en la comunicación digital por correo",
+                  "choice": "Netiqueta"
+                }
+              ],
+              "title": "Relaciona cada término con su definición correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "mrbqbrsqi"
+          }
+        ]
+      },
+      {
+        "id": "zaaldprwo",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "cqanztcor",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "cwwsjbeby",
+            "width": "lg"
+          },
+          {
+            "id": "tbydrvwzv",
+            "type": "textTile",
+            "data": {
+              "text": "Lee cada una de las siguientes afirmaciones y arrástralas a la categoría que corresponda: **Buena práctica** o **Mala práctica** al responder correos en Outlook. Suelta cada elemento en la columna correcta para completar la actividad.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "nuunzgxqa"
+          },
+          {
+            "id": "xyfybmbgp",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "i1",
+                      "content": "Incluir saludo y despedida en cada respuesta"
+                    },
+                    {
+                      "id": "i2",
+                      "content": "Usar 'Responder a todos' solo cuando todos deben estar informados"
+                    },
+                    {
+                      "id": "i3",
+                      "content": "Redactar respuestas claras y concisas"
+                    }
+                  ],
+                  "content": "Buena práctica al responder correos"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "i4",
+                      "content": "Responder solo con 'OK' sin saludo ni contexto"
+                    },
+                    {
+                      "id": "i5",
+                      "content": "Usar abreviaciones informales como 'ok', 'vale' o 'sí'"
+                    },
+                    {
+                      "id": "i6",
+                      "content": "Reenviar el historial completo del correo sin necesidad"
+                    }
+                  ],
+                  "content": "Mala práctica al responder correos"
+                }
+              ]
+            },
+            "rowId": "nqzcyyarq"
+          }
+        ]
+      },
+      {
+        "id": "mecupafni",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "lxejzolpj",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "irxoohufe"
+          },
+          {
+            "id": "qvgdzpekw",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "p4o3",
+                  "text": "Tus opiniones sobre los correos recibidos",
+                  "correct": true,
+                  "feedback": "¡Correcto! Los mensajes de ausencia deben ser neutros, formales e informativos. Las opiniones personales no tienen lugar aquí."
+                },
+                {
+                  "id": "p4o1",
+                  "text": "Las fechas en que estarás fuera de la oficina",
+                  "correct": false,
+                  "feedback": "Las fechas de ausencia son información esencial en el mensaje automático."
+                },
+                {
+                  "id": "p4o2",
+                  "text": "El nombre y contacto de quien te reemplaza",
+                  "correct": false,
+                  "feedback": "Indicar el contacto de tu reemplazo es una buena práctica para no dejar sin atención a quienes te escriben."
+                },
+                {
+                  "id": "p4o4",
+                  "text": "La fecha estimada de tu regreso a la oficina",
+                  "correct": false,
+                  "feedback": "Indicar cuándo regresarás ayuda a la persona remitente a saber cuándo puede esperar una respuesta personal."
+                }
+              ],
+              "question": "¿Cuál de los siguientes elementos NO debe incluirse en un mensaje de respuesta automática por ausencia?",
+              "ifCorrect": "",
+              "ifIncorrect": "",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true
+            },
+            "rowId": "kcasrnngj"
+          }
+        ]
+      },
+      {
+        "id": "avkmsfzuz",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "nygwigble",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "vmoqimqam"
+          },
+          {
+            "id": "blhxijjvg",
+            "type": "shortAnswerTile",
+            "data": {
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "gawnfnutx",
+                  "grade": "correct",
+                  "answer": "Debe incluir un saludo inicial para mostrar cortesía y una despedida cordial para cerrar la comunicación de forma respetuosa.",
+                  "feedback": "Excelente. Identificas dos elementos clave y explicas su propósito correctamente."
+                },
+                {
+                  "id": "tspqnysli",
+                  "grade": "partial",
+                  "answer": "Debe tener saludo y cuerpo del mensaje.",
+                  "feedback": "Bien encaminado, pero intenta explicar por qué estos elementos son importantes en la comunicación profesional."
+                },
+                {
+                  "id": "yluhsdzva",
+                  "grade": "incorrect",
+                  "answer": "Debe ser corto.",
+                  "feedback": "La brevedad puede ser una cualidad, pero no es un elemento estructural. Revisa los componentes de una respuesta profesional."
+                }
+              ],
+              "question": "Menciona dos elementos clave que debe incluir una respuesta profesional a un correo electrónico y explica brevemente por qué son importantes.",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "La persona participante debe mencionar al menos dos de los siguientes elementos: saludo inicial, cuerpo claro y conciso, despedida cordial, firma o nombre de quien responde. La respuesta debe mostrar comprensión de por qué estos elementos contribuyen a una comunicación profesional."
+            },
+            "rowId": "cpdbkrhkf"
+          }
+        ]
+      },
+      {
+        "id": "bhmejgptq",
+        "blocks": [
+          {
+            "id": "kowlauuua",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con confeti de celebración",
+                "source": "generated",
+                "imageId": "kowlauuua:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "cezrxundl",
+            "height": 506
+          },
+          {
+            "id": "svsehkhrb",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora sabes cómo responder correos de forma profesional en Outlook: desde usar correctamente el botón Responder, gestionar el historial de mensajes y estructurar una respuesta clara, hasta configurar el acuse de recibo, la respuesta automática por ausencia y aplicar las reglas de netiqueta. Ahora también sabes reconocer correos fraudulentos y sabes qué hacer cuando uno llega a tu bandeja de entrada.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "nmnosrizz"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": true,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES-419",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

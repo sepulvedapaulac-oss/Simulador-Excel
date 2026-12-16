@@ -1,0 +1,2273 @@
+{
+  "lessonId": "cmp62p2u600k004jo6g0r0gxd",
+  "title": "5.3 Agendar una reunión enviando invitación por correo",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp62p2u600k004jo6g0r0gxd",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "7e4443a2-3d60-45b5-80c0-1457e3c9316c",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T04:04:25.640Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo. La lección quedó corregida con sus 23 pantallas, todas las imágenes, el mosaico personalizado de P8 y todos los botones intactos:\n\n1. **Títulos**: la lección ahora se llama «5.3 Agendar una reunión enviando invitación por correo»; en P1 corregí el título principal y la línea del módulo («Módulo 5: Videollamadas, nueva forma de comunicación»).\n2. **Lenguaje neutro**: apliqué los 48 patrones acordados en toda la lección (87 reemplazos en 68 campos): participantes → personas participantes, invitados → personas invitadas, quien organiza, quien presenta, personas asistentes/presentadoras, jefaturas de área, y todos los casos concretos de P2–P23, incluidas las tarjetas de P9 («Persona REQUERIDA / OPCIONAL») y la opción de P20 («Persona requerida»). También quité el «## » del título de la Pregunta 3.\n3. **Pregunta 1**: modo granular conservado, sin orden aleatorio, «Google Calendar» en la posición C con las opciones igualadas en longitud, y cada retroalimentación incorrecta empieza con «Incorrecto:» y explica que esa plataforma sí permite agendar reuniones de Teams.\n4. **Textos alternativos**: actualicé los 28 textos alternativos de imágenes con descripciones breves en español (P1–P5, P6, P7, P10 y su acordeón, P11, P14, P15, P17, P23 y el fondo de «Introducción» de P2).\n5. **Cierre**: «Has completado esta lección» y «¡Nos vemos en la siguiente lección!» en P23.\n\nUna nota: el diagnóstico marca dos avisos estructurales en la Pregunta 1 que vienen del formato heredado de la copia original (no de estos cambios); no los toqué porque pediste no alterar nada más. Los nombres ficticios de la agenda de P12 quedaron como estaban."
+    ]
+  },
+  "lesson": {
+    "id": "cmp62p2u600k004jo6g0r0gxd",
+    "title": "5.3 Agendar una reunión enviando invitación por correo",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "mrzxvfvyb",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "rmkopqqht",
+            "type": "textTile",
+            "data": {
+              "text": "## **Módulo 5: Videollamadas, nueva forma de comunicación**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "kuzubcakj",
+            "width": "lg"
+          },
+          {
+            "id": "yeamdttwn",
+            "row": [
+              {
+                "id": "mqmwvbsrq",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Agendar una reunión enviando invitación por correo**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.55
+              },
+              {
+                "id": "vmhbtphud",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona en su escritorio redactando una invitación a reunión en un portátil",
+                    "source": "generated",
+                    "imageId": "vmhbtphud:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F64f17114-1f4e-4e2e-a089-a55ab06940c6%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              }
+            ],
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "qswudblvw",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "vjwmvuhij",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "hstynqjyn",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "lutkcccbn",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.78)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Ilustración de un monitor iluminado rodeado de formas geométricas",
+                "source": "generated",
+                "imageId": "lutkcccbn:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F245f8f17-7b19-467a-9e5c-7158bcd34093%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "louirfsqt",
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "vlekixnrx",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás a **agendar reuniones en Microsoft Teams** de forma correcta y profesional, desde que decides convocar un encuentro hasta que las personas participantes reciben su invitación. Estos son los temas que trabajarás:\n\n- **¿Por qué agendar reuniones?** Las ventajas de programar encuentros con anticipación y cómo facilita la organización del equipo.\n- **Desde dónde agendar:** cómo crear reuniones desde Teams, Outlook o el calendario web, y cómo completar cada campo del formulario.\n- **El Planificador y las personas participantes:** cómo encontrar el mejor horario para todos y la diferencia entre personas participantes requeridas y opcionales.\n- **Opciones de la reunión:** sala de espera, permisos de presentación, micrófono, cámara y chat.\n- **Configuraciones avanzadas:** reuniones recurrentes, cómo escribir una buena agenda, editar o cancelar una reunión e invitar personas externas.\n\nRevisa cada sección con atención. Los temas están diseñados para guiarte paso a paso en todo el proceso.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "glzqnsknm",
+            "width": "lg"
+          },
+          {
+            "id": "xivmhrwdu",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+                  "label": "¡Comencemos!",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "zkekvenuq",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "cce1c5dd-35b2-4a3d-9ec9-5eb66453b5b5",
+        "title": "¿Por qué agendar reuniones?",
+        "blocks": [
+          {
+            "id": "ace70f20-92ce-4040-a8f7-01919bdc0e54",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Por qué es importante agendar reuniones?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "92eaffdb-603f-46c2-9b54-598213cba5bc",
+            "width": "lg"
+          },
+          {
+            "id": "d6edd975-5b7f-41a6-98f7-a1f19ace05a1",
+            "row": [
+              {
+                "id": "fc0f3d23-0d7f-4c73-b93d-dc42f3d5140e",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona revisando un calendario digital en una tableta",
+                    "source": "generated",
+                    "imageId": "fc0f3d23-0d7f-4c73-b93d-dc42f3d5140e:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fb2d496d5-a56a-48d8-bd4b-9fe1383850f3%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "bbc12f76-6643-4ed6-ae26-9479a5c1b4e1",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">Agendar una reunión tiene muchas ventajas sobre simplemente llamar a alguien en el momento:</span>\n\n- <span color=\"#040404\">Todas las personas participantes saben con anticipación cuándo será la reunión</span>\n- <span color=\"#040404\">Pueden prepararse con tiempo (llevar documentos, revisar información)</span>\n- <span color=\"#040404\">La invitación aparece automáticamente en el calendario de cada persona participante</span>\n- <span color=\"#040404\">Se evitan confusiones de horario o zona horaria</span>\n- <span color=\"#040404\">Queda un registro formal de la reunión</span>\n- <span color=\"#040404\">Quienes no puedan asistir pueden excusarse con tiempo</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 380
+          },
+          {
+            "id": "cddokkqtp",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p3",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "sqaeooedg"
+          }
+        ]
+      },
+      {
+        "id": "b1b13bb8-dd94-4cb2-a16b-bf2de6c32ea6",
+        "title": "Desde dónde agendar reuniones",
+        "blocks": [
+          {
+            "id": "dfae9dfb-b41a-4765-92ea-985903264647",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Desde dónde puedes agendar reuniones?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "949c33c5-8e9e-4c14-898b-92e61de76212"
+          },
+          {
+            "id": "e98afa9f-dcb6-4388-9ef0-fbd1be657880",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">En el ecosistema de Microsoft 365, puedes agendar reuniones de Teams desde diferentes plataformas. Todas se sincronizan automáticamente.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "c27d1ba2-9b8b-45fb-9c1b-432ef1cb3207"
+          },
+          {
+            "id": "dc3142c6-c1a0-4a3c-9a3d-ed2c2776f335",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "t3tab1",
+                  "label": "Desde Teams",
+                  "media": {
+                    "data": {
+                      "alt": "Calendario de Teams con el botón Nueva reunión",
+                      "source": "generated",
+                      "imageId": "dc3142c6-c1a0-4a3c-9a3d-ed2c2776f335:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F3277d72b-24da-4168-994d-30c9cdfd4f50%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Agendar desde Teams\n\nEs la opción más directa. En el menú lateral izquierdo, haz clic en **Calendario** y luego en el botón **+ Nueva reunión** (esquina superior derecha).\n\nDesde aquí puedes configurar todos los detalles y la invitación se enviará automáticamente al correo de las personas participantes."
+                },
+                {
+                  "id": "t3tab2",
+                  "label": "Desde Outlook",
+                  "media": {
+                    "data": {
+                      "alt": "Formulario de nuevo evento en Outlook con la opción Reunión de Teams",
+                      "source": "generated",
+                      "imageId": "dc3142c6-c1a0-4a3c-9a3d-ed2c2776f335:data.items.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F45d6bfa0-22c2-47db-8153-fd126c46409f%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Agendar desde Outlook\n\nSi ya usas Outlook para gestionar tu correo, puedes crear reuniones de Teams directamente desde el calendario de Outlook.\n\nHaz clic en **Nuevo evento** en el calendario y activa el botón **Reunión de Teams** que aparece en la barra superior del formulario."
+                },
+                {
+                  "id": "t3tab3",
+                  "label": "Desde el calendario web",
+                  "media": {
+                    "data": {
+                      "alt": "Calendario de Outlook en la web con un nuevo evento",
+                      "source": "generated",
+                      "imageId": "dc3142c6-c1a0-4a3c-9a3d-ed2c2776f335:data.items.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fdb428099-bf7b-40d4-9f93-e6cb104cddde%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Agendar desde Outlook Web\n\nSi accedes a tu correo por navegador (outlook.office.com), también puedes agendar reuniones de Teams.\n\nEntra al calendario, haz clic en un horario disponible, completa el formulario de nuevo evento y activa la opción **Reunión de Teams** antes de guardar."
+                }
+              ]
+            },
+            "rowId": "d475e304-dfbe-4eab-aff4-e79f614fecd5"
+          },
+          {
+            "id": "bmgvcsmcc",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p4",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "jvjlkjtfp"
+          }
+        ]
+      },
+      {
+        "id": "dffde629-08b1-417a-8a6c-89d654292498",
+        "title": "Agendar reunión paso a paso desde Teams",
+        "blocks": [
+          {
+            "id": "9337c4cd-0114-4b28-af15-1baba0100c35",
+            "type": "textTile",
+            "data": {
+              "text": "## **Agendar una reunión desde el calendario de Teams**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "491fde34-0b45-4789-b1ce-e5dc3f16d818"
+          },
+          {
+            "id": "ef4bd63b-181d-4213-9a9a-0d6742f6ef0e",
+            "type": "textTile",
+            "data": {
+              "text": "Sigue estos pasos para crear una reunión de Teams y enviar las invitaciones automáticamente por correo a todas las personas participantes.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "de19673e-9964-4aa1-8ee8-0aaa6e4e8eac"
+          },
+          {
+            "id": "b9f3e839-61c3-4981-8faa-22b37ebda168",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "t3ps1",
+                  "media": {
+                    "data": {
+                      "alt": "Barra lateral de Teams con el ícono Calendario destacado",
+                      "source": "generated",
+                      "imageId": "b9f3e839-61c3-4981-8faa-22b37ebda168:data.elements.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F648224ad-071b-40a0-a144-8cf544fd2bd1%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Paso 1: Abre el calendario\n\nEn el menú lateral izquierdo de Teams, haz clic en el ícono de **Calendario** (el ícono que parece una agenda).",
+                  "justify": null
+                },
+                {
+                  "id": "t3ps2",
+                  "media": {
+                    "data": {
+                      "alt": "Vista de calendario con el botón Nueva reunión",
+                      "source": "generated",
+                      "imageId": "b9f3e839-61c3-4981-8faa-22b37ebda168:data.elements.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F8e4af28c-62f0-49ed-bf5d-b586025a9054%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Paso 2: Crea una nueva reunión\n\nEn la esquina superior derecha, haz clic en el botón **+ Nueva reunión**. Se abrirá un formulario de creación de reunión.",
+                  "justify": null
+                },
+                {
+                  "id": "t3ps3",
+                  "media": {
+                    "data": {
+                      "alt": "Formulario de nueva reunión con el campo de título",
+                      "source": "generated",
+                      "imageId": "b9f3e839-61c3-4981-8faa-22b37ebda168:data.elements.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fd0d81dd3-cc20-49f3-98f6-f53d5f35626d%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Paso 3: Escribe el título\n\nEn el campo **Agregar título**, escribe un nombre descriptivo para la reunión. Por ejemplo: 'Revisión mensual de indicadores - Área Operaciones'.",
+                  "justify": null
+                },
+                {
+                  "id": "t3ps4",
+                  "media": {
+                    "data": {
+                      "alt": "Campo para agregar personas requeridas",
+                      "source": "generated",
+                      "imageId": "b9f3e839-61c3-4981-8faa-22b37ebda168:data.elements.3.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Faccb10e9-cc57-47d9-ae74-a99799994d07%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Paso 4: Agrega a las personas participantes\n\nEn el campo **Agregar personas requeridas**, escribe el nombre o correo de cada persona. Teams buscará automáticamente en los contactos de tu organización.",
+                  "justify": null
+                },
+                {
+                  "id": "t3ps5",
+                  "media": {
+                    "data": {
+                      "alt": "Formulario de nueva reunión con los campos de fecha y hora",
+                      "source": "generated",
+                      "imageId": "b9f3e839-61c3-4981-8faa-22b37ebda168:data.elements.4.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fa5792f24-0ae0-42b5-bee7-a8af9b85ee84%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Paso 5: Define fecha y hora\n\nSelecciona la **fecha**, **hora de inicio** y **hora de finalización** de la reunión. Teams te mostrará si las personas participantes tienen disponibilidad en ese horario.",
+                  "justify": null
+                },
+                {
+                  "id": "t3ps6",
+                  "media": {
+                    "data": {
+                      "alt": "Formulario de nueva reunión con el botón Enviar destacado",
+                      "source": "generated",
+                      "imageId": "b9f3e839-61c3-4981-8faa-22b37ebda168:data.elements.5.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F7dba785f-03e3-419f-b702-90f1455f19d7%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "content": "## Paso 6: Guarda y envía\n\nHaz clic en el botón **Enviar**. Cada persona participante recibirá automáticamente una invitación en su correo electrónico con el enlace para unirse.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "b3e63ea7-3a5d-447b-a194-bb89e3950316"
+          },
+          {
+            "id": "ozwufqupi",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p5",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "sgtbjwjqf"
+          }
+        ]
+      },
+      {
+        "id": "79971ea4-b035-41f0-a491-c920bf55e35f",
+        "title": "Campos del formulario de reunión",
+        "blocks": [
+          {
+            "id": "532faf53-346d-4316-9d11-184d81c6a5f4",
+            "type": "textTile",
+            "data": {
+              "text": "## **Conoce cada campo del formulario de reunión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "fea5e40c-571f-45b3-ab97-b3ba38dabd20"
+          },
+          {
+            "id": "8b192e12-3d5e-4798-8bdd-d07f88f9b231",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">El formulario de nueva reunión tiene varios campos importantes. Completarlos correctamente garantiza que la invitación llegue con toda la información necesaria.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "90e2fbfb-b0af-49f5-b843-1f6d08f612e0"
+          },
+          {
+            "id": "b6653144-70b3-4051-a43c-c6f484ac138c",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Formulario de nueva reunión de Teams con sus campos",
+                "source": "generated",
+                "imageId": "b6653144-70b3-4051-a43c-c6f484ac138c:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fd53a763e-5484-408e-bbc3-f1c084581c03%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "items": [
+                {
+                  "x": 50,
+                  "y": 27,
+                  "id": "32c755e3-3176-4255-b5ad-85692a1a7b23",
+                  "text": "Escribe un nombre claro y descriptivo. El título aparecerá en el correo de invitación y en el calendario de todas las personas participantes.",
+                  "image": null,
+                  "header": "Título de la reunión"
+                },
+                {
+                  "x": 42,
+                  "y": 37,
+                  "id": "6ec3a45f-29e2-4c64-9fb7-6a1c48152e17",
+                  "text": "Agrega a las personas que deben asistir. Teams les enviará una invitación y marcará la reunión como pendiente de confirmación en su calendario.",
+                  "image": null,
+                  "header": "Personas requeridas"
+                },
+                {
+                  "x": 69.5,
+                  "y": 37,
+                  "id": "e892a710-ca04-48b4-806b-36c3e916d1b7",
+                  "text": "Puedes agregar personas cuya asistencia es deseable pero no obligatoria. Recibirán la invitación pero saben que su presencia no es crítica.",
+                  "image": null,
+                  "header": "Personas opcionales"
+                },
+                {
+                  "x": 51.5,
+                  "y": 46.5,
+                  "id": "2c158b2e-0c0c-49a2-9967-3dc9901ce076",
+                  "text": "Define cuándo será la reunión. Teams te mostrará un asistente de disponibilidad para que veas si las personas participantes están libres en ese horario.",
+                  "image": null,
+                  "header": "Fecha y hora"
+                },
+                {
+                  "x": 50,
+                  "y": 76,
+                  "id": "22830e45-37e9-4ccc-92fe-e3a3db3aedd2",
+                  "text": "Escribe los temas que se tratarán en la reunión. Esto ayuda a las personas participantes a prepararse con anticipación.",
+                  "image": null,
+                  "header": "Descripción o agenda"
+                },
+                {
+                  "x": 51.5,
+                  "y": 60.5,
+                  "id": "3c909c11-5d11-490b-91da-d3ebfc34b7a2",
+                  "text": "Si la reunión es para un equipo específico, puedes vincularla a un canal de Teams para que quede registrada allí y todas las personas del canal puedan unirse.",
+                  "image": null,
+                  "header": "Canal (opcional)"
+                }
+              ]
+            },
+            "rowId": "f5bb1755-6bf6-4519-b233-2a12c41a081c"
+          },
+          {
+            "id": "ciabqcddd",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p6",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "frlfbgdqc"
+          }
+        ]
+      },
+      {
+        "id": "976ab1ab-e30a-46b6-8ae3-4622cb3878bd",
+        "title": "Planificador de reuniones",
+        "blocks": [
+          {
+            "id": "4a095d5f-3966-436d-86bf-23a52c5ec4d6",
+            "type": "textTile",
+            "data": {
+              "text": "## **El asistente de programación: encuentra el mejor horario**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "753e45d9-ae25-4969-beb5-75b57063dd11",
+            "width": "lg"
+          },
+          {
+            "id": "yxcgbgnqg",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Calendario de Teams con el botón Planificador",
+                "source": "upload",
+                "imageId": "yxcgbgnqg:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fdce8b7c9-6068-498b-ac2b-6fedb5180380%2Fcaptura-de-pantalla-2026-04-30-191103.webp",
+                "aspectRatio": 1.78
+              },
+              "items": [
+                {
+                  "x": 59,
+                  "y": 39,
+                  "id": "hb-step1",
+                  "text": "Al crear el evento, haz clic en el botón **Planificador** que aparece junto al campo de fecha y hora.",
+                  "header": "Paso 1: Abre el Planificador"
+                },
+                {
+                  "x": 80,
+                  "y": 22,
+                  "id": "hb-step2",
+                  "text": "En el panel de la derecha verás un calendario con los horarios del día. Aquí se muestra la disponibilidad de cada persona participante.",
+                  "header": "Paso 2: Ve el panel de disponibilidad"
+                },
+                {
+                  "x": 84,
+                  "y": 70,
+                  "id": "hb-step3",
+                  "text": "Revisa los bloques de tiempo disponibles y elige un horario donde todas las personas invitadas estén libres.",
+                  "header": "Paso 3: Elige un horario libre"
+                },
+                {
+                  "x": 86,
+                  "y": 18,
+                  "id": "hb-step4",
+                  "text": "Confirma la hora seleccionada y haz clic en **Guardar**. Cada persona participante recibirá la invitación automáticamente.",
+                  "header": "Paso 4: Guarda y envía"
+                }
+              ]
+            },
+            "rowId": "tgitbjtdu",
+            "width": "lg"
+          },
+          {
+            "id": "zwuzlwjkg",
+            "type": "textTile",
+            "data": {
+              "text": "### **Resumen**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "vnyxffllo",
+            "width": "lg"
+          },
+          {
+            "id": "nhrylyzxe",
+            "type": "listTile",
+            "data": {
+              "mode": "Numbered",
+              "items": [
+                {
+                  "id": "ls-step1",
+                  "text": "**Abre el Planificador** — Al crear el evento en Teams, haz clic en el botón **Planificador** que aparece junto al campo de fecha y hora."
+                },
+                {
+                  "id": "ls-step2",
+                  "text": "**Ve el panel de disponibilidad** — En el lado derecho verás un calendario con los horarios del día y la disponibilidad de cada persona participante."
+                },
+                {
+                  "id": "ls-step3",
+                  "text": "**Elige un horario libre** — Revisa los bloques de tiempo y selecciona uno donde todas las personas invitadas estén disponibles."
+                },
+                {
+                  "id": "ls-step4",
+                  "text": "**Guarda y envía** — Confirma la hora y haz clic en **Guardar**. Cada persona participante recibirá la invitación automáticamente en su correo."
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "jrsecztdv",
+            "width": "lg"
+          },
+          {
+            "id": "ljqxyxbky",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p7",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ovhaemlwq"
+          }
+        ]
+      },
+      {
+        "id": "ec9dbc7c-aaa1-4144-9f04-b9aa38405c03",
+        "title": "La invitación que reciben por correo",
+        "blocks": [
+          {
+            "id": "7a33c20e-bf90-4e5f-8ff8-1d50b57b236c",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué reciben las personas participantes en su correo?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "4fed723d-6075-40dc-ac0e-04363c893839"
+          },
+          {
+            "id": "7594eff3-5189-4552-8791-3713a905d735",
+            "type": "textTile",
+            "data": {
+              "text": "Cuando guardas la reunión, Teams genera automáticamente un correo de invitación con toda la información necesaria. Conoce qué contiene para entender lo que verán las personas invitadas.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "73d41c59-f983-4c3c-a6fa-58c88eba1a0c"
+          },
+          {
+            "id": "trohpgysr",
+            "type": "customTile",
+            "data": {
+              "file": {
+                "source": "https://storage.googleapis.com/mindsmith/custom-code-tiles/50048817-4f3b-4151-99a7-5bb89e7527a0/processed/infografia-correo-reunion.html",
+                "fileName": "infografia-correo-reunion.html",
+                "fileSize": 17395
+              },
+              "autoHeight": false,
+              "requireCompletion": false
+            },
+            "rowId": "saibfpvzq",
+            "height": 844
+          },
+          {
+            "id": "d8dfc2d2-24c5-43e1-a70b-b586d979a689",
+            "type": "noteTile",
+            "data": {
+              "content": "**Importante:** El enlace de la reunión es único y personal para cada persona invitada. No debes compartirlo públicamente con personas que no fueron invitadas, especialmente en reuniones con información confidencial."
+            },
+            "rowId": "3f71d697-cebe-4791-aa3e-b9c86beb2e1e"
+          },
+          {
+            "id": "wlzmgjksm",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p8",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "cikacpiow"
+          }
+        ]
+      },
+      {
+        "id": "eba53148-b42c-493f-b424-f60ef3809937",
+        "title": "Personas participantes requeridas y opcionales",
+        "blocks": [
+          {
+            "id": "4e2985ac-c453-4a1a-9beb-1fad4794698d",
+            "type": "textTile",
+            "data": {
+              "text": "## **Personas participantes requeridas y opcionales**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "517ba4c0-ebb1-400e-96aa-326266558b41"
+          },
+          {
+            "id": "31fd3945-b175-4847-aa50-772cb843f410",
+            "type": "textTile",
+            "data": {
+              "text": "Al agendar una reunión puedes clasificar a las personas participantes en dos categorías. Esto facilita la organización y ayuda a las personas invitadas a entender qué tan importante es su presencia.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "64c404a6-ad47-4a9f-92dc-1bc4c108c8fd"
+          },
+          {
+            "id": "e926658f-afd8-4e4e-aebe-82a52cadfe77",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "t3fc1",
+                  "back": "%%Su presencia es indispensable para que la reunión tenga sentido. Sin estas personas, la reunión no puede llevarse a cabo o pierde su propósito principal.%%",
+                  "front": "%%**Persona REQUERIDA** %%\n\n%%¿Qué significa?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "t3fc2",
+                  "back": "%%Personas que toman decisiones, que van a presentar información, jefaturas de área involucradas o quienes deben aprobar algo en la reunión.%%",
+                  "front": "%%**Persona REQUERIDA** %%\n\n%%¿Quiénes son?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "t3fc3",
+                  "back": "%%Pueden aportar valor si asisten, pero la reunión puede desarrollarse normalmente sin su presencia. Su asistencia es bienvenida pero no crítica.%%",
+                  "front": "%%**Persona OPCIONAL** %%\n\n%%¿Qué significa?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "t3fc4",
+                  "back": "%%Personas que tienen interés en el tema, que pueden aportar información adicional, o que deben estar informadas del resultado pero no necesitan participar activamente.%%",
+                  "front": "%%**Persona OPCIONAL**%%\n\n%% ¿Quiénes son?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "giqddmlyy",
+            "width": "lg"
+          },
+          {
+            "id": "grrwesqwa",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p9",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "aykvcsbpp"
+          }
+        ]
+      },
+      {
+        "id": "82ba98a7-8bf1-4b5c-80f6-d75fa2ed4e88",
+        "title": "Opciones de la reunión",
+        "blocks": [
+          {
+            "id": "035d1127-18af-4af3-9537-588d161cdc61",
+            "type": "textTile",
+            "data": {
+              "text": "## **Opciones y configuración de la reunión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "9c681e7c-d16a-4302-bd8f-0d640386256f",
+            "width": "lg"
+          },
+          {
+            "id": "8ed088cb-ee24-45b5-b871-5a2250de5bb7",
+            "row": [
+              {
+                "id": "b02e754d-347b-4adb-a464-ba794d3ff1e1",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">Antes o durante la reunión, quien organiza puede configurar opciones para controlar cómo se desarrolla el encuentro. Estas opciones protegen la reunión y mejoran la experiencia de todas las personas participantes.</span>\n\n<span color=\"#040404\">Entre las configuraciones disponibles puedes definir quién entra directamente o pasa por la **sala de espera**, quién tiene permiso para **compartir pantalla**, si las personas asistentes pueden activar su **micrófono** o **cámara**, y si el **chat** estará habilitado. Ajustar estas opciones según el tipo de reunión te permite mantener el orden, el enfoque y la seguridad durante el encuentro.</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              },
+              {
+                "id": "epkhlvxif",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona en una videoconferencia desde su escritorio",
+                    "source": "generated",
+                    "imageId": "epkhlvxif:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F29c4a18c-c93d-4561-8d08-b7d5ce10e223%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              }
+            ],
+            "width": "lg",
+            "height": 338
+          },
+          {
+            "id": "b2d7926b-cb99-4ad6-aae7-30aaaf261b01",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "t3acc1",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Sala de espera de Teams con botón para admitir",
+                      "source": "generated",
+                      "imageId": "b2d7926b-cb99-4ad6-aae7-30aaaf261b01:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F340f69b8-1446-483e-bd61-9bb9d5575d9f%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**¿Quién puede evitar la sala de espera?**",
+                  "content": "La **sala de espera** es un área donde las personas participantes esperan hasta que quien organiza las admite. Puedes configurar:\n\n- **Solo yo:** nadie entra sin tu permiso\n- **Personas de mi organización:** las personas de tu empresa entran directo\n- **Todos:** cualquier persona con el enlace entra sin esperar",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "t3acc2",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Persona compartiendo pantalla en una reunión de Teams",
+                      "source": "generated",
+                      "imageId": "b2d7926b-cb99-4ad6-aae7-30aaaf261b01:data.items.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F3106f131-e8a8-4f2b-8f72-fc8d8393cd46%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**¿Quién puede presentar?**",
+                  "content": "Controla quién puede compartir pantalla y gestionar participantes:\n\n- **Solo yo:** máximo control para quien organiza\n- **Personas específicas:** seleccionas tú quién puede presentar\n- **Todos:** cualquier persona participante puede presentar",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "t3acc3",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Control del micrófono en la barra de la reunión",
+                      "source": "generated",
+                      "imageId": "b2d7926b-cb99-4ad6-aae7-30aaaf261b01:data.items.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fd266976b-9cad-4f6f-93e4-646cf369be6d%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**¿Pueden activar el micrófono las personas asistentes?**",
+                  "content": "Puedes permitir o bloquear que las personas asistentes activen su micrófono. Bloquear micrófonos es útil en reuniones informativas grandes donde solo habla quien presenta.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "t3acc4",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Control de la cámara en la barra de la reunión",
+                      "source": "generated",
+                      "imageId": "b2d7926b-cb99-4ad6-aae7-30aaaf261b01:data.items.3.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F7936ca94-9fbe-4066-886f-3c82f5a9f820%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**¿Se permite la cámara?**",
+                  "content": "Puedes controlar si las personas asistentes pueden encender su cámara. Útil para mantener un formato más formal o ahorrar ancho de banda en llamadas con muchos participantes.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "t3acc5",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Panel de chat de la reunión",
+                      "source": "generated",
+                      "imageId": "b2d7926b-cb99-4ad6-aae7-30aaaf261b01:data.items.4.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F2928f036-23e4-4765-b3f2-cd11bbd46542%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**¿Se permite el chat durante la reunión?**",
+                  "content": "Puedes habilitar o deshabilitar el chat durante la reunión. Si lo deshabilitas, las personas participantes solo podrán comunicarse por voz o video.",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "ydsrvgigh",
+            "width": "lg"
+          },
+          {
+            "id": "cmubetjch",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p10",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "nvvawyfkn"
+          }
+        ]
+      },
+      {
+        "id": "9c846927-4c56-4a0a-b2e6-9b33d7ef9c72",
+        "title": "Reuniones recurrentes",
+        "blocks": [
+          {
+            "id": "a87a141a-dd48-4766-aa87-c8969e4ea10d",
+            "type": "textTile",
+            "data": {
+              "text": "## **Reuniones recurrentes: un solo paso para toda la serie**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "5ad74b7f-fbbf-4ef0-a05f-d6538a8b7f14",
+            "width": "lg"
+          },
+          {
+            "id": "90820f67-36d8-4b6f-975d-61b10cb152db",
+            "row": [
+              {
+                "id": "49349e2c-74f5-4f3b-b746-d0270da79d65",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Calendario con reuniones recurrentes marcadas",
+                    "source": "generated",
+                    "imageId": "49349e2c-74f5-4f3b-b746-d0270da79d65:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fd3aa6e39-af80-48de-aef6-afae37f644f2%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "23536ec1-300e-40af-9d6e-28cc947bcd54",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">Si tienes reuniones que se repiten regularmente (por ejemplo, cada semana o cada mes), no necesitas crearlas una por una. Teams tiene una opción de **repetición** que programa toda la serie automáticamente.</span>",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "nsncllwsa",
+            "type": "textTile",
+            "data": {
+              "text": "### **<span color=\"#f8f0f0\">¿Cómo configurarla?</span>**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ygntctkww",
+            "width": "lg"
+          },
+          {
+            "id": "rsotbtzwv",
+            "type": "listTile",
+            "data": {
+              "mode": "Pyramid",
+              "items": [
+                {
+                  "id": "ls-r1",
+                  "text": "Crea la reunión normalmente"
+                },
+                {
+                  "id": "ls-r2",
+                  "text": "Haz clic en el ícono de **repetición** (flechas circulares) junto al campo de fecha"
+                },
+                {
+                  "id": "ls-r3",
+                  "text": "Selecciona la frecuencia: **diaria**, **semanal**, **mensual** o **personalizada**"
+                },
+                {
+                  "id": "ls-r4",
+                  "text": "Define la fecha de fin de la serie"
+                },
+                {
+                  "id": "ls-r5",
+                  "text": "Haz clic en **Enviar**. Todos recibirán una invitación para toda la serie de una vez."
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "wipafnvam"
+          },
+          {
+            "id": "hacvekivl",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p11",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "xhskymdfi"
+          }
+        ]
+      },
+      {
+        "id": "a0e5efbc-b942-4acb-b0f9-a68ae382acb7",
+        "title": "Escribir una buena agenda",
+        "blocks": [
+          {
+            "id": "175844a8-27de-48b0-a253-1a6ad719490b",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo escribir una buena agenda para la reunión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "490a1e43-dd8c-41c5-911a-1e5e9e80949c"
+          },
+          {
+            "id": "dc833dc1-97df-46ed-b52c-f21760c904c3",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">La **descripción o agenda** de la reunión es el texto que aparece en el cuerpo del correo de invitación. Una buena agenda ayuda a las personas participantes a prepararse y hace las reuniones más productivas.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "2d46ff98-f421-4f28-9e45-adc92d56b908"
+          },
+          {
+            "id": "7a254c88-5d36-41e2-b653-d48d00c4376c",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "t3tab_a1",
+                  "label": "Qué incluir en la agenda",
+                  "media": null,
+                  "content": "## Elementos de una buena agenda\n\n1. **Objetivo de la reunión:** ¿Para qué se reúnen? ¿Qué se espera lograr?\n2. **Temas a tratar:** Lista los puntos del orden del día con el tiempo estimado para cada uno\n3. **Documentos de referencia:** Si hay archivos que las personas participantes deben revisar antes, mencionarlos\n4. **Responsables:** ¿Quién presenta cada tema?\n5. **Resultado esperado:** ¿Se tomará una decisión? ¿Se asignarán tareas?"
+                },
+                {
+                  "id": "t3tab_a2",
+                  "label": "Ejemplo de agenda",
+                  "media": null,
+                  "content": "## Ejemplo de agenda bien escrita\n\n**Reunión:** Revisión mensual de indicadores - Área Operaciones\n\n**Objetivo:** Revisar el cumplimiento de metas del mes de junio y definir acciones de mejora.\n\n**Orden del día:**\n\n1. Bienvenida y presentación de asistentes (5 min)\n2. Revisión de indicadores de productividad (15 min) — Juan Pérez\n3. Análisis de novedades operativas (10 min) — Ana Rodríguez\n4. Definición de compromisos y próximas acciones (10 min)\n\n**Documento de referencia:** Informe de indicadores junio 2025 (compartido por OneDrive)"
+                },
+                {
+                  "id": "t3tab_a3",
+                  "label": "Por qué es importante",
+                  "media": null,
+                  "content": "## Beneficios de una agenda clara\n\n- Las personas participantes llegan preparadas\n- La reunión se mantiene enfocada en los temas acordados\n- Se respetan los tiempos establecidos\n- Quienes no asistieron pueden conocer qué se trató\n- Mejora la percepción de profesionalismo de quien organiza"
+                }
+              ]
+            },
+            "rowId": "a94342dd-a158-4f64-be0d-4cb60c5401f4"
+          },
+          {
+            "id": "ykvbktgtb",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p12",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "pntvfiash"
+          }
+        ]
+      },
+      {
+        "id": "522472ff-e121-4dc4-90ad-795eaa06e7df",
+        "title": "Editar o cancelar una reunión",
+        "blocks": [
+          {
+            "id": "e1ca9fad-bd19-4aa2-8101-233940c5eb73",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo editar o cancelar una reunión ya programada**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d5fee71f-04e7-461d-bb84-047d3c7569f7"
+          },
+          {
+            "id": "9de39d7e-c04c-49ec-81a9-7affa8610cc6",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">A veces es necesario cambiar la fecha, hora o participantes de una reunión ya creada, o cancelarla completamente. Teams lo permite de forma sencilla.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "e32a042b-c521-4b6c-8b1d-9051fcb20611"
+          },
+          {
+            "id": "70f93f55-5234-4661-be6f-6def38e67009",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "t3edit1",
+                  "media": null,
+                  "content": "## Cómo editar una reunión\n\n1. Ve al **Calendario** de Teams\n2. Haz clic sobre la reunión que quieres modificar\n3. Haz clic en el ícono de **lápiz (Editar)**\n4. Realiza los cambios (fecha, hora, participantes, descripción)\n5. Haz clic en **Enviar actualización**. Las personas participantes recibirán un correo con los cambios.",
+                  "justify": null
+                },
+                {
+                  "id": "t3edit2",
+                  "media": null,
+                  "content": "## Cómo cancelar una reunión\n\n1. Ve al **Calendario** de Teams\n2. Haz clic sobre la reunión\n3. Haz clic en los tres puntos (**...**) y selecciona **Cancelar reunión**\n4. Puedes escribir un mensaje explicando el motivo de la cancelación\n5. Haz clic en **Enviar cancelación**. Todas las personas invitadas recibirán un correo avisando que la reunión fue cancelada.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "fd334eaf-3aa2-4522-a698-e1513d1b3617"
+          },
+          {
+            "id": "5bedd1ca-e0cc-485d-aa8b-f1c5bed5b976",
+            "type": "noteTile",
+            "data": {
+              "content": "**Buena práctica:** Cuando canceles o postergues una reunión, siempre incluye un mensaje explicando el motivo. Esto muestra respeto por el tiempo de las personas participantes y mantiene una comunicación transparente."
+            },
+            "rowId": "757a9d5e-6aa3-484d-b5f0-7ca6306a5be8"
+          },
+          {
+            "id": "rcvpkrjcq",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p13",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "jzthpaqrn"
+          }
+        ]
+      },
+      {
+        "id": "333a84f5-dbda-435a-8ece-1772007452aa",
+        "title": "Invitar participantes externos",
+        "blocks": [
+          {
+            "id": "34c99679-bbbe-4ae2-b07d-cb4976b6e05f",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo invitar personas externas a la organización**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "b3c84b68-d2ae-4ea4-818f-91ac254be7e2",
+            "width": "lg"
+          },
+          {
+            "id": "5289ba6e-f499-4467-bd6b-9c30e01d7739",
+            "row": [
+              {
+                "id": "9641f809-3c4e-4866-8532-0936b7f631b8",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Videollamada con una persona de otra empresa",
+                    "source": "generated",
+                    "imageId": "9641f809-3c4e-4866-8532-0936b7f631b8:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F87319602-c580-43b7-9b20-02f594412c7f%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.4
+              },
+              {
+                "id": "512707e4-3c16-4d3a-ac8b-da1bd38f59e1",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">También puedes invitar a reuniones de Teams a personas que no pertenecen a tu organización, como clientes, proveedores o socios externos.</span>\n\n**<span color=\"#040404\">¿Cómo hacerlo?</span>**\n\n- <span color=\"#040404\">En el campo de participantes, escribe la **dirección de correo completa** de la persona externa (ej: contacto@empresa.com)</span>\n- <span color=\"#040404\">Teams le enviará la invitación por correo normalmente</span>\n- <span color=\"#040404\">La persona podrá unirse **desde su navegador web** sin necesidad de tener Teams instalado</span>\n- <span color=\"#040404\">Al unirse, pasará por la **sala de espera** hasta que quien organiza la admita</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.6
+              }
+            ],
+            "width": "lg",
+            "height": 464
+          },
+          {
+            "id": "923d912c-7615-42a7-b93e-6e5c3827d757",
+            "type": "noteTile",
+            "data": {
+              "content": "**Importante:** Las personas externas tienen permisos limitados en la reunión. No pueden ver archivos compartidos en canales de Teams ni acceder a información interna de tu organización."
+            },
+            "rowId": "578099a0-e52f-48ec-bce3-4566ed368a3c",
+            "width": "lg"
+          },
+          {
+            "id": "pfildhbto",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p14",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "xixshuida"
+          }
+        ]
+      },
+      {
+        "id": "c0802d9d-6e9e-4988-9012-9c587f092075",
+        "title": "Tipos de reuniones en Teams",
+        "blocks": [
+          {
+            "id": "1231374c-912b-4bd1-9acb-68107a3f94b7",
+            "type": "textTile",
+            "data": {
+              "text": "## **Tipos de reuniones que puedes programar**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "776ed43d-da95-4509-ace0-abbb6a3e7272"
+          },
+          {
+            "id": "6de76f01-8d77-4a42-93e4-6dde6f149511",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Teams ofrece diferentes formatos de reunión según el número de personas participantes y el objetivo. Navega el carrusel para conocerlos.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "4bf787d8-5bb3-434a-adb5-5bb49cc57122"
+          },
+          {
+            "id": "77d9bdca-cde6-4bea-bb72-b2f295b64f3f",
+            "type": "carouselTile",
+            "data": {
+              "images": [
+                {
+                  "id": "t3c1",
+                  "image": {
+                    "alt": "Reunión uno a uno en un portátil",
+                    "source": "generated",
+                    "imageId": "77d9bdca-cde6-4bea-bb72-b2f295b64f3f:data.images.0.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fd8157f9b-942d-47f7-a6bb-58f60dd79d8d%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Reunión uno a uno:** Encuentro privado entre dos personas. Ideal para seguimientos individuales, retroalimentación o conversaciones confidenciales.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "t3c2",
+                  "image": {
+                    "alt": "Reunión de un equipo pequeño en videollamada",
+                    "source": "generated",
+                    "imageId": "77d9bdca-cde6-4bea-bb72-b2f295b64f3f:data.images.1.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F5fb226af-859c-4470-8c85-7f325e613281%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Reunión de equipo pequeño:** Entre 3 y 10 personas. Perfecta para coordinación de proyectos, revisión de avances o toma de decisiones ágil.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "t3c3",
+                  "image": {
+                    "alt": "Reunión masiva con muchas personas en pantalla",
+                    "source": "generated",
+                    "imageId": "77d9bdca-cde6-4bea-bb72-b2f295b64f3f:data.images.2.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F67dbeaf6-c90e-4973-90e2-9b898548175c%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Reunión masiva (Town Hall):** Más de 50 personas participantes. Quien organiza transmite información a todo el grupo. Las personas asistentes pueden hacer preguntas por chat.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "t3c4",
+                  "image": {
+                    "alt": "Persona presentando un seminario web",
+                    "source": "generated",
+                    "imageId": "77d9bdca-cde6-4bea-bb72-b2f295b64f3f:data.images.3.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F343a9844-00a9-4134-bea8-3148fd0dc4a1%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Seminario web (Webinar):** Formato unidireccional donde una o varias personas presentadoras exponen a una audiencia amplia con registro previo.",
+                  "objectFit": "cover"
+                }
+              ],
+              "hasCaptions": true
+            },
+            "rowId": "1c1db842-23e5-4119-b16c-1f1aaf4cf24b",
+            "width": "sm",
+            "height": 337
+          },
+          {
+            "id": "qnjftafoj",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p15",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "okqavcjex"
+          }
+        ]
+      },
+      {
+        "id": "745088eb-f532-4487-96a6-5e0519209a0a",
+        "title": "Línea de tiempo: proceso completo",
+        "blocks": [
+          {
+            "id": "b69026a3-ea0d-4131-b0bc-7d03599c1b3e",
+            "type": "textTile",
+            "data": {
+              "text": "## **Proceso completo para agendar una reunión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d78ea3e8-3aa7-4cfa-8182-05160422a7a7"
+          },
+          {
+            "id": "f32a2b45-80ce-4b45-9693-125b8348b344",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Repasa el proceso completo desde que decides convocar una reunión hasta el momento en que las personas participantes se unen.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "567f7d75-69d4-49d1-9c89-dad12de0dc1b"
+          },
+          {
+            "id": "c7228ba2-10c3-4764-8da9-c1eb71b29298",
+            "type": "timelineTile",
+            "data": {
+              "events": [
+                {
+                  "id": "tl1",
+                  "date": "Paso 1",
+                  "media": null,
+                  "content": "### Identifica la necesidad\n\nDefine el objetivo de la reunión, qué se va a decidir o tratar, y quiénes deben participar.",
+                  "alignment": null
+                },
+                {
+                  "id": "tl2",
+                  "date": "Paso 2",
+                  "media": null,
+                  "content": "### Consulta disponibilidad\n\nUsa el asistente de programación de Teams para encontrar un horario donde todas las personas participantes estén libres.",
+                  "alignment": null
+                },
+                {
+                  "id": "tl3",
+                  "date": "Paso 3",
+                  "media": null,
+                  "content": "### Crea la reunión\n\nAbre el calendario de Teams, completa todos los campos: título, participantes, fecha, hora y descripción con la agenda.",
+                  "alignment": null
+                },
+                {
+                  "id": "tl4",
+                  "date": "Paso 4",
+                  "media": null,
+                  "content": "### Envía la invitación\n\nHaz clic en 'Enviar'. Las personas participantes recibirán el correo con el enlace de acceso y los botones para confirmar asistencia.",
+                  "alignment": null
+                },
+                {
+                  "id": "tl5",
+                  "date": "Paso 5",
+                  "media": null,
+                  "content": "### Haz seguimiento\n\nRevisa en el calendario quiénes aceptaron, rechazaron o marcaron la asistencia como tentativa.",
+                  "alignment": null
+                },
+                {
+                  "id": "tl6",
+                  "date": "Paso 6",
+                  "media": null,
+                  "content": "### La reunión se realiza\n\nEn la fecha y hora acordadas, cada persona hace clic en el enlace de la invitación y se unen a Teams.",
+                  "alignment": null
+                }
+              ],
+              "cyclical": false,
+              "alignment": "center",
+              "showDates": true
+            },
+            "rowId": "e5d99325-5eda-4fd0-9a92-39ba68bd16f3"
+          },
+          {
+            "id": "beiayrmpm",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p16",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "venxhmdnn"
+          }
+        ]
+      },
+      {
+        "id": "epqvzcuta",
+        "blocks": [
+          {
+            "id": "bcvykcwkp",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "thcjvqiwd",
+            "width": "lg"
+          },
+          {
+            "id": "cvjvlnebo",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre **cómo agendar reuniones en Microsoft Teams**: desde crear una reunión paso a paso y completar correctamente el formulario, hasta usar el Planificador para encontrar el mejor horario, clasificar a las personas participantes como requeridas u opcionales, configurar las opciones de la reunión, programar reuniones recurrentes, redactar una buena agenda, editar o cancelar una reunión e invitar personas externas a tu organización.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "zvidfopga"
+          },
+          {
+            "id": "vnpcqdqnk",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona frente al computador concentrada resolviendo una tarea",
+                "source": "generated",
+                "imageId": "vnpcqdqnk:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "yelcqsedc",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "qhsxlxmqg",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas de selección múltiple basadas en situaciones prácticas relacionadas con reuniones en Teams. Cada pregunta evalúa tu comprensión sobre los temas trabajados en la lección.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "cbpuwggaj"
+          },
+          {
+            "id": "hpqrdlkuh",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "hvbqjfscy"
+          }
+        ]
+      },
+      {
+        "id": "noebkmqtq",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "sfexbnfqq",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "hrqetyhwg",
+            "width": "lg"
+          },
+          {
+            "id": "hoemrnedr",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "q1a",
+                  "text": "Microsoft Teams (Calendario)",
+                  "correct": false,
+                  "feedback": "Incorrecto: Teams sí permite agendar reuniones. Desde la sección de Calendario en el menú lateral puedes crear nuevas reuniones fácilmente."
+                },
+                {
+                  "id": "q1b",
+                  "text": "Outlook de escritorio",
+                  "correct": false,
+                  "feedback": "Incorrecto: Outlook de escritorio permite crear reuniones de Teams activando el botón 'Reunión de Teams' al crear un nuevo evento en el calendario."
+                },
+                {
+                  "id": "q1c",
+                  "text": "Google Calendar",
+                  "correct": true,
+                  "feedback": "¡Correcto! Google Calendar pertenece al ecosistema de Google y no está integrado con Microsoft Teams."
+                },
+                {
+                  "id": "q1d",
+                  "text": "Outlook en la web",
+                  "correct": false,
+                  "feedback": "Incorrecto: Outlook en la web también permite agendar reuniones de Teams desde el navegador, activando la opción 'Reunión de Teams' al crear un evento."
+                }
+              ],
+              "question": "¿Cuál de las siguientes opciones **NO** es una plataforma desde la que puedes agendar una reunión de Teams?",
+              "ifCorrect": "¡Correcto! Google Calendar no pertenece al ecosistema de Microsoft 365 y no permite agendar reuniones de Teams directamente.",
+              "ifIncorrect": "Incorrecto. Recuerda que puedes agendar reuniones de Teams desde Teams, Outlook escritorio y Outlook Web. Google Calendar es una herramienta de Google, no de Microsoft.",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true
+            },
+            "rowId": "fbqonoyaq",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "tnjfuhdqj",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "abyhlrjup",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "nyopqqymq",
+            "width": "lg"
+          },
+          {
+            "id": "sodzowvcw",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Haz clic en el ícono de **Calendario** en el menú lateral de Teams"
+                },
+                {
+                  "id": "r2",
+                  "text": "Haz clic en el botón **+ Nueva reunión**"
+                },
+                {
+                  "id": "r3",
+                  "text": "Escribe un título descriptivo para la reunión"
+                },
+                {
+                  "id": "r4",
+                  "text": "Agrega a las personas requeridas"
+                },
+                {
+                  "id": "r5",
+                  "text": "Define la fecha, hora de inicio y hora de finalización"
+                },
+                {
+                  "id": "r6",
+                  "text": "Haz clic en **Enviar** para enviar las invitaciones"
+                }
+              ],
+              "graded": true,
+              "feedback": "El orden correcto es: 1) Abrir el Calendario, 2) Nueva reunión, 3) Escribir el título, 4) Agregar personas participantes, 5) Definir fecha y hora, 6) Enviar.",
+              "question": "Ordena los siguientes pasos en el orden correcto para agendar una reunión desde el calendario de Teams.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Perfecto! Dominas el proceso completo para agendar una reunión en Teams."
+            },
+            "rowId": "cuhpzazbx",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "hfwaptubh",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "gcvbamjbh",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ouudgknqm",
+            "width": "lg"
+          },
+          {
+            "id": "kqmhrfyew",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Área donde las personas participantes aguardan hasta que quien organiza las admite a la reunión",
+                  "choice": "Sala de espera"
+                },
+                {
+                  "id": "m2",
+                  "match": "Herramienta que muestra la disponibilidad de todas las personas participantes para encontrar el mejor horario",
+                  "choice": "Planificador"
+                },
+                {
+                  "id": "m3",
+                  "match": "Persona cuya presencia es indispensable para que la reunión tenga sentido",
+                  "choice": "Persona requerida"
+                },
+                {
+                  "id": "m4",
+                  "match": "Serie de reuniones que se programa automáticamente con un solo envío a todas las personas participantes",
+                  "choice": "Reunión recurrente"
+                }
+              ],
+              "title": "Relaciona cada concepto con su descripción correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "zogoevztq",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "kzqovqryc",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "kxzfacmzb",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "uqglhdmuu",
+            "width": "lg"
+          },
+          {
+            "id": "wwxxhqcnc",
+            "type": "textTile",
+            "data": {
+              "text": "Clasifica cada acción según si corresponde a **editar** o **cancelar** una reunión en Teams.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "imnpfnthu",
+            "width": "lg"
+          },
+          {
+            "id": "azzopntoz",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "s1a",
+                      "content": "Hacer clic en el ícono de lápiz sobre la reunión"
+                    },
+                    {
+                      "id": "s1b",
+                      "content": "Realizar cambios en la fecha, hora o participantes"
+                    },
+                    {
+                      "id": "s1c",
+                      "content": "Hacer clic en 'Enviar actualización'"
+                    }
+                  ],
+                  "content": "Editar una reunión"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "s2a",
+                      "content": "Seleccionar 'Cancelar reunión' desde los tres puntos (...)"
+                    },
+                    {
+                      "id": "s2b",
+                      "content": "Escribir un mensaje explicando el motivo"
+                    },
+                    {
+                      "id": "s2c",
+                      "content": "Hacer clic en 'Enviar cancelación'"
+                    }
+                  ],
+                  "content": "Cancelar una reunión"
+                }
+              ]
+            },
+            "rowId": "azmjdkxzj",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "kiqozjeei",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "yuqscypur",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "vtyvkkkbj",
+            "width": "lg"
+          },
+          {
+            "id": "jxvzpfxfp",
+            "type": "shortAnswerTile",
+            "data": {
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "chkxepujy",
+                  "grade": "correct",
+                  "answer": "Las personas participantes reciben un correo informando que la reunión fue cancelada y esta desaparece automáticamente de su calendario.",
+                  "feedback": "Respuesta completa: menciona el correo de cancelación y el efecto en el calendario."
+                },
+                {
+                  "id": "ftizlktak",
+                  "grade": "partial",
+                  "answer": "Les llega un correo avisando que se canceló la reunión.",
+                  "feedback": "Mencionas el correo pero no describes qué ocurre en el calendario de las personas participantes."
+                },
+                {
+                  "id": "dttwsptoo",
+                  "grade": "incorrect",
+                  "answer": "No pasa nada, deben revisar el chat de Teams.",
+                  "feedback": "Incorrecto. Teams envía automáticamente un correo de cancelación a todas las personas participantes y la reunión se elimina de sus calendarios."
+                }
+              ],
+              "question": "¿Qué sucede con las personas participantes cuando quien organiza cancela una reunión en Teams? Describe qué reciben y qué ocurre en su calendario.",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "Una respuesta completa debe mencionar que las personas participantes reciben un correo electrónico de cancelación y que la reunión desaparece o se elimina de su calendario. También puede mencionar que quien organiza puede incluir un mensaje con el motivo de la cancelación."
+            },
+            "rowId": "joxjdbjbe",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "ucnpvvwug",
+        "blocks": [
+          {
+            "id": "dplgjtgqf",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con confeti",
+                "source": "generated",
+                "imageId": "dplgjtgqf:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "fwnviexkh",
+            "height": 506
+          },
+          {
+            "id": "brwuttwfq",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora sabes cómo **agendar reuniones en Microsoft Teams**: crear y enviar invitaciones, usar el Planificador para encontrar el mejor horario, clasificar a las personas participantes, configurar las opciones de la reunión, programar series recurrentes, redactar una buena agenda e invitar personas externas a tu organización.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "zrbxbdhpi"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": true,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES-419",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

@@ -1,0 +1,2276 @@
+{
+  "lessonId": "cmp61tkxn000t04jvag2xxi3a",
+  "title": "4.1 ¿Qué es Microsoft Outlook?",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp61tkxn000t04jvag2xxi3a",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "fc4ea64f-5760-45df-afa5-389042f7a132",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:33:26.780Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Corrección aplicada y verificada. Reordené las alternativas dentro de la lista de opciones de la Pregunta 1 (pantalla 17), moviendo cada una con su marca de correcta/incorrecta y su retroalimentación propia. La relectura confirma el orden guardado exacto:\n\n1. **(A)** «Un sistema operativo para gestionar los archivos del computador.» — incorrecta\n2. **(B)** «Un navegador web para entrar a los sitios de internet.» — incorrecta\n3. **(C)** «Una herramienta para gestionar correo, calendario y contactos.» — **CORRECTA**\n4. **(D)** «Un programa exclusivo para crear documentos y presentaciones.» — incorrecta\n\nEl modo de retroalimentación granular y el orden aleatorio siguen desactivados, y no modifiqué nada más ni publiqué. Te lleve a la Pregunta 1 para que lo compruebes en pantalla."
+    ]
+  },
+  "lesson": {
+    "id": "cmp61tkxn000t04jvag2xxi3a",
+    "title": "4.1 ¿Qué es Microsoft Outlook?",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "xlerseufl",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "okcsdwmfw",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#fbf2f2\">Curso Alfabetización digital </span>**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "gwlwaxdih",
+            "width": "lg"
+          },
+          {
+            "id": "adypnuojt",
+            "row": [
+              {
+                "id": "ehcmlefyx",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Módulo 4: Correo electrónico y organización de agenda**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "hmgsffhxl",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona organizando su bandeja de correo en un portátil",
+                    "source": "generated",
+                    "imageId": "hmgsffhxl:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F7ba4bfb1-e328-4824-85b6-fd2139f7d45b%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "xptjhpjcy",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "yscvksfkm",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "wokbrgiun",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "emmxjxxrv",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.78)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Ilustración digital colorida con una pantalla de monitor rodeada de formas geométricas y líneas de circuitos",
+                "source": "generated",
+                "imageId": "emmxjxxrv:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F245f8f17-7b19-467a-9e5c-7158bcd34093%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "yzpkfvtym",
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "zxfvfzxgw",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás a usar **Microsoft Outlook** como herramienta de comunicación y productividad en tu entorno laboral. Explorarás los siguientes temas:\n\n- **¿Qué es Microsoft Outlook?:** conocerás qué es, para qué sirve y cuáles son sus características principales: correo, calendario, contactos y tareas.\n- **La interfaz de Outlook:** identificarás las áreas principales de la pantalla y aprenderás a moverte con confianza dentro de la aplicación.\n- **Partes de un correo electrónico:** entenderás los campos Para, CC, CCO, Asunto, cuerpo del mensaje y archivos adjuntos.\n- **Carpetas y organización:** conocerás las carpetas predefinidas de Outlook (Bandeja de entrada, Enviados, Borradores, Eliminados) y cómo mantener tu correo ordenado.\n- **Buenas prácticas del correo laboral:** aprenderás cómo redactar mensajes profesionales, usar un tono adecuado y responder en tiempos oportunos.\n- **Seguridad en el correo electrónico:** identificarás las señales de alerta de correos fraudulentos y cómo protegerte.\n- **Formas de acceso a Outlook:** descubrirás cómo ingresar desde el computador, el navegador web y el celular.\n\nRevisa cada sección con atención. Los temas están diseñados para construir tu conocimiento paso a paso.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "yveixcpql",
+            "width": "lg"
+          },
+          {
+            "id": "xluwzonem",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+                  "label": "¡Comencemos!",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ixextfyvq",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "ec3c7f34-6a6c-4896-8f98-acaf7b65ef31",
+        "title": "¿Qué es Microsoft Outlook?",
+        "blocks": [
+          {
+            "id": "8c79e95a-a458-4e6f-81af-6151caf5d093",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué es Microsoft Outlook?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "1621e553-6333-40a3-a9cd-5fe113c2f656",
+            "width": "lg"
+          },
+          {
+            "id": "b540a4f0-665c-418d-b73c-6807612640ab",
+            "row": [
+              {
+                "id": "7c59d96b-039c-4f72-a6d2-476906046ffb",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Mujer sonriente respondiendo correos en su portátil en una oficina",
+                    "source": "generated",
+                    "imageId": "7c59d96b-039c-4f72-a6d2-476906046ffb:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F4c84cbc8-dfff-42d8-8d4b-42cdab504c18%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "1a50bd5c-7398-4f60-9920-92b562dc95a5",
+                "type": "textTile",
+                "data": {
+                  "text": "Microsoft Outlook es una **herramienta de gestión de comunicación y productividad** desarrollada por Microsoft. Forma parte del paquete Microsoft 365 y es ampliamente utilizada en entornos laborales para **enviar y recibir correos electrónicos**, gestionar contactos, organizar calendarios y programar reuniones.\n\nPiensa en Outlook como tu **oficina digital**: desde un solo lugar puedes comunicarte con tu equipo de trabajo, planificar tu semana y mantener un registro de tus tareas pendientes.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "eiibqxkoy",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p4",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "pqnqyjjyh",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "eb0a68c7-08f5-44d1-be7a-5be560aab581",
+        "title": "Características Principales de Outlook",
+        "blocks": [
+          {
+            "id": "7e6166a3-2720-44e1-918c-d264a02ad09a",
+            "type": "textTile",
+            "data": {
+              "text": "## **Características Principales de Outlook**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "055d4407-f55c-4bb7-853f-02dd86fff93d",
+            "width": "lg"
+          },
+          {
+            "id": "9f74166c-b977-4131-8c76-49d87ffcd671",
+            "type": "textTile",
+            "data": {
+              "text": "Outlook no es solo un correo electrónico: es una plataforma completa que reúne **5 herramientas clave** en un solo lugar. Conoce cada una a continuación y descubre cómo te ayudan en tu día a día.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "f263f904-f6f9-44b5-83b8-7bb77b10cba9",
+            "width": "lg"
+          },
+          {
+            "id": "6ec1e2b3-afbc-4675-a72c-29621eabbf9e",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Captura de la interfaz de Microsoft Outlook con la bandeja de entrada, el panel de lectura y el calendario a la vista",
+                "source": "generated",
+                "imageId": "6ec1e2b3-afbc-4675-a72c-29621eabbf9e:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F2b0dc685-3599-414d-8b88-a53f741078b6%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "items": [
+                {
+                  "x": 56.63259195893926,
+                  "y": 32.6697108066971,
+                  "id": "70e91102-4da7-402f-b521-c87c08c67774",
+                  "text": "## Correo Electrónico\n\nEl núcleo de Outlook. Aquí puedes **redactar, enviar, recibir, responder y reenviar** mensajes de forma sencilla.\n\n**Adjunta archivos, imágenes y da formato** a tus textos para comunicarte de manera clara y profesional.",
+                  "image": null,
+                  "header": "Correo Electrónico"
+                },
+                {
+                  "x": 15.55303678357571,
+                  "y": 28.20700152207001,
+                  "id": "5d5c5183-0816-4932-b195-77a426c5bcb6",
+                  "text": "## Calendario\n\nPermite **programar reuniones, citas y eventos** con fecha, hora y recordatorio automático.\n\nPuedes compartir tu disponibilidad con otras personas y coordinar horarios sin conflictos.",
+                  "image": null,
+                  "header": "Calendario"
+                },
+                {
+                  "x": 15.4940119760479,
+                  "y": 37.10806697108067,
+                  "id": "a90519a6-2724-4fc3-bb86-dab83e825528",
+                  "text": "## Contactos\n\nUna libreta de direcciones donde guardas **nombre, correo, teléfono y organización** de tu equipo de trabajo y tu clientela.\n\nNo tienes que memorizar correos — simplemente buscas el nombre y Outlook lo completa.",
+                  "image": null,
+                  "header": "Contactos"
+                },
+                {
+                  "x": 15.50727117194183,
+                  "y": 46.17199391171993,
+                  "id": "4c7e049e-0fc9-4531-b646-1597a3a3fcbc",
+                  "text": "## Tareas\n\nCrea **listas de pendientes**, asigna fechas límite y márcalas como completadas.\n\nIdeal para llevar el control de tus responsabilidades diarias sin perder ningún compromiso.",
+                  "image": null,
+                  "header": "Tareas"
+                },
+                {
+                  "x": 37.46278870829769,
+                  "y": 27.91400304414003,
+                  "id": "0167ac42-1e1b-4db9-94a7-7aa549d93275",
+                  "text": "## Bandeja de Entrada Prioritaria\n\nOutlook **organiza automáticamente** tus correos separando los más importantes de los de menor prioridad.\n\nSiempre verás primero lo que necesitas atender, ahorrando tiempo en tu jornada.",
+                  "image": null,
+                  "header": "Bandeja Prioritaria"
+                }
+              ]
+            },
+            "rowId": "3cc4aaf1-ca7a-4095-bcba-8621bd3d7be3",
+            "width": "sm"
+          },
+          {
+            "id": "92e9af5c-bdc2-470f-abb2-971ea832bcc2",
+            "type": "textTile",
+            "data": {
+              "text": "### **¿Para qué uso cada función en mi trabajo?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "5d9f9737-452d-462c-a9fa-cf74f537e8fb",
+            "width": "lg"
+          },
+          {
+            "id": "34db93e0-000a-4a13-9819-7c6ef59189dd",
+            "row": [
+              {
+                "id": "4c811861-9901-41a7-aeb1-d5b369441beb",
+                "type": "textTile",
+                "data": {
+                  "text": "### Correo electrónico\n\nEs tu canal de comunicación formal con el equipo. Úsalo para:\n\n- Enviar reportes y documentos\n- Coordinar con proveedores\n- Dejar constancia escrita de acuerdos\n- Comunicarte con otras áreas de la empresa",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "8e55a23f-c09a-4377-a30b-f4412202fa0a",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona redactando un correo en su portátil",
+                    "source": "generated",
+                    "imageId": "8e55a23f-c09a-4377-a30b-f4412202fa0a:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fb2146506-f6f3-4402-a634-66af4702bdca%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "e1c4a79f-53a9-4724-960c-e669590f48e2",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "944623d1-cdd1-4044-a05a-3ab6d2193bbb"
+          },
+          {
+            "id": "2c4abc12-94c8-446a-bfe2-d779181f4240",
+            "row": [
+              {
+                "id": "786691d2-b199-4e42-b152-f136eb0a33ca",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Calendario digital con reuniones de la semana destacadas en azul",
+                    "source": "generated",
+                    "imageId": "786691d2-b199-4e42-b152-f136eb0a33ca:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc4f2a4b8-83b1-41dc-9a73-a95b448ae390%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "a5cc7aa6-3257-4b0b-b3b8-fca679c3db94",
+                "type": "textTile",
+                "data": {
+                  "text": "### Calendario\n\nOrganiza tu semana laboral y la de tu equipo. Úsalo para:\n\n- Agendar reuniones con fecha y hora exacta\n- Recibir recordatorios automáticos\n- Ver la disponibilidad de tu equipo de trabajo\n- Bloquear tiempo para tareas importantes",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 380
+          },
+          {
+            "id": "c54d0c81-9a89-4fd7-8e92-a92845b590d8",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "fc-1",
+                  "back": "%%Es tu **libreta de direcciones digital**. Guarda el nombre, correo, teléfono y organización de tu equipo de trabajo y tu clientela.%%",
+                  "front": "%%👥 **Contactos**%%\n\n%%¿Para qué sirve esta función en Outlook?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-2",
+                  "back": "%%Te permite crear **listas de pendientes** dentro de Outlook, asignarles fechas límite y marcarlas como completadas.%%",
+                  "front": "%%✅ **Tareas**%%\n\n%%¿Cómo te ayuda esta función en tu día a día?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-3",
+                  "back": "%%Outlook **clasifica automáticamente** tus correos separando los más importantes de los secundarios.%%",
+                  "front": "%%⭐ **Bandeja Prioritaria**%%\n\n%%¿Qué hace Outlook con tus correos automáticamente?%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "left",
+                  "frontJustify": "center"
+                }
+              ],
+              "backType": "text",
+              "frontType": "text",
+              "backJustify": "center",
+              "frontJustify": "center"
+            },
+            "rowId": "4040666d-6944-4ede-ba20-9e23973d4535",
+            "width": "lg"
+          },
+          {
+            "id": "tsnjvdthk",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p5",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "esvzlwyix"
+          }
+        ]
+      },
+      {
+        "id": "bbeac201-4777-4b26-981b-4761c84a9bc8",
+        "title": "La Interfaz de Outlook",
+        "blocks": [
+          {
+            "id": "f5c7830f-e436-4401-9d00-13b9ed2a51f3",
+            "type": "textTile",
+            "data": {
+              "text": "## **La Interfaz de Outlook**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "1cb03589-b797-483e-b212-53570539edd1",
+            "width": "lg"
+          },
+          {
+            "id": "c77ff0f2-0fc5-4d8f-a2a7-b664bfcc5acf",
+            "type": "textTile",
+            "data": {
+              "text": "### Conoce las áreas principales de la pantalla de Outlook\n\nCuando abres Outlook por primera vez, puede parecer compleja. Sin embargo, está organizada de forma lógica. A continuación, encontrarás una imagen interactiva que explica cada sección. Haz clic en los puntos para descubrir para qué sirve cada área.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "e4a02e82-5418-4382-ad48-38f8bd992f24",
+            "width": "lg"
+          },
+          {
+            "id": "542aace4-018f-4151-b117-63f54c44eef6",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Captura de la interfaz de Outlook con el panel de navegación, la lista de mensajes y el panel de lectura señalados",
+                "source": "generated",
+                "imageId": "542aace4-018f-4151-b117-63f54c44eef6:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ffbf06485-0349-4074-a269-029afca61148%2Fedited-image.webp",
+                "aspectRatio": 2.186635944700461
+              },
+              "items": [
+                {
+                  "x": 15.75,
+                  "y": 50.9,
+                  "id": "8e2e7e4f-0fb3-4d88-bb9a-db7010ab07a0",
+                  "text": "El **Panel de Navegación** (izquierda) te permite cambiar entre Correo, Calendario, Contactos y Tareas. También muestra tus carpetas de correo como Bandeja de Entrada, Enviados y Eliminados.",
+                  "image": null,
+                  "header": "Panel de Navegación"
+                },
+                {
+                  "x": 41.5,
+                  "y": 53.65,
+                  "id": "f2d12198-c41f-45f3-8135-924838cdd260",
+                  "text": "La **Lista de Mensajes** (centro) muestra todos los correos recibidos. Puedes ver el remitente, el asunto y la hora de recepción de cada mensaje de un vistazo.",
+                  "image": null,
+                  "header": "Lista de Mensajes"
+                },
+                {
+                  "x": 75.75,
+                  "y": 53.65,
+                  "id": "d51efbd4-fd7f-4f34-9510-e16661d996c6",
+                  "text": "El **Panel de Lectura** (derecha) muestra el contenido completo del correo seleccionado. Aquí lees el mensaje sin necesidad de abrirlo en una ventana nueva.",
+                  "image": null,
+                  "header": "Panel de Lectura"
+                },
+                {
+                  "x": 44.22,
+                  "y": 14.6,
+                  "id": "1615e627-9ef8-4cd3-9cbf-0cc2d4be016c",
+                  "text": "La **Barra de Herramientas** (parte superior) contiene los botones de acción más frecuentes: Nuevo correo, Responder, Reenviar, Eliminar, entre otros.",
+                  "image": null,
+                  "header": "Barra de Herramientas"
+                }
+              ]
+            },
+            "rowId": "cecf387d-01ae-4a1e-9437-a584e8213b58"
+          },
+          {
+            "id": "mwjaiihkb",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p6",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "fppczgpwx",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "28a8d1b4-d756-4695-a49c-fc5543cd9069",
+        "title": "¿Para quién es Outlook?",
+        "blocks": [
+          {
+            "id": "be185ac6-80bf-41ed-ae7c-2f91c1e020a3",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Para quién está pensado Outlook?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "499f6dbe-b5b3-40d9-a727-13897b31efca",
+            "width": "lg"
+          },
+          {
+            "id": "c4c7032c-7a0e-4cbf-bf27-383968c9942d",
+            "row": [
+              {
+                "id": "8803b76e-3ac5-4656-9970-2b836ebffc36",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Tres personas del equipo revisando juntas una pantalla en la oficina",
+                    "source": "generated",
+                    "imageId": "8803b76e-3ac5-4656-9970-2b836ebffc36:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fed232684-fabd-4763-a151-d5b8464abbe5%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.4
+              },
+              {
+                "id": "9e5281a8-9aa6-44d1-8658-9d83cb185c82",
+                "type": "listTile",
+                "data": {
+                  "mode": "Bulleted",
+                  "items": [
+                    {
+                      "id": "0a9c20f8-4e5f-440e-a03c-6089dd708155",
+                      "text": "**Personal administrativo** que gestiona comunicaciones internas y externas de la empresa."
+                    },
+                    {
+                      "id": "39368ff7-ef3d-4625-a0f9-7b79f6ee6bed",
+                      "text": "**Personal operativo** que necesita coordinarse con su equipo o reportar avances por correo."
+                    },
+                    {
+                      "id": "62282522-4dc7-4965-9001-9c9b3b847cbb",
+                      "text": "**Cualquier persona del equipo** que use una cuenta corporativa de Microsoft 365 en su organización."
+                    },
+                    {
+                      "id": "f354106b-8c3c-46bc-a0f1-a3d93848b74f",
+                      "text": "**Equipos de trabajo** que necesitan compartir calendarios y programar reuniones."
+                    },
+                    {
+                      "id": "7a340bbe-747d-4e8c-8cd7-976e438b7b77",
+                      "text": "**Personas** que requieren mantener un registro escrito y organizado de sus comunicaciones laborales."
+                    }
+                  ],
+                  "columns": "1"
+                },
+                "columnWidth": 0.6
+              }
+            ],
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "soclspjlc",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p7",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "pcgocxsjf",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "572d8ba7-078d-4ef4-89e8-f7c4d9a7ba02",
+        "title": "Partes de un Correo Electrónico",
+        "blocks": [
+          {
+            "id": "700f8ceb-48db-4483-bdf6-3d4a5773ab89",
+            "type": "textTile",
+            "data": {
+              "text": "## **Partes de un Correo Electrónico**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "6dfc78be-6c72-47e3-a408-3fbe96202dda",
+            "width": "full"
+          },
+          {
+            "id": "d1cd6939-ae44-48f9-b117-46007a6b57ec",
+            "type": "textTile",
+            "data": {
+              "text": "Antes de comenzar a usar Outlook, es fundamental que conozcas los **campos que componen un correo electrónico**. Cada campo tiene una función específica. Haz clic en cada tarjeta para aprender qué significa.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "f2f80df6-9dac-4382-bc08-fe6d09950b02",
+            "width": "full"
+          },
+          {
+            "id": "f9602ffd-7ade-49c2-9547-0c2e6322c09e",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "0e7a38cc-6a1e-456b-a478-8b601707a326",
+                  "back": "%%Aquí escribes la **dirección de correo del destinatario principal**, es decir, la persona a quien va dirigido el mensaje. Ejemplo: maria.garcia@empresa.com%%",
+                  "front": "**Campo PARA (To)**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "e9890db4-07b1-46aa-874a-99dd6dbb3df5",
+                  "back": "%%Permite enviar una copia del correo a otras personas que deben **estar informadas**, pero que no son los destinatarios principales. Todos los incluidos pueden ver quiénes recibieron copia.%%",
+                  "front": "**Campo CC (Con copia)**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "860df778-df38-4ec9-9b09-36d861c3be8a",
+                  "back": "%%Similar al CC, pero los destinatarios incluidos aquí **no son visibles** para los demás. Se usa cuando se quiere notificar a alguien de forma discreta.%%",
+                  "front": "**Campo CCO (Con copia oculta)**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "c2056b6b-fd9d-4d02-8e8c-710bb922fa64",
+                  "back": "%%Es el **título del correo**. Debe ser breve y describir claramente el contenido del mensaje. Un buen asunto ayuda al destinatario a identificar la importancia y el tema del correo.%%",
+                  "front": "**Asunto**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "631c04e2-e862-44de-9b4d-9a9b18787711",
+                  "back": "%%Es el **contenido principal del correo**, donde escribes tu mensaje completo. Puedes incluir texto formateado, imágenes, listas y tablas.%%",
+                  "front": "**Cuerpo del mensaje**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "dcc25cc1-7f0b-40f5-b8e4-286c752330bb",
+                  "back": "%%Son **documentos, imágenes o archivos** que envías junto con el correo. En Outlook, se adjuntan haciendo clic en el ícono del clip o arrastrando el archivo al área del mensaje.%%",
+                  "front": "**Archivos adjuntos**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "1a4b596e-6b75-47ba-a536-418aed21dcb1",
+            "width": "full"
+          },
+          {
+            "id": "ddtelzmek",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p8",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ocuvwlmiz"
+          }
+        ]
+      },
+      {
+        "id": "fdbe2859-6ed0-48ef-8b88-dbed93aed7d6",
+        "title": "Tipos de Cuentas y Acceso a Outlook",
+        "blocks": [
+          {
+            "id": "755fdfec-e510-4ffc-8838-3b50300b9a22",
+            "type": "textTile",
+            "data": {
+              "text": "## **Tipos de Cuentas y Formas de Acceder a Outlook**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d7c95230-28a1-4dfd-b1c9-90947a7a276b",
+            "width": "full"
+          },
+          {
+            "id": "f9f5392f-78d4-4ccb-b6a6-b1c4564bc917",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "2476ecf4-9ca5-493b-ab81-cc9f532744ad",
+                  "image": null,
+                  "media": null,
+                  "header": "**Outlook de escritorio (aplicación instalada)**",
+                  "content": "Es la versión que se **instala en tu computador** como parte de Microsoft 365 u Office. Ofrece todas las funcionalidades y trabaja incluso sin conexión a internet, sincronizando cuando vuelves a conectarte.\n\n**¿Cómo accedo?** Busca el ícono de Outlook en tu escritorio o en el menú Inicio de Windows.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "58183101-b196-4a53-8def-5812b8a3666d",
+                  "image": null,
+                  "media": null,
+                  "header": "**Outlook Web (en el navegador)**",
+                  "content": "También puedes usar Outlook desde cualquier navegador web (Chrome, Edge, Firefox) ingresando a **outlook.office.com** con tu correo corporativo y contraseña. No requiere instalación.\n\n**¿Cuándo usarlo?** Cuando estás en un equipo que no es el tuyo o cuando el programa no está instalado.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "edff4abb-9460-41f8-9095-d032fd9314f7",
+                  "image": null,
+                  "media": null,
+                  "header": "**Outlook en el celular (aplicación móvil)**",
+                  "content": "Existe la aplicación **Outlook para iOS y Android** que puedes descargar gratis. Te permite revisar y enviar correos, y consultar tu calendario desde cualquier lugar.\n\n**¿Cómo configurarla?** Descarga la app, ingresa tu correo corporativo y contraseña, y la aplicación se configura automáticamente.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "ce984d52-4b4c-4a1d-9e1a-bbda34ae0be5",
+                  "image": null,
+                  "media": null,
+                  "header": "**¿Qué necesito para ingresar?**",
+                  "content": "Para acceder a Outlook necesitas:\n\n- Tu **correo electrónico corporativo** (ejemplo: tu.nombre@tuempresa.com)\n- Tu **contraseña** de red o de Microsoft 365\n- Si tu empresa lo requiere, una **verificación en dos pasos** (código enviado a tu celular o app de autenticación)",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "74a4397e-da63-4abc-b680-67ed8d3b7f55",
+            "width": "full"
+          },
+          {
+            "id": "79adbb84-aa46-4a16-b30d-4a0c9b0f64fc",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Portátil, tableta y celular con la aplicación de correo abierta",
+                "source": "generated",
+                "imageId": "79adbb84-aa46-4a16-b30d-4a0c9b0f64fc:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F8ada9b2a-c4fe-4f64-a196-9bcba3de340f%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "cover"
+            },
+            "rowId": "b1a08455-1256-45b8-ae27-b70bebd55712",
+            "width": "full",
+            "height": 506
+          },
+          {
+            "id": "cnqbqtihb",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p9",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "reqnitcvl",
+            "width": "full"
+          }
+        ]
+      },
+      {
+        "id": "cbd12744-541a-4a72-a35d-6f89ba2cb46a",
+        "title": "Carpetas Principales de Outlook",
+        "blocks": [
+          {
+            "id": "061e51c0-2716-40e0-8467-ad03b0b461a1",
+            "type": "textTile",
+            "data": {
+              "text": "## **Carpetas Principales de Outlook**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "5fc07156-aed9-4ad3-bd55-bb3e351bdb01",
+            "width": "full"
+          },
+          {
+            "id": "fdb828c5-865f-4dfe-b92d-a59f1f947299",
+            "type": "textTile",
+            "data": {
+              "text": "Outlook organiza tus correos en **carpetas predefinidas**. Conocer para qué sirve cada una te ayudará a encontrar tus mensajes rápidamente y mantener tu bandeja ordenada.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "0565cf0c-9c68-4f5b-b5f6-098a73b386d7",
+            "width": "full"
+          },
+          {
+            "id": "3f06adb2-034a-4787-a81a-ee16dc1b2c79",
+            "type": "timelineTile",
+            "data": {
+              "events": [
+                {
+                  "id": "ce030e65-cd9b-4cf4-ad9c-c009ca60aac4",
+                  "date": "1",
+                  "media": null,
+                  "content": "### Bandeja de Entrada\n\nAquí llegan **todos los correos que te envían**. Es la carpeta que debes revisar con mayor frecuencia. Outlook puede dividirla en *Prioridad* y *Otros* para organizar los mensajes más importantes.",
+                  "alignment": null
+                },
+                {
+                  "id": "842f9b99-e8b5-4c91-9771-ce4981a0900b",
+                  "date": "2",
+                  "media": null,
+                  "content": "### Enviados\n\nGuarda una copia de **todos los correos que tú has enviado**. Es útil para verificar si un mensaje fue enviado correctamente o para consultar lo que comunicaste anteriormente.",
+                  "alignment": null
+                },
+                {
+                  "id": "a2c7510f-6dd4-4fcf-9216-4125fa081409",
+                  "date": "3",
+                  "media": null,
+                  "content": "### Borradores\n\nCuando empiezas a escribir un correo y no lo envías de inmediato, Outlook lo guarda automáticamente aquí. Puedes **volver a abrirlo y terminarlo** cuando lo necesites.",
+                  "alignment": null
+                },
+                {
+                  "id": "aeeee27a-fdfe-49fc-9ab1-726a19364995",
+                  "date": "4",
+                  "media": null,
+                  "content": "### Elementos Eliminados\n\nLos correos que eliminas se guardan temporalmente aquí antes de desaparecer definitivamente. Si **borraste un correo por error**, puedes recuperarlo desde esta carpeta.",
+                  "alignment": null
+                },
+                {
+                  "id": "f64006d7-9bcc-4aad-b997-967dea4e5cbc",
+                  "date": "5",
+                  "media": null,
+                  "content": "### Correo No Deseado (Spam)\n\nOutlook filtra automáticamente los correos sospechosos o no solicitados y los envía aquí. Revísala ocasionalmente porque a veces **correos legítimos pueden llegar por error** a esta carpeta.",
+                  "alignment": null
+                },
+                {
+                  "id": "947912ca-f72f-4c12-930e-0a2852896f53",
+                  "date": "6",
+                  "media": null,
+                  "content": "### Carpetas Personalizadas\n\nPuedes **crear tus propias carpetas** para organizar correos por proyecto, cliente o área. Esto te ayuda a encontrar mensajes específicos sin tener que buscar en toda la bandeja de entrada.",
+                  "alignment": null
+                }
+              ],
+              "cyclical": false,
+              "alignment": "center",
+              "showDates": false
+            },
+            "rowId": "11a43ed8-48f5-4896-bb3d-e471fa3ef2e2",
+            "width": "full"
+          },
+          {
+            "id": "deehiawzk",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p10",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "lanziotvk",
+            "width": "full"
+          }
+        ]
+      },
+      {
+        "id": "ee34680c-fd18-4edc-a72b-62ba42f65732",
+        "title": "La Barra de Herramientas de Outlook",
+        "blocks": [
+          {
+            "id": "21c2d026-3910-477c-8b33-a2a733971c6e",
+            "type": "textTile",
+            "data": {
+              "text": "## **La Barra de Herramientas: Tus Acciones Principales**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "bfe91913-7d96-4da8-9400-404b6ada4412",
+            "width": "full"
+          },
+          {
+            "id": "218ea0ba-f3dc-4443-90fb-a35dbaaba7ca",
+            "type": "textTile",
+            "data": {
+              "text": "La barra de herramientas de Outlook contiene los botones que usarás con mayor frecuencia. Aquí encontrarás las acciones más importantes agrupadas de forma lógica. Con el tiempo, estas acciones se volverán completamente naturales para ti.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "f3310d02-ac5a-46d9-bdf5-0caa857d3cf2",
+            "width": "full"
+          },
+          {
+            "id": "df620cb6-0f07-4821-a523-c271959c90ed",
+            "type": "listTile",
+            "data": {
+              "mode": "Numbered",
+              "items": [
+                {
+                  "id": "5b61c823-d6c0-49c6-8c2d-c6a5b027d970",
+                  "text": "**Nuevo correo electrónico** — Abre una ventana para redactar un mensaje desde cero."
+                },
+                {
+                  "id": "440957bd-9546-49bd-a282-ed804511e189",
+                  "text": "**Responder** — Te permite contestar al remitente del correo que estás leyendo."
+                },
+                {
+                  "id": "ec4a8e66-6fce-49c5-aa8c-f2c3daa4951c",
+                  "text": "**Responder a todos** — Responde al remitente y a todos los que recibieron el correo (incluidos los de CC)."
+                },
+                {
+                  "id": "a8c67447-490a-46b2-a8a4-a0cd92cf5c5b",
+                  "text": "**Reenviar** — Envía el correo que estás leyendo a otra persona."
+                },
+                {
+                  "id": "c720f3be-1809-4762-8446-341000f14d6b",
+                  "text": "**Eliminar** — Mueve el correo seleccionado a la carpeta de Elementos Eliminados."
+                },
+                {
+                  "id": "3ff33654-77d8-4a67-afdb-5457bea81a7a",
+                  "text": "**Mover a carpeta** — Permite mover el correo a una carpeta específica de tu organización."
+                },
+                {
+                  "id": "1793184c-5a5c-43fc-a3e9-3c443139502e",
+                  "text": "**Marcar como no leído** — Vuelve a marcar el correo como si no lo hubieras abierto, útil como recordatorio."
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "92e83a03-d8e9-443d-af81-1afbda2104cc",
+            "width": "full"
+          },
+          {
+            "id": "c16ea4e2-50ef-4304-aade-93677589884b",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Mano usando el mouse sobre la barra de herramientas del correo",
+                "source": "generated",
+                "imageId": "c16ea4e2-50ef-4304-aade-93677589884b:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F7a9b7c28-4706-4444-a85c-59f78c7892c0%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "cover"
+            },
+            "rowId": "90fb7426-aa22-4c54-92a6-86a3da261c95",
+            "width": "full",
+            "height": 506
+          },
+          {
+            "id": "wjncndcjk",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p11",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "rqecpizys"
+          }
+        ]
+      },
+      {
+        "id": "5d3e4c0d-d724-4e73-8d7d-2396cec74922",
+        "title": "Configuración inicial recomendada para empezar",
+        "blocks": [
+          {
+            "id": "a2c1c4fc-94e8-4968-b475-4e7032227a37",
+            "type": "textTile",
+            "data": {
+              "text": "## **Configuración inicial recomendada para empezar**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "b0dff095-ac39-428f-aa4c-f7a4c3037d72",
+            "width": "full"
+          },
+          {
+            "id": "a1edfcd6-d808-4cb3-9ff2-45cb225feaf3",
+            "type": "textTile",
+            "data": {
+              "text": "### ¿Por qué configurar Outlook desde el principio?\n\nDedicar unos minutos a configurar Outlook correctamente al inicio **te ahorrará tiempo y confusiones** en el futuro. Aquí tienes las configuraciones esenciales que debes revisar.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "6ec00b75-2463-4e4c-b98c-b9d8d19815e2",
+            "width": "full"
+          },
+          {
+            "id": "0354b31e-7705-4210-9ed3-4b27de9a5b67",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "ad888a1a-fdb0-494c-975a-b43d32317e1a",
+                  "media": null,
+                  "content": "### 1. Configura tu firma de correo\n\nTu firma es la información que aparece automáticamente al final de cada correo que envías. Incluye tu nombre completo, cargo, empresa y teléfono. Ve a **Archivo > Opciones > Correo > Firmas**.",
+                  "justify": null
+                },
+                {
+                  "id": "3f723133-1be7-4b25-b4e3-ca8495406d15",
+                  "media": null,
+                  "content": "### 2. Activa las notificaciones\n\nConfigura Outlook para que te avise cuando llegue un correo importante. Ve a **Archivo > Opciones > Correo** y activa las alertas de escritorio.",
+                  "justify": null
+                },
+                {
+                  "id": "7179a80b-a1e0-4bd3-908c-9cba4d961251",
+                  "media": null,
+                  "content": "### 3. Organiza tu panel de lectura\n\nPuedes configurar cómo se muestra el correo al seleccionarlo. Ve a **Vista > Panel de lectura** y elige la posición que más te convenga (derecha o abajo).",
+                  "justify": null
+                },
+                {
+                  "id": "4fad52c5-78ac-488a-bd95-e48903baeb6c",
+                  "media": null,
+                  "content": "### 4. Activa la bandeja de entrada prioritaria\n\nEsta función clasifica automáticamente los correos más importantes en una pestaña separada. Ve a **Vista > Mostrar bandeja de entrada prioritaria**.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "347070ee-f614-46d3-ba2f-15f649f2074d",
+            "width": "full"
+          },
+          {
+            "id": "ldmsuarso",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p12",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "zqozaeoxt"
+          }
+        ]
+      },
+      {
+        "id": "c4cf20db-da0a-4fa9-a2cf-c262c52760e9",
+        "title": "Buenas Prácticas del Correo Electrónico",
+        "blocks": [
+          {
+            "id": "c756db24-860d-497b-a4d8-7a6fe38fea72",
+            "type": "textTile",
+            "data": {
+              "text": "## **Buenas Prácticas del Correo Electrónico Laboral**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "8fbb33c3-3acf-4fa0-9ffd-4246293acc3e",
+            "width": "lg"
+          },
+          {
+            "id": "33c81c15-ab12-437b-aa84-10d3346de4db",
+            "row": [
+              {
+                "id": "5719a367-d5d8-48dd-9198-2b4288725f6c",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Hombre escribiendo con atención un correo en su portátil",
+                    "source": "generated",
+                    "imageId": "5719a367-d5d8-48dd-9198-2b4288725f6c:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F4d262dc8-6f7f-4c36-936e-e0c2cb85c48a%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "3c08550d-3355-4166-bbbf-7f718487ecdc",
+                "type": "accordionTile",
+                "data": {
+                  "align": "start",
+                  "items": [
+                    {
+                      "id": "c90bbcb1-7aa2-427b-80f8-a4603328ba90",
+                      "image": null,
+                      "media": null,
+                      "header": "**Usa un asunto claro y específico**",
+                      "content": "El asunto es lo primero que lee tu destinatario. Evita asuntos vagos como 'Consulta' o 'Información'. Sé específico: **'Solicitud de aprobación — Informe mensual de abril'** le indica al lector exactamente qué encontrará en el correo.",
+                      "imageAlign": "start"
+                    },
+                    {
+                      "id": "f72de3d5-1197-45a6-bb7b-eb32c98b6292",
+                      "image": null,
+                      "media": null,
+                      "header": "**Mantén un tono profesional**",
+                      "content": "En el correo laboral, el tono siempre debe ser **respetuoso y formal**, incluso con personas de confianza del equipo. Evita abreviaturas informales, emojis o lenguaje coloquial. Recuerda: el correo queda como registro escrito.",
+                      "imageAlign": "start"
+                    },
+                    {
+                      "id": "aa199780-3bd4-49c1-936f-142f56fdf1f4",
+                      "image": null,
+                      "media": null,
+                      "header": "**Revisa antes de enviar**",
+                      "content": "Antes de presionar 'Enviar', **verifica**: el destinatario correcto, el asunto, el cuerpo del mensaje y los archivos adjuntos. Un correo enviado a la persona equivocada puede generar problemas.",
+                      "imageAlign": "start"
+                    },
+                    {
+                      "id": "941722c3-abb6-4917-94c1-0ecaae60fbd0",
+                      "image": null,
+                      "media": null,
+                      "header": "**Responde en un tiempo razonable**",
+                      "content": "En el entorno laboral, se recomienda responder correos en un plazo de **24 a 48 horas hábiles**. Si no puedes responder de inmediato, envía un mensaje corto confirmando que recibiste el correo y que responderás pronto.",
+                      "imageAlign": "start"
+                    }
+                  ],
+                  "openMode": "multiple"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "hfkupbgtd",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p13",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "urxdpurgi",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "46bf4cfa-9e7c-449c-a69e-d5f6c88c19ca",
+        "title": "Seguridad en el Correo Electrónico",
+        "blocks": [
+          {
+            "id": "1630a0cc-114d-40f4-85c8-451396b5400a",
+            "type": "textTile",
+            "data": {
+              "text": "## **Seguridad en el Correo Electrónico**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d4844fde-ba7c-4823-9b6d-2c4379b317d3",
+            "width": "lg"
+          },
+          {
+            "id": "dba921b7-f29a-4e15-9836-217eaa7949b2",
+            "row": [
+              {
+                "id": "b39d5d82-99db-4b0b-9713-0c5e62ac7bcd",
+                "type": "textTile",
+                "data": {
+                  "text": "### ¿Cómo protegerte de amenazas por correo?\n\nEl correo electrónico es uno de los principales canales de entrada de **ataques informáticos** (phishing, malware, estafas). Conocer las señales de alerta te protege a ti y a la empresa.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "d2ad2795-24c6-4838-acec-dd704dcafdb5",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Candado digital junto a símbolos de correo que representa la seguridad",
+                    "source": "generated",
+                    "imageId": "d2ad2795-24c6-4838-acec-dd704dcafdb5:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F21d39c2c-3ca3-40a7-bffe-6ff311850432%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "986dc69b-46c5-4d3b-90fa-3e0b32bc7654",
+            "type": "listTile",
+            "data": {
+              "mode": "Staircase",
+              "items": [
+                {
+                  "id": "022a945c-0086-41e5-a023-76c8c289da0c",
+                  "text": "**No hagas clic en enlaces sospechosos** de correos que no esperabas recibir o cuyo remitente no reconoces."
+                },
+                {
+                  "id": "338db48d-744e-4082-b6c5-9b4a569c3c86",
+                  "text": "**No descargues archivos adjuntos** de remitentes desconocidos. Los archivos pueden contener virus."
+                },
+                {
+                  "id": "b76c4fc9-589e-4a31-9506-bb08686343a1",
+                  "text": "**Verifica el remitente con cuidado**: los correos fraudulentos usan direcciones parecidas pero no idénticas a las reales (ej: micr0soft@dominio.com)."
+                },
+                {
+                  "id": "4a7f1369-10cd-40f4-bfd6-cd2743afb2f8",
+                  "text": "**Nunca compartas tu contraseña** por correo electrónico. Ningún departamento de TI legítimo te la pedirá así."
+                },
+                {
+                  "id": "0caf1338-4c79-494c-8a35-92d7c2fedc50",
+                  "text": "**Reporta correos sospechosos** a tu área de sistemas o tecnología. Es mejor prevenir que lamentar."
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "b5b25b85-e8f9-44a5-bed1-56f68103ce2d",
+            "width": "lg"
+          },
+          {
+            "id": "94e7560c-a16b-4708-842c-56382ea5ce2d",
+            "type": "noteTile",
+            "data": {
+              "content": "Importante: El correo electrónico corporativo es una herramienta oficial de la empresa. Su uso inadecuado puede tener consecuencias disciplinarias. Usa siempre tu cuenta con responsabilidad."
+            },
+            "rowId": "ilpwhybrd",
+            "width": "lg"
+          },
+          {
+            "id": "bskaehzjr",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p14",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ibaoukniw"
+          }
+        ]
+      },
+      {
+        "id": "2ea8e9f5-b4f2-4c02-b24c-7080a71fa7dd",
+        "title": "Galería Visual: Outlook en Acción",
+        "blocks": [
+          {
+            "id": "8accf86c-e141-4395-9296-98ab6dd80acb",
+            "type": "textTile",
+            "data": {
+              "text": "## **Galería Visual: Outlook en Acción**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "a1d31059-d1ff-4a72-890c-1dfcc96dae03",
+            "width": "lg"
+          },
+          {
+            "id": "e236299a-ea52-4506-b44c-6cf00fc4360e",
+            "type": "textTile",
+            "data": {
+              "text": "Observa cómo se ve Outlook en diferentes situaciones del trabajo diario. Cada imagen representa un escenario real de uso.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "4ea87bf9-c1e5-4343-b2ce-e3291b238dbd"
+          },
+          {
+            "id": "aaceaea2-3070-4763-b1ca-2428a79469bc",
+            "type": "carouselTile",
+            "data": {
+              "images": [
+                {
+                  "id": "6156c7c7-f13a-4a8f-ba5f-8c0bea5057f5",
+                  "image": {
+                    "alt": "Persona revisando su bandeja de entrada en un portátil en una oficina luminosa",
+                    "source": "generated",
+                    "imageId": "aaceaea2-3070-4763-b1ca-2428a79469bc:data.images.0.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Febc15c46-386c-47fe-8fdf-b50d3a7ff2fc%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Revisando la bandeja de entrada** — La primera tarea del día es revisar y priorizar los correos recibidos.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "b8c7367a-da72-4e88-91bf-8ccf8e2e4fc4",
+                  "image": {
+                    "alt": "Persona redactando un correo en un computador de escritorio",
+                    "source": "generated",
+                    "imageId": "aaceaea2-3070-4763-b1ca-2428a79469bc:data.images.1.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F4d992500-2480-4ee5-ad56-ff9dc05afd19%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Redactando un correo** — Elaborar mensajes claros y profesionales es una habilidad esencial en el trabajo.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "b277cd21-14f8-47e3-be18-b42d0762560f",
+                  "image": {
+                    "alt": "Equipo de trabajo en una sala de reuniones revisando un calendario proyectado en pantalla",
+                    "source": "generated",
+                    "imageId": "aaceaea2-3070-4763-b1ca-2428a79469bc:data.images.2.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F8ee8e40e-d822-40f6-a19b-3036babc4846%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Coordinando el calendario** — Outlook permite compartir disponibilidad y programar reuniones grupales fácilmente.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "283fd15d-fe59-40c4-a48c-a1a00130cec3",
+                  "image": {
+                    "alt": "Persona revisando el correo en su celular con la aplicación móvil de Outlook",
+                    "source": "generated",
+                    "imageId": "aaceaea2-3070-4763-b1ca-2428a79469bc:data.images.3.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F4b4427c5-d0f2-42a9-b98c-d0444ce314b5%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Outlook en el celular** — Revisa tu correo y calendario desde cualquier lugar con la aplicación móvil.",
+                  "objectFit": "cover"
+                }
+              ],
+              "hasCaptions": true
+            },
+            "rowId": "92cd74ec-77e2-4a84-bc03-01e328d3ca46",
+            "width": "sm",
+            "height": 337
+          },
+          {
+            "id": "ddebnanxo",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p15",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "aavwiyzrg",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "cf72138e-72a9-4b54-ad34-7bca3f300bd2",
+        "title": "Repaso: Conceptos Clave de Outlook",
+        "blocks": [
+          {
+            "id": "2d225b07-4a0d-452b-ab0b-a14b69151fd2",
+            "type": "textTile",
+            "data": {
+              "text": "## **Repaso: Conceptos Clave de Outlook**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "bf1a760c-88db-4960-b90c-f7a661f6e959",
+            "width": "full"
+          },
+          {
+            "id": "b15c5fa4-3f3d-40a3-85d0-3c55db86cce2",
+            "type": "textTile",
+            "data": {
+              "text": "Utiliza estas tarjetas para repasar los conceptos más importantes del tema. Haz clic en cada tarjeta para ver la respuesta. ¡Ponlas a prueba!",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "a6ea7996-f3dd-432c-a6d1-1d22bf6f0641",
+            "width": "full"
+          },
+          {
+            "id": "2a103b5e-e442-4a2b-966d-5c75857dd990",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "d351cca6-fdc4-470e-95fb-85a98d9b5519",
+                  "back": "%%Es una herramienta de gestión de comunicación y productividad de Microsoft que permite enviar/recibir correos, gestionar contactos, organizar calendarios y administrar tareas.%%",
+                  "front": "**¿Qué es Microsoft Outlook?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "cf748ff1-6c4e-4c83-8a0b-249ab34a9a21",
+                  "back": "%%Es la carpeta principal donde llegan todos los correos que te envían. Se recomienda revisarla frecuentemente para responder oportunamente.%%",
+                  "front": "**¿Qué es la Bandeja de Entrada?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "aca8d408-a407-4a67-96d8-33d3b26925d7",
+                  "back": "%%Para enviar una copia del correo a personas que deben estar informadas del mensaje, aunque no sean los destinatarios principales. Todos pueden ver quiénes recibieron copia.%%",
+                  "front": "**¿Para qué sirve el campo CC?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fd48a2f7-14e8-4fd7-b13b-3ec46050d4d9",
+                  "back": "%%Es donde Outlook guarda automáticamente los correos que empiezas a escribir pero no envías. Puedes volver a abrirlos y completarlos en cualquier momento.%%",
+                  "front": "**¿Qué es la carpeta Borradores?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "a3229d29-91be-4951-b67f-c7a4051f1710",
+                  "back": "%%Puedes acceder desde cualquier navegador web ingresando a outlook.office.com con tu correo corporativo y contraseña.%%",
+                  "front": "**¿Cómo accedo a Outlook sin tener el programa instalado?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "bb0ad55a-ebea-4c78-8d9c-ef0cd7b96f39",
+                  "back": "%%No hagas clic en ningún enlace ni descargues archivos adjuntos. Reporta el correo a tu área de sistemas o tecnología de la empresa.%%",
+                  "front": "**¿Qué debo hacer si recibo un correo sospechoso?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "5da8a899-f4dd-4f08-b92a-5e22b054e078",
+            "width": "full"
+          },
+          {
+            "id": "vzxbitivr",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p16",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "wbbnxaqcn"
+          }
+        ]
+      },
+      {
+        "id": "pfixjhgiz",
+        "blocks": [
+          {
+            "id": "aoeayvrya",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "ujqkywkeb",
+            "width": "lg"
+          },
+          {
+            "id": "pbbrpajzw",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre **Microsoft Outlook**, sus **características principales**, la **interfaz y carpetas del correo**, las **partes de un mensaje**, las **buenas prácticas del correo laboral** y la **seguridad en el correo electrónico**.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "uubcxcpnn"
+          },
+          {
+            "id": "btnncspfz",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona concentrada frente a la pantalla en una oficina luminosa",
+                "source": "generated",
+                "imageId": "btnncspfz:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "vinliroau",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "hyuaolgmb",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas de selección múltiple, ordenamiento y relación de conceptos. Cada pregunta está basada en situaciones prácticas del uso de Outlook en el entorno laboral.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "smkdwrsvc"
+          },
+          {
+            "id": "kdeyeyoby",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "hqabpjbtn"
+          }
+        ]
+      },
+      {
+        "id": "njsgnjjtl",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "bobhixnig",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "mbnkrqmke",
+            "width": "lg"
+          },
+          {
+            "id": "onqljjudc",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "opt-1b",
+                  "text": "Un sistema operativo para gestionar los archivos del computador.",
+                  "correct": false,
+                  "feedback": "Incorrecto. Un sistema operativo, como Windows, administra el equipo y sus archivos; Outlook es un programa que se usa dentro de él."
+                },
+                {
+                  "id": "opt-1c",
+                  "text": "Un navegador web para entrar a los sitios de internet.",
+                  "correct": false,
+                  "feedback": "Incorrecto. Eso describe a un navegador como Edge o Chrome. Outlook puede abrirse desde un navegador, pero no es uno."
+                },
+                {
+                  "id": "opt-1a",
+                  "text": "Una herramienta para gestionar correo, calendario y contactos.",
+                  "correct": true,
+                  "feedback": "¡Correcto! Outlook reúne en un solo lugar correo, calendario, contactos y tareas para comunicarte y organizar tu trabajo."
+                },
+                {
+                  "id": "opt-1d",
+                  "text": "Un programa exclusivo para crear documentos y presentaciones.",
+                  "correct": false,
+                  "feedback": "Incorrecto. Los documentos y presentaciones se crean en Word y PowerPoint; Outlook se centra en la comunicación y la organización."
+                }
+              ],
+              "feedback": "No es correcto. Outlook no es un sistema operativo ni un navegador. Es una herramienta de comunicación y productividad que gestiona correos, calendarios, contactos y tareas.",
+              "question": "### ¿Cuál de las siguientes opciones describe correctamente a Microsoft Outlook?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Correcto! Outlook es una herramienta de comunicación y productividad que integra correo, calendario, contactos y tareas en un solo lugar."
+            },
+            "rowId": "cijsyssue",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "onlhgibvp",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "ewvlahern",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "hxrzgeziw"
+          },
+          {
+            "id": "xtfvhihgg",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Aquí llegan todos los correos que te envían.",
+                  "choice": "Bandeja de entrada"
+                },
+                {
+                  "id": "m2",
+                  "match": "Guarda copia de los correos que tú has enviado.",
+                  "choice": "Enviados"
+                },
+                {
+                  "id": "m3",
+                  "match": "Correos que comenzaste a escribir pero no enviaste.",
+                  "choice": "Borradores"
+                },
+                {
+                  "id": "m4",
+                  "match": "Correos borrados que se conservan antes de desaparecer definitivamente.",
+                  "choice": "Elementos eliminados"
+                },
+                {
+                  "id": "m5",
+                  "match": "Mensajes sospechosos o no solicitados filtrados automáticamente.",
+                  "choice": "Correo no deseado"
+                }
+              ],
+              "title": "### Relaciona cada carpeta de Outlook con su función correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "zweeffsjt",
+            "width": "full"
+          }
+        ]
+      },
+      {
+        "id": "owpclvkqt",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "osunlabtu",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "nqyskrrnn",
+            "width": "lg"
+          },
+          {
+            "id": "xtttswiyr",
+            "type": "textTile",
+            "data": {
+              "text": "Arrastra cada elemento a la categoría que corresponde según su función en un correo electrónico. Tienes dos grupos: **Campos de destinatario** (indican a quién va dirigido el mensaje) y **Campos del mensaje** (describen o contienen el contenido del correo).",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "pdcfuivst"
+          },
+          {
+            "id": "khimbwbtk",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat-dest",
+                  "items": [
+                    {
+                      "id": "s1",
+                      "content": "Para (To)"
+                    },
+                    {
+                      "id": "s2",
+                      "content": "CC (Con copia)"
+                    },
+                    {
+                      "id": "s3",
+                      "content": "CCO (Con copia oculta)"
+                    }
+                  ],
+                  "content": "Campos de destinatario"
+                },
+                {
+                  "id": "cat-msg",
+                  "items": [
+                    {
+                      "id": "s4",
+                      "content": "Asunto"
+                    },
+                    {
+                      "id": "s5",
+                      "content": "Cuerpo del mensaje"
+                    },
+                    {
+                      "id": "s6",
+                      "content": "Archivos adjuntos"
+                    }
+                  ],
+                  "content": "Campos del mensaje"
+                }
+              ]
+            },
+            "rowId": "clfbapnom",
+            "width": "full"
+          }
+        ]
+      },
+      {
+        "id": "wdmmcivlm",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "bprrumyhh",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "kbunlmcwc",
+            "width": "lg"
+          },
+          {
+            "id": "agtuscpzc",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Identifica al destinatario correcto (Para, CC o CCO)"
+                },
+                {
+                  "id": "r2",
+                  "text": "Escribe un asunto claro y específico"
+                },
+                {
+                  "id": "r3",
+                  "text": "Redacta el cuerpo del mensaje con tono profesional"
+                },
+                {
+                  "id": "r4",
+                  "text": "Adjunta los archivos necesarios"
+                },
+                {
+                  "id": "r5",
+                  "text": "Revisa el mensaje completo antes de presionar Enviar"
+                }
+              ],
+              "graded": true,
+              "feedback": "El orden correcto es: primero identificar el destinatario, luego escribir el asunto, redactar el cuerpo, adjuntar archivos y finalmente revisar antes de enviar. ¡Recuerda que un buen correo se planea antes de enviarse!",
+              "question": "Ordena los pasos para redactar un correo profesional de manera correcta, del primero al último.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Excelente! Seguir este orden garantiza que tus correos sean claros, completos y lleguen a la persona correcta."
+            },
+            "rowId": "odiimtbao",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "sxeunrlhg",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "djpufurrr",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "pftgtsugn",
+            "width": "lg"
+          },
+          {
+            "id": "orrkwzgqr",
+            "type": "shortAnswerTile",
+            "data": {
+              "answer": "No hacer clic en el enlace ni descargar el archivo adjunto, y reportarlo al área de sistemas o tecnología de la empresa, ya que podría tratarse de un ataque de phishing o malware.",
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "yheugvxzv",
+                  "grade": "correct",
+                  "answer": "No debo hacer clic en el enlace ni descargar el archivo porque puede ser un virus o phishing. Debo reportarlo al área de sistemas.",
+                  "feedback": "Respuesta completa: identifica la amenaza, describe la acción correcta y menciona el reporte."
+                },
+                {
+                  "id": "lbmtqopmg",
+                  "grade": "partial",
+                  "answer": "No abro el archivo porque puede ser peligroso.",
+                  "feedback": "Respuesta parcial: reconoce el riesgo pero no menciona el reporte al área de sistemas."
+                },
+                {
+                  "id": "xthhzjgvd",
+                  "grade": "incorrect",
+                  "answer": "Lo abro para ver de qué se trata.",
+                  "feedback": "Incorrecto: abrir archivos o enlaces sospechosos puede comprometer la seguridad del equipo y de la empresa."
+                }
+              ],
+              "question": "### Recibes un correo de un remitente desconocido con un archivo adjunto y un enlace que no esperabas. ¿Qué debes hacer y por qué?",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "La respuesta debe mencionar: no hacer clic en el enlace, no descargar el archivo y reportarlo al área de sistemas o TI. Se otorga crédito parcial si menciona al menos dos de estos elementos."
+            },
+            "rowId": "ogkbevjfk",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "hhtkmntyw",
+        "blocks": [
+          {
+            "id": "zufunlmnu",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con confeti de celebración",
+                "source": "generated",
+                "imageId": "zufunlmnu:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "zkhznyqui",
+            "height": 506
+          },
+          {
+            "id": "nuhymfdud",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora conoces qué es Microsoft Outlook, cómo navegar su interfaz, cómo redactar y organizar correos, y cómo usarlo de forma segura y profesional en tu trabajo.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "epreznfrv"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": true,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES-419",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

@@ -1,0 +1,2062 @@
+{
+  "lessonId": "cmp60mdy0000l04i8q2tvlgu5",
+  "title": "1.1 Conceptos básicos de hardware y software",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp60mdy0000l04i8q2tvlgu5",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "905a6f81-c235-4d10-b9e8-213a14c536db",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:26:10.214Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo. En la Pregunta 1, las alternativas quedaron exactamente en el orden pedido: A) Sistema operativo Windows, B) Teclado del computador (correcta), C) Navegador Google Chrome, D) Procesador de textos Microsoft Word. Cada una conserva su propia retroalimentación original y el orden aleatorio quedó desactivado, así los estudiantes siempre las verán en ese orden. No se tocó nada más de la lección ni se publicó."
+    ]
+  },
+  "lesson": {
+    "id": "cmp60mdy0000l04i8q2tvlgu5",
+    "title": "1.1 Conceptos básicos de hardware y software",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "52cf2c13-2f1a-44e4-82ef-c009d2283d08",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "a7ee07d8-12f5-4adc-aae1-ec7ea50ad5ea",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#fbf2f2\">Curso Alfabetización digital </span>**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "5f90b98c-c9b8-4b6a-98ae-be6cce0e8989",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "816ee372-012e-4182-8900-1f4953f1830b",
+            "row": [
+              {
+                "id": "0317387f-dc50-4591-8921-6344cd9051b0",
+                "type": "textTile",
+                "data": {
+                  "text": "## **<span color=\"#f5f3f3\">Módulo 1: Componentes Básicos de un Computador</span>**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "3f3fc06b-c548-4c86-8b8d-286a50ebc473",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración plana de un chip de procesador, una memoria RAM y una placa madre.",
+                    "source": "generated",
+                    "imageId": "3f3fc06b-c548-4c86-8b8d-286a50ebc473:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F78c63460-f6d9-4a4a-a161-4fccc39ee9ef%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "3c84eaac-4675-430d-83b2-36ed485adf20",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "f904f089-db21-4ca8-bebb-88559ff64a2d",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "dad2df54-617f-4925-9cff-a2ba5fbec520",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "951512c5-8a6f-4c8a-8989-a22b9bd20848",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.78)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Ilustración plana de un monitor brillante rodeado de figuras geométricas y líneas de circuito, que representa el mundo digital.",
+                "source": "generated",
+                "imageId": "951512c5-8a6f-4c8a-8989-a22b9bd20848:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F245f8f17-7b19-467a-9e5c-7158bcd34093%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "727bed54-cf12-4dae-8e2e-289580d8e401",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "74b2b5da-53a2-4ea5-81f1-c3fc6c453cda",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás los conceptos fundamentales para entender y usar un computador con confianza. Explorarás los siguientes temas:\n\n- **Hardware y Software:** qué son, cómo se diferencian y por qué se necesitan mutuamente para que el computador funcione.\n- **Las partes del computador:** conocerás sus componentes internos y externos, y las entradas o conectores que permiten conectar dispositivos.\n- **El Mouse:** aprenderás cómo funciona, cuáles son sus partes principales y cómo usarlo correctamente.\n- **El Teclado:** identificarás sus divisiones principales y las funciones de sus teclas más importantes.\n\nRecuerda revisar cada sección con atención. Cada tema está diseñado para construir tu conocimiento paso a paso, así que no te saltes ninguno. ¡Vamos allá!",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "d3bc9fc9-adf1-4617-8558-f730dd503e86",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "09bdf953-b539-4573-87d1-82815a6afda6",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "fad3d043-6d93-49ca-a6e5-0f56bed6e6cf",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "2c323e7b-a751-4c10-8e47-8448eaec04f4",
+            "row": [
+              {
+                "id": "b326f9bd-dd09-44c8-99bd-fd050d54f471",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Conceptos básicos de Hardware y Software**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "001d35f6-3b03-41b6-9728-5e7e0934867c",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración plana de un monitor, un teclado y un ratón junto a íconos de programas de software.",
+                    "source": "generated",
+                    "imageId": "001d35f6-3b03-41b6-9728-5e7e0934867c:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe45d7b22-e8c2-423f-ae1b-33caf1847a4f%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "2bec23f7-e1b0-4472-af9a-69d423e3615b",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "1d39db7b-6f3d-4a4b-8f5c-b2bc7379aa56",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "1b2ec35a-4429-4b89-83cb-574a0a447bae",
+        "blocks": [
+          {
+            "id": "ff67c944-6e52-4278-8d6a-6171173ab312",
+            "type": "textTile",
+            "data": {
+              "text": "## **Hardware: Los Componentes Físicos**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "65ff9e95-4945-4a14-9e63-dc6e8213a94c",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          },
+          {
+            "id": "ec2d358c-8a10-4bfb-a8e0-9711bd673a93",
+            "row": [
+              {
+                "id": "5a63b69f-b386-4335-999b-bff1fe7b1561",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración plana de componentes de hardware: un procesador, una memoria RAM, un disco duro y un monitor.",
+                    "source": "generated",
+                    "imageId": "5a63b69f-b386-4335-999b-bff1fe7b1561:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fecba4e46-61a7-43b7-b908-a28ce2f0d342%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "8dc2dc5f-7305-4323-bd3f-ef1dd5f84721",
+                "type": "textTile",
+                "data": {
+                  "text": "El **hardware** corresponde a todas las partes físicas y tangibles de un computador, es decir, todo aquello que puedes ver y tocar.\n\nPiensa en el hardware como el \"cuerpo\" del sistema. Incluye desde los componentes internos como los circuitos y cables, hasta los dispositivos externos que usamos para interactuar con la máquina, como la pantalla, el teclado y el ratón.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "5392a191-c391-4103-829f-df5c81b0b8d6",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "e3ed7cbc-b216-4c22-bc79-df9f81de24b4",
+                  "back": "%%CPU, Memoria RAM, Placa madre.%%\n\n%%GPU (Tarjeta de video)%%\n\n%%Disco Duro%%",
+                  "front": "**Componentes Internos**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "28d63368-af77-4bf4-a22c-73b46e0abfe6",
+                  "back": "%%Monitor, Teclado, Ratón%%\n\n%%Impresora%%",
+                  "front": "**Componentes Externos**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ],
+              "backColor": "#ffffff",
+              "frontColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "fefa827f-c62e-436a-98bf-1b134aa3fc83",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "9755fb79-7d6e-4396-b8aa-3b9eb7010335",
+            "type": "textTile",
+            "data": {
+              "text": "Las funciones del hardware son permitir la interacción física con el computador, recibir información de la persona que usa el equipo y mostrar los resultados de las acciones realizadas a través de sus distintos componentes.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "a16d38c4-9209-4e01-a673-1238f2adaa0e",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "f5ddf881-5e47-477d-8202-6f6c24b0f903",
+            "type": "buttonsTile",
+            "data": {
+              "id": "62c9c435-47c1-4fd5-a6ac-34cdba5a2c4c",
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "36fd228d-2389-4aa7-af33-5bf7088d5123",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          }
+        ]
+      },
+      {
+        "id": "d2e8aff9-d991-44a8-9721-7ade67a2e2e1",
+        "blocks": [
+          {
+            "id": "0575619a-6e81-4ca3-8a4f-bc262dd1b127",
+            "type": "textTile",
+            "data": {
+              "text": "## **Software: Las Instrucciones y Programas**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "897bd7cf-140f-4c6a-b442-cdbaefe9488b",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "bebb72d8-84fe-43bb-b076-0fcf15b41021",
+            "row": [
+              {
+                "id": "c745f768-1b07-4bd4-ad39-6aa7e5bdee82",
+                "type": "textTile",
+                "data": {
+                  "text": "El **software** es el conjunto de instrucciones, programas y datos que le dicen al hardware qué hacer y cómo funcionar. A diferencia del hardware, el software es **intangible**, lo que significa que no se puede tocar físicamente. Es la \"mente\" que controla el \"cuerpo\" del computador.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "7601b128-6945-44f2-bb53-cfbad4e6faeb",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración plana de íconos de programas de software: un navegador, un documento, una hoja de cálculo y un engranaje de configuración.",
+                    "source": "generated",
+                    "imageId": "7601b128-6945-44f2-bb53-cfbad4e6faeb:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F9789a1c1-2392-40b8-9f44-1f5953953838%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "825b70b2-ff05-4512-82bf-601c019520e4",
+            "type": "textTile",
+            "data": {
+              "text": "### **Clasificación de software o programas**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "2914ff7c-54fa-4d58-a311-71924521bd59",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "1a236b1d-d2df-441f-bb83-911f56cca9ef",
+            "type": "textTile",
+            "data": {
+              "text": "El software se clasifica según su función y el tipo de tareas que realiza. Conocer estas categorías te ayudará a identificar qué tipo de programa necesitas para cada actividad. Explora cada categoría a continuación:",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "6b2e771c-a199-431b-abe9-12f7956f5e5a",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "0ff794d6-3b18-42e1-b0aa-2e98297ab9a4",
+            "type": "accordionTile",
+            "elementColor": {
+              "alias": "header"
+            },
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "b1664771-8a8a-4a93-b470-dc6d57ecbd65",
+                  "image": null,
+                  "media": null,
+                  "header": "Sistemas Operativos",
+                  "content": "Software esencial que gestiona todos los recursos del computador. Ejemplos: Windows, macOS, Linux.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "7c645885-d0a8-4cd4-9d94-f17c1a530da5",
+                  "image": null,
+                  "media": null,
+                  "header": "Navegadores Web",
+                  "content": "Aplicaciones utilizadas para acceder y navegar por Internet. Ejemplos: Google Chrome, Mozilla Firefox, Microsoft Edge.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "c3afd140-bd78-4eb2-b4fc-3837829d963e",
+                  "image": null,
+                  "media": null,
+                  "header": "Aplicaciones de Productividad",
+                  "content": "Programas diseñados para realizar tareas de oficina. Ejemplos: Microsoft Word o documentos de Google (procesador de texto), Microsoft Excel o Google Sheets (hoja de cálculo). Microsoft PowerPoint, Presentaciones de Google.",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "9acd0c03-4942-4cd9-9b69-25b5b1dd81be",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "dce9e6b2-daae-4413-a8d4-795b2c39ebb5",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ae91e246-4263-41ce-9975-70eecd7f3379",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          }
+        ]
+      },
+      {
+        "id": "22b108fd-952a-4bd3-8d3c-ddaa86e37b3b",
+        "blocks": [
+          {
+            "id": "19906e74-8527-48f0-a82a-6d215bcbc738",
+            "type": "textTile",
+            "data": {
+              "text": "## **Relación Esencial entre Hardware y Software**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "f7979d8a-831a-46ee-ab69-55484d74ab70",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          },
+          {
+            "id": "199affcf-c7ec-44db-8f3b-b9589c0df2cf",
+            "row": [
+              {
+                "id": "b15cddef-73ed-4985-a268-28097901aa33",
+                "type": "textTile",
+                "data": {
+                  "text": "El hardware y el software son completamente interdependientes; no pueden funcionar el uno sin el otro. Podemos imaginar que el **hardware** es el cuerpo de un sistema informático (las partes físicas como el procesador, la memoria y el monitor), mientras que el **software** es la mente que le da instrucciones a ese cuerpo.\n\nSin el software que lo controle, el hardware sería simplemente una colección de piezas electrónicas inútiles. Y sin el hardware donde ejecutarse, el software no sería más que líneas de código sin un lugar donde cobrar vida. Juntos, forman un sistema informático completo y funcional.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "6a433d66-51d1-4998-82e0-a0cb900b5186",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración plana de un monitor conectado a íconos de programas, que representa la relación entre hardware y software.",
+                    "source": "generated",
+                    "imageId": "6a433d66-51d1-4998-82e0-a0cb900b5186:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F91e1deaa-0ced-46bc-a30c-7965e54dacbf%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "custom"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "3282acb8-e95e-4f31-8e5a-b6176168e89e",
+            "type": "processTile",
+            "elementColor": {
+              "alias": "accent-1"
+            },
+            "data": {
+              "intro": {
+                "id": "3f6ce964-e01b-41e6-a276-4de57c9bc8ec",
+                "media": null,
+                "content": "## **Un Ejemplo Práctico: Abrir un Programa**\n\nVeamos cómo esta relación funciona en la práctica con una tarea cotidiana. Este proceso, que parece instantáneo, es en realidad una coreografía perfecta entre el software y el hardware.",
+                "justify": null
+              },
+              "outro": {
+                "id": "a539c48e-3538-4b09-a00a-97449f0a1524",
+                "media": null,
+                "content": "## Tarea Completada\n\nComo has visto, tu simple clic desencadenó una serie de pasos perfectamente coordinados. Ni el software ni el hardware podrían haberlo hecho solos. Su colaboración es lo que hace que tu computador sea una herramienta tan poderosa y funcional.",
+                "justify": null
+              },
+              "elements": [
+                {
+                  "id": "df48b90e-502c-4764-a11d-90efaf939f30",
+                  "media": null,
+                  "content": "### Tu acción inicial\n\nTodo comienza cuando haces clic en el ícono de un programa. Con esta simple acción, estás utilizando un dispositivo de hardware (el ratón) para darle una orden al sistema operativo (software).",
+                  "justify": null
+                },
+                {
+                  "id": "7fcd0e64-fbea-4bba-a316-fe79d145b4cb",
+                  "media": null,
+                  "content": "### El Software Procesa la Instrucción\n\nEl sistema operativo (software) interpreta tu clic y le envía una instrucción clara al procesador o CPU (hardware), que es el cerebro del computador.",
+                  "justify": null
+                },
+                {
+                  "id": "94022c22-e5d4-4043-9dd2-0d2fac508f58",
+                  "media": null,
+                  "content": "### El Hardware Ejecuta la Tarea\n\nLa CPU (hardware) ejecuta la instrucción, accede a la memoria (hardware) para cargar el programa y utiliza la tarjeta de video (hardware) para mostrar la ventana del programa en tu monitor (hardware).",
+                  "justify": null
+                }
+              ],
+              "hasIntro": true,
+              "hasOutro": true
+            },
+            "rowId": "8f6e28e5-bda7-447c-98c2-415d5c7c8e45",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "b4a1bb39-6e5f-496b-a14d-7096ff58e57d",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Infografía de hardware y software: piezas físicas del computador a la izquierda y logotipos de programas a la derecha, unidas por un signo más.",
+                "source": "upload",
+                "imageId": "b4a1bb39-6e5f-496b-a14d-7096ff58e57d:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F5fab660b-548c-458e-9c32-ba188c76ad4c%2F1.webp",
+                "aspectRatio": 1.5
+              },
+              "objectFit": "cover"
+            },
+            "rowId": "cf391864-59dc-4026-bd8a-8ea21b8306c7",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "height": 591
+          },
+          {
+            "id": "8e8390bf-5150-4a27-92a7-496ce4e5b1e4",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "7114c7fa-f998-4e18-9800-02c9427393d9",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          }
+        ]
+      },
+      {
+        "id": "732408e5-5f46-4617-84f0-95b41d208e20",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "07e9ced5-fd7d-404a-af05-71d29ebb7213",
+            "row": [
+              {
+                "id": "9da2102d-9881-44c9-8222-af549a727a28",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Las partes principales de un computador y sus funciones**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "390a7b7b-91f9-4e49-8d58-35b62d3a5fe7",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración plana de un computador de escritorio con monitor, teclado, ratón y gabinete.",
+                    "source": "generated",
+                    "imageId": "390a7b7b-91f9-4e49-8d58-35b62d3a5fe7:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ff0d8c736-0d8a-4e57-afbe-2d1df18ede1b%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "99a74de6-f9c5-4a5c-86bf-b6608e75c33d",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "13c1618b-7988-4f5c-996c-6c82adf351e5",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "3264a8c0-ecde-46a7-afdc-04e09ec681f7",
+        "blocks": [
+          {
+            "id": "863c978c-1510-4d90-8bfd-f308475ae8e9",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué es un computador?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d88dc969-9500-4beb-bc31-cc9d8077b4cb",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "9084c0e3-a599-45f4-9003-8fefc0f1f336",
+            "type": "textTile",
+            "data": {
+              "text": "Un computador es una **máquina que nos permite realizar distintas tareas de manera rápida y sencilla**, como escribir una carta o un documento, realizar cálculos básicos (sumas, restas, multiplicaciones y divisiones), guardar y copiar fotos, entre otras actividades que apoyan el trabajo, el estudio y la vida diaria.\n\nEl computador está compuesto por **diversas partes**, y cada una de ellas cumple una **función específica** que permite que el equipo funcione correctamente y podamos utilizarlo con mayor seguridad y confianza.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "84dec7bd-2439-40f7-a821-e3870a9f0ee6",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 84
+          },
+          {
+            "id": "ee37402a-089e-4bce-9b1d-91b95b31062b",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2Fcd0be353-5d0c-437f-b5cc-4a832cb2da6b%2Fvideo-1.mp4",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.777777777777778
+              }
+            },
+            "rowId": "2fc713ec-734f-4397-bcd7-2a5e0c2a0aff",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "sm"
+          },
+          {
+            "id": "b9acfd1f-2f15-4b93-a487-159067b8cf4c",
+            "type": "textTile",
+            "data": {
+              "text": "Si una de estas partes no funciona correctamente, el computador no podrá utilizarse de forma adecuada.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "9504dd26-a46b-4c33-98f5-1daea708dad5",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "e7bf7b6e-7fc8-4c71-86db-dc08f6ebe5c1",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "b7958a2e-037a-4ade-88a2-eda5d6e9e1f9",
+            "padTop": 0,
+            "padBottom": 0
+          },
+          {
+            "id": "53fee71a-b603-4f18-ba00-a9ed62d8d6d2",
+            "type": "textTile",
+            "data": {
+              "text": "### ¿Qué entradas encontramos en un PC?",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "fb3c3099-3434-4e7f-8b08-7c85675fac91",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          },
+          {
+            "id": "6ea6194b-76bd-4219-9312-583fa05fd61c",
+            "row": [
+              {
+                "id": "687020a1-95e8-4d47-86ea-7b1ad9d21144",
+                "type": "textTile",
+                "data": {
+                  "text": "Las **entradas del computador o PC** son los espacios o conectores que permiten **conectar otros dispositivos** al equipo. A través de estos conectores, el computador puede **recibir y enviar información**, transmitir sonido o imagen y obtener la energía necesaria para funcionar.\n\nExisten **conectores de entrada y de salida de información**, y cada uno cumple una función específica según el tipo de dispositivo que se conecte. Con el paso del tiempo, estos tipos de conexión han ido **evolucionando y mejorando**, con el objetivo de ofrecer una mejor calidad y mayor velocidad en la transmisión de datos.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "0fb1cd6c-fc5b-4a6b-829e-45b7dc389134",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de la parte trasera de un gabinete de computador con varios conectores y puertos resaltados en naranja.",
+                    "source": "upload",
+                    "imageId": "0fb1cd6c-fc5b-4a6b-829e-45b7dc389134:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F7d32aee7-78da-448d-8177-8d8ee8bfe6af%2F2.webp",
+                    "aspectRatio": 1.5
+                  },
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 380
+          },
+          {
+            "id": "89d84219-6b21-45ec-92f7-452f40b48a87",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "3526c7ab-a0af-4118-806b-d944f86c6903",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "0f133d50-26fb-4c95-81d5-f4267a997fa6",
+        "blocks": [
+          {
+            "id": "fe742db1-fdcc-4fa8-9779-2ea4138e9a4c",
+            "type": "textTile",
+            "data": {
+              "text": "## **Mouse y Teclado: sus partes importantes**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "8e13573e-f358-451c-9d08-454af6615b9c",
+            "padTop": 0,
+            "padBottom": 0
+          },
+          {
+            "id": "d4a9e825-36c1-4b4a-b584-b1b0016b5377",
+            "row": [
+              {
+                "id": "4337be43-1bd5-4363-9730-60c954f4c805",
+                "type": "textTile",
+                "data": {
+                  "text": "### El Mouse: Tu Guía Digital\n\nEl mouse es un **dispositivo de entrada** fundamental que te permite interactuar con los elementos en la pantalla de tu computador. Es como una extensión de tu mano, moviendo un puntero visual para seleccionar, abrir y manipular programas y archivos.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "03cc93f9-f393-4c31-89f6-549456506391",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración plana de un ratón de computador visto desde arriba.",
+                    "source": "generated",
+                    "imageId": "03cc93f9-f393-4c31-89f6-549456506391:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fa2050dc0-a3c4-4968-a4b5-2e659ff0a62e%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "height": 338
+          },
+          {
+            "id": "bb29518b-f212-4cd0-b9b6-c0ddf50c9fd0",
+            "type": "textTile",
+            "data": {
+              "text": "Haz clic en cada punto de la imagen para conocer la función de sus tres componentes principales.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "08ab58fe-dfef-4dc8-a284-1fe2c548ecca",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "sm"
+          },
+          {
+            "id": "ca0576b9-64cd-4a4b-be09-0967559ab7b9",
+            "row": [
+              {
+                "id": "8a9f0206-e4e6-4d29-91b7-3dae03df010b",
+                "type": "dividerTile",
+                "data": {
+                  "align": "center",
+                  "variant": "spacer"
+                },
+                "columnWidth": 0.3333333333333333
+              },
+              {
+                "id": "c719044c-9f89-4317-8742-6b5f21e5924c",
+                "type": "hotButtonTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía de un ratón de computador en primer plano, con sus dos botones y la rueda central visibles.",
+                    "source": "generated",
+                    "imageId": "c719044c-9f89-4317-8742-6b5f21e5924c:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F69e878fd-c3e7-41c6-aa5f-ba388304357a%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "items": [
+                    {
+                      "x": 32.5,
+                      "y": 52.5,
+                      "id": "40da523e-fef3-4ddf-b366-8e68705b9877",
+                      "text": "### Botón Izquierdo\n\n%%Es el botón **más utilizado** del mouse. Sus funciones principales son:%%\n\n%%**Un clic** → Seleccionar elementos%%\n\n%%**Doble clic** → Abrir archivos o programas%%\n\n%%**Clic sostenido** → Arrastrar y mover elementos en la pantalla%%",
+                      "image": null,
+                      "header": "Botón Izquierdo"
+                    },
+                    {
+                      "x": 50,
+                      "y": 48,
+                      "id": "9ae6a7b0-53d1-401e-82f1-9649bee481ed",
+                      "text": "### Scroll (Rueda de desplazamiento)\n\n%%Es la **rueda central** ubicada entre los dos botones. Permite:%%\n\n%%**Desplazarse hacia arriba o abajo** en páginas web y documentos%%\n\n%%**Hacer clic** sobre ella para activar el desplazamiento automático%%\n\n%%En algunos modelos, moverse también de forma **horizontal**%%",
+                      "image": null,
+                      "header": "Scroll (Rueda de desplazamiento)"
+                    },
+                    {
+                      "x": 67.5,
+                      "y": 52.5,
+                      "id": "c2b2780d-c25e-4fcb-afef-683d2d81429a",
+                      "text": "### Botón Derecho\n\n%%Al hacer clic con este botón aparece un **menú contextual** con opciones adicionales según el elemento seleccionado. Permite:%%\n\n%%**Copiar, pegar o eliminar** elementos%%\n\n%%**Ver propiedades** de archivos y carpetas%%\n\n%%Acceder a **opciones avanzadas** del programa activo%%",
+                      "image": null,
+                      "header": "Botón Derecho"
+                    }
+                  ]
+                },
+                "columnWidth": 0.3333333333333334
+              },
+              {
+                "id": "41a13083-1a9f-4c0b-81fe-f30313dfd564",
+                "type": "dividerTile",
+                "data": {
+                  "align": "center",
+                  "variant": "spacer"
+                },
+                "columnWidth": 0.3333333333333334
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 169
+          },
+          {
+            "id": "41d789e2-cefb-4162-936d-b4df5415c463",
+            "row": [
+              {
+                "id": "5679d31f-b66b-48f1-975c-45ddbaf43610",
+                "type": "textTile",
+                "data": {
+                  "text": "### Dirigiendo el Puntero\n\nCuando mueves el mouse, verás un **puntero** (generalmente una flecha) que se desplaza en la pantalla. Este puntero es tu herramienta principal para interactuar. Para un control óptimo, es recomendable usar un **mouse pad**, una superficie diseñada para que el mouse se deslice suavemente y con precisión.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "7f342c7a-810f-470b-9dd8-d8348c570fe4",
+                "type": "processTile",
+                "elementColor": {
+                  "alias": "accent-1"
+                },
+                "data": {
+                  "intro": {
+                    "id": "d5cb07de-b01f-437a-a773-7fae34143436",
+                    "media": null,
+                    "content": "## **Postura Correcta para el Mouse**",
+                    "justify": null
+                  },
+                  "outro": {
+                    "id": "0f2f7ea7-bd70-49fb-bc19-041eab95850f",
+                    "media": null,
+                    "content": "Adoptar una postura correcta y movimientos suaves te ayudará a usar el mouse de forma cómoda y precisa, previniendo la fatiga y mejorando tu experiencia digital.",
+                    "justify": null
+                  },
+                  "elements": [
+                    {
+                      "id": "08c1bd94-0a17-4786-9c23-66bed13d5d26",
+                      "media": null,
+                      "content": "### Colocación Suave\n\nColoca tu mano suavemente sobre el mouse, de modo que tu palma descanse cómodamente en su parte superior.",
+                      "justify": null
+                    },
+                    {
+                      "id": "c5b052a9-fe29-412b-a87b-1ffac5269f37",
+                      "media": null,
+                      "content": "### Dedos Relajados\n\nAsegúrate de que tus dedos índice y medio estén relajados sobre los botones izquierdo y derecho, respectivamente. El pulgar y los otros dedos deben sostener el mouse sin tensión.",
+                      "justify": null
+                    },
+                    {
+                      "id": "71e6608f-36ec-40e2-b59f-c6e7b5dfcc29",
+                      "media": null,
+                      "content": "### Movimiento desde la Muñeca y el Brazo\n\nPara mover el puntero, desliza el mouse suavemente sobre la superficie del mouse pad. Utiliza tanto movimientos de la muñeca para ajustes finos como movimientos del brazo para desplazamientos más amplios, evitando la tensión.",
+                      "justify": null
+                    }
+                  ],
+                  "hasIntro": true,
+                  "hasOutro": true
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          },
+          {
+            "id": "410f1384-fb0d-4c23-98eb-2a2a98fea53f",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "96a644ae-db8b-4492-b733-1eb1b99ac542",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "936f1d48-d257-4ff7-bc7f-02d56901fca9",
+        "blocks": [
+          {
+            "id": "d9c7e0ec-1dc5-4ff7-94b6-93f4af9e262b",
+            "type": "textTile",
+            "data": {
+              "text": "## **El Teclado: Tu Herramienta de Comunicación**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "bfc92ba4-c86d-42c0-aaf4-2c99e8da9539",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "6262bba8-5260-41b1-b634-76e902ad5593",
+            "row": [
+              {
+                "id": "2c5bb43f-4820-4507-b426-f23f76190b6e",
+                "type": "textTile",
+                "data": {
+                  "text": "Después del ratón, el **teclado** es otro componente esencial de hardware que utilizamos para interactuar con el computador. Es un dispositivo de entrada fundamental que nos permite escribir, introducir números y ejecutar comandos, siendo indispensable para casi cualquier tarea digital. Con aproximadamente 100 teclas, el teclado organiza sus funciones en grupos lógicos para facilitar su uso.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "10299068-6a6d-4f6c-a086-3cb02be60f3c",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración plana de un teclado de computador visto desde arriba.",
+                    "source": "generated",
+                    "imageId": "10299068-6a6d-4f6c-a086-3cb02be60f3c:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fbb2a3fd8-a978-46e0-ba94-d66967702e63%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "1310348a-f0a1-4e8f-b212-84c8000afba6",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "77697b33-ec50-4f20-a24e-ff3c5bd7eae1",
+            "padTop": 0,
+            "padBottom": 0
+          },
+          {
+            "id": "b79d31d3-5fdb-41e9-8aac-5bdf3e8a5006",
+            "type": "textTile",
+            "data": {
+              "text": "### Conociendo las Divisiones del Teclado",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "858c343d-cce5-4f18-b3e4-5a763af3a9d3",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          },
+          {
+            "id": "ac12cdf5-460c-4f2c-80a8-2688d63a4fb7",
+            "row": [
+              {
+                "id": "838bc7d5-1ac9-463d-91fc-726265489afc",
+                "type": "textTile",
+                "data": {
+                  "text": "Aunque los teclados pueden variar en diseño, todos comparten una estructura básica con **cuatro divisiones principales**. Comprender estas secciones te ayudará a utilizar el teclado de manera más eficiente y a encontrar las teclas que necesitas rápidamente.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "4114912b-2e5e-4376-84c8-7013be2b9489",
+                "type": "hotButtonTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía vista desde arriba de un teclado completo sobre un fondo claro, con todas sus secciones visibles.",
+                    "source": "generated",
+                    "imageId": "4114912b-2e5e-4376-84c8-7013be2b9489:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fafe2091a-8bbb-4a16-99c4-33fff5dfebd9%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "items": [
+                    {
+                      "x": 37,
+                      "y": 54,
+                      "id": "0e04aec1-602f-49c0-a46f-df0ee0f62228",
+                      "text": "**Teclas Alfanuméricas**\n\nEs la sección **más grande** del teclado. Incluye:\n\nTodas las **letras del alfabeto** (A–Z)\n\n**Números** del 0 al 9\n\n**Símbolos** como @, #, $, %, &\n\nSe usan para escribir texto, ingresar datos y comunicarnos digitalmente.",
+                      "image": null,
+                      "header": "Teclas Alfanuméricas"
+                    },
+                    {
+                      "x": 38.5,
+                      "y": 30.5,
+                      "id": "13f50ba5-9243-40fe-a9a5-fa937291a02d",
+                      "text": "**Teclas de Función (F1–F12)**\n\nSe encuentran en la **fila superior** del teclado. Realizan acciones especiales según el programa que estés usando:\n\n**F1** → Abre la ayuda\n\n**F2** → Renombrar archivos\n\n**F5** → Actualizar página\n\n**F12** → Guardar como (en muchos programas)",
+                      "image": null,
+                      "header": "Teclas de Función (F1–F12)"
+                    },
+                    {
+                      "x": 9.77985414767548,
+                      "y": 71.00649350649351,
+                      "id": "ae54d8c1-1704-4950-aacd-35d519067541",
+                      "text": "**Teclas de Control**\n\nEstán ubicadas en las **esquinas inferiores** del teclado. Se usan en combinación con otras teclas para ejecutar atajos:\n\n**Ctrl + C** → Copiar\n\n**Ctrl + V** → Pegar\n\n**Alt + F4** → Cerrar programa\n\n**Shift** → Mayúsculas o símbolos alternos\n\n**Tecla Windows** → Abre el menú de inicio",
+                      "image": null,
+                      "header": "Teclas de Control"
+                    },
+                    {
+                      "x": 87.5,
+                      "y": 63.5,
+                      "id": "92b5356a-026c-49dd-b9da-7abc15d8d699",
+                      "text": "**Teclado Numérico**\n\nSituado en el **lado derecho** del teclado, funciona como una calculadora integrada. Ideal para:\n\nIngresar **números rápidamente**\n\nRealizar **operaciones matemáticas**\n\nNavegar con las **teclas de dirección** cuando Num Lock está desactivado",
+                      "image": null,
+                      "header": "Teclado Numérico"
+                    }
+                  ],
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 300
+          },
+          {
+            "id": "fb7d827e-ebb7-4c22-a8b1-266bc46005d4",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "49d0de75-51d9-47f9-a32f-8e0ee9949ed5",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "5a86c8f7-42e3-4649-ae2d-d190e5fd76ed",
+        "blocks": [
+          {
+            "id": "e298054c-efd0-4c0e-b714-09855a5e01a1",
+            "type": "textTile",
+            "data": {
+              "text": "## **Teclas principales de un teclado**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "6a4cc94f-4104-4e19-8cbb-ea60b79f94df",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "4ab5e554-81e3-492e-ac13-23001c618fc0",
+            "type": "textTile",
+            "data": {
+              "text": "El teclado es uno de los dispositivos de entrada más importantes del computador. Conocer sus teclas principales te permitirá escribir con mayor rapidez, corregir errores fácilmente y ejecutar acciones sin necesidad de usar el ratón. A continuación, explora cada componente y descubre para qué sirve.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "a8b12387-b0aa-4e18-85c1-883a5ce2c884",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "be411a8a-77c2-4b95-bf0f-9d877e3ce1de",
+            "row": [
+              {
+                "id": "2e381b98-42fe-40ee-8969-707631f01342",
+                "type": "hotButtonTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía vista desde arriba de un teclado completo sobre fondo gris claro, con la barra espaciadora, la tecla Enter y las teclas de dirección visibles.",
+                    "source": "generated",
+                    "imageId": "2e381b98-42fe-40ee-8969-707631f01342:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F5ca2d1b7-0b89-4a8a-a011-1b5d6323d049%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "items": [
+                    {
+                      "x": 34.85095715587967,
+                      "y": 73.88311688311687,
+                      "id": "e01909eb-c160-427d-a9be-cd2e2e1e7d42",
+                      "text": "### Barra Espaciadora\n\nEs la tecla **más larga** del teclado, ubicada en la parte inferior central. Su función es insertar un **espacio en blanco** entre palabras o caracteres mientras escribes.",
+                      "image": null,
+                      "header": "Barra Espaciadora"
+                    },
+                    {
+                      "x": 62.99453053783045,
+                      "y": 54.59090909090909,
+                      "id": "6118b618-3904-4718-9c7d-af1cfa7405a1",
+                      "text": "### **Tecla Enter**\n\nUbicada en el lado derecho del área alfanumérica. Tiene dos usos principales:\n\n- **Confirmar** comandos o acciones\n- **Crear un salto de línea** al escribir un texto o documento",
+                      "image": null,
+                      "header": "Enter"
+                    },
+                    {
+                      "x": 72.31221513217866,
+                      "y": 74.25324675324676,
+                      "id": "47b5f48a-c91d-4e70-8e85-375775ab90fd",
+                      "text": "### Cursores (Teclas de Dirección)\n\nSon las **4 flechas** ubicadas en la parte inferior derecha del teclado (↑ ↓ ← →). Se usan para:\n\n- **Mover el cursor** por un texto o documento\n- **Navegar** por menús, páginas web y hojas de cálculo",
+                      "image": null,
+                      "header": "Cursores (Teclas de Dirección)"
+                    },
+                    {
+                      "x": 72.01458523245213,
+                      "y": 38.1655841678768,
+                      "id": "aadf3807-c3ed-42df-afb3-bc3f0d1515bf",
+                      "text": "### **Inicio:**\n\nMueve el cursor **al inicio de una línea o documento**, según el programa que se esté usando.",
+                      "image": null
+                    },
+                    {
+                      "x": 72.10574293527803,
+                      "y": 53.06006499699184,
+                      "id": "afa23c3b-c383-45c2-91c7-be4785539051",
+                      "text": "### **Fin**\n\nMueve el cursor **al final de una línea o documento**.",
+                      "image": null
+                    }
+                  ]
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "0bad7561-66cd-41ed-a975-dd512a3b14cf",
+                "type": "hotButtonTile",
+                "data": {
+                  "image": {
+                    "alt": "Fotografía vista desde arriba de un teclado completo sobre fondo gris claro, con la barra espaciadora, la tecla Enter y las teclas de dirección visibles.",
+                    "source": "generated",
+                    "imageId": "0bad7561-66cd-41ed-a975-dd512a3b14cf:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F5ca2d1b7-0b89-4a8a-a011-1b5d6323d049%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "items": [
+                    {
+                      "x": 67.99482890114017,
+                      "y": 54.2948267948268,
+                      "id": "47b5f48a-c91d-4e70-8e85-375775ab90fd",
+                      "text": "### **Supr (suprimir)**\n\nPermite borrar el carácter que está a la derecha del cursor o eliminar elementos seleccionados.",
+                      "image": null,
+                      "header": "Cursores (Teclas de Dirección)"
+                    },
+                    {
+                      "x": 75.84597432905483,
+                      "y": 53.89293266185357,
+                      "id": "16cf1d35-1e8f-4c01-b217-a919026c0c77",
+                      "text": "### **Av Pág (Avance de página)**\n\nSirve para **bajar una página completa** en documentos o páginas web.",
+                      "image": null
+                    },
+                    {
+                      "x": 76.77946324387399,
+                      "y": 36.16943676605541,
+                      "id": "1ba10abf-48b6-4711-b99b-22f822943155",
+                      "text": "### **Re Pág (Retroceso de página)**\n\nPermite **subir una página completa** en documentos o páginas web.",
+                      "image": null
+                    },
+                    {
+                      "x": 5.834305717619603,
+                      "y": 56.84511339342272,
+                      "id": "36b83616-c081-429b-bd77-2a79b0e587b8",
+                      "text": "### **Bloq Mayús (Bloqueo de mayúsculas):** \n\nPermite **escribir todas las letras en mayúscula** sin mantener presionada la tecla Shift. Se desactiva al presionarla nuevamente.",
+                      "image": null
+                    },
+                    {
+                      "x": 63.2438739789965,
+                      "y": 41.87630001076045,
+                      "id": "ff71bdc5-60af-4c2e-9c21-c0ea433c76b8",
+                      "text": "### Tecla Retroceder (Backspace)\n\nSe encuentra en la **esquina superior derecha** del área alfanumérica. Permite:\n\n- Eliminar el carácter **a la izquierda** del cursor\n- Corregir errores mientras escribes rápidamente",
+                      "image": null
+                    }
+                  ]
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          },
+          {
+            "id": "f4476f65-02d0-4a3b-bd93-778a973cd3e9",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "f71c2d65-0281-420d-82da-181c3c91ae8d",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "b397c71e-06a6-4314-b2b3-0165aea9c59c",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "c25e68b2-69eb-4a40-ba80-48f36b726dbf",
+        "blocks": [
+          {
+            "id": "03914857-c497-4c0e-b815-ea5b824b048f",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba tus conocimientos!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "89aab9ee-d5c1-4bbf-8952-48c637b1e789",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "ff8c5f8c-9185-41f1-8e0d-dfd83dc1d74e",
+            "type": "textTile",
+            "data": {
+              "text": "Ahora es el momento de aplicar lo aprendido sobre los **componentes básicos de un computador**.\n\nEn las siguientes preguntas analizarás situaciones que te permitirán demostrar tu comprensión de los conceptos clave revisados: hardware, software, partes del computador, el mouse y el teclado.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "c45857c5-9b45-486d-ba33-070ca9ae66cc",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "ac266d64-01ea-40f3-abd5-19c8f38666a7",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Ilustración plana de una persona sentada frente a un computador.",
+                "source": "generated",
+                "imageId": "ac266d64-01ea-40f3-abd5-19c8f38666a7:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fab76ef06-ceb9-42fc-bdd8-801c88f7ca88%2Fgenerated-image.webp",
+                "aspectRatio": 1
+              },
+              "status": "Available",
+              "objectFit": "cover"
+            },
+            "rowId": "61e296e9-785d-4b7c-9543-045e6ab722ea",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "sm",
+            "height": 422
+          },
+          {
+            "id": "89d29f11-21c7-4f97-835c-5a4ae27bd83a",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación verificará tu comprensión de los conceptos abordados en las páginas anteriores.\n\n**Temas clave:**\n\n- Qué es el hardware y el software, y cómo se diferencian\n- La relación de interdependencia entre hardware y software\n- Las partes internas y externas del computador y sus funciones\n- Las entradas y conectores del computador\n- Las partes del mouse y su función (botón izquierdo, scroll y botón derecho)\n- Las divisiones del teclado: teclas alfanuméricas, de función, de control y teclado numérico\n- Las teclas principales del teclado: barra espaciadora, Enter, Retroceder y cursores\n\nCada pregunta incluye retroalimentación para consolidar tu aprendizaje.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "cf7c207b-f9fc-4e79-96ce-a3596ac28a7f",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "27134f27-f3ed-454c-99e0-3c9fac3f7f9f",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "0e6fc228-8a79-40b8-aa3c-8cc3dcda4d77",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          }
+        ]
+      },
+      {
+        "id": "1cbadd04-4413-48df-b031-8dc247b741b9",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "6617526f-5f3a-4c4e-a27e-a998e73db6ce",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "594b95ac-b63d-47d0-9910-195a4351eedd",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "0f5219b5-c8a7-4c54-9a01-e124e1ddaaab",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "e1c69c5f-0604-4c2a-94aa-e17920822175",
+                  "text": "Sistema operativo Windows",
+                  "image": null,
+                  "correct": false,
+                  "feedback": "Incorrecto. Windows es un sistema operativo: un programa que no se puede tocar, por lo tanto es software."
+                },
+                {
+                  "id": "6d8f1f31-556e-4ea9-a5d0-18f70bf2c3e9",
+                  "text": "Teclado del computador",
+                  "image": null,
+                  "correct": true,
+                  "feedback": "Correcto. El teclado es un componente físico y tangible que puedes ver y tocar, por lo tanto es hardware."
+                },
+                {
+                  "id": "87890e5a-5ebf-4b5e-820c-e5807c4629d4",
+                  "text": "Navegador Google Chrome",
+                  "image": null,
+                  "correct": false,
+                  "feedback": "Incorrecto. Google Chrome es un navegador web, es decir, un programa (software) que se instala en el equipo."
+                },
+                {
+                  "id": "798063e5-d3b1-4426-ac31-aa273e542a1f",
+                  "text": "Procesador de textos Microsoft Word",
+                  "image": null,
+                  "correct": false,
+                  "feedback": "Incorrecto. Word es una aplicación de productividad para escribir documentos; es software, no una pieza física."
+                }
+              ],
+              "feedback": "Incorrecto. Recuerda que el hardware es todo lo que puedes ver y tocar. El sistema operativo, el navegador y Word son programas, es decir, software.",
+              "question": "¿Cuál de las siguientes opciones es un ejemplo de **hardware**?",
+              "feedbackMode": "granular",
+              "optionMarker": {
+                "kind": "letter"
+              },
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "Correcto. El teclado es un componente físico y tangible del computador, por lo tanto es hardware."
+            },
+            "rowId": "b77388a6-3a74-4e62-bc0d-ce899ac03cb2",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "e6424f86-9e10-4e62-881b-6727788b93bf",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "56f7489c-b1ed-41ff-b9ca-94b3e313c21e",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "22f773e1-18c6-48b3-8e79-87a097d303f6",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "0042880d-64a1-45df-9cc0-bf46dbd82dd5",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Ejecuta instrucciones y procesa datos. Es el \"cerebro\" del computador.",
+                  "choice": "CPU (Procesador)"
+                },
+                {
+                  "id": "m2",
+                  "match": "Almacena temporalmente los datos que el computador está usando en ese momento.",
+                  "choice": "Memoria RAM"
+                },
+                {
+                  "id": "m3",
+                  "match": "Guarda la información de forma permanente, incluso con el computador apagado.",
+                  "choice": "Disco Duro (HDD/SSD)"
+                },
+                {
+                  "id": "m4",
+                  "match": "Muestra la información visual y la interfaz gráfica en pantalla.",
+                  "choice": "Monitor"
+                },
+                {
+                  "id": "m5",
+                  "match": "Conecta y comunica todos los componentes del computador entre sí.",
+                  "choice": "Placa Madre"
+                }
+              ],
+              "title": "Une cada componente del computador con su función correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "04bd364c-68e2-4678-848f-1975ff2648d0",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "01f064bc-a19b-4f89-9e86-9f89b7698d92",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "3054018b-99e1-4e42-8092-2f915f0842ab",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "4e2dce28-a105-42f6-bf7c-65586b0748fc",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "f4717629-d1c3-48b1-9f00-4a2c4646c969",
+            "type": "textTile",
+            "data": {
+              "text": "Arrastra cada elemento a la categoría correcta: **Hardware** o **Software**. Recuerda que el hardware son los componentes físicos del computador y el software son los programas e instrucciones.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "8295aca6-8f3c-4ee8-b5f3-8f965672cda7",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          },
+          {
+            "id": "0c10db6c-8ae9-4561-b410-1b9cc4150338",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat-hw",
+                  "items": [
+                    {
+                      "id": "i1",
+                      "content": "Monitor"
+                    },
+                    {
+                      "id": "i2",
+                      "content": "Teclado"
+                    },
+                    {
+                      "id": "i3",
+                      "content": "Memoria RAM"
+                    },
+                    {
+                      "id": "i4",
+                      "content": "Mouse"
+                    }
+                  ],
+                  "content": "Hardware"
+                },
+                {
+                  "id": "cat-sw",
+                  "items": [
+                    {
+                      "id": "i5",
+                      "content": "Sistema Operativo Windows"
+                    },
+                    {
+                      "id": "i6",
+                      "content": "Google Chrome"
+                    },
+                    {
+                      "id": "i7",
+                      "content": "Microsoft Word"
+                    },
+                    {
+                      "id": "i8",
+                      "content": "Hoja de cálculo Excel"
+                    }
+                  ],
+                  "content": "Software"
+                }
+              ]
+            },
+            "rowId": "13312bf0-3252-47ec-b9d3-6f18b3678b36",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg",
+            "height": 295
+          }
+        ]
+      },
+      {
+        "id": "ac24e695-8bdd-4fb2-a78d-0cb3828ffc5d",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "3f9f2150-3026-455f-9421-346f502e948e",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "qaewwvykq",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "00c4c4ea-f1cb-43ea-916c-6242e1ec683f",
+            "type": "shortAnswerTile",
+            "data": {
+              "answer": "El botón derecho del mouse abre un menú contextual con opciones adicionales según el elemento seleccionado, como copiar, pegar, eliminar o ver propiedades.",
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "a9f44879-d246-447b-80d3-a52307497e69",
+                  "grade": "correct",
+                  "answer": "Al hacer clic derecho aparece un menú con opciones como copiar y pegar. Por ejemplo, cuando quiero copiar un archivo hago clic derecho y elijo Copiar.",
+                  "feedback": "Respuesta completa con buena explicación y ejemplo."
+                },
+                {
+                  "id": "d54bae48-c17f-4a9d-b2c8-f1d49d286260",
+                  "grade": "incorrect",
+                  "answer": "Sirve para hacer cosas en el computador.",
+                  "feedback": "Demasiado vaga. Debes mencionar que abre un menú contextual con opciones específicas."
+                },
+                {
+                  "id": "bc1e7648-4301-40f4-9b62-c718a78c4595",
+                  "grade": "partial",
+                  "answer": "Abre un menú con opciones cuando hago clic sobre algo.",
+                  "feedback": "Correcto, pero falta dar un ejemplo concreto de cuándo lo usarías."
+                }
+              ],
+              "question": "Describe con tus propias palabras para qué sirve el **botón derecho del mouse** y da un ejemplo concreto de cuándo lo usarías.",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "La respuesta debe mencionar que el botón derecho abre un menú contextual con opciones adicionales y dar un ejemplo como copiar, pegar, ver propiedades o acceder a opciones avanzadas."
+            },
+            "rowId": "2e76fa79-fdfa-4808-8b01-46833d642a87",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "a8e0cf31-474f-48d5-8cf0-02e79e5a33dc",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "067344a8-d24e-49e4-8c6a-7982261a3d5e",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "84601cdb-7797-455e-975c-01bec1fa426b",
+            "padTop": 0,
+            "padBottom": 0,
+            "width": "lg"
+          },
+          {
+            "id": "30eb3f2b-777e-4909-87b7-865d99beccee",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Teclado Alfanumérico (letras, números y símbolos)"
+                },
+                {
+                  "id": "r2",
+                  "text": "Teclado Numérico (panel derecho)"
+                },
+                {
+                  "id": "r3",
+                  "text": "Teclas de Función (F1–F12)"
+                },
+                {
+                  "id": "r4",
+                  "text": "Teclas de Control (Ctrl, Alt, Shift, Windows)"
+                }
+              ],
+              "graded": true,
+              "feedback": "El teclado alfanumérico es la sección más grande. Le siguen el teclado numérico, luego las teclas de función y finalmente las teclas de control.",
+              "question": "Ordena las siguientes secciones del teclado **de la más grande a la más pequeña** según el espacio que ocupan físicamente.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "Excelente. Reconoces correctamente la distribución física de las secciones del teclado."
+            },
+            "rowId": "2838827d-5383-483c-93b4-c9b00798625e",
+            "padTop": 0.625,
+            "padBottom": 0.625,
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "863d7fc8-aca4-4292-8955-2ef2cdd39648",
+        "blocks": [
+          {
+            "id": "82c77893-a420-44bd-8312-66fed589a45d",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Ilustración plana de un trofeo dorado con una estrella y confeti de colores.",
+                "source": "generated",
+                "imageId": "82c77893-a420-44bd-8312-66fed589a45d:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F336095b1-f03e-41b0-81a5-2bc90e2cf6a8%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "235ef568-ecaa-4679-bd0f-b1b737374e22",
+            "padTop": 0,
+            "padBottom": 0,
+            "height": 506
+          },
+          {
+            "id": "ac36f42c-cb8e-4182-a148-65e35004f833",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora reconoces la diferencia entre hardware y software, identificas las partes del computador, y sabes cómo usar el mouse y el teclado correctamente.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "a6ae9e8f-1585-4149-8a03-230a23b0788c",
+            "padTop": 0.625,
+            "padBottom": 0.625
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "logo": null,
+      "logoStyle": "white-background",
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "logoAspectRatio": null,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": false,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

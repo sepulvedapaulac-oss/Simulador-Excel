@@ -1,0 +1,2111 @@
+{
+  "lessonId": "cmp61tsco001i04l4tor5lb5s",
+  "title": "4.2 Redactando un correo electrónico",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp61tsco001i04l4tor5lb5s",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "29151161-1f1a-4a2a-9f24-3dcc3576f20a",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:33:42.980Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Corrección aplicada y verificada. La Pregunta 1 quedó con el orden exacto solicitado:\n\n1. **A)** CC (con copia visible) — incorrecta, con su retroalimentación\n2. **B)** CCO (con copia oculta) — **CORRECTA**, con su retroalimentación\n3. **C)** PARA (destinatario principal) — incorrecta, con su retroalimentación\n4. **D)** Asunto (título del correo) — incorrecta, con su retroalimentación\n\nConfirmé releyendo la pregunta después de guardar: la segunda opción de la lista es la correcta. El modo de retroalimentación granular y el orden aleatorio desactivado se mantienen intactos, y no toqué nada más ni publiqué."
+    ]
+  },
+  "lesson": {
+    "id": "cmp61tsco001i04l4tor5lb5s",
+    "title": "4.2 Redactando un correo electrónico",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "anwgzqnas",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "paoiudqde",
+            "type": "textTile",
+            "data": {
+              "text": "## **Módulo 4: Correo electrónico y organización de agenda**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "mjmwqfbsn",
+            "width": "lg"
+          },
+          {
+            "id": "avnvfivdm",
+            "row": [
+              {
+                "id": "ljdsmlzfz",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Redactando un correo electrónico**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "idrlpitfz",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona escribiendo un correo formal en su portátil",
+                    "source": "generated",
+                    "imageId": "idrlpitfz:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ffd2a7f74-f6e4-47a7-9123-a755fbad1dae%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 464
+          },
+          {
+            "id": "hppqimkyr",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "yxhjegsul",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "rsoipvocy",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "ffhlwfyno",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.78)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Ilustración de un mundo digital colorido con un monitor y símbolos de comunicación",
+                "source": "generated",
+                "imageId": "ffhlwfyno:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F245f8f17-7b19-467a-9e5c-7158bcd34093%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "ewjnacalx",
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "snckjlrxs",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás a redactar correos electrónicos de manera profesional en **Microsoft Outlook**. Los temas que cubriremos son:\n\n- Cuándo y cómo abrir un nuevo correo\n- Uso correcto de los campos PARA, CC y CCO\n- Cómo escribir un buen asunto y estructurar el cuerpo del mensaje\n- Adjuntar archivos, dar formato al texto y configurar tu firma\n- Envío a múltiples destinatarios, borradores, errores comunes y tipos de correos laborales\n\nRevisa cada sección con atención. Los temas están diseñados para construir tu conocimiento paso a paso.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "gfkxparsr",
+            "width": "lg"
+          },
+          {
+            "id": "kiilfbpse",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+                  "label": "¡Comencemos!",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ntkiqxcou",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "f107bec0-9654-4954-91ff-dca6e25261e1",
+        "title": "¿Cuándo Redactar un Correo?",
+        "blocks": [
+          {
+            "id": "25974d52-b53f-40bb-8b63-c18020b9413e",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Cuándo es Apropiado Redactar un Correo Electrónico?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "1760936b-f729-4d4f-bdab-e9b6016a7c67",
+            "width": "lg"
+          },
+          {
+            "id": "948ca217-520a-4d2a-8c35-2353b14a9d2d",
+            "row": [
+              {
+                "id": "aa6022a5-8884-416f-a937-bfe7236cbfa8",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Dos personas del equipo revisando un documento en un portátil",
+                    "source": "generated",
+                    "imageId": "aa6022a5-8884-416f-a937-bfe7236cbfa8:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F5b8b6d15-6a6e-4e71-82ef-76b178ef9452%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "0fef46fa-84ce-45d3-8cb8-9caa30066596",
+                "type": "textTile",
+                "data": {
+                  "text": "### El correo electrónico es la herramienta ideal cuando necesitas:\n\n- **Comunicar algo de manera formal** y dejar registro escrito\n- **Enviar documentos, informes o archivos** adjuntos\n- **Llegar a múltiples personas** con el mismo mensaje\n- **Coordinar con personas** de otras áreas o empresas\n- **Confirmar acuerdos o decisiones** tomadas en reuniones\n\nA diferencia de una llamada telefónica o un mensaje de chat, el correo queda **guardado permanentemente** y puede consultarse en cualquier momento.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "clsladfhh",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p3",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "pxgfgezne"
+          }
+        ]
+      },
+      {
+        "id": "88229a89-b152-44d6-b947-993976f6c75c",
+        "title": "Cómo Abrir la Ventana de Redacción",
+        "blocks": [
+          {
+            "id": "1b777633-564d-48a4-9a9e-cf1d024b0c55",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo Abrir la Ventana de Nuevo Correo**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "79a11731-34f6-425e-899b-c820d5e9c061",
+            "width": "full"
+          },
+          {
+            "id": "kmrrwgwka",
+            "type": "textTile",
+            "data": {
+              "text": "A continuación encontrarás un simulador interactivo. Sigue cada paso indicado en pantalla para practicar cómo abrir una nueva ventana de redacción en Outlook.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "rctwxatvg"
+          },
+          {
+            "id": "qfhdtwbmu",
+            "type": "customTile",
+            "data": {
+              "file": {
+                "source": "https://storage.googleapis.com/mindsmith/custom-code-tiles/cf74c6e1-e395-4d9b-a717-bc5879e5ea01/processed/paso_nuevo_correo_outlook.html",
+                "fileName": "paso_nuevo_correo_outlook.html",
+                "fileSize": 39062
+              },
+              "autoHeight": false,
+              "requireCompletion": false
+            },
+            "rowId": "jbikwyniz",
+            "width": "lg",
+            "height": 1181
+          },
+          {
+            "id": "lizgwwtzr",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p4",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "tdjulokvg"
+          }
+        ]
+      },
+      {
+        "id": "2d8762a8-b603-48a6-8ff5-212d3a9e1a04",
+        "title": "El Campo Para: A Quién Envías el Correo",
+        "blocks": [
+          {
+            "id": "fbd9772f-ad5c-46ee-ad4e-c0593ed929f2",
+            "type": "textTile",
+            "data": {
+              "text": "## **El Campo PARA: ¿A Quién Va Dirigido tu Correo?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "3bb0ca3a-edbe-4de3-b797-ffccd99493d5",
+            "width": "lg"
+          },
+          {
+            "id": "46db78fd-17b7-41e3-a93f-b595b0f70324",
+            "type": "textTile",
+            "data": {
+              "text": "### Consejo práctico\n\nAntes de hacer clic en **Enviar**, verifica siempre el campo **PARA** para confirmar que estás enviando el correo a la persona correcta. Un error en el destinatario puede causar que información confidencial llegue a quien no corresponde.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "bzzqdrfrl"
+          },
+          {
+            "id": "anndsgbqr",
+            "type": "textTile",
+            "data": {
+              "text": "### <span color=\"#f8f0f0\">Haz clic en cada botón de la imagen para conocer la función de los campos del correo.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "vsopqwpue"
+          },
+          {
+            "id": "f2fa4b28-842c-4ad6-987c-2d4fcd24b7ca",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Captura de la ventana de redacción de un correo nuevo en Outlook, con los campos PARA, CC y CCO señalados",
+                "source": "upload",
+                "imageId": "f2fa4b28-842c-4ad6-987c-2d4fcd24b7ca:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F555a2858-51f8-444c-888d-72dbab6c0d08%2Fcaptura-de-pantalla-2026-04-29-194938.webp",
+                "aspectRatio": 1.6289398280802292
+              },
+              "items": [
+                {
+                  "x": 18.04800590841949,
+                  "y": 14.42822966507177,
+                  "id": "b8cc4e61-1e72-475d-a95a-2d35e5272b6e",
+                  "text": "Aquí escribes el **correo del destinatario principal**, la persona a quien va dirigido el mensaje. Empieza a escribir el nombre y Outlook buscará automáticamente en tus contactos. Puedes agregar múltiples destinatarios separando las direcciones con punto y coma (;).",
+                  "image": null,
+                  "header": "Campo PARA (To)"
+                },
+                {
+                  "x": 36.36410635155095,
+                  "y": 22.229665071770334,
+                  "id": "9e8f1e51-2097-488e-ab5a-538792630973",
+                  "text": "Agrega aquí a quienes deben **estar informados** del correo pero no son los responsables de responder. Todos los destinatarios pueden ver quiénes están en CC.",
+                  "image": null,
+                  "header": "Campo CC (Con Copia)"
+                },
+                {
+                  "x": 46.26070901033973,
+                  "y": 30.031100478468893,
+                  "id": "dc97dcab-ad77-402b-a7ea-fbc2caceebb6",
+                  "text": "Similar al CC, pero estos destinatarios **no son visibles** para los demás. Si el campo CCO no aparece, haz clic en la opción CCO en la pestaña Opciones de la ventana de redacción.",
+                  "image": null,
+                  "header": "Campo CCO (Con Copia Oculta)"
+                }
+              ]
+            },
+            "rowId": "9f72ebf4-ce29-4eed-9d5a-d1e57944d271",
+            "width": "sm"
+          },
+          {
+            "id": "qruixfdeg",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p5",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "zvdifbntf"
+          }
+        ]
+      },
+      {
+        "id": "899fe732-63b3-4825-b42a-03b0a09c55b5",
+        "title": "Cómo Redactar un Buen Asunto",
+        "blocks": [
+          {
+            "id": "405a7bbb-1250-45c6-81c7-d423570343c2",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo Escribir un Asunto Efectivo**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "cd7d2939-5b41-40ee-9662-6adc34ab49ea",
+            "width": "lg"
+          },
+          {
+            "id": "112fc83e-8fb1-49d2-9a7c-fc21753900e1",
+            "type": "textTile",
+            "data": {
+              "text": "El asunto es lo primero que ve la persona destinataria. Un buen asunto **determina si el correo se leerá rápido o se ignorará**. Observa la diferencia entre asuntos poco efectivos y asuntos claros:",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "6654b942-b3be-4001-b602-1280bc1d72e9",
+            "width": "lg"
+          },
+          {
+            "id": "ccb80b8b-41f8-478e-8429-c3b73eaf1797",
+            "type": "tableTile",
+            "data": {
+              "content": {
+                "type": "doc",
+                "content": []
+              },
+              "table": "| **Asunto Poco Efectivo** | **Asunto Claro y Efectivo** |\n| --- | --- |\n| Hola | Reunión de equipo — Jueves 15 de mayo, 10:00 am |\n| Información | Solicitud de vacaciones — María García — Junio 2025 |\n| Urgente | URGENTE: Aprobación requerida — Contrato proveedor XYZ |\n| Consulta | Consulta sobre proceso de liquidación de nómina |\n| Archivo adjunto | Informe mensual de ventas — Abril 2025 |",
+              "hasHeaderRow": true,
+              "hasHeaderColumn": false
+            },
+            "rowId": "jqkdhifah",
+            "width": "lg"
+          },
+          {
+            "id": "szoalzmsn",
+            "type": "textTile",
+            "data": {
+              "text": "### <span color=\"#f8f0f0\">Recomendaciones para un Buen Asunto</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "niwyelqam"
+          },
+          {
+            "id": "d183789b-8345-4100-b4b1-34ede43d6af4",
+            "type": "listTile",
+            "data": {
+              "mode": "Pyramid",
+              "items": [
+                {
+                  "id": "7912c1b4-5af5-46ca-8c70-77675d81a298",
+                  "text": "**Sé específico**: incluye el tema principal, nombres relevantes o fechas cuando aplique."
+                },
+                {
+                  "id": "da9a793b-30e8-4593-be26-f4b01e3ea31b",
+                  "text": "**Sé breve**: entre 5 y 10 palabras es suficiente. Los asuntos muy largos se cortan en la vista de la bandeja."
+                },
+                {
+                  "id": "ae939e77-c2ac-4870-a435-dbe8e248f54b",
+                  "text": "**Indica la acción esperada**: si necesitas una respuesta urgente, úsalo en el asunto."
+                },
+                {
+                  "id": "f5dadd6f-e89a-4978-a326-a1011d3da1f1",
+                  "text": "**Evita asuntos en blanco**: un correo sin asunto puede parecer spam o irrelevante."
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "02a9f367-9613-4f37-9462-1f6dde910250"
+          },
+          {
+            "id": "vtezxurfo",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p6",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "icwxknskh"
+          }
+        ]
+      },
+      {
+        "id": "9d73ef46-3621-4fa7-b4f0-93a76f7c9af9",
+        "title": "Estructura del Cuerpo del Correo",
+        "blocks": [
+          {
+            "id": "5b2d4525-0c34-40fb-ac4c-04e64b4aa627",
+            "type": "textTile",
+            "data": {
+              "text": "## **Estructura del Cuerpo de un Correo Profesional**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "76bfd43f-7c8f-47d8-915f-2f25bf638658",
+            "width": "full"
+          },
+          {
+            "id": "8aeb2023-8ccb-4c6a-9f9f-85a1ffc284dd",
+            "row": [
+              {
+                "id": "986c93e7-9aa5-419a-bc5c-822aa30f5d8b",
+                "type": "textTile",
+                "data": {
+                  "text": "Un correo laboral bien estructurado tiene cuatro partes esenciales. Conocerlas te ayudará a escribir mensajes claros, respetuosos y efectivos desde el primer intento.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "85c4b4ad-5d11-4dde-9a67-70a5773efde0",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Mujer revisando un documento impreso con notas en su escritorio",
+                    "source": "generated",
+                    "imageId": "85c4b4ad-5d11-4dde-9a67-70a5773efde0:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F9a2a9166-50f4-4c03-aff2-54a2673e984b%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "full",
+            "height": 253
+          },
+          {
+            "id": "bafbe9ee-8e1b-45c4-92b4-b4bcf4e1252a",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "23a03518-9b51-4f52-a6fb-e0a8f6df59f8",
+                  "media": null,
+                  "content": "### 1. Saludo\n\nComienza siempre con un saludo formal:\n\n- *Estimado/a [Nombre]:*\n- *Buen día, [Nombre]:*\n- *Cordial saludo, [Nombre]:*\n\nEvita comenzar directamente con el contenido sin saludar.",
+                  "justify": null
+                },
+                {
+                  "id": "d129b877-b15e-489a-a1cd-e2679036ab9c",
+                  "media": null,
+                  "content": "### 2. Introducción o contexto\n\nEn 1 o 2 oraciones, explica **por qué estás escribiendo** o a qué tema hace referencia el correo. Ejemplo: *Me permito escribirle para hacerle llegar el informe correspondiente al mes de abril.*",
+                  "justify": null
+                },
+                {
+                  "id": "6ff27fbc-e54b-4376-bb64-f217c97e1fd4",
+                  "media": null,
+                  "content": "### 3. Desarrollo del mensaje\n\nEsta es la parte principal. Incluye toda la información relevante de manera **clara, ordenada y concisa**. Usa párrafos cortos o listas con viñetas cuando sea necesario para facilitar la lectura.",
+                  "justify": null
+                },
+                {
+                  "id": "ed3fbc03-8401-4277-a55a-886413c006e7",
+                  "media": null,
+                  "content": "### 4. Cierre y despedida\n\nTermina el correo con una frase de cierre y tu firma. Ejemplos:\n\n- *Quedo atento/a a cualquier inquietud.*\n- *Agradezco su colaboración.*\n- *Sin otro particular, me despido cordialmente.*",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "77ee3785-e25c-4e19-8f73-26ce94cd536a",
+            "width": "full"
+          },
+          {
+            "id": "gibhkadqs",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p7",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "zkzxogrnb"
+          }
+        ]
+      },
+      {
+        "id": "b8beb942-6f42-4256-aceb-f1f5e9b0cc88",
+        "title": "Cómo Adjuntar Archivos a un Correo",
+        "blocks": [
+          {
+            "id": "a00ea919-63f3-40f2-9d46-1b3531bede5d",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo Adjuntar Archivos a tu Correo**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "e97aa87a-6f18-4953-adbe-1245cfbd510d",
+            "width": "lg"
+          },
+          {
+            "id": "seujydpwd",
+            "type": "textTile",
+            "data": {
+              "text": "A continuación te presentamos nuestro simulador interactivo para que aprendas cómo adjuntar archivos a un correo en Outlook.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "kfwnjjryv"
+          },
+          {
+            "id": "imlzsfqik",
+            "type": "customTile",
+            "data": {
+              "file": {
+                "source": "https://storage.googleapis.com/mindsmith/custom-code-tiles/f1cb7856-3a58-4194-9081-df3bb7a86435/processed/adjuntar_archivos_outlook.html",
+                "fileName": "adjuntar_archivos_outlook.html",
+                "fileSize": 53223
+              },
+              "autoHeight": false,
+              "requireCompletion": false
+            },
+            "rowId": "afrmpklff",
+            "height": 970
+          },
+          {
+            "id": "booifwunm",
+            "type": "textTile",
+            "data": {
+              "text": "### Resumen",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "iouwlvgpk",
+            "width": "lg"
+          },
+          {
+            "id": "639ceef2-cfa7-472d-8778-91e6864c36b2",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "317e8d9b-573d-4f5d-bba2-7356cb669ac4",
+                  "image": null,
+                  "media": null,
+                  "header": "Método 1: Botón Adjuntar archivo",
+                  "content": "En la ventana de redacción, busca el botón **Adjuntar archivo** (ícono de clip) en la barra de herramientas. Al hacer clic, se abrirá el explorador de archivos. Busca y selecciona el archivo que deseas adjuntar y haz clic en **Insertar** o **Abrir**.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "60c41d3e-c0ce-49b9-b43d-ace294728229",
+                  "image": null,
+                  "media": null,
+                  "header": "Método 2: Arrastrar y soltar",
+                  "content": "Abre la carpeta donde está el archivo en tu computador, **haz clic en el archivo y arrástralo** directamente al área del cuerpo del correo en Outlook. El archivo se adjuntará automáticamente.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "3806fd00-aca6-47a2-9c38-bb7119c09824",
+                  "image": null,
+                  "media": null,
+                  "header": "Adjuntar desde OneDrive",
+                  "content": "Si el archivo está en **OneDrive** (la nube de Microsoft), puedes adjuntarlo directamente sin descargarlo. Haz clic en el botón de adjuntar y selecciona *Examinar en la nube*. Esto es útil para archivos grandes.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "599f1010-0abe-4116-9a85-75a161d41413",
+                  "image": null,
+                  "media": null,
+                  "header": "¿Cuánto puede pesar un archivo adjunto?",
+                  "content": "La mayoría de cuentas corporativas permiten adjuntos de hasta **25 MB por correo**. Si tu archivo es más grande, Outlook puede ofrecerte enviarlo como enlace de OneDrive. Para varios archivos, considera comprimirlos en un archivo ZIP.",
+                  "imageAlign": "start"
+                }
+              ],
+              "imageAlign": "start"
+            },
+            "rowId": "3fb89bbb-1336-4757-90b4-2d3d3238a1d4",
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "ftpslaxwv",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p8",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "itsolhvby"
+          }
+        ]
+      },
+      {
+        "id": "b17b1df8-672f-4d48-aa15-e92ffe47f4f7",
+        "title": "Ejemplo de Correo Profesional Completo",
+        "blocks": [
+          {
+            "id": "6867e75f-d6cc-497b-a07a-57233c4ce2bf",
+            "type": "textTile",
+            "data": {
+              "text": "## **Ejemplo de un Correo Profesional Completo**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ea8d4bfd-ed88-4206-9aac-405ffd6e1636",
+            "width": "full"
+          },
+          {
+            "id": "eb0e8479-c404-450f-aed6-dc14e4d7c20f",
+            "type": "textTile",
+            "data": {
+              "text": "A continuación, encontrarás un ejemplo real de cómo debe verse un correo profesional. Observa cómo se aplican las cuatro partes de la estructura que acabas de aprender.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "5729cc66-8b38-4ecf-be77-effd56b62c7e",
+            "width": "full"
+          },
+          {
+            "id": "fotjsovcp",
+            "type": "tableTile",
+            "data": {
+              "content": {
+                "type": "doc",
+                "content": []
+              },
+              "table": "| **Campo** | **Detalle** |\n| --- | --- |\n| **Para** | ana.rodriguez@empresa.com |\n| **CC** | gerencia@empresa.com |\n| **Asunto** | Solicitud de aprobación — Compra de materiales de oficina — Mayo 2025 |\n| **Cuerpo del mensaje** | Estimada Ana:<br><br>Espero que se encuentre bien. Me permito escribirle para solicitar su aprobación en la compra de materiales de oficina para el mes de mayo:<br><br>• Resmas de papel (10 unidades) • Bolígrafos (2 cajas) • Carpetas archivadoras (5 unidades)<br><br>El costo total estimado es de $85.000. Adjunto la cotización del proveedor para su revisión.<br><br>Agradezco de antemano su gestión y quedo atenta a cualquier observación.<br><br>Cordialmente, <br><br><br><br>**Laura Martínez** Auxiliar Administrativa \\| <br><br>Área de Compras Tel: +56973760000 |",
+              "hasHeaderRow": true,
+              "hasHeaderColumn": true
+            },
+            "rowId": "d5090f1f-177c-45a6-9543-5c8b19ad9722",
+            "width": "full"
+          },
+          {
+            "id": "f6e56381-d846-4b13-a799-4de654731550",
+            "type": "noteTile",
+            "data": {
+              "content": "Nota: Observa que el correo incluye saludo inicial, contexto claro, información organizada en lista, cierre cordial y firma completa con nombre, cargo y teléfono."
+            },
+            "rowId": "7404ffde-9603-44cd-a6a1-6a4f8bbd65c1",
+            "width": "full"
+          },
+          {
+            "id": "lykegkhzs",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p9",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "gvnmgrzfm"
+          }
+        ]
+      },
+      {
+        "id": "c440c01a-f014-42d8-b2c1-676569e6ee9a",
+        "title": "Formato del Texto en el Correo",
+        "blocks": [
+          {
+            "id": "4c07b953-964e-48b8-8bf4-88a8c6c1b10c",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo Dar Formato al Texto de tu Correo**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "37623710-d6af-4278-aeb4-73d375ae542c",
+            "width": "full"
+          },
+          {
+            "id": "70f54e6b-9bb1-40c3-a2fd-4f797adf5b06",
+            "type": "textTile",
+            "data": {
+              "text": "Outlook incluye herramientas de formato similares a las de Word. Usarlas con moderación hace que tu correo sea **más fácil de leer**. Aprende qué función tiene cada opción de formato.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "b50c2a65-1876-480e-85ff-83fa26fe3336",
+            "width": "full"
+          },
+          {
+            "id": "bzqccicqu",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "21dcf39a-1a97-4834-8b4c-9c982dd2f6ad",
+                  "image": null,
+                  "header": "**Negrita, Cursiva, Subrayado**",
+                  "content": "### Negrita, Cursiva y Subrayado\n\n- **Negrita (Ctrl+N)**: Resalta palabras clave o información importante. Úsala con moderación.\n- *Cursiva (Ctrl+K)*: Para títulos de documentos, términos técnicos o énfasis suave.\n- Subrayado (Ctrl+S): Generalmente se evita en correos porque puede confundirse con un enlace.\n\n**Recomendación:** No uses más de uno o dos elementos de formato por párrafo.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "467df9b3-412e-4af3-840f-aa1899468c70",
+                  "image": null,
+                  "header": "**Listas y Viñetas**",
+                  "content": "### Listas con Viñetas y Numeradas\n\nCuando tienes varios elementos o pasos que mencionar, **usar listas es mucho más claro** que escribirlos todos en una sola oración larga.\n\n**Lista con viñetas**: Para elementos que no tienen un orden específico. **Lista numerada**: Para pasos o procedimientos que deben seguirse en orden.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "724af0ed-3dd8-4902-9d76-fd38520f8cca",
+                  "image": null,
+                  "header": "**Fuente y Tamaño**",
+                  "content": "### Tamaño y Tipo de Fuente\n\nPara correos corporativos, lo más profesional es mantener:\n\n- **Fuente**: Calibri, Arial o Times New Roman\n- **Tamaño**: 11 o 12 puntos para el cuerpo del texto\n- **Color**: Negro o gris oscuro sobre fondo blanco\n\nEvita fuentes decorativas, tamaños muy grandes y colores llamativos.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "43d804f1-075b-4a41-b325-5d90b23ba194",
+                  "image": null,
+                  "header": "**Fondos y Temas**",
+                  "content": "### Fondos y Temas de Color\n\nOutlook permite agregar **fondos de color o papelería decorativa**, pero en el entorno laboral se recomienda **no usarlos** porque:\n\n- Pueden dificultar la lectura\n- Algunos clientes de correo no los muestran correctamente\n- Dan una apariencia poco profesional\n\nMantén siempre un **fondo blanco y texto oscuro**.",
+                  "imageAlign": "start"
+                }
+              ]
+            },
+            "rowId": "9b96480c-c73f-49a6-9c64-86f4e1111eda",
+            "width": "full"
+          },
+          {
+            "id": "vkczprvnh",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p10",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "hxyiytqji",
+            "width": "full"
+          }
+        ]
+      },
+      {
+        "id": "f582df5c-9f19-4d5d-9835-bb7e9ade2aea",
+        "title": "Configurar la Firma del Correo",
+        "blocks": [
+          {
+            "id": "01eff2e3-1a5d-4682-b352-2d176ac9925b",
+            "type": "textTile",
+            "data": {
+              "text": "## **Tu Firma de Correo: La Tarjeta de Presentación Digital**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d295dce0-0c6b-4b11-970b-eb13046a4f88",
+            "width": "full"
+          },
+          {
+            "id": "0f5eda69-c69c-4915-9b8e-e3fc679a5a59",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Tarjeta de presentación junto al teclado de un portátil",
+                "source": "generated",
+                "imageId": "0f5eda69-c69c-4915-9b8e-e3fc679a5a59:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F24985039-a97c-4a49-b3e8-31b15ea43aee%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "cover"
+            },
+            "rowId": "9c9aaba0-d4ad-43df-8683-1406d5a78375",
+            "width": "full",
+            "height": 506
+          },
+          {
+            "id": "ee2f9e85-ca61-4bf2-bdae-98e7f30064a0",
+            "type": "textTile",
+            "data": {
+              "text": "La firma de correo aparece **automáticamente al final de cada mensaje** que envías. Es tu identificación profesional.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "d3c716fe-757c-41eb-825d-2f6fcc195383",
+            "width": "full"
+          },
+          {
+            "id": "f0f7d751-412e-4930-831f-6f3c8047cb01",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "5fed0f79-8837-4f21-a086-896de93d948a",
+                  "media": null,
+                  "content": "### ¿Qué debe incluir tu firma?\n\n- **Nombre completo**\n- **Cargo o posición**\n- **Departamento o área**\n- **Nombre de la empresa**\n- **Teléfono de contacto**",
+                  "justify": null
+                },
+                {
+                  "id": "2af315d1-82ca-437e-a453-22e8567443d7",
+                  "media": null,
+                  "content": "### ¿Cómo configurarla en Outlook?\n\n1. Ve a **Archivo > Opciones**\n2. Selecciona **Correo**\n3. Haz clic en **Firmas**\n4. Crea una **nueva firma** con el botón Nueva\n5. Escribe tu información y dale formato\n6. Elige si se agrega en correos nuevos, en respuestas o en ambos",
+                  "justify": null
+                },
+                {
+                  "id": "d05fcbd1-cac0-4d27-9b53-3032d042cfb6",
+                  "media": null,
+                  "content": "### Lo que NO debe ir en tu firma\n\nEvita incluir:\n\n- Frases motivadoras o citas filosóficas\n- Imágenes de gran tamaño (pueden bloquearse)\n- Información personal no relevante\n- Demasiados datos que compitan con el contenido del correo",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "df39ab58-a9fa-49e6-b545-aca462b891bb",
+            "width": "full"
+          },
+          {
+            "id": "vhwaddkwf",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p11",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "zvqzscgqb"
+          }
+        ]
+      },
+      {
+        "id": "807f331a-0988-48aa-a44e-c5afee09ef8a",
+        "title": "Enviar a Múltiples Destinatarios",
+        "blocks": [
+          {
+            "id": "0bf49625-725b-489d-a577-e1eba0fdcd15",
+            "type": "textTile",
+            "data": {
+              "text": "## **Enviar un Correo a Múltiples Destinatarios**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "f8f3d593-cf0d-41ac-82d5-e4e8f0aa9643",
+            "width": "full"
+          },
+          {
+            "id": "0a24b5be-84f3-488c-a45f-af0784dd361c",
+            "type": "textTile",
+            "data": {
+              "text": "En muchas situaciones laborales necesitarás enviar el **mismo correo a varias personas**. Outlook te permite hacerlo de diferentes maneras. Conocer cuándo usar cada opción es fundamental para una comunicación efectiva.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "d8f4df35-702c-4fca-8a56-7942cd5a0ee5",
+            "width": "full"
+          },
+          {
+            "id": "925a25fb-e89e-4487-8a8c-fdc84395f800",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "3f51885a-70f9-42b0-bcb3-8974dce78146",
+                  "back": "%%Cuando **todos los destinatarios deben responder o actuar**. Por ejemplo: enviar una circular a todo el equipo esperando confirmación de cada uno. Se separan las direcciones con punto y coma (;).%%",
+                  "front": "**¿Cuándo uso el campo PARA con varios destinatarios?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "86bceeed-6baa-4e39-80e5-be3614bbe87f",
+                  "back": "%%Cuando quieres **informar** a alguien del mensaje, pero no necesitas que responda. Ejemplo: informar a tu jefatura de una solicitud que enviaste al área de sistemas.%%",
+                  "front": "**¿Cuándo uso el campo CC?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "544b153d-07f7-48dc-8ff1-f055f4dcb1e9",
+                  "back": "%%Cuando quieres incluir a alguien en el correo **sin que los demás lo sepan**. Útil para envíos masivos donde los destinatarios no deben ver la lista de otros correos.%%",
+                  "front": "**¿Cuándo uso el campo CCO?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "98742c86-ba19-45a3-bd83-ae20978e1752",
+                  "back": "%%Es una opción al responder que enviará tu respuesta **a todos los que aparecen en PARA y CC** del mensaje original. Úsala solo cuando todos necesitan ver tu respuesta.%%",
+                  "front": "**¿Qué es Responder a todos?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "8513fe07-1dc3-4bf5-86e7-b20d57563db1",
+            "width": "full"
+          },
+          {
+            "id": "qcixqqqjx",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p12",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "unnjefqzp"
+          }
+        ]
+      },
+      {
+        "id": "128be89d-271a-43a9-acc8-ee4ecb8c6817",
+        "title": "Guardar Borradores y Recuperarlos",
+        "blocks": [
+          {
+            "id": "e2c7dbd5-bc82-4e8f-8b95-812276f8f092",
+            "type": "textTile",
+            "data": {
+              "text": "## **Guardar Borradores: Continúa tu Correo Después**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "b6fd57ca-cd39-49de-aced-414c45d7045d",
+            "width": "lg"
+          },
+          {
+            "id": "97655394-f2b5-416e-a42f-09851895d991",
+            "row": [
+              {
+                "id": "aae2cb55-df27-4052-875d-c1b172cbcce0",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Hombre haciendo una pausa en su trabajo frente al portátil",
+                    "source": "generated",
+                    "imageId": "aae2cb55-df27-4052-875d-c1b172cbcce0:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F51dfcff2-236e-417d-9b99-cc74ca5bb9c0%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "676977cb-23ac-49ed-8e81-0919cc6978a1",
+                "type": "textTile",
+                "data": {
+                  "text": "### ¿Para qué sirve guardar un borrador?\n\nSi empiezas a escribir un correo pero **no puedes terminarlo en ese momento**, Outlook guarda automáticamente el texto en la carpeta **Borradores**.\n\n### ¿Cómo recuperar un borrador?\n\n1. En el panel de navegación, haz clic en la carpeta **Borradores**\n2. Busca tu correo incompleto en la lista\n3. Haz doble clic para abrirlo\n4. Continúa escribiendo y luego envíalo\n\n### Guardar manualmente\n\nPresiona **Ctrl + S** mientras estás en la ventana de redacción. El correo se guardará en Borradores sin enviarse.",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 320
+          },
+          {
+            "id": "tniocyybq",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p13",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "tmhuigiiq"
+          }
+        ]
+      },
+      {
+        "id": "a649056d-ada9-44e8-abf2-e64f16f05061",
+        "title": "Errores Comunes al Redactar Correos",
+        "blocks": [
+          {
+            "id": "34076712-fea6-49b0-93e3-a16968e5813f",
+            "type": "textTile",
+            "data": {
+              "text": "## **Errores Comunes al Redactar Correos y Cómo Evitarlos**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "908c89e1-906e-4028-95e6-18a184cbb615",
+            "width": "full"
+          },
+          {
+            "id": "3051daf9-f139-43b1-9c5b-63a7d5f948c4",
+            "type": "textTile",
+            "data": {
+              "text": "Incluso los profesionales con experiencia cometen errores al enviar correos. Conocer los más frecuentes te ayudará a evitarlos y a mantener una comunicación impecable.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "6149b8c0-34f8-4bbe-af71-41df33a17838",
+            "width": "full"
+          },
+          {
+            "id": "wkqvbxlcd",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "88e4a04a-338d-4043-a42f-54560850730a",
+                  "back": "%%**El problema**: Outlook autocompleta con el contacto incorrecto al escribir las primeras letras de un nombre.%%\n\n%%**Cómo evitarlo**: Siempre verifica visualmente la dirección completa del destinatario antes de hacer clic en Enviar.%%",
+                  "front": "**Error 1: Enviar al destinatario equivocado**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "d9148276-2f07-4444-9d73-597eda31cb30",
+                  "back": "%%**El problema**: Mencionar en el correo que se adjunta un archivo, pero olvidar adjuntarlo antes de enviar.%%\n\n%%**Cómo evitarlo**: Adjunta el archivo **antes** de redactar el cuerpo del correo. Outlook también puede alertarte cuando detecta que mencionas la palabra adjunto pero no hay archivos.%%",
+                  "front": "**Error 2: Olvidar adjuntar el archivo**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "f88841ad-4696-40ba-b197-a13ec29e8636",
+                  "back": "%%**El problema**: Enviar correos con asunto en blanco o con frases genéricas como Hola o Importante.%%\n\n%%**Cómo evitarlo**: Escribe siempre un asunto específico que describa el contenido y la acción esperada.%%",
+                  "front": "**Error 3: Asunto vacío o poco claro**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "36c4a766-5b73-43d6-99f2-f410c2199e80",
+                  "back": "%%**El problema**: Usar Responder a todos cuando solo el remitente necesita tu respuesta, llenando las bandejas de otras personas.%%\n\n%%**Cómo evitarlo**: Pregúntate: ¿Todos en esta conversación necesitan leer mi respuesta? Si la respuesta es no, usa solo Responder.%%",
+                  "front": "%%**Error 4: Responder a todos innecesariamente**%%",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "cd00510a-9008-4946-9c05-5bb3ef845374",
+                  "back": "%%**El problema**: Escribir correos muy informales, con abreviaturas o sin saludos.%%\n\n%%**Cómo evitarlo**: Recuerda que el correo es un documento formal y permanente. Léelo en voz alta antes de enviarlo y verifica que el tono sea respetuoso.%%",
+                  "front": "**Error 5: Tono inadecuado**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                }
+              ]
+            },
+            "rowId": "lienuthwp",
+            "width": "full"
+          },
+          {
+            "id": "ucxkpzfpb",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p14",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "pleztauqm"
+          }
+        ]
+      },
+      {
+        "id": "90893822-e836-4174-8499-055909667c9a",
+        "title": "Tipos de Correos en el Entorno Laboral",
+        "blocks": [
+          {
+            "id": "14310efb-ce14-4854-b429-52e44320c8ad",
+            "type": "textTile",
+            "data": {
+              "text": "## **Tipos de Correos que Redactarás en tu Trabajo**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "8663b75d-be4b-416b-8e5a-20d6b75056fa",
+            "width": "full"
+          },
+          {
+            "id": "23c92d3d-886c-4d48-a124-5e4e55b4d020",
+            "row": [
+              {
+                "id": "298f54e8-42e2-4eb3-a1a0-98d33341deb0",
+                "type": "textTile",
+                "data": {
+                  "text": "En el entorno laboral, los correos tienen diferentes propósitos. Reconocer el tipo de correo que necesitas redactar te ayudará a elegir el tono, la estructura y la información adecuada.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#000000",
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "be647937-c7a8-4fde-839c-08ff5e4c89ad",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Mujer ordenando documentos y escribiendo un correo en la oficina",
+                    "source": "generated",
+                    "imageId": "be647937-c7a8-4fde-839c-08ff5e4c89ad:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ffd18a41e-0146-4ad3-bea1-ab5df18015b2%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "full",
+            "height": 253
+          },
+          {
+            "id": "735c379d-cf14-44a3-97d5-2fc5e151bed9",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "bea98c04-0a3f-472c-9332-84f2a4299d5e",
+                  "label": "Solicitudes",
+                  "media": null,
+                  "content": "### Correos de Solicitud\n\nSe usan para **pedir algo**: aprobación, información, materiales, permisos, etc.\n\n**Claves:**\n\n- Explica claramente **qué necesitas** y **para qué**\n- Incluye la **fecha límite** si aplica\n- Sé respetuoso y agradece de antemano\n\n*Ejemplo de asunto:* Solicitud de permiso de ausencia — 20 de mayo de 2025"
+                },
+                {
+                  "id": "45b1e766-f894-449f-95a3-4e9b0ad4f3a4",
+                  "label": "Informes",
+                  "media": null,
+                  "content": "### Correos de Informe o Reporte\n\nSe usan para **comunicar resultados**, avances o situaciones.\n\n**Claves:**\n\n- Presenta la información de forma **organizada y concisa**\n- Usa listas o tablas cuando haya múltiples datos\n- Adjunta documentos de soporte si es necesario\n\n*Ejemplo de asunto:* Reporte semanal de actividades — Área de Logística — Semana 20"
+                },
+                {
+                  "id": "57630e34-92ca-4bcd-8cf2-a53ac18ef9bb",
+                  "label": "Comunicaciones Internas",
+                  "media": null,
+                  "content": "### Correos de Comunicación Interna\n\nSe usan para **compartir información** dentro del equipo de trabajo o entre equipos.\n\n**Claves:**\n\n- Puedes usar un tono ligeramente más directo\n- Verifica que la lista de destinatarios esté completa\n\n*Ejemplo de asunto:* Recordatorio: Reunión mensual de equipo — Viernes 23 de mayo, 9:00 am"
+                },
+                {
+                  "id": "4cedcebe-a0d9-401e-81ac-d80bb3ed7b31",
+                  "label": "Seguimientos",
+                  "media": null,
+                  "content": "### Correos de Seguimiento\n\nSe usan para **recordar a alguien** sobre una solicitud pendiente.\n\n**Claves:**\n\n- Referencia el correo anterior: *Me permito hacer seguimiento a mi solicitud del [fecha]...*\n- Sé amable y sin presionar\n\n*Ejemplo de asunto:* Seguimiento: Solicitud de cotización — Proveedor ABC"
+                }
+              ]
+            },
+            "rowId": "2e0b2692-f1d2-4a5f-9739-e69bd7fb3163",
+            "width": "full"
+          },
+          {
+            "id": "pxxqjevgh",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p15",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "jqqwcrqim"
+          }
+        ]
+      },
+      {
+        "id": "1094c9c4-d29d-48fc-9ac2-54847ca56542",
+        "title": "Repaso: Redactando un Correo",
+        "blocks": [
+          {
+            "id": "c5d84407-dcfc-49eb-b62b-c063df855a52",
+            "type": "textTile",
+            "data": {
+              "text": "## **Repaso: Puntos Clave para Redactar Correos**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "9c63c3ed-825e-4252-8ef9-d61f503be35c",
+            "width": "full"
+          },
+          {
+            "id": "f46d5e18-668c-4717-a661-f74f302c86e0",
+            "type": "textTile",
+            "data": {
+              "text": "Repasa los conceptos más importantes de este tema antes de pasar a la evaluación. Haz clic en cada tarjeta para ver la explicación.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "3efe73dc-80ba-47bf-9fca-a9c7e5ab68cc",
+            "width": "full"
+          },
+          {
+            "id": "ppqugzfjb",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "4379f551-3ccb-4dde-8dee-bfd13837ee75",
+                  "image": null,
+                  "header": "**¿Cuáles son las 4 partes de un correo profesional?**",
+                  "content": "1. **Saludo** — Presentación cortés al destinatario\n2. **Contexto** — Por qué escribes\n3. **Desarrollo** — El mensaje principal\n4. **Cierre** — Despedida y firma profesional",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "3fc927f3-c801-4381-b231-071a2fb6804c",
+                  "image": null,
+                  "header": "**¿Cómo abres la ventana de nuevo correo en Outlook?**",
+                  "content": "Haz clic en el botón **Nuevo correo electrónico** en la barra de herramientas, o usa el atajo de teclado **Ctrl + N** desde la bandeja de entrada.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "68cf63fd-6878-4d19-b957-a56b36226ba9",
+                  "image": null,
+                  "header": "**¿Dónde se guardan los correos sin terminar?**",
+                  "content": "En la carpeta **Borradores**. Outlook guarda automáticamente tu progreso. También puedes guardar manualmente presionando **Ctrl + S**.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "4d9f961e-9c52-410f-b8b9-aea509b6eab7",
+                  "image": null,
+                  "header": "**¿Qué incluye una firma de correo profesional?**",
+                  "content": "**Nombre completo, cargo, departamento, empresa y teléfono de contacto**. Se configura en Archivo > Opciones > Correo > Firmas.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "38b48777-c82d-473a-939d-105b5320b99d",
+                  "image": null,
+                  "header": "**¿Cuándo debes usar Responder a todos?**",
+                  "content": "Solo cuando **todos los destinatarios del correo original necesitan ver tu respuesta**. Si solo el remitente necesita tu respuesta, usa Responder simple.",
+                  "imageAlign": "start"
+                }
+              ]
+            },
+            "rowId": "e8d84318-0586-4055-9a19-c2566b138b2b",
+            "width": "full"
+          },
+          {
+            "id": "xikleqnxl",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p16",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "nlzzinssg"
+          }
+        ]
+      },
+      {
+        "id": "mpepwnrfz",
+        "blocks": [
+          {
+            "id": "mdgsaidya",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "nysbuglzm",
+            "width": "lg"
+          },
+          {
+            "id": "vsrjkyzbk",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre la **redacción de correos profesionales en Outlook**: el uso de los **campos PARA, CC y CCO**, cómo escribir un buen **asunto**, estructurar el **cuerpo del mensaje**, **adjuntar archivos**, configurar tu **firma** y evitar los **errores más comunes** al enviar correos.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "cqngbulgs"
+          },
+          {
+            "id": "bwiqmzmal",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona concentrada frente a la pantalla en una oficina luminosa",
+                "source": "generated",
+                "imageId": "bwiqmzmal:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "orpxlrwym",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "cseeuzvun",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas de selección múltiple, ordenamiento y relación de conceptos. Cada pregunta está basada en situaciones prácticas de redacción de correos en el entorno laboral.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "irhtqcjst"
+          },
+          {
+            "id": "gicqjburu",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "hstxhfeij"
+          }
+        ]
+      },
+      {
+        "id": "hejabmbsy",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "lsqrsyqgy",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "idnlhiyuw",
+            "width": "lg"
+          },
+          {
+            "id": "xqmdczzyf",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "op1",
+                  "text": "CC (con copia visible)",
+                  "correct": false,
+                  "feedback": "CC envía una copia visible: la gerencia aparecería en la lista y tu jefatura y las demás personas lo verían."
+                },
+                {
+                  "id": "op2",
+                  "text": "CCO (con copia oculta)",
+                  "correct": true,
+                  "feedback": "Correcto. CCO (con copia oculta) envía una copia a la gerencia sin que tu jefatura ni las demás personas destinatarias la vean en la lista."
+                },
+                {
+                  "id": "op3",
+                  "text": "PARA (destinatario principal)",
+                  "correct": false,
+                  "feedback": "El campo PARA es para la persona destinataria principal y es visible para todas. No permite ocultar a nadie."
+                },
+                {
+                  "id": "op4",
+                  "text": "Asunto (título del correo)",
+                  "correct": false,
+                  "feedback": "El Asunto es el título del correo. No es un campo para agregar destinatarios."
+                }
+              ],
+              "feedback": "Recuerda: CCO envía una copia al destinatario sin que los demás puedan verlo en la lista de destinatarios.",
+              "question": "### Necesitas enviar el informe mensual a tu jefatura directa, pero también quieres que la gerencia lo reciba sin que aparezca a la vista de las demás personas destinatarias. ¿Qué campo usarías para incluir a la gerencia?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Muy bien! CCO (Con Copia Oculta) es exactamente el campo correcto cuando quieres incluir a alguien de forma discreta."
+            },
+            "rowId": "bydizjigz"
+          }
+        ]
+      },
+      {
+        "id": "tgwdzjlvi",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "bgfaphhpq",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "fqeitlqqf"
+          },
+          {
+            "id": "mvcnzzqip",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Destinatario principal del correo. Todos pueden ver quién está en este campo.",
+                  "choice": "PARA"
+                },
+                {
+                  "id": "m2",
+                  "match": "Copia del correo enviada a alguien que debe estar informado. Es visible para todos los destinatarios.",
+                  "choice": "CC"
+                },
+                {
+                  "id": "m3",
+                  "match": "Copia oculta del correo. El destinatario no aparece en la lista visible para los demás.",
+                  "choice": "CCO"
+                },
+                {
+                  "id": "m4",
+                  "match": "Título del correo. Resume en pocas palabras el contenido o la acción esperada.",
+                  "choice": "Asunto"
+                },
+                {
+                  "id": "m5",
+                  "match": "Información profesional que aparece automáticamente al final de cada correo enviado.",
+                  "choice": "Firma"
+                }
+              ],
+              "title": "### Relaciona cada campo o elemento del correo con su definición correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "drbppqyrf"
+          }
+        ]
+      },
+      {
+        "id": "bqfenvaqb",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "ziipywrdf",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "mwdkilkem"
+          },
+          {
+            "id": "xkulclmuy",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Saludo al destinatario"
+                },
+                {
+                  "id": "r2",
+                  "text": "Contexto o introducción del mensaje"
+                },
+                {
+                  "id": "r3",
+                  "text": "Desarrollo del mensaje"
+                },
+                {
+                  "id": "r4",
+                  "text": "Cierre y despedida"
+                }
+              ],
+              "graded": true,
+              "feedback": "El orden correcto es: Saludo → Contexto → Desarrollo → Cierre y despedida. Esta estructura hace que tu mensaje sea claro y profesional.",
+              "question": "### Ordena las cuatro partes del cuerpo de un correo profesional, desde la primera hasta la última.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Excelente! Un correo profesional siempre comienza con un saludo, luego el contexto, el desarrollo del mensaje y finalmente el cierre con despedida."
+            },
+            "rowId": "pfueancqo"
+          }
+        ]
+      },
+      {
+        "id": "gpzovzuds",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "pxihchbsu",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "zidyressa"
+          },
+          {
+            "id": "gyjikdpre",
+            "type": "textTile",
+            "data": {
+              "text": "Lee cada acción y arrástrala a la columna que corresponde: **Buenas prácticas** o **Errores comunes**.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#000000",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "jqfuyktpo"
+          },
+          {
+            "id": "etbxsezuw",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "i1",
+                      "content": "Verificar el destinatario antes de hacer clic en Enviar"
+                    },
+                    {
+                      "id": "i2",
+                      "content": "Adjuntar el archivo antes de redactar el cuerpo del mensaje"
+                    },
+                    {
+                      "id": "i3",
+                      "content": "Escribir un asunto específico que describa el contenido del correo"
+                    }
+                  ],
+                  "content": "Buenas prácticas al redactar correos"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "i4",
+                      "content": "Dejar el campo Asunto en blanco"
+                    },
+                    {
+                      "id": "i5",
+                      "content": "Usar Responder a todos cuando solo el remitente necesita tu respuesta"
+                    },
+                    {
+                      "id": "i6",
+                      "content": "Mencionar un archivo adjunto en el correo pero olvidar adjuntarlo"
+                    }
+                  ],
+                  "content": "Errores comunes a evitar"
+                }
+              ]
+            },
+            "rowId": "fjtspqsjl"
+          }
+        ]
+      },
+      {
+        "id": "eoypajcdo",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "rgdvmwdtf",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "byogfwvlc"
+          },
+          {
+            "id": "tupvpalix",
+            "type": "shortAnswerTile",
+            "data": {
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "pijhdtbcp",
+                  "grade": "correct",
+                  "answer": "CC es para enviar una copia a alguien que debe estar informado y todos pueden ver quién está en copia. CCO es para enviar una copia oculta, los demás destinatarios no saben que esa persona la recibió. Usaría CC para informar a mi jefatura y CCO para envíos masivos donde los destinatarios no deben verse entre sí.",
+                  "feedback": "Excelente respuesta. Identificaste correctamente la diferencia y diste ejemplos prácticos de uso."
+                },
+                {
+                  "id": "umqnxpwvy",
+                  "grade": "partial",
+                  "answer": "CC es para copiar a alguien y CCO es para copia oculta.",
+                  "feedback": "Correcto en lo esencial, pero intenta agregar cuándo se usa cada campo en situaciones reales."
+                },
+                {
+                  "id": "ccmerbdet",
+                  "grade": "incorrect",
+                  "answer": "CC es para responder y CCO es para reenviar el correo.",
+                  "feedback": "No es correcto. Ambos campos son para agregar destinatarios, no para responder o reenviar. Revisa la sección sobre los campos del correo."
+                }
+              ],
+              "question": "### Explica con tus propias palabras cuál es la diferencia entre el campo CC y el campo CCO al enviar un correo en Outlook. ¿Cuándo usarías cada uno?",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "El aprendiz debe explicar que CC envía una copia visible para todos los destinatarios, mientras que CCO (Con Copia Oculta) envía una copia sin que los demás puedan verla. Idealmente también menciona cuándo usar cada uno."
+            },
+            "rowId": "bbtjaazgl"
+          }
+        ]
+      },
+      {
+        "id": "crudojtxh",
+        "blocks": [
+          {
+            "id": "dapynhfgi",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con confeti de celebración",
+                "source": "generated",
+                "imageId": "dapynhfgi:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "qjwpoyzzn",
+            "height": 506
+          },
+          {
+            "id": "ydeqvxuuv",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora sabes cómo redactar correos profesionales en Outlook: desde usar correctamente los campos PARA, CC y CCO, escribir un buen asunto y estructurar el mensaje, hasta adjuntar archivos, configurar tu firma y evitar errores comunes.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "uekejxhin"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": true,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES-419",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

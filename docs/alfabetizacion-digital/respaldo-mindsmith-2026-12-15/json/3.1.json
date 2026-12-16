@@ -1,0 +1,1773 @@
+{
+  "lessonId": "cmp61iztx000304jrn4ztmytg",
+  "title": "3.1 Internet, navegadores y navegación segura",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp61iztx000304jrn4ztmytg",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "c85f208c-a9fa-42cc-aaae-5b72614a658d",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:35:15.923Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo. En la pantalla 9, la tarjeta de contraseñas ahora dice «al menos **12 caracteres**», igual que la pantalla 11. Revisé toda la lección y esas son las únicas dos menciones del mínimo, así que quedó todo unificado. No se cambió nada más ni se tocó la estructura de la lección."
+    ]
+  },
+  "lesson": {
+    "id": "cmp61iztx000304jrn4ztmytg",
+    "title": "3.1 Internet, navegadores y navegación segura",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "7a1eb54f-71b4-4e18-88e2-c5d7cee1e57c",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "b3cc2903-bcd8-4e45-a33c-af8ebfedac01",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#fbf2f2\">Curso Alfabetización digital </span>**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "19e4bac1-b45d-4629-805f-a6bd95613739",
+            "width": "lg"
+          },
+          {
+            "id": "ec2b8a33-8d3a-46ef-bbfd-08a9b253f989",
+            "row": [
+              {
+                "id": "feb58925-85ef-47bb-89d3-2c8f3904f23c",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Módulo 3: Internet básico e introducción a la IA**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "8f2da0e9-f2ee-4674-b7d8-a7f46fc1e6f4",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Ilustración sobre Internet y la inteligencia artificial",
+                    "source": "generated",
+                    "imageId": "8f2da0e9-f2ee-4674-b7d8-a7f46fc1e6f4:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc110badd-9c94-4e71-935a-b3b5e26aa7ed%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 506
+          },
+          {
+            "id": "3bb11ca5-b625-459b-bb5c-8327d9079587",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "eb484e82-c759-4a19-91fc-bf43e71e419d",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "008a457e-2fe4-4f98-af04-15c6b4255cd5",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "6931f522-fff1-48da-88c8-ac5d33f807bc",
+            "type": "textTile",
+            "data": {
+              "text": "# Introducción a la lección",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.65)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Un entorno de oficina moderno y profesional con una persona utilizando un ordenador portátil. En el fondo, de forma sutil, se aprecian iconos digitales y líneas de conexión que simbolizan el acceso a internet y a las herramientas digitales.",
+                "source": "generated",
+                "imageId": "6931f522-fff1-48da-88c8-ac5d33f807bc:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F45e337b5-b98b-43b0-b466-8bd19a0ddbf3%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "4e0d0871-8122-41ef-b640-f558f689a54b",
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "94c3b09c-3635-48eb-b92f-74f2c1362d8b",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección darás tus primeros pasos en el mundo digital, conociendo las herramientas y conceptos esenciales para conectarte y navegar por Internet de manera eficiente y segura en tu entorno laboral.\n\nEstos son los temas que exploraremos juntos:\n\n- **Tipos de conexión:** Aprenderás a distinguir entre la conexión por cable (Red) y la inalámbrica (Wi-Fi), y cuándo conviene usar cada una.\n- **¿Qué es Internet?:** Comprenderás qué es esta gran red global, cómo funciona y para qué nos sirve en el día a día.\n- **¿Qué es un navegador web?:** Identificarás las partes de un navegador, cómo usarlo correctamente y cómo navegar de forma segura.\n- **Buscadores:** Aprenderás a encontrar información confiable en línea usando herramientas como Google o Bing de manera efectiva.\n- **Contraseñas seguras y verificación en dos pasos:** cómo proteger tus cuentas.\n\n¡Todo lo que necesitas saber está a un clic de distancia! Recorre cada sección con calma, explora los ejemplos y no tengas miedo de practicar. Al finalizar esta lección, contarás con las bases digitales que marcarán una diferencia real en tu trabajo diario.",
+              "align": "start",
+              "justify": "left",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e670af82-141f-434b-98c1-0d1bdc321816",
+            "width": "lg"
+          },
+          {
+            "id": "d0542c35-5aa8-4b03-822f-b87df2d769f7",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "d0542c35-5aa8-4b03-822f-b87df2d769f7",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ec932e26-b22b-42ef-86d6-3b4b26ccf4df",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "1d461a48-51a0-4036-91c9-4bcf2c173e61",
+        "blocks": [
+          {
+            "id": "dea277af-0983-4841-9472-52c00f2850b1",
+            "type": "textTile",
+            "data": {
+              "text": "## **Tipos de conexión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "6299da73-b14f-4b19-9759-fe02a17adb2b"
+          },
+          {
+            "id": "9e38a205-c30d-45ce-aec1-f1b0c45c67fb",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">Para entender cómo nos conectamos al mundo digital, es útil imaginar que la conexión es el **\"camino\" o \"puente\"** que permite que tu dispositivo (computador, celular o tablet) llegue a una gran ciudad llamada **Internet.**</span>\n\n<span color=\"#000000\">Existen dos formas principales de construir ese puente: a través de cables (**Red cableada**) o de forma inalámbrica (**WiFi**). A continuación explicamos te explicamos cada uno:</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "0a62a096-37e0-4a78-8d4d-18ffde6a48cb"
+          },
+          {
+            "id": "a2fd7dcb-e021-4306-993f-4ee1f7f0a5f9",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "c641893f-93ea-4c2b-a708-a50f0ff4a30e"
+          },
+          {
+            "id": "28d1d9f8-c407-422a-a511-6da00a6463d8",
+            "type": "textTile",
+            "data": {
+              "text": "### Conexiones por Cable (Ethernet)",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "4b93b04f-4a92-4493-a296-35b4d6ac7bd2",
+            "width": "lg"
+          },
+          {
+            "id": "960889d0-75a6-497b-a30c-14288f0325ab",
+            "row": [
+              {
+                "id": "6cc28499-2976-417c-b609-ad97e365b764",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#000000\">Es la conexión que utiliza **cables físicos** (como los de cobre o fibra óptica) para unir tu equipo directamente a un router o módem.</span>\n\n<span color=\"#030303\">**¿Cómo funciona?**: La información viaja de forma segura y directa por dentro del cable, sin interrupciones externas</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "abf36b0a-75da-4789-b4a1-58c569e9c8ad",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Mano conectando un cable Ethernet azul a un computador portátil",
+                    "source": "generated",
+                    "imageId": "abf36b0a-75da-4789-b4a1-58c569e9c8ad:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F69eaa115-71e5-4327-8ad5-3a494786e1fc%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 211
+          },
+          {
+            "id": "632f3749-7cd3-4037-b11e-4f9000222a1d",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "0534707d-af2a-4a88-8111-2160b1a4b2e8"
+          },
+          {
+            "id": "c42e54e0-558b-4bd2-b5ae-7153b60aa56c",
+            "type": "textTile",
+            "data": {
+              "text": "### Ventajas Clave:",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "e7ea5c5d-24a2-4d4e-bf85-a2c77c633542"
+          },
+          {
+            "id": "0ccc47ac-37f8-4b81-8288-0dbee9324145",
+            "type": "accordionTile",
+            "data": {
+              "align": "center",
+              "items": [
+                {
+                  "id": "c0a2277d-73ad-492a-9386-157069cd8db1",
+                  "image": null,
+                  "media": null,
+                  "header": "Estabilidad y Velocidad",
+                  "content": "<span color=\"#000000\">Es muy rápida y constante porque no le afectan los obstáculos como paredes o interferencias de otros aparatos</span>",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "66f76e31-4110-4ded-8de0-46bed5d90d99",
+                  "image": null,
+                  "media": null,
+                  "header": "Seguridad",
+                  "content": "<span color=\"#000000\">Es más difícil que alguien \"intercepte\" tu información, ya que necesitaría conectarse físicamente al cable</span>",
+                  "imageAlign": "start"
+                }
+              ]
+            },
+            "rowId": "22e78b6b-8e56-482f-9e3b-772035077c4f"
+          },
+          {
+            "id": "a1e9487c-4835-410b-a43a-3e2e8f5fc013",
+            "type": "textTile",
+            "data": {
+              "text": "### Desventajas a Considerar\n\nLa principal desventaja es la falta de movilidad. Con una conexión por cable, tu dispositivo queda físicamente atado a un punto de conexión, lo que limita la flexibilidad para moverte por la oficina mientras trabajas.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "a411d694-8802-4150-a282-6688d235b2df"
+          }
+        ]
+      },
+      {
+        "id": "b083c6cf-df53-4c8a-ad74-aa943a474dd2",
+        "blocks": [
+          {
+            "id": "5a8cf05d-7f3a-4a73-b132-7ef7fbb17302",
+            "type": "textTile",
+            "data": {
+              "text": "## **Tipos de conexión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "db6f8a8a-89e3-44db-b7fe-0aa604c47a72",
+            "width": "lg"
+          },
+          {
+            "id": "1f767922-43b6-4f15-a697-e798c9ce9618",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "338006a2-ea96-492b-a72c-d8248a9ce778"
+          },
+          {
+            "id": "ab65c647-39b7-43c7-a812-2de9c2539892",
+            "type": "textTile",
+            "data": {
+              "text": "## **Conexiones Inalámbricas  (Wi-Fi)**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d699b559-911e-4fac-a0c4-881a2f58e124",
+            "width": "lg"
+          },
+          {
+            "id": "bfba9bfc-8d6c-4829-9d21-deb825c26c35",
+            "row": [
+              {
+                "id": "bdc327fa-7dbe-46e7-82da-dc22a33daaae",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#000000\">El WiFi es una tecnología que permite que tus equipos se conecten entre sí y a Internet **sin usar cables**, enviando la información a través del aire mediante ondas.</span>\n\n\n\n<span color=\"#020202\">**¿Cómo funciona?**: El router emite una señal invisible que tus dispositivos captan siempre que estén dentro de su alcance</span>",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "9714605d-f770-4bb2-a747-997eb06c1894",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona trabajando con su portátil en un sofá de un área común de oficina",
+                    "source": "generated",
+                    "imageId": "9714605d-f770-4bb2-a747-997eb06c1894:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fd85f5756-6f19-4067-900d-142b73086af4%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 211
+          },
+          {
+            "id": "d9df1a3f-9fd2-4707-a54c-fda1a337060f",
+            "type": "textTile",
+            "data": {
+              "text": "### Ventajas del Wi-fi",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "6658eb60-743a-4718-89df-71d34bd78838"
+          },
+          {
+            "id": "ea8b20be-5210-4a33-9a01-a23c67cb437d",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "f58708e5-5ad5-4a6c-8c37-80091e533640",
+                  "back": "<span color=\"#010101\">Puedes navegar desde el sofá, el jardín o cualquier habitación sin cables estorbando</span>",
+                  "front": "**Libertad de movimiento**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "9f0f22c8-3dd2-4728-a018-340e320d5c87",
+                  "back": "<span color=\"#000000\">Permite conectar fácilmente muchos aparatos a la vez, como teléfonos, relojes inteligentes y hasta ampolletas</span>",
+                  "front": "**Múltiples dispositivos**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "e0741a7c-f68f-492b-9676-e96a51df749e",
+                  "back": "<span color=\"#020202\">No necesitas romper paredes ni pasar cables por toda la casa; solo necesitas encender el router</span>",
+                  "front": "**Fácil instalación**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "d63326c6-e483-449e-b0cc-5ea09d280b90",
+            "width": "lg"
+          },
+          {
+            "id": "5f17ddbb-ef81-41e5-a70b-8c4ab7f84229",
+            "type": "textTile",
+            "data": {
+              "text": "**Desventajas:** <span color=\"#000000\">La señal puede perder fuerza si te alejas mucho del router o si hay muchas paredes de por medio</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "7f4032b7-f48e-42ee-b2c2-9bd612db021c",
+            "height": 84
+          }
+        ]
+      },
+      {
+        "id": "1e53d6e7-b6eb-4415-9acc-0753223a34ee",
+        "blocks": [
+          {
+            "id": "ce15dfd4-2cec-45ca-9497-95b6674ee6c1",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#f0eded\">Resumen Comparativo</span>**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "e3a32130-d886-4805-8a0a-c6f2b18ebb69"
+          },
+          {
+            "id": "baa5e4b4-50b4-421c-a618-52c23265ca3c",
+            "type": "tableTile",
+            "data": {
+              "content": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": []
+                  }
+                ]
+              },
+              "table": "| **<span color=\"#090909\">Característica</span>** | **<span color=\"#000000\">Red Cableada 🔌</span>** | **<span color=\"#000000\">WiFi 📶</span>** |\n| --- | --- | --- |\n| **Movilidad** | <span color=\"#000000\">Limitada (debes estar cerca del cable).</span> | <span color=\"#000000\">Total (dentro del área de señal)</span> |\n| **Velocidad** | <span color=\"#000000\">Muy alta y constante</span> | <span color=\"#000000\">Puede variar según la distancia</span> |\n| **Seguridad** | <span color=\"#000000\">Mayor (requiere acceso físico)</span> | <span color=\"#000000\">Menor (la señal viaja por el aire)</span> |\n| **Uso ideal** | <span color=\"#000000\">Jugar en línea o trabajar con archivos pesados</span> | <span color=\"#000000\">Revisar redes sociales o navegar desde el celular</span> |",
+              "hasHeaderRow": true,
+              "hasHeaderColumn": false
+            },
+            "rowId": "036006fb-085d-4fa9-a5f6-7f387fa6723e"
+          },
+          {
+            "id": "b04b751c-19aa-4d97-a317-4c31590849e7",
+            "type": "noteTile",
+            "data": {
+              "content": "### Foco en la Seguridad\n\nLas redes Wi-Fi, especialmente las públicas, pueden ser menos seguras que las conexiones por cable. Para proteger la información de la empresa, es **crucial** utilizar siempre la red corporativa segura, que debe estar protegida con contraseñas fuertes y cifrado avanzado. Evita conectarte a redes Wi-Fi abiertas o desconocidas con dispositivos de trabajo."
+            },
+            "rowId": "0dce2737-38a2-4994-93ec-08ae4c9394e5"
+          }
+        ]
+      },
+      {
+        "id": "09b7e5e9-307a-407e-bbc3-fd9595c2b92c",
+        "blocks": [
+          {
+            "id": "6ee28ce4-2ad9-4f9c-8cf0-dbe2a1757331",
+            "row": [
+              {
+                "id": "b806f9f3-9178-4755-bf4b-ec79bd6c2db0",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Ejemplo: Eligiendo la Conexión Adecuada**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-1"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "0a83238a-2d0b-4bbe-ae54-cad538892fe7",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Un entorno de oficina moderno y colaborativo, con personas trabajando en computadoras de escritorio y laptops, mostrando un balance entre conexiones fijas y móviles.",
+                    "source": "generated",
+                    "imageId": "0a83238a-2d0b-4bbe-ae54-cad538892fe7:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc20a1b5a-543c-4a23-a41c-fdb53bdce079%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 506
+          },
+          {
+            "id": "016a1fd9-0f18-485b-a64d-bb800f4119be",
+            "type": "textTile",
+            "data": {
+              "text": "### El Desafío de Conectividad en Innovatech\n\nEn Innovatech, una empresa tecnológica en crecimiento, la productividad depende de una conexión a Internet impecable. Sin embargo, no todas las personas del equipo tienen las mismas necesidades. La gerencia ha notado que la elección entre una conexión por cable y Wi-Fi puede impactar directamente en la eficiencia de las tareas diarias. Acompañemos a Innovatech a analizar cómo optimizar su infraestructura de red.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "4eed345f-3824-4dfc-94f0-0fa47f462268"
+          },
+          {
+            "id": "e8abb5aa-6a00-4962-ad9f-1b44c60623c8",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "48c2e325-729d-41be-87f3-3b9f7a9be1b3",
+                  "label": "Puestos Fijos",
+                  "media": {
+                    "data": {
+                      "alt": "Una persona en un escritorio con varios monitores y un cable Ethernet visible",
+                      "source": "generated",
+                      "imageId": "e8abb5aa-6a00-4962-ad9f-1b44c60623c8:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Faf7491b5-af9f-4d7a-b9f3-a5e5421e48c2%2Fgenerated-image.jpg",
+                      "aspectRatio": 1
+                    },
+                    "type": "image",
+                    "imageAlignment": "center"
+                  },
+                  "content": "#### Conexión por Cable para Máxima Potencia\n\nPara roles que no requieren movilidad, como quienes desarrollan software o analizan datos, una conexión por cable es la opción superior. Ofrece la máxima velocidad y estabilidad, eliminando las fluctuaciones de señal del Wi-Fi. Esto es crucial para transferir archivos de gran tamaño, realizar compilaciones de código o mantener videoconferencias de alta definición sin interrupciones.\n\n**Ejemplo:** Una persona del área de finanzas que procesa grandes volúmenes de datos en tiempo real no puede permitirse una caída de conexión. El cable Ethernet le garantiza la fiabilidad necesaria."
+                },
+                {
+                  "id": "99e791aa-92cc-4aaa-a10b-21ca7e580785",
+                  "label": "Equipos Móviles",
+                  "media": {
+                    "data": {
+                      "alt": "Un grupo de personas en una sala de reuniones moderna colaborando con sus portátiles mediante Wi-Fi.",
+                      "source": "generated",
+                      "imageId": "e8abb5aa-6a00-4962-ad9f-1b44c60623c8:data.items.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ffdb567d5-074f-4ca1-8a01-3cd673139d67%2Fgenerated-image.jpg",
+                      "aspectRatio": 1
+                    },
+                    "type": "image",
+                    "imageAlignment": "center"
+                  },
+                  "content": "#### Wi-Fi para la Productividad en Movimiento\n\nLas jefaturas, el equipo de ventas y el área de consultoría están constantemente en movimiento, desplazándose entre reuniones y áreas comunes. Para ellos, el Wi-Fi no es solo una conveniencia, es una necesidad. Les permite acceder a documentos en la nube, responder correos electrónicos y colaborar desde cualquier lugar de la oficina con sus laptops, tabletas y smartphones.\n\n**Ejemplo:** La jefatura de proyectos necesita poder llevar su laptop a una sala de reuniones para presentar un avance y luego volver a su escritorio sin perder la conexión."
+                },
+                {
+                  "id": "c3fdc5f8-cdb9-473c-b1ff-9aa10a566de2",
+                  "label": "Evaluación de Necesidades",
+                  "media": {
+                    "data": {
+                      "alt": "Una infografía sencilla que compara un escritorio de diseñador con muchos archivos grandes y una persona caminando con una tableta.",
+                      "source": "generated",
+                      "imageId": "e8abb5aa-6a00-4962-ad9f-1b44c60623c8:data.items.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fb2aac249-af81-4261-8201-6e858671b1f9%2Fgenerated-image.jpg",
+                      "aspectRatio": 1
+                    },
+                    "type": "image",
+                    "imageAlignment": "center"
+                  },
+                  "content": "#### ¿Cable o Wi-Fi? Depende de la Tarea\n\nLa elección ideal surge de un análisis del rol específico.\n\n- **Diseñador Gráfico:** Pasa la mayor parte del día en su escritorio transfiriendo archivos de diseño de varios gigabytes. Una conexión por **cable** es indispensable para minimizar los tiempos de espera.\n- **Jefatura de Ventas:** Se mueve constantemente por la oficina y necesita acceso inmediato a su CRM desde su tableta. Una red **Wi-Fi** robusta es su principal aliada.\n\nEvaluar las tareas diarias es el primer paso para una asignación de recursos inteligente."
+                }
+              ]
+            },
+            "rowId": "3ad24912-2b26-4be7-894d-5157876c4699"
+          },
+          {
+            "id": "acbcf406-06b3-41d0-b9b3-47f7624a51f1",
+            "type": "noteTile",
+            "data": {
+              "content": "#### Punto Clave\n\nLa pregunta no es si el cable es mejor que el Wi-Fi, sino **qué conexión se adapta mejor a cada necesidad laboral**. Optimizar la conectividad en la oficina significa adecuar la tecnología a las tareas específicas de cada rol para maximizar la eficiencia y la productividad general."
+            },
+            "rowId": "69750ac7-078b-4670-98aa-f6cdfa2b8db7"
+          }
+        ]
+      },
+      {
+        "id": "b6ba2112-975e-4cd8-a011-937e1aa7b2e5",
+        "blocks": [
+          {
+            "id": "2b69cb1f-8917-4100-83ea-e88b89e985e6",
+            "type": "textTile",
+            "data": {
+              "text": "## **Internet y Navegadores Web**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "596b3824-26d2-4e40-b004-0a5febd2f794",
+            "width": "lg"
+          },
+          {
+            "id": "de7418ab-bf0b-4e79-9c0d-e9a42e641d65",
+            "row": [
+              {
+                "id": "fbea9f43-51e0-4a52-8a9a-9cee3b2a9021",
+                "type": "textTile",
+                "data": {
+                  "text": "**Internet**<span color=\"rgb(48, 48, 48)\"> es una </span>**red mundial de computadores y dispositivos interconectados**<span color=\"rgb(48, 48, 48)\"> entre sí a nivel global. Imagínalo como un gran puente o una telaraña invisible que permite que la información viaje de un lugar a otro de forma casi instantánea. Su función principal es permitir la </span>**transmisión constante de datos**<span color=\"rgb(48, 48, 48)\">, lo que nos ayuda a conectar con personas e instituciones sin importar las barreras de tiempo o distancia.</span>",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "1f5aa272-6952-48fd-acc0-76c182bbd08b",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Globo terráqueo digital con líneas de luz que conectan los continentes",
+                    "source": "generated",
+                    "imageId": "1f5aa272-6952-48fd-acc0-76c182bbd08b:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc358bf0a-0a2d-4e9d-ae5c-efb9f1c7948d%2Fgenerated-image.jpg",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "382f00ae-cb3b-4468-b9f3-0b319080374e",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">Para entender mejor cómo funciona y para qué sirve revisemos el siguiente video: </span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "d7c1f4f8-4c58-4896-98d8-5e52c57a8078"
+          },
+          {
+            "id": "6349b479-563c-4c32-8730-f0d65927a4fd",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://vimeo.com/1163713759?share=copy&fl=sv&fe=ci",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.777777777777778
+              }
+            },
+            "rowId": "08442041-4735-4571-8074-d59aa3f0533e",
+            "width": "sm"
+          },
+          {
+            "id": "c240dee7-3e83-49f0-a089-4f66c880217e",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#f3f3f3\">En resumen, Internet es la **infraestructura tecnológica** que hace posible que el mundo digital esté unido, facilitando la comunicación y el acceso a una cantidad inmensa de conocimientos e ideas</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "694ba117-d376-4521-ac45-fded2998c5e3"
+          },
+          {
+            "id": "a79cf27f-a63b-42f8-812e-cf0a07786a5f",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "da3c063d-6603-4a8c-b1a0-0f08046361ba",
+                  "back": "%%<span color=\"rgb(48, 48, 48)\">Para funcionar, utiliza diversas tecnologías como </span>**cables de fibra óptica, satélites, redes móviles e incluso líneas telefónicas**%%",
+                  "front": "**¿Cómo se conecta?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "25278595-adfe-46bc-b9c1-b70ecb43b79f",
+                  "back": "%%<span color=\"rgb(48, 48, 48)\">A través de esta red se intercambia todo tipo de contenido, como </span>**textos, archivos, imágenes, música y videos en vivo**%%",
+                  "front": "**¿Qué viaja por ella?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "27b314d8-5ccd-40c5-97cf-2f98f16581be",
+                  "back": "%%<span color=\"rgb(48, 48, 48)\">A menudo se le llama </span>**World Wide Web (WWW)**<span color=\"rgb(48, 48, 48)\">, que es el sistema de documentos enlazados que visualizamos mediante un programa llamado navegador</span>%%",
+                  "front": "**¿Qué es World Wide Web?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "838e14d4-1c12-44a2-b038-b22f39b408f2",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "4830a6f5-2f45-46fc-9a38-1ddc0f8f1c65",
+        "blocks": [
+          {
+            "id": "bcdc7b98-752d-430b-ba47-571c1d2e6405",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Cómo navegar de manera segura?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "962fd05a-518b-4924-8eee-e0b5f3e1ed58",
+            "width": "lg",
+            "height": 0
+          },
+          {
+            "id": "ba100047-db2c-4f19-9b43-b8216b0c7dac",
+            "row": [
+              {
+                "id": "85d246e2-dff5-4501-9a92-ff17f8e6991e",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">En la era actual, navegar por internet se ha vuelto una actividad cotidiana esencial para aprender, trabajar y gestionar nuestra vida. Sin embargo, es fundamental distinguir entre **Internet**, que es la red global de conexiones físicas y lógicas, y la **World Wide Web**, que es el sistema de páginas que \"corre\" sobre esa red. Para acceder a esta última, utilizamos una herramienta clave: el **navegador web.**</span>",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "87cadb20-7833-461c-8c0a-66e36a01e6ca",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Manos escribiendo en un portátil con un navegador abierto y varias pestañas",
+                    "source": "generated",
+                    "imageId": "87cadb20-7833-461c-8c0a-66e36a01e6ca:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F11afac4d-9357-45cd-b08d-0101a4ea5d0d%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "958755cc-dc6c-4d3c-9bc2-f5dac6ad51f3",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">Un navegador es el software que interpreta lenguajes de programación como HTML para mostrarnos textos, imágenes y videos en nuestros dispositivos. Pero, al ser nuestra ventana al mundo exterior, también puede ser la puerta de entrada para diversas amenazas. Por ello, la alfabetización digital no solo implica saber usar la tecnología, sino también entender cómo protegernos en ella.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "392e738c-ce96-4456-a2f6-68346fb58dbd"
+          }
+        ]
+      },
+      {
+        "id": "71630ef7-830f-489a-9db0-5b26ced99b63",
+        "blocks": [
+          {
+            "id": "1bdde927-7e73-490d-8676-64c07c2ea574",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#fffefe\">Aprende a navegar con seguridad</span>**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "43d26ddd-34b0-49ce-8075-1728ceb02360"
+          },
+          {
+            "id": "fc102a56-20b9-48b8-87eb-f6cde063f93f",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">En el siguiente video, exploraremos de manera práctica los pilares de la ciberseguridad personal. Aprenderás a identificar las partes críticas de un navegador, como la **barra de direcciones**, donde reside la **URL** o dirección única de cada sitio</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e4a478ae-704f-4a22-bcca-bc85aae100e4"
+          },
+          {
+            "id": "76f0c73c-b681-4b63-89f9-6a62acfc4d3f",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://vimeo.com/1163724520?share=copy&fl=sv&fe=ci",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.777777777777778
+              }
+            },
+            "rowId": "670ee046-f1e9-4bb4-b957-d2d7b9e5d4f1",
+            "width": "sm"
+          },
+          {
+            "id": "b6b6a3e3-71e7-46d1-ba7c-532066fae6ca",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "81f25fc3-1667-4506-b29a-e4fd245949a3"
+          },
+          {
+            "id": "076d05ac-b320-488d-ae1f-f34c5f08da9c",
+            "type": "textTile",
+            "data": {
+              "text": "### **<span color=\"#f7f2f2\">Pautas clave para una navegación responsable</span>**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "66b5c76d-bf04-4cd6-97d8-d956e83854b6"
+          },
+          {
+            "id": "1b4e2bc8-c9a5-443e-a179-b3540e049360",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#000000\">Para consolidar lo aprendido, aquí tienes los puntos clave que toda persona usuaria debe recordar:</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "ecaa7064-318b-483e-a347-4744b0c79b4a"
+          },
+          {
+            "id": "0d0286e4-d7a6-41dc-aaf5-1ea99fa51b81",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "31409bf3-23f7-4d58-877a-b0935e9b46ad",
+                  "back": "%%<span color=\"#000000\">Comprueba siempre que el sitio use el protocolo **HTTPS**. Es una condición necesaria para transmitir datos sensibles, aunque no garantiza por sí sola que el sitio sea honesto</span>%%",
+                  "front": "**Identifica conexiones seguras:**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "f5226dde-2ef5-4d64-805f-1c4e6a8ddc13",
+                  "back": "%%<span color=\"#000000\">Una contraseña segura debe tener al menos **12 caracteres**, incluyendo mayúsculas, minúsculas, números y símbolos. Un método útil es usar las iniciales de una frase recordable (ej. \"Tdeeece2004\"). Se recomienda el uso de **gestores de contraseñas** para evitar repetirlas en diferentes sitios</span>%%",
+                  "front": "**Gestiona tus contraseñas**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "4afdb253-a7d3-4c01-9600-8d15033d033b",
+                  "back": "%%◦ Borra periódicamente el **historial de navegación** y las **cookies** (ficheros que guardan tus preferencias pero que también pueden rastrear tus hábitos).%%\n\n%% ◦ Evita realizar transacciones financieras en **redes Wi-Fi públicas** u ordenadores compartidos%%",
+                  "front": "**Cuida tu privacidad y huella digital:**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "296a1781-f4ed-44bc-9bdd-77380a3af119",
+                  "back": "%%<span color=\"#000000\">Nunca hagas clic en enlaces sospechosos ni descargues archivos de sitios no oficiales. Ten precaución con las **extensiones** del navegador; aunque algunas son muy útiles para el trabajo diario, otras pueden ocultar malware o spyware</span>%%",
+                  "front": "**Desconfía de lo desconocido:**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "ac2626fa-f835-4f02-ba6c-92f1489bf6d4",
+                  "back": "%%<span color=\"#020202\">Configura tu navegador para que realice **actualizaciones automáticas**. Esto corrige vulnerabilidades que los atacantes usan para tomar el control de tu equipo mediante técnicas como el \"Drive-by download\"</span>%%",
+                  "front": "**Mantén todo actualizado**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "1bae51dd-6d5b-4e0f-8c22-5f2485ace3ae",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "xgmxnwvry",
+        "title": "Buscadores: Google y Bing",
+        "blocks": [
+          {
+            "id": "erwsxmszn",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#fffefe\">Buscadores: Google y Bing</span>**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ybxrdzqor"
+          },
+          {
+            "id": "row-erwsxmszn",
+            "row": [
+              {
+                "id": "xwurxarql",
+                "type": "textTile",
+                "data": {
+                  "text": "Un **buscador** es una herramienta que encuentra páginas web a partir de las **palabras clave** que escribes. Los más usados son **Google** y **Bing**.\n\n**¿En qué se diferencia del navegador?** El navegador es el programa con el que entras a Internet (como Chrome o Edge); el buscador es un sitio que se abre dentro de ese navegador para ayudarte a encontrar contenido.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "hjgfeocjd",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona usando un buscador en un computador",
+                    "source": "generated",
+                    "imageId": "hjgfeocjd:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F720946c5-393e-42de-b2ca-de8a5dd47c1d%2Fgenerated-image.png",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 380
+          },
+          {
+            "id": "bavxczfwt",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "row-bavxczfwt"
+          },
+          {
+            "id": "gfwgzkusq",
+            "type": "textTile",
+            "data": {
+              "text": "### Cómo escribir una búsqueda útil\n\n- Usa **palabras clave concretas**: mejor «formulario vacaciones Dirección del Trabajo 2026» que «necesito un formulario de vacaciones».\n- Usa **comillas** para buscar una frase exacta, por ejemplo «\"certificado de antigüedad\"».\n- **Agrega lugar o año** para acotar los resultados y encontrar la versión vigente.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-gfwgzkusq"
+          },
+          {
+            "id": "kvbeeqgea",
+            "type": "noteTile",
+            "data": {
+              "content": "### Cuidado con los resultados patrocinados\n\nLos primeros resultados suelen llevar la etiqueta **«Patrocinado»** o **«Anuncio»**: son publicidad pagada, no necesariamente la mejor respuesta. Revisa también los resultados siguientes antes de elegir."
+            },
+            "rowId": "row-kvbeeqgea"
+          },
+          {
+            "id": "kyfiwjfdz",
+            "type": "textTile",
+            "data": {
+              "text": "### ¿Cómo reconocer un sitio confiable?\n\n- Revisa el **dominio**: los sitios oficiales suelen usar dominios como **.gob.cl** o el del organismo correspondiente.\n- Confirma que la conexión sea **HTTPS**.\n- Busca **autoría y fecha visibles** en el contenido.\n- Desconfía de **promesas exageradas** y de sitios sin información clara sobre quién los publica.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-kyfiwjfdz"
+          },
+          {
+            "id": "rgpmgeuyf",
+            "type": "textTile",
+            "data": {
+              "text": "### Pongamos a prueba tu criterio\n\nResponde este caso breve. Es una práctica sin puntaje, así que puedes equivocarte con calma y aprender de la retroalimentación.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-rgpmgeuyf"
+          },
+          {
+            "id": "wqymhenpm",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "bA",
+                  "text": "Revisar los resultados siguientes y elegir el sitio oficial del organismo.",
+                  "correct": true,
+                  "feedback": "¡Correcto! Los resultados patrocinados son publicidad pagada; el sitio oficial del organismo es la fuente confiable para descargar el formulario."
+                },
+                {
+                  "id": "bB",
+                  "text": "Abrir el anuncio porque es el primer resultado de la lista.",
+                  "correct": false,
+                  "feedback": "Ser el primero no significa ser el mejor: esa posición se paga. Mejor revisa los resultados siguientes y busca el sitio oficial."
+                },
+                {
+                  "id": "bC",
+                  "text": "Descargar el formulario desde cualquier sitio que lo ofrezca.",
+                  "correct": false,
+                  "feedback": "Descargar desde sitios no oficiales puede exponer tu equipo a archivos falsos o con malware. Usa siempre la fuente oficial."
+                },
+                {
+                  "id": "bD",
+                  "text": "Dejar de buscar porque los buscadores no muestran sitios oficiales.",
+                  "correct": false,
+                  "feedback": "Los buscadores sí muestran sitios oficiales; solo debes identificarlos y preferirlos sobre la publicidad."
+                }
+              ],
+              "feedback": "",
+              "question": "### Martín busca el formulario oficial para solicitar un certificado y el primer resultado dice «Patrocinado». ¿Qué le conviene hacer?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": false,
+              "feedbackWhenCorrect": ""
+            },
+            "rowId": "row-wqymhenpm"
+          }
+        ]
+      },
+      {
+        "id": "iowjcvanl",
+        "title": "Contraseñas seguras y verificación en dos pasos",
+        "blocks": [
+          {
+            "id": "rpuffljjz",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#fffefe\">Contraseñas seguras y verificación en dos pasos</span>**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "oxzrwjjyy"
+          },
+          {
+            "id": "row-rpuffljjz",
+            "row": [
+              {
+                "id": "dybzdbrwy",
+                "type": "textTile",
+                "data": {
+                  "text": "Tu contraseña es la llave de tus cuentas de trabajo y personales. Crearla bien y protegerla con un segundo paso es una de las formas más simples de evitar incidentes de seguridad.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "xbudandwv",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Candado digital sobre un teclado junto a un teléfono con código de verificación",
+                    "source": "generated",
+                    "imageId": "xbudandwv:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F024c2526-14f4-4e94-a53d-78f1d628ccab%2Fgenerated-image.png",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "height": 300
+          },
+          {
+            "id": "pwqrkoygi",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "row-pwqrkoygi"
+          },
+          {
+            "id": "rwyuwbanm",
+            "type": "textTile",
+            "data": {
+              "text": "### Crea una contraseña segura\n\n- **Larga:** al menos **12 caracteres**.\n- Usa una **frase de contraseña** que combine mayúsculas, números y símbolos.\n- **Sin datos personales:** evita fechas de nacimiento, nombres o datos que otras personas puedan conocer.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-rwyuwbanm"
+          },
+          {
+            "id": "vshjuvftm",
+            "type": "textTile",
+            "data": {
+              "text": "### No la reutilices y apóyate en un gestor\n\n- Si usas la misma contraseña en varias cuentas y una se filtra, **quedan expuestas todas**.\n- Un **gestor de contraseñas** es una aplicación que guarda y genera claves seguras: solo necesitas recordar una contraseña maestra.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-vshjuvftm"
+          },
+          {
+            "id": "dervgatty",
+            "type": "noteTile",
+            "data": {
+              "content": "### ¿Qué es la verificación en dos pasos?\n\nAdemás de la contraseña, agrega un **segundo factor**: un código en tu celular, una aplicación autenticadora o una llave física. Así, aunque roben tu contraseña, no podrán entrar sin ese segundo paso. **Nunca compartas esos códigos** con nadie, ni siquiera con quien diga ser de soporte técnico."
+            },
+            "rowId": "row-dervgatty"
+          },
+          {
+            "id": "oqgxvlqrw",
+            "type": "textTile",
+            "data": {
+              "text": "### Pongamos a prueba tu criterio\n\nResponde este caso breve. Es una práctica sin puntaje, así que puedes equivocarte con calma y aprender de la retroalimentación.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none"
+            },
+            "rowId": "row-oqgxvlqrw"
+          },
+          {
+            "id": "iubpiumal",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "cA",
+                  "text": "Mantenerla igual, pero anotarla en un papel junto al computador.",
+                  "correct": false,
+                  "feedback": "Anotarla en un papel visible deja la contraseña al alcance de cualquier persona. La mejor protección es una clave distinta por cuenta más un segundo factor."
+                },
+                {
+                  "id": "cB",
+                  "text": "Cambiarla solo cuando el sistema lo pida de forma obligatoria.",
+                  "correct": false,
+                  "feedback": "Esperar a que el sistema lo exija deja las cuentas expuestas mientras tanto. Conviene usar claves distintas por cuenta y verificación en dos pasos."
+                },
+                {
+                  "id": "cC",
+                  "text": "Usar una contraseña distinta en cada cuenta y activar la verificación en dos pasos.",
+                  "correct": true,
+                  "feedback": "¡Correcto! Con claves distintas, una filtración en un sitio no compromete las demás, y la verificación en dos pasos agrega un segundo muro aunque roben la contraseña."
+                },
+                {
+                  "id": "cD",
+                  "text": "Agregar el año actual al final de la misma contraseña.",
+                  "correct": false,
+                  "feedback": "Agregar el año es un cambio mínimo y muy predecible. Lo recomendable es una contraseña distinta por cuenta y activar la verificación en dos pasos."
+                }
+              ],
+              "feedback": "",
+              "question": "### Rosa usa la misma contraseña para su correo del trabajo y para una tienda en línea. ¿Cuál es la mejor recomendación?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": false,
+              "feedbackWhenCorrect": ""
+            },
+            "rowId": "row-iubpiumal"
+          }
+        ]
+      },
+      {
+        "id": "652adbd2-d247-456b-bb6b-e6604a0dcf95",
+        "blocks": [
+          {
+            "id": "8bd49e51-baa7-46f2-a08f-ff7335335152",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "e2b29d6f-c7f6-48e6-8777-3e55d426730f",
+            "width": "lg"
+          },
+          {
+            "id": "f402c0f9-9b4a-4c66-9324-7ce9f7551bba",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre los **tipos de conexión a Internet** (Red y Wi-Fi), qué es **Internet** y cómo funciona, el uso de **navegadores web** y cómo navegar de forma segura, cómo utilizar los **buscadores** para encontrar información confiable en línea, y cómo proteger tus cuentas con **contraseñas seguras** y **verificación en dos pasos**.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "a43e35b4-9ae0-4cb4-929a-2c18090b6d08"
+          },
+          {
+            "id": "d673526a-d0f5-40a6-8a07-ba1db050583a",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona concentrada frente a la pantalla en una oficina luminosa",
+                "source": "generated",
+                "imageId": "d673526a-d0f5-40a6-8a07-ba1db050583a:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "037834f1-6905-4518-abcd-74de656eb966",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "fb85eaec-b176-4f53-95ed-73fb24a98f90",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas basadas en los contenidos de la lección. Cada pregunta refleja situaciones prácticas del uso de Internet en el entorno laboral.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos de la lección si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "ae6b6979-0959-4c51-b393-7ab8d88d8342"
+          },
+          {
+            "id": "b0d93f15-d9ea-46c6-9cc5-bf89ddf5a662",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "8d078f20-7f5e-49bf-80ba-e6af19214540"
+          }
+        ]
+      },
+      {
+        "id": "d9abdc02-1dc7-4c03-b70f-620e23489fda",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "a95263a7-c997-4930-8553-0a0ccbc5e82f",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#ffffff\">Pregunta 1</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "b2630f94-6f4d-427b-95fd-6c5b31981557"
+          },
+          {
+            "id": "ab472f0f-d827-47cb-a606-01da208a1203",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "op1",
+                  "text": "Usa cables físicos para unir el equipo al router.",
+                  "correct": false,
+                  "feedback": "Eso describe una conexión por cable (Ethernet), que necesita un cable físico entre el equipo y el router."
+                },
+                {
+                  "id": "op2",
+                  "text": "Solo funciona a menos de un metro del router.",
+                  "correct": false,
+                  "feedback": "El Wi-Fi funciona a mayor distancia; la señal se debilita con obstáculos, pero no exige esa cercanía."
+                },
+                {
+                  "id": "op3",
+                  "text": "Exige instalar un programa especial en cada equipo.",
+                  "correct": false,
+                  "feedback": "Los equipos modernos traen la conexión Wi-Fi integrada, sin necesidad de programas especiales."
+                },
+                {
+                  "id": "op4",
+                  "text": "Transmite datos por el aire mediante ondas, sin usar cables.",
+                  "correct": true,
+                  "feedback": "¡Correcto! El Wi-Fi envía la información por el aire mediante ondas de radio, sin usar cables."
+                }
+              ],
+              "feedback": "Revisa la sección de Tipos de Conexión para reforzar este concepto.",
+              "question": "¿Cuál de las siguientes opciones describe correctamente una conexión Wi-Fi?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Excelente! Tienes claro cómo funciona el Wi-Fi."
+            },
+            "rowId": "d8640748-b107-4a8a-a4ca-59721d68f9f5"
+          }
+        ]
+      },
+      {
+        "id": "ecf68e29-883b-448e-8b7b-855298941706",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "c6ca053f-5651-4432-9175-369cf1e1e246",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#ffffff\">Pregunta 2</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "9161f5ae-e107-40e4-9382-1db035aa83a3",
+            "width": "sm"
+          },
+          {
+            "id": "7cf4cee7-e9e3-409e-aa1b-dae79d0e7d7e",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Red global de computadoras interconectadas que permite compartir información.",
+                  "choice": "Internet"
+                },
+                {
+                  "id": "m2",
+                  "match": "Software para acceder y visualizar sitios web, como Chrome o Firefox.",
+                  "choice": "Navegador web"
+                },
+                {
+                  "id": "m3",
+                  "match": "Herramienta para encontrar información en Internet usando palabras clave.",
+                  "choice": "Buscador"
+                },
+                {
+                  "id": "m4",
+                  "match": "Conexión inalámbrica que transmite datos a través de ondas de radio.",
+                  "choice": "Wi-Fi"
+                },
+                {
+                  "id": "m5",
+                  "match": "Conexión que usa cables físicos para unir el dispositivo al router.",
+                  "choice": "Red cableada (Ethernet)"
+                }
+              ],
+              "title": "Empareja cada concepto con su descripción correcta.",
+              "contributingToScore": true
+            },
+            "rowId": "b0c80719-f414-420b-ba26-c29297abbf28"
+          }
+        ]
+      },
+      {
+        "id": "28a05f4c-a0be-4d54-a72e-36e9cff62749",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "f9975f05-d395-45c2-9544-52eba6f94c55",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#ffffff\">Pregunta 3</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "07d14813-1bcf-4583-82c1-8c09a40e1a34"
+          },
+          {
+            "id": "b9e15051-36ce-48f5-af03-5ea99132e02c",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Abrir el navegador web en tu dispositivo."
+                },
+                {
+                  "id": "r2",
+                  "text": "Ingresar palabras clave claras y específicas en el buscador."
+                },
+                {
+                  "id": "r3",
+                  "text": "Revisar los resultados y seleccionar fuentes confiables."
+                },
+                {
+                  "id": "r4",
+                  "text": "Leer y evaluar la información antes de usarla."
+                }
+              ],
+              "graded": true,
+              "feedback": "El orden correcto es: abrir el navegador, escribir palabras clave, revisar resultados y evaluar la información.",
+              "question": "Ordena los siguientes pasos para realizar una búsqueda efectiva en Internet.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Muy bien! Sigues el proceso correcto para buscar información en línea."
+            },
+            "rowId": "3fdfb30a-2a95-4428-a95c-e388b192b573"
+          }
+        ]
+      },
+      {
+        "id": "bd5544fc-dd37-46e8-8730-9a6445eb2000",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "e1988ed9-2fbc-4678-b292-5e78e98b52f9",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#ffffff\">Pregunta 4</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "6f5153c5-e84c-4bcf-acd9-84b8670d1941"
+          },
+          {
+            "id": "b7670737-5305-41f3-838d-c74d152aa969",
+            "type": "textTile",
+            "data": {
+              "text": "Lee cada característica y arrástrala a la columna que corresponda según el tipo de conexión al que pertenece: **Red Cableada** o **Wi-Fi**.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 768,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "6ff0dac3-8e8e-40a9-aa00-497f5895a2fc"
+          },
+          {
+            "id": "36111c2f-a5db-48e8-b1cd-1368747eeb8d",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "i1",
+                      "content": "Mayor estabilidad y velocidad de conexión."
+                    },
+                    {
+                      "id": "i2",
+                      "content": "Mayor seguridad, requiere acceso físico al cable."
+                    }
+                  ],
+                  "content": "Ventajas de la Red Cableada"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "i3",
+                      "content": "Libertad de movimiento dentro del área de señal."
+                    },
+                    {
+                      "id": "i4",
+                      "content": "Permite conectar múltiples dispositivos sin cables."
+                    },
+                    {
+                      "id": "i5",
+                      "content": "Fácil instalación sin necesidad de pasar cables."
+                    }
+                  ],
+                  "content": "Ventajas del Wi-Fi"
+                }
+              ]
+            },
+            "rowId": "c398a3f6-93e0-45ce-955e-8f5106ec1260"
+          }
+        ]
+      },
+      {
+        "id": "52295dac-3956-4356-a985-529894090aa0",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "6c7ee2df-9b07-49b8-a7ee-05d2ef4362b3",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"#ffffff\">Pregunta 5</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "5595ff54-1b5f-4397-b925-6b3b725e5de5"
+          },
+          {
+            "id": "96dbe8e4-d006-4147-9bb2-e251b4916f38",
+            "type": "shortAnswerTile",
+            "data": {
+              "answer": "Internet es la red global de computadoras conectadas entre sí. La World Wide Web es el sistema de páginas y sitios web que funciona sobre esa red. Un navegador web es el programa que usamos para acceder y visualizar esas páginas.",
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "43c534f4-d453-440b-b55f-54d6d201774a",
+                  "grade": "correct",
+                  "answer": "Internet es la red global y la WWW son las páginas que se ven en esa red. El navegador como Chrome nos permite ver esas páginas.",
+                  "feedback": "Buena respuesta, cubre los conceptos clave."
+                },
+                {
+                  "id": "f33e74ee-df86-4ede-9171-0c5d39603bf7",
+                  "grade": "incorrect",
+                  "answer": "Internet y la WWW son lo mismo, el navegador sirve para buscar cosas.",
+                  "feedback": "No son lo mismo. Internet es la red y la WWW es solo una parte de lo que funciona sobre ella."
+                }
+              ],
+              "question": "Explica con tus propias palabras la diferencia entre Internet y la World Wide Web (WWW), y menciona para qué sirve un navegador web.",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "La persona participante debe diferenciar Internet (red global) de la WWW (sistema de páginas sobre esa red), y mencionar que el navegador es la herramienta para acceder a la WWW."
+            },
+            "rowId": "b0a6679d-d60d-479c-8be7-531a330d62e3"
+          }
+        ]
+      },
+      {
+        "id": "8832fe73-f7a5-4eca-8fee-5aaaddd38569",
+        "blocks": [
+          {
+            "id": "606fc402-b22f-4574-83d8-2a9d40dfabcf",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con confeti de celebración",
+                "source": "generated",
+                "imageId": "606fc402-b22f-4574-83d8-2a9d40dfabcf:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "14d69acf-1d6c-4fa8-8350-864f5635fb2f",
+            "height": 506
+          },
+          {
+            "id": "dc3b1c58-8869-4fde-ac36-9debccdee369",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora sabes distinguir los tipos de conexión a Internet, comprendes qué es Internet y cómo funciona, puedes usar un navegador web de forma segura, realizar búsquedas efectivas con buscadores como Google y Bing, y proteger tus cuentas con contraseñas seguras y verificación en dos pasos.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "1f6fb654-6d98-483f-86c2-5c4adccbd3da"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "logo": null,
+      "logoStyle": "white-background",
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "logoAspectRatio": null,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": false,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

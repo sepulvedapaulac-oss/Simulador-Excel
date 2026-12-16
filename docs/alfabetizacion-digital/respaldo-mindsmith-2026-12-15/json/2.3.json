@@ -1,0 +1,3623 @@
+{
+  "lessonId": "cmp6155fn005406kq95c3mmbz",
+  "title": "2.3 Presentaciones: PowerPoint",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp6155fn005406kq95c3mmbz",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "4f89d4f7-107e-4b24-abd4-3a67a063b7e1",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T05:26:46.247Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listo. En la Pregunta 1 (pantalla 11) las alternativas quedaron así: A) Editar el contenido, B) Mostrar las miniaturas para navegar entre diapositivas (correcta, ahora más corta que A), C) Aplicar temas y colores, D) Escribir las notas. Cada una conserva su retroalimentación original, la retroalimentación granular por alternativa sigue activa y el orden aleatorio permanece desactivado. No toqué nada más de la lección, incluidos los videos de las pantallas 5 y 8."
+    ]
+  },
+  "lesson": {
+    "id": "cmp6155fn005406kq95c3mmbz",
+    "title": "2.3 Presentaciones: PowerPoint",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "59f1c524-3c94-49d4-8bcf-b0cb415ac5b3",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "c5291f56-3ce1-4097-864b-92b1aaec5356",
+            "type": "textTile",
+            "data": {
+              "text": "## **<span color=\"rgb(245, 243, 243)\">Módulo 2: </span>Herramientas Básicas De Microsoft 365**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "54ea75e1-65ed-49b5-aff4-ce839529d563",
+            "width": "lg"
+          },
+          {
+            "id": "4c0e579f-e06a-49d0-8f73-aed37b149b78",
+            "row": [
+              {
+                "id": "956923d6-ce21-4177-bcf6-f34dbc043c0f",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Presentaciones: PowerPoint**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "owecyrxid",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona presentando diapositivas de PowerPoint en una pantalla grande ante una audiencia en una sala de conferencias",
+                    "source": "generated",
+                    "imageId": "owecyrxid:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F79c9ed9b-fe2a-4b94-a8eb-c2c54e131cb8%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 506
+          },
+          {
+            "id": "2be17f76-d5c0-49b4-b23c-e24f0c10fea1",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "bbc9a63e-dab7-4642-925b-03d164a46b86",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "31184934-2e07-4581-8c0c-79c84f64dba9",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "ad734574-afd8-4fed-bf30-4c6c60f577c2",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción a PowerPoint**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.65)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Escritorio de oficina con una computadora que muestra los íconos de Microsoft 365 en pantalla",
+                "source": "generated",
+                "imageId": "ad734574-afd8-4fed-bf30-4c6c60f577c2:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F9f08eac1-1d3e-418c-b21e-1bcf753e2905%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "76c9f1f7-b85d-416d-9455-c8ae8ed8769c",
+            "width": "full",
+            "height": 338
+          },
+          {
+            "id": "52325810-c728-4990-8f17-670f8235dbf3",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás a usar **Microsoft PowerPoint** desde cero, con un enfoque práctico y progresivo. Explorarás los siguientes temas:\n\n- **Interfaz de PowerPoint** — Conoce el entorno de trabajo: panel de diapositivas, área de edición, cinta de opciones y panel de notas.\n- **Espacio de trabajo** — Domina las distintas vistas y herramientas disponibles en la pantalla principal.\n- **Crear contenido y dar formato** — Agrega texto, imágenes y aplica temas de diseño para presentaciones profesionales.\n- **Transiciones y animaciones** — Dale movimiento a tus diapositivas para captar la atención de tu audiencia.\n- **Modo Presentación** — Aprende a exponer con confianza usando la Vista del Presentador y los atajos de teclado.\n- **Guardar y exportar** — Guarda tu trabajo en el formato adecuado: .pptx, PDF, video o imagen.\n- **Verificación y organización** — Revisa la ortografía, alinea objetos y organiza las capas de tu presentación.\n\n¿Comenzamos? Al terminar podrás crear y presentar con la seguridad de una persona especialista en PowerPoint. Navega por cada sección, explora los contenidos interactivos y practica lo aprendido. ¡Todo lo que necesitas para crear presentaciones impactantes está aquí!",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "6b4f67a6-dbc3-44eb-9084-c7d4767a7240",
+            "width": "lg"
+          },
+          {
+            "id": "70218914-d735-4da7-9647-d08c4f15a34b",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "70218914-d735-4da7-9647-d08c4f15a34b",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "cffb43a7-34df-4471-9492-5247117d7eec",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "2f2749a2-bcd6-4365-8c63-4a3c4f7639a0",
+        "blocks": [
+          {
+            "id": "e713b509-48c0-4f11-a505-8ba483e4e1c5",
+            "type": "textTile",
+            "data": {
+              "text": "## **Explorando la Interfaz de PowerPoint**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "05c5edad-afe7-44c9-bad7-29061d84c848",
+            "width": "lg"
+          },
+          {
+            "id": "ae905109-78d6-4f08-a948-47c4c4022ede",
+            "row": [
+              {
+                "id": "91d1bf8d-c552-4aa7-abf9-66ce209595ec",
+                "type": "textTile",
+                "data": {
+                  "text": "**Microsoft PowerPoint** es una herramienta que permite **crear presentaciones visuales** a partir de diapositivas. Antes de aprender a diseñar o presentar, es importante conocer **cómo iniciar el programa**, **cómo comenzar una presentación** y **cómo moverse dentro del espacio de trabajo**.\n\nEste primer acercamiento tiene como objetivo que **te familiarices con la herramienta**, entiendas su lógica básica y puedas trabajar con mayor seguridad.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "f55803c9-e7fa-43d5-8ae0-120024389987",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Monitor con la interfaz de PowerPoint en español: panel de diapositivas, cinta de opciones y área de edición",
+                    "source": "generated",
+                    "imageId": "f55803c9-e7fa-43d5-8ae0-120024389987:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F9aa3ea6a-d122-475a-8124-0fb70b0beea3%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "a22e4fcb-7143-443a-9874-d15c2123d84d",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "1caf55d7-775e-4b34-8486-de4a47bc3b44"
+          },
+          {
+            "id": "816a5ba3-93d8-4732-8aaf-0af0ad67427a",
+            "type": "textTile",
+            "data": {
+              "text": "### Abrir PowerPoint y comenzar una presentación",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "47494de8-8899-4234-97b3-997e731dc2fa"
+          },
+          {
+            "id": "4e701a54-18a3-4e4a-bd6a-af09da909058",
+            "type": "textTile",
+            "data": {
+              "text": "En este video puedes observar cómo **abrir Microsoft PowerPoint**, seleccionar una plantilla o comenzar desde cero, y navegar por los elementos clave de la interfaz: la **cinta de opciones** (Ribbon), el **panel de diapositivas** a la izquierda y el **área de edición** central.\n\nEstos pasos son fundamentales para empezar a trabajar con presentaciones de forma organizada y eficiente.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e7b0c79f-9166-483f-bf4f-46357c930a10"
+          },
+          {
+            "id": "a7f48d97-7d67-410e-9aee-f3d8ec61f4b6",
+            "type": "videoTile",
+            "data": {
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2Ff06ae217-bf2c-46ee-a24b-7b0e99178c21%2Fvideo-power-point.mp4",
+                "captions": {},
+                "thumbnail": "",
+                "transcript": "",
+                "aspectRatio": 1.777777777777778
+              }
+            },
+            "rowId": "1274d9db-ee17-409d-b946-acc8046b9997",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "45920b80-c997-45a8-80c2-c4d6959ad8e9",
+        "blocks": [
+          {
+            "id": "370b57e2-635e-443e-a3a6-4ae73fab7f04",
+            "type": "textTile",
+            "data": {
+              "text": "## **Conociendo el espacio de trabajo**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "720b8d9a-8ff2-46a8-b741-e08e47ede2f1",
+            "width": "lg"
+          },
+          {
+            "id": "e6ede388-6c78-46c7-835a-a098b7b35697",
+            "row": [
+              {
+                "id": "7ae76ba7-4532-4d81-94a6-be8bbb7ee404",
+                "type": "textTile",
+                "data": {
+                  "text": "Una vez abierta la presentación, se accede al **panel de trabajo de PowerPoint**, que es el lugar donde se crean y editan las diapositivas.\n\nEl espacio de trabajo se organiza de la siguiente forma:",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "3402935c-818c-4085-9cb1-a393d8a8c899",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Manos frente a un portátil con PowerPoint abierto en español en la pantalla",
+                    "source": "generated",
+                    "imageId": "3402935c-818c-4085-9cb1-a393d8a8c899:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F53ff2521-2e6a-4e0b-8341-c6ac32c764aa%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "custom"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "ec47f787-3a1d-431a-a52e-78acf6f4d9c6",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "3ccbb1de-8e13-466e-b423-35df90b38e2e"
+          },
+          {
+            "id": "ea6d1482-600c-4de5-8689-73d0f2b26be7",
+            "type": "textTile",
+            "data": {
+              "text": "### **Entorno de trabajo**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "a67b9009-6b16-49e4-a0c4-ec9797f3c384"
+          },
+          {
+            "id": "c216c409-7a1e-4cff-8908-db83869694c5",
+            "type": "textTile",
+            "data": {
+              "text": "Haz clic en cada uno de los **botones interactivos** sobre la imagen para descubrir la función de cada área del entorno de trabajo de PowerPoint. Conocer estos elementos te permitirá moverte con confianza dentro del programa desde el primer momento.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "8a237fb0-3bf6-41d4-9eae-10d3ebecafd8"
+          },
+          {
+            "id": "1435f3bb-a2b5-4b1e-a90b-f7d09cf2f854",
+            "type": "hotButtonTile",
+            "data": {
+              "image": {
+                "alt": "Captura de la interfaz de PowerPoint con marcadores interactivos sobre el panel de diapositivas, la cinta de opciones, el área de la diapositiva y el panel de notas",
+                "source": "upload",
+                "imageId": "1435f3bb-a2b5-4b1e-a90b-f7d09cf2f854:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fbce86c16-8aea-4a26-bc8c-af59f66e43f0%2Fentorno-de-trabajo.webp",
+                "aspectRatio": 1.777777777777778
+              },
+              "items": [
+                {
+                  "x": 8.658109684947483,
+                  "y": 62.35684647302905,
+                  "id": "04517f29-ae8d-4142-a3f4-011c3daf8f51",
+                  "text": "Ubicado a la izquierda, muestra miniaturas de todas las diapositivas. Te permite navegar rápidamente entre ellas y tener una visión general de la secuencia de tu presentación.",
+                  "image": null,
+                  "header": "Panel de Diapositivas"
+                },
+                {
+                  "x": 83.19719953325553,
+                  "y": 12.06172135855647,
+                  "id": "f1bb0545-d235-4d10-b8cf-6a9f00373bd4",
+                  "text": "Situada en la parte superior, es la barra de herramientas principal. Contiene todas las funciones organizadas en pestañas como Inicio, Insertar, Diseño, Transiciones y más.",
+                  "image": null,
+                  "header": "Cinta de Opciones (Ribbon)"
+                },
+                {
+                  "x": 83.66394399066512,
+                  "y": 71.39782094361871,
+                  "id": "fbe36fc9-6cd5-425f-a28b-8d3dab1c92a4",
+                  "text": "Es el lienzo principal de trabajo. Aquí diseñas la diapositiva seleccionada añadiendo y editando texto, imágenes, gráficos y cualquier otro elemento visual.",
+                  "image": null,
+                  "header": "Área de la Diapositiva"
+                },
+                {
+                  "x": 66.75548829777883,
+                  "y": 80.83357093545067,
+                  "id": "f20176f8-ddad-4626-9897-d956206b5d40",
+                  "text": "Situado debajo del área de la diapositiva, es tu guion secreto. Puedes escribir notas que solo tú verás durante el Modo Presentación.",
+                  "image": null,
+                  "header": "Panel de Notas"
+                }
+              ]
+            },
+            "rowId": "de936585-1fec-4e9f-8e7e-f9047ce357df",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "f264ce39-0971-4ea4-92e7-398fc34b3d9b",
+        "blocks": [
+          {
+            "id": "934c5a8a-928c-42c4-bb1e-aad69b90bd2c",
+            "type": "textTile",
+            "data": {
+              "text": "## **Crear Contenido y Dar Formato**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "24944174-ddad-404f-a969-9d57faddd8a8",
+            "width": "lg",
+            "height": 84
+          },
+          {
+            "id": "1234a9c4-0250-4bd7-b8e7-f6d04d9a8b15",
+            "row": [
+              {
+                "id": "464504f0-a6b4-40dc-b460-f28dfc9da381",
+                "type": "textTile",
+                "data": {
+                  "text": "Una vez que te has familiarizado con la interfaz de PowerPoint, el siguiente paso es empezar a construir tu presentación. Esto implica agregar diapositivas, insertar tu contenido y darle un aspecto profesional y coherente para comunicar tus ideas de manera efectiva.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "25ddbb6a-006b-46c9-a05a-fd85e30a4ba0",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Captura de la interfaz de PowerPoint en español con una diapositiva nueva vacía y el panel de diapositivas a la izquierda",
+                    "source": "upload",
+                    "imageId": "25ddbb6a-006b-46c9-a05a-fd85e30a4ba0:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F197b0499-4b1b-4d5b-a9b9-f97cc5234181%2Fcaptura-de-pantalla-2026-02-05-192409.webp",
+                    "aspectRatio": 1.862135922330097
+                  },
+                  "objectFit": "custom"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "5ee32ac7-9eee-4207-b4f5-e973bd115624",
+            "type": "editableVideoTile",
+            "data": {
+              "isV2": true,
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2Fe529418c-4ef4-4692-949f-c8abe196c965%2Fhyperframes-render.mp4",
+                "captions": {
+                  "ES": "https://storage.googleapis.com/mindsmith/video-captions/cmxh3eze0006i08k70h2rhqtb.vtt"
+                },
+                "duration": 80200,
+                "thumbnail": "https://storage.googleapis.com/mindsmith/video-thumbnails%2Fe529418c-4ef4-4692-949f-c8abe196c965.jpg",
+                "transcript": "En esta sección aprenderás cómo crear contenido en PowerPoint y darle el formato adecuado para lograr presentaciones claras, organizadas y con un aspecto profesional.\n\nPara agregar texto, haz clic en los marcadores de posición de la diapositiva. Puedes escribir el título en el cuadro superior y el contenido en el área central. Si necesitas más espacio, usa la pestaña Insertar para añadir un cuadro de texto adicional.\n\nDesde la pestaña Insertar puedes añadir imágenes, formas y gráficos para enriquecer tus diapositivas. Las imágenes hacen tu presentación más visual y atractiva, mientras que los gráficos ayudan a representar datos de forma clara.\n\nPara dar formato al texto, selecciónalo y usa las opciones de la pestaña Inicio: puedes cambiar el tipo y tamaño de fuente, aplicar negrita, cursiva, subrayado, y modificar el color. Un buen formato mejora la legibilidad y el impacto visual de tu presentación.\n\nFinalmente, para unificar el aspecto de tu presentación, ve a la pestaña Diseño y elige un tema. Los temas aplican automáticamente colores, fuentes y efectos a todas tus diapositivas, logrando una presentación coherente y profesional con un solo clic.",
+                "aspectRatio": 1.7777777777777777
+              },
+              "renderInformation": {
+                "id": "cmxh3eze0006i08k70h2rhqtb",
+                "engine": "v3",
+                "status": "COMPLETE",
+                "createdAt": "2026-12-10T05:04:50.088Z",
+                "contentHash": "v2:1cjs9jt875c"
+              },
+              "requireCompletion": false,
+              "restrictSkipAhead": false
+            },
+            "children": [
+              {
+                "id": "cmvsaar9a0vra6prre8md4nuw",
+                "type": "videoScene",
+                "data": {
+                  "body": "\n<style>\n.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}\n.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}\n.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}\n.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}\n.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}\n.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}\n.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}\n.legacy-v1-tiptap>*{margin:0;}\n.legacy-v1-tiptap>*+*{margin-top:.75em;}\n.legacy-v1-tiptap p{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}\n.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:\"PT Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;color:inherit;}\n.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}\n.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}\n.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}\n.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}\n.legacy-v1-tiptap .caption{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}\n.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}\n.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}\n.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}\n.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}\n.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}\n.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}\n.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}\n.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}\n.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}\n.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}\n.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}\n.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}\n</style>\n<div class=\"legacy-v1-root\">\n  <div class=\"legacy-v1-animated\">\n    \n    <div class=\"legacy-v1-columns\"><div class=\"legacy-v1-column legacy-v1-element-0\"></div><div class=\"legacy-v1-column legacy-v1-element-1\"><div class=\"legacy-v1-text\" style=\"text-align:left;color:#FFFFFF\"><div class=\"legacy-v1-tiptap\"><h2>Crear Contenido y Dar Formato</h2><p>Presentaciones claras y profesionales en PowerPoint.</p></div></div></div></div>\n  </div>\n  <div class=\"legacy-v1-speaker-fixed\" style=\"left:0%;width:50%\"><div class=\"legacy-v1-speaker\" data-character-pose=\"speaker\" data-character=\"bdc18bd6c8874f4298de406bc33db2b2\"></div></div>\n</div>\n",
+                  "audios": [
+                    {
+                      "text": "En esta sección aprenderás cómo crear contenido en PowerPoint y darle el formato adecuado para lograr presentaciones claras, organizadas y con un aspecto profesional.",
+                      "model": "eleven_v4_turbo",
+                      "audioUrl": "https://storage.googleapis.com/mindsmith/uploads%2F253183e7-4fcc-4d4a-b696-e31ac41aa517%2Fnarration.mp3",
+                      "lengthMs": 10919,
+                      "padEndMs": 0,
+                      "voiceName": "TvwXlYKDN9mj53AXl78x",
+                      "padStartMs": 0,
+                      "wordTimings": [
+                        {
+                          "end": 0.38,
+                          "text": "En",
+                          "start": 0.32
+                        },
+                        {
+                          "end": 0.64,
+                          "text": "esta",
+                          "start": 0.44
+                        },
+                        {
+                          "end": 1.2,
+                          "text": "sección",
+                          "start": 0.7
+                        },
+                        {
+                          "end": 1.96,
+                          "text": "aprenderás",
+                          "start": 1.42
+                        },
+                        {
+                          "end": 2.32,
+                          "text": "cómo",
+                          "start": 2.1
+                        },
+                        {
+                          "end": 2.68,
+                          "text": "crear",
+                          "start": 2.4
+                        },
+                        {
+                          "end": 3.22,
+                          "text": "contenido",
+                          "start": 2.74
+                        },
+                        {
+                          "end": 3.36,
+                          "text": "en",
+                          "start": 3.24
+                        },
+                        {
+                          "end": 4.04,
+                          "text": "PowerPoint",
+                          "start": 3.4
+                        },
+                        {
+                          "end": 4.24,
+                          "text": "y",
+                          "start": 4.2
+                        },
+                        {
+                          "end": 4.58,
+                          "text": "darle",
+                          "start": 4.32
+                        },
+                        {
+                          "end": 4.72,
+                          "text": "el",
+                          "start": 4.62
+                        },
+                        {
+                          "end": 5.16,
+                          "text": "formato",
+                          "start": 4.76
+                        },
+                        {
+                          "end": 5.7,
+                          "text": "adecuado",
+                          "start": 5.2
+                        },
+                        {
+                          "end": 5.96,
+                          "text": "para",
+                          "start": 5.8
+                        },
+                        {
+                          "end": 6.32,
+                          "text": "lograr",
+                          "start": 6
+                        },
+                        {
+                          "end": 7.14,
+                          "text": "presentaciones",
+                          "start": 6.4
+                        },
+                        {
+                          "end": 7.74,
+                          "text": "claras,",
+                          "start": 7.26
+                        },
+                        {
+                          "end": 8.8,
+                          "text": "organizadas",
+                          "start": 7.98
+                        },
+                        {
+                          "end": 8.98,
+                          "text": "y",
+                          "start": 8.94
+                        },
+                        {
+                          "end": 9.22,
+                          "text": "con",
+                          "start": 9.08
+                        },
+                        {
+                          "end": 9.34,
+                          "text": "un",
+                          "start": 9.26
+                        },
+                        {
+                          "end": 9.8,
+                          "text": "aspecto",
+                          "start": 9.38
+                        },
+                        {
+                          "end": 10.56,
+                          "text": "profesional.",
+                          "start": 9.88
+                        }
+                      ]
+                    }
+                  ],
+                  "textColor": "#FFFFFF",
+                  "background": {
+                    "overlay": null,
+                    "baseColor": "#171697"
+                  },
+                  "transcript": [
+                    {
+                      "text": [
+                        {
+                          "text": "En esta sección aprenderás cómo crear contenido en PowerPoint y darle el formato adecuado para lograr presentaciones claras, organizadas y con un aspecto profesional.",
+                          "type": "text"
+                        }
+                      ],
+                      "voiceId": null,
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  ]
+                },
+                "children": [
+                  {
+                    "id": "cmvsaar9a0vrb6prrdi1ce5ne",
+                    "type": "characterAsset",
+                    "data": {
+                      "pose": "speaker",
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cmvsaar9a0vrc6prr9c3p1ahe",
+                "type": "videoScene",
+                "data": {
+                  "body": "\n<style>\n.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}\n.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}\n.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}\n.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}\n.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}\n.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}\n.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}\n.legacy-v1-tiptap>*{margin:0;}\n.legacy-v1-tiptap>*+*{margin-top:.75em;}\n.legacy-v1-tiptap p{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}\n.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:\"PT Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;color:inherit;}\n.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}\n.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}\n.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}\n.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}\n.legacy-v1-tiptap .caption{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}\n.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}\n.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}\n.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}\n.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}\n.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}\n.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}\n.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}\n.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}\n.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}\n.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}\n.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}\n.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}\n</style>\n<div class=\"legacy-v1-root\">\n  <div class=\"legacy-v1-animated\">\n    \n    <div class=\"legacy-v1-columns\"><div class=\"legacy-v1-column legacy-v1-element-0\"><div class=\"legacy-v1-media legacy-v1-contain\"><img data-image-ref=\"image-0\" alt=\"Diapositiva de PowerPoint con marcador de título seleccionado y cursor de texto parpadeando, lista para escribir\"></div></div><div class=\"legacy-v1-column legacy-v1-element-1\"><div class=\"legacy-v1-text\" style=\"text-align:left;color:#FFFFFF\"><div class=\"legacy-v1-tiptap\"><h2>Agregar Texto</h2><ul><li><p>Haz clic en el marcador de posición</p></li><li><p>Escribe el título y el contenido</p></li><li><p>Usa <strong>Insertar &gt; Cuadro de texto</strong> para más espacio</p></li></ul></div></div></div></div>\n  </div>\n  \n</div>\n",
+                  "audios": [
+                    {
+                      "text": "Para agregar texto, haz clic en los marcadores de posición de la diapositiva. Puedes escribir el título en el cuadro superior y el contenido en el área central. Si necesitas más espacio, usa la pestaña Insertar para añadir un cuadro de texto adicional.",
+                      "model": "eleven_v4_turbo",
+                      "audioUrl": "https://storage.googleapis.com/mindsmith/uploads%2Fed29fd36-7853-45cc-8b40-cb64b5b40669%2Fnarration.mp3",
+                      "lengthMs": 17162,
+                      "padEndMs": 0,
+                      "voiceName": "TvwXlYKDN9mj53AXl78x",
+                      "padStartMs": 0,
+                      "wordTimings": [
+                        {
+                          "end": 0.46,
+                          "text": "Para",
+                          "start": 0.28
+                        },
+                        {
+                          "end": 0.88,
+                          "text": "agregar",
+                          "start": 0.5
+                        },
+                        {
+                          "end": 1.38,
+                          "text": "texto,",
+                          "start": 0.98
+                        },
+                        {
+                          "end": 1.96,
+                          "text": "haz",
+                          "start": 1.76
+                        },
+                        {
+                          "end": 2.28,
+                          "text": "clic",
+                          "start": 2.04
+                        },
+                        {
+                          "end": 2.36,
+                          "text": "en",
+                          "start": 2.3
+                        },
+                        {
+                          "end": 2.52,
+                          "text": "los",
+                          "start": 2.4
+                        },
+                        {
+                          "end": 3.14,
+                          "text": "marcadores",
+                          "start": 2.58
+                        },
+                        {
+                          "end": 3.24,
+                          "text": "de",
+                          "start": 3.18
+                        },
+                        {
+                          "end": 3.86,
+                          "text": "posición",
+                          "start": 3.32
+                        },
+                        {
+                          "end": 3.96,
+                          "text": "de",
+                          "start": 3.9
+                        },
+                        {
+                          "end": 4.059,
+                          "text": "la",
+                          "start": 4
+                        },
+                        {
+                          "end": 4.86,
+                          "text": "diapositiva.",
+                          "start": 4.12
+                        },
+                        {
+                          "end": 5.68,
+                          "text": "Puedes",
+                          "start": 5.4
+                        },
+                        {
+                          "end": 6.14,
+                          "text": "escribir",
+                          "start": 5.74
+                        },
+                        {
+                          "end": 6.28,
+                          "text": "el",
+                          "start": 6.2
+                        },
+                        {
+                          "end": 6.74,
+                          "text": "título",
+                          "start": 6.38
+                        },
+                        {
+                          "end": 6.84,
+                          "text": "en",
+                          "start": 6.78
+                        },
+                        {
+                          "end": 6.96,
+                          "text": "el",
+                          "start": 6.88
+                        },
+                        {
+                          "end": 7.32,
+                          "text": "cuadro",
+                          "start": 7.04
+                        },
+                        {
+                          "end": 7.92,
+                          "text": "superior",
+                          "start": 7.4
+                        },
+                        {
+                          "end": 8.119,
+                          "text": "y",
+                          "start": 8.1
+                        },
+                        {
+                          "end": 8.28,
+                          "text": "el",
+                          "start": 8.18
+                        },
+                        {
+                          "end": 8.96,
+                          "text": "contenido",
+                          "start": 8.32
+                        },
+                        {
+                          "end": 9.1,
+                          "text": "en",
+                          "start": 9.02
+                        },
+                        {
+                          "end": 9.24,
+                          "text": "el",
+                          "start": 9.14
+                        },
+                        {
+                          "end": 9.5,
+                          "text": "área",
+                          "start": 9.32
+                        },
+                        {
+                          "end": 10.06,
+                          "text": "central.",
+                          "start": 9.58
+                        },
+                        {
+                          "end": 10.68,
+                          "text": "Si",
+                          "start": 10.6
+                        },
+                        {
+                          "end": 11.3,
+                          "text": "necesitas",
+                          "start": 10.72
+                        },
+                        {
+                          "end": 11.6,
+                          "text": "más",
+                          "start": 11.42
+                        },
+                        {
+                          "end": 12.18,
+                          "text": "espacio,",
+                          "start": 11.66
+                        },
+                        {
+                          "end": 12.78,
+                          "text": "usa",
+                          "start": 12.62
+                        },
+                        {
+                          "end": 12.9,
+                          "text": "la",
+                          "start": 12.84
+                        },
+                        {
+                          "end": 13.46,
+                          "text": "pestaña",
+                          "start": 12.98
+                        },
+                        {
+                          "end": 14.32,
+                          "text": "Insertar",
+                          "start": 13.64
+                        },
+                        {
+                          "end": 14.64,
+                          "text": "para",
+                          "start": 14.48
+                        },
+                        {
+                          "end": 15.04,
+                          "text": "añadir",
+                          "start": 14.68
+                        },
+                        {
+                          "end": 15.22,
+                          "text": "un",
+                          "start": 15.1
+                        },
+                        {
+                          "end": 15.6,
+                          "text": "cuadro",
+                          "start": 15.26
+                        },
+                        {
+                          "end": 15.72,
+                          "text": "de",
+                          "start": 15.64
+                        },
+                        {
+                          "end": 16.1,
+                          "text": "texto",
+                          "start": 15.8
+                        },
+                        {
+                          "end": 16.76,
+                          "text": "adicional.",
+                          "start": 16.16
+                        }
+                      ]
+                    }
+                  ],
+                  "textColor": "#FFFFFF",
+                  "background": {
+                    "overlay": null,
+                    "baseColor": "#171697"
+                  },
+                  "transcript": [
+                    {
+                      "text": [
+                        {
+                          "text": "Para agregar texto, haz clic en los marcadores de posición de la diapositiva. Puedes escribir el título en el cuadro superior y el contenido en el área central. Si necesitas más espacio, usa la pestaña Insertar para añadir un cuadro de texto adicional.",
+                          "type": "text"
+                        }
+                      ],
+                      "voiceId": null,
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  ]
+                },
+                "children": [
+                  {
+                    "id": "cmvsaar9a0vrd6prrg6mzb26o",
+                    "type": "imageAsset",
+                    "data": {
+                      "ref": "image-0",
+                      "image": {
+                        "alt": "Diapositiva de PowerPoint con marcador de título seleccionado y cursor de texto parpadeando, lista para escribir",
+                        "source": "upload",
+                        "imageId": "cmvsaar9a0vrd6prrg6mzb26o:data.image",
+                        "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F3e4ab02e-7eb4-406e-99e9-80ed68cbe279%2Fgenerated-image.webp"
+                      },
+                      "status": "Available"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cmvsaar9a0vre6prrd6fb7vqn",
+                "type": "videoScene",
+                "data": {
+                  "body": "\n<style>\n.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}\n.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}\n.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}\n.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}\n.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}\n.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}\n.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}\n.legacy-v1-tiptap>*{margin:0;}\n.legacy-v1-tiptap>*+*{margin-top:.75em;}\n.legacy-v1-tiptap p{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}\n.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:\"PT Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;color:inherit;}\n.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}\n.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}\n.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}\n.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}\n.legacy-v1-tiptap .caption{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}\n.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}\n.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}\n.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}\n.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}\n.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}\n.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}\n.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}\n.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}\n.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}\n.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}\n.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}\n.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}\n</style>\n<div class=\"legacy-v1-root\">\n  <div class=\"legacy-v1-animated\">\n    \n    <div class=\"legacy-v1-columns\"><div class=\"legacy-v1-column legacy-v1-element-0\"></div><div class=\"legacy-v1-column legacy-v1-element-1\"><div class=\"legacy-v1-media legacy-v1-contain\"><img data-image-ref=\"image-0\" alt=\"Cinta de opciones de PowerPoint con la pestaña Insertar activa, mostrando opciones de imagen, formas y gráficos\"></div></div></div>\n  </div>\n  <div class=\"legacy-v1-speaker-fixed\" style=\"left:0%;width:50%\"><div class=\"legacy-v1-speaker\" data-character-pose=\"speaker\" data-character=\"bdc18bd6c8874f4298de406bc33db2b2\"></div></div>\n</div>\n",
+                  "audios": [
+                    {
+                      "text": "Desde la pestaña Insertar puedes añadir imágenes, formas y gráficos para enriquecer tus diapositivas. Las imágenes hacen tu presentación más visual y atractiva, mientras que los gráficos ayudan a representar datos de forma clara.",
+                      "model": "eleven_v4_turbo",
+                      "audioUrl": "https://storage.googleapis.com/mindsmith/uploads%2Fa1b24614-3c85-4071-b1c7-d8e68e0b0682%2Fnarration.mp3",
+                      "lengthMs": 15726,
+                      "padEndMs": 0,
+                      "voiceName": "TvwXlYKDN9mj53AXl78x",
+                      "padStartMs": 0,
+                      "wordTimings": [
+                        {
+                          "end": 0.58,
+                          "text": "Desde",
+                          "start": 0.34
+                        },
+                        {
+                          "end": 0.68,
+                          "text": "la",
+                          "start": 0.62
+                        },
+                        {
+                          "end": 1.2,
+                          "text": "pestaña",
+                          "start": 0.76
+                        },
+                        {
+                          "end": 1.8,
+                          "text": "Insertar",
+                          "start": 1.26
+                        },
+                        {
+                          "end": 2.34,
+                          "text": "puedes",
+                          "start": 2.04
+                        },
+                        {
+                          "end": 2.74,
+                          "text": "añadir",
+                          "start": 2.4
+                        },
+                        {
+                          "end": 3.5,
+                          "text": "imágenes,",
+                          "start": 2.8
+                        },
+                        {
+                          "end": 4.18,
+                          "text": "formas",
+                          "start": 3.74
+                        },
+                        {
+                          "end": 4.34,
+                          "text": "y",
+                          "start": 4.3
+                        },
+                        {
+                          "end": 5.02,
+                          "text": "gráficos",
+                          "start": 4.4
+                        },
+                        {
+                          "end": 5.22,
+                          "text": "para",
+                          "start": 5.1
+                        },
+                        {
+                          "end": 5.86,
+                          "text": "enriquecer",
+                          "start": 5.28
+                        },
+                        {
+                          "end": 6.06,
+                          "text": "tus",
+                          "start": 5.92
+                        },
+                        {
+                          "end": 6.96,
+                          "text": "diapositivas.",
+                          "start": 6.1
+                        },
+                        {
+                          "end": 7.7,
+                          "text": "Las",
+                          "start": 7.58
+                        },
+                        {
+                          "end": 8.32,
+                          "text": "imágenes",
+                          "start": 7.76
+                        },
+                        {
+                          "end": 8.62,
+                          "text": "hacen",
+                          "start": 8.38
+                        },
+                        {
+                          "end": 8.72,
+                          "text": "tu",
+                          "start": 8.66
+                        },
+                        {
+                          "end": 9.5,
+                          "text": "presentación",
+                          "start": 8.78
+                        },
+                        {
+                          "end": 9.88,
+                          "text": "más",
+                          "start": 9.68
+                        },
+                        {
+                          "end": 10.32,
+                          "text": "visual",
+                          "start": 9.94
+                        },
+                        {
+                          "end": 10.38,
+                          "text": "y",
+                          "start": 10.34
+                        },
+                        {
+                          "end": 10.98,
+                          "text": "atractiva,",
+                          "start": 10.44
+                        },
+                        {
+                          "end": 11.74,
+                          "text": "mientras",
+                          "start": 11.42
+                        },
+                        {
+                          "end": 11.84,
+                          "text": "que",
+                          "start": 11.78
+                        },
+                        {
+                          "end": 12,
+                          "text": "los",
+                          "start": 11.88
+                        },
+                        {
+                          "end": 12.64,
+                          "text": "gráficos",
+                          "start": 12.06
+                        },
+                        {
+                          "end": 13.12,
+                          "text": "ayudan",
+                          "start": 12.8
+                        },
+                        {
+                          "end": 13.2,
+                          "text": "a",
+                          "start": 13.16
+                        },
+                        {
+                          "end": 13.88,
+                          "text": "representar",
+                          "start": 13.26
+                        },
+                        {
+                          "end": 14.36,
+                          "text": "datos",
+                          "start": 13.98
+                        },
+                        {
+                          "end": 14.48,
+                          "text": "de",
+                          "start": 14.4
+                        },
+                        {
+                          "end": 14.84,
+                          "text": "forma",
+                          "start": 14.58
+                        },
+                        {
+                          "end": 15.28,
+                          "text": "clara.",
+                          "start": 14.94
+                        }
+                      ]
+                    }
+                  ],
+                  "textColor": "#FFFFFF",
+                  "background": {
+                    "overlay": null,
+                    "baseColor": "#171697"
+                  },
+                  "transcript": [
+                    {
+                      "text": [
+                        {
+                          "text": "Desde la pestaña Insertar puedes añadir imágenes, formas y gráficos para enriquecer tus diapositivas. Las imágenes hacen tu presentación más visual y atractiva, mientras que los gráficos ayudan a representar datos de forma clara.",
+                          "type": "text"
+                        }
+                      ],
+                      "voiceId": null,
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  ]
+                },
+                "children": [
+                  {
+                    "id": "cmvsaar9a0vrf6prrcvip4i95",
+                    "type": "characterAsset",
+                    "data": {
+                      "pose": "speaker",
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  },
+                  {
+                    "id": "cmvsaar9a0vrg6prr9vlmfulw",
+                    "type": "imageAsset",
+                    "data": {
+                      "ref": "image-0",
+                      "image": {
+                        "alt": "Cinta de opciones de PowerPoint con la pestaña Insertar activa, mostrando opciones de imagen, formas y gráficos",
+                        "source": "upload",
+                        "imageId": "cmvsaar9a0vrg6prr9vlmfulw:data.image",
+                        "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F69834eba-b21c-4007-80ff-340fc9399a9a%2Fgenerated-image.webp"
+                      },
+                      "status": "Available"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cmvsaar9a0vrh6prr1qu08t30",
+                "type": "videoScene",
+                "data": {
+                  "body": "\n<style>\n.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}\n.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}\n.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}\n.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}\n.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}\n.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}\n.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}\n.legacy-v1-tiptap>*{margin:0;}\n.legacy-v1-tiptap>*+*{margin-top:.75em;}\n.legacy-v1-tiptap p{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}\n.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:\"PT Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;color:inherit;}\n.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}\n.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}\n.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}\n.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}\n.legacy-v1-tiptap .caption{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}\n.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}\n.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}\n.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}\n.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}\n.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}\n.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}\n.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}\n.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}\n.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}\n.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}\n.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}\n.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}\n</style>\n<div class=\"legacy-v1-root\">\n  <div class=\"legacy-v1-animated\">\n    \n    <div class=\"legacy-v1-columns\"><div class=\"legacy-v1-column legacy-v1-element-0\"><div class=\"legacy-v1-media legacy-v1-contain\"><img data-image-ref=\"image-0\" alt=\"Cinta de la pestaña Inicio en PowerPoint con opciones de formato de texto resaltadas: negrita, cursiva, tamaño de fuente y color\"></div></div><div class=\"legacy-v1-column legacy-v1-element-1\"><div class=\"legacy-v1-text\" style=\"text-align:left;color:#FFFFFF\"><div class=\"legacy-v1-tiptap\"><h2>Dar Formato al Texto</h2><ul><li><p><strong>Fuente y tamaño</strong> para jerarquía visual</p></li><li><p><strong>Negrita, cursiva, subrayado</strong> para énfasis</p></li><li><p><strong>Color</strong> para coherencia y contraste</p></li></ul></div></div></div></div>\n  </div>\n  \n</div>\n",
+                  "audios": [
+                    {
+                      "text": "Para dar formato al texto, selecciónalo y usa las opciones de la pestaña Inicio: puedes cambiar el tipo y tamaño de fuente, aplicar negrita, cursiva, subrayado, y modificar el color. Un buen formato mejora la legibilidad y el impacto visual de tu presentación.",
+                      "model": "eleven_v4_turbo",
+                      "audioUrl": "https://storage.googleapis.com/mindsmith/uploads%2F43bfddc7-810d-44ae-b333-19d41ef22ef0%2Fnarration.mp3",
+                      "lengthMs": 18678,
+                      "padEndMs": 0,
+                      "voiceName": "TvwXlYKDN9mj53AXl78x",
+                      "padStartMs": 0,
+                      "wordTimings": [
+                        {
+                          "end": 0.46,
+                          "text": "Para",
+                          "start": 0.28
+                        },
+                        {
+                          "end": 0.64,
+                          "text": "dar",
+                          "start": 0.5
+                        },
+                        {
+                          "end": 1.14,
+                          "text": "formato",
+                          "start": 0.72
+                        },
+                        {
+                          "end": 1.26,
+                          "text": "al",
+                          "start": 1.18
+                        },
+                        {
+                          "end": 1.78,
+                          "text": "texto,",
+                          "start": 1.36
+                        },
+                        {
+                          "end": 2.88,
+                          "text": "selecciónalo",
+                          "start": 2.1
+                        },
+                        {
+                          "end": 3.08,
+                          "text": "y",
+                          "start": 3.02
+                        },
+                        {
+                          "end": 3.34,
+                          "text": "usa",
+                          "start": 3.16
+                        },
+                        {
+                          "end": 3.54,
+                          "text": "las",
+                          "start": 3.4
+                        },
+                        {
+                          "end": 4.04,
+                          "text": "opciones",
+                          "start": 3.58
+                        },
+                        {
+                          "end": 4.14,
+                          "text": "de",
+                          "start": 4.08
+                        },
+                        {
+                          "end": 4.24,
+                          "text": "la",
+                          "start": 4.18
+                        },
+                        {
+                          "end": 4.84,
+                          "text": "pestaña",
+                          "start": 4.32
+                        },
+                        {
+                          "end": 5.52,
+                          "text": "Inicio:",
+                          "start": 5.04
+                        },
+                        {
+                          "end": 6.42,
+                          "text": "puedes",
+                          "start": 6.14
+                        },
+                        {
+                          "end": 6.78,
+                          "text": "cambiar",
+                          "start": 6.46
+                        },
+                        {
+                          "end": 6.9,
+                          "text": "el",
+                          "start": 6.82
+                        },
+                        {
+                          "end": 7.28,
+                          "text": "tipo",
+                          "start": 7.02
+                        },
+                        {
+                          "end": 7.38,
+                          "text": "y",
+                          "start": 7.34
+                        },
+                        {
+                          "end": 7.84,
+                          "text": "tamaño",
+                          "start": 7.44
+                        },
+                        {
+                          "end": 7.94,
+                          "text": "de",
+                          "start": 7.88
+                        },
+                        {
+                          "end": 8.42,
+                          "text": "fuente,",
+                          "start": 8.039
+                        },
+                        {
+                          "end": 9.18,
+                          "text": "aplicar",
+                          "start": 8.8
+                        },
+                        {
+                          "end": 9.76,
+                          "text": "negrita,",
+                          "start": 9.24
+                        },
+                        {
+                          "end": 10.64,
+                          "text": "cursiva,",
+                          "start": 10.04
+                        },
+                        {
+                          "end": 11.58,
+                          "text": "subrayado,",
+                          "start": 10.92
+                        },
+                        {
+                          "end": 11.98,
+                          "text": "y",
+                          "start": 11.94
+                        },
+                        {
+                          "end": 12.6,
+                          "text": "modificar",
+                          "start": 12.04
+                        },
+                        {
+                          "end": 12.72,
+                          "text": "el",
+                          "start": 12.64
+                        },
+                        {
+                          "end": 13.12,
+                          "text": "color.",
+                          "start": 12.78
+                        },
+                        {
+                          "end": 13.8,
+                          "text": "Un",
+                          "start": 13.7
+                        },
+                        {
+                          "end": 14.02,
+                          "text": "buen",
+                          "start": 13.86
+                        },
+                        {
+                          "end": 14.56,
+                          "text": "formato",
+                          "start": 14.1
+                        },
+                        {
+                          "end": 15.1,
+                          "text": "mejora",
+                          "start": 14.66
+                        },
+                        {
+                          "end": 15.2,
+                          "text": "la",
+                          "start": 15.14
+                        },
+                        {
+                          "end": 16,
+                          "text": "legibilidad",
+                          "start": 15.26
+                        },
+                        {
+                          "end": 16.16,
+                          "text": "y",
+                          "start": 16.12
+                        },
+                        {
+                          "end": 16.28,
+                          "text": "el",
+                          "start": 16.2
+                        },
+                        {
+                          "end": 16.78,
+                          "text": "impacto",
+                          "start": 16.32
+                        },
+                        {
+                          "end": 17.24,
+                          "text": "visual",
+                          "start": 16.86
+                        },
+                        {
+                          "end": 17.34,
+                          "text": "de",
+                          "start": 17.28
+                        },
+                        {
+                          "end": 17.46,
+                          "text": "tu",
+                          "start": 17.38
+                        },
+                        {
+                          "end": 18.28,
+                          "text": "presentación.",
+                          "start": 17.52
+                        }
+                      ]
+                    }
+                  ],
+                  "textColor": "#FFFFFF",
+                  "background": {
+                    "overlay": null,
+                    "baseColor": "#171697"
+                  },
+                  "transcript": [
+                    {
+                      "text": [
+                        {
+                          "text": "Para dar formato al texto, selecciónalo y usa las opciones de la pestaña Inicio: puedes cambiar el tipo y tamaño de fuente, aplicar negrita, cursiva, subrayado, y modificar el color. Un buen formato mejora la legibilidad y el impacto visual de tu presentación.",
+                          "type": "text"
+                        }
+                      ],
+                      "voiceId": null,
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  ]
+                },
+                "children": [
+                  {
+                    "id": "cmvsaar9a0vri6prre3sccx6u",
+                    "type": "imageAsset",
+                    "data": {
+                      "ref": "image-0",
+                      "image": {
+                        "alt": "Cinta de la pestaña Inicio en PowerPoint con opciones de formato de texto resaltadas: negrita, cursiva, tamaño de fuente y color",
+                        "source": "upload",
+                        "imageId": "cmvsaar9a0vri6prre3sccx6u:data.image",
+                        "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fd398a285-ecfc-41e2-aeb4-5ac9c0c216e1%2Fgenerated-image.webp"
+                      },
+                      "status": "Available"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cmvsaar9a0vrj6prr4bwb21pw",
+                "type": "videoScene",
+                "data": {
+                  "body": "\n<style>\n.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}\n.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}\n.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}\n.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}\n.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}\n.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}\n.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}\n.legacy-v1-tiptap>*{margin:0;}\n.legacy-v1-tiptap>*+*{margin-top:.75em;}\n.legacy-v1-tiptap p{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}\n.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:\"PT Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;color:inherit;}\n.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}\n.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}\n.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}\n.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}\n.legacy-v1-tiptap .caption{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}\n.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}\n.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}\n.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}\n.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}\n.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}\n.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}\n.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}\n.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}\n.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}\n.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}\n.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}\n.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}\n</style>\n<div class=\"legacy-v1-root\">\n  <div class=\"legacy-v1-animated\">\n    \n    <div class=\"legacy-v1-columns\"><div class=\"legacy-v1-column legacy-v1-element-0\"></div><div class=\"legacy-v1-column legacy-v1-element-1\"><div class=\"legacy-v1-text\" style=\"text-align:left;color:#FFFFFF\"><div class=\"legacy-v1-tiptap\"><h2>Aplicar Temas de Diseño</h2><ul><li><p>Ve a la pestaña <strong>Diseño</strong></p></li><li><p>Elige un tema con un solo clic</p></li><li><p>Colores, fuentes y efectos aplicados automáticamente a todas las diapositivas</p></li></ul></div></div></div></div>\n  </div>\n  <div class=\"legacy-v1-speaker-fixed\" style=\"left:0%;width:50%\"><div class=\"legacy-v1-speaker\" data-character-pose=\"speaker\" data-character=\"bdc18bd6c8874f4298de406bc33db2b2\"></div></div>\n</div>\n",
+                  "audios": [
+                    {
+                      "text": "Finalmente, para unificar el aspecto de tu presentación, ve a la pestaña Diseño y elige un tema. Los temas aplican automáticamente colores, fuentes y efectos a todas tus diapositivas, logrando una presentación coherente y profesional con un solo clic.",
+                      "model": "eleven_v4_turbo",
+                      "audioUrl": "https://storage.googleapis.com/mindsmith/uploads%2Fc45969fa-1e7f-40c8-99c0-501609b51186%2Fnarration.mp3",
+                      "lengthMs": 17711,
+                      "padEndMs": 0,
+                      "voiceName": "TvwXlYKDN9mj53AXl78x",
+                      "padStartMs": 0,
+                      "wordTimings": [
+                        {
+                          "end": 0.94,
+                          "text": "Finalmente,",
+                          "start": 0.32
+                        },
+                        {
+                          "end": 1.34,
+                          "text": "para",
+                          "start": 1.18
+                        },
+                        {
+                          "end": 1.84,
+                          "text": "unificar",
+                          "start": 1.38
+                        },
+                        {
+                          "end": 1.96,
+                          "text": "el",
+                          "start": 1.88
+                        },
+                        {
+                          "end": 2.48,
+                          "text": "aspecto",
+                          "start": 2.02
+                        },
+                        {
+                          "end": 2.58,
+                          "text": "de",
+                          "start": 2.52
+                        },
+                        {
+                          "end": 2.7,
+                          "text": "tu",
+                          "start": 2.62
+                        },
+                        {
+                          "end": 3.52,
+                          "text": "presentación,",
+                          "start": 2.76
+                        },
+                        {
+                          "end": 4,
+                          "text": "ve",
+                          "start": 3.9
+                        },
+                        {
+                          "end": 4.08,
+                          "text": "a",
+                          "start": 4.04
+                        },
+                        {
+                          "end": 4.2,
+                          "text": "la",
+                          "start": 4.14
+                        },
+                        {
+                          "end": 4.78,
+                          "text": "pestaña",
+                          "start": 4.28
+                        },
+                        {
+                          "end": 5.4,
+                          "text": "Diseño",
+                          "start": 4.84
+                        },
+                        {
+                          "end": 5.6,
+                          "text": "y",
+                          "start": 5.56
+                        },
+                        {
+                          "end": 6.04,
+                          "text": "elige",
+                          "start": 5.68
+                        },
+                        {
+                          "end": 6.14,
+                          "text": "un",
+                          "start": 6.08
+                        },
+                        {
+                          "end": 6.5,
+                          "text": "tema.",
+                          "start": 6.24
+                        },
+                        {
+                          "end": 7.22,
+                          "text": "Los",
+                          "start": 7.1
+                        },
+                        {
+                          "end": 7.56,
+                          "text": "temas",
+                          "start": 7.28
+                        },
+                        {
+                          "end": 8.02,
+                          "text": "aplican",
+                          "start": 7.64
+                        },
+                        {
+                          "end": 9.08,
+                          "text": "automáticamente",
+                          "start": 8.08
+                        },
+                        {
+                          "end": 9.72,
+                          "text": "colores,",
+                          "start": 9.16
+                        },
+                        {
+                          "end": 10.48,
+                          "text": "fuentes",
+                          "start": 10
+                        },
+                        {
+                          "end": 10.62,
+                          "text": "y",
+                          "start": 10.58
+                        },
+                        {
+                          "end": 11.2,
+                          "text": "efectos",
+                          "start": 10.68
+                        },
+                        {
+                          "end": 11.38,
+                          "text": "a",
+                          "start": 11.32
+                        },
+                        {
+                          "end": 11.86,
+                          "text": "todas",
+                          "start": 11.54
+                        },
+                        {
+                          "end": 12.06,
+                          "text": "tus",
+                          "start": 11.92
+                        },
+                        {
+                          "end": 12.9,
+                          "text": "diapositivas,",
+                          "start": 12.1
+                        },
+                        {
+                          "end": 13.7,
+                          "text": "logrando",
+                          "start": 13.28
+                        },
+                        {
+                          "end": 13.88,
+                          "text": "una",
+                          "start": 13.74
+                        },
+                        {
+                          "end": 14.62,
+                          "text": "presentación",
+                          "start": 13.94
+                        },
+                        {
+                          "end": 15.28,
+                          "text": "coherente",
+                          "start": 14.72
+                        },
+                        {
+                          "end": 15.36,
+                          "text": "y",
+                          "start": 15.32
+                        },
+                        {
+                          "end": 16.1,
+                          "text": "profesional",
+                          "start": 15.42
+                        },
+                        {
+                          "end": 16.44,
+                          "text": "con",
+                          "start": 16.28
+                        },
+                        {
+                          "end": 16.62,
+                          "text": "un",
+                          "start": 16.52
+                        },
+                        {
+                          "end": 16.96,
+                          "text": "solo",
+                          "start": 16.74
+                        },
+                        {
+                          "end": 17.36,
+                          "text": "clic.",
+                          "start": 17.04
+                        }
+                      ]
+                    }
+                  ],
+                  "textColor": "#FFFFFF",
+                  "background": {
+                    "overlay": null,
+                    "baseColor": "#171697"
+                  },
+                  "transcript": [
+                    {
+                      "text": [
+                        {
+                          "text": "Finalmente, para unificar el aspecto de tu presentación, ve a la pestaña Diseño y elige un tema. Los temas aplican automáticamente colores, fuentes y efectos a todas tus diapositivas, logrando una presentación coherente y profesional con un solo clic.",
+                          "type": "text"
+                        }
+                      ],
+                      "voiceId": null,
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  ]
+                },
+                "children": [
+                  {
+                    "id": "cmvsaar9a0vrk6prr57g8fjfn",
+                    "type": "characterAsset",
+                    "data": {
+                      "pose": "speaker",
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  }
+                ]
+              }
+            ],
+            "rowId": "06f091b7-5b26-4c41-adaf-5bdadb84cc41",
+            "width": "sm"
+          }
+        ]
+      },
+      {
+        "id": "108ccb1b-6f12-41db-9edf-643e202c21d4",
+        "title": "Transiciones y Animaciones",
+        "blocks": [
+          {
+            "id": "3999f359-aca2-4463-bc28-fa5636cca8e4",
+            "type": "textTile",
+            "data": {
+              "text": "## Transiciones y Animaciones\n\nDale vida a tu presentación con movimiento estratégico.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "textColor": "#ffffff",
+              "overlayColor": "rgba(0, 0, 0, 0.5)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Estelas de luz coloridas sobre fondo oscuro, con sensación de movimiento",
+                "source": "generated",
+                "imageId": "3999f359-aca2-4463-bc28-fa5636cca8e4:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F6ccfa957-ee74-461e-a5ba-89db43a418f2%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "980a1b84-c6b4-4f36-aa45-f0c252f1a88f",
+            "width": "full",
+            "height": 506
+          },
+          {
+            "id": "50c0d1e7-10c5-47de-a8ad-4898a92f212b",
+            "row": [
+              {
+                "id": "a6ceb350-74ad-4c5b-85ec-551674d31011",
+                "type": "textTile",
+                "data": {
+                  "text": "Las **transiciones** controlan cómo cambia una diapositiva a la siguiente, mientras que las **animaciones** aplican movimiento a elementos individuales dentro de una diapositiva. Usadas con moderación, hacen la presentación más dinámica y profesional.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "3610b930-4373-45d2-b220-0ee6004950ed",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Pantalla de PowerPoint con la pestaña Transiciones abierta y su galería de efectos",
+                    "source": "generated",
+                    "imageId": "3610b930-4373-45d2-b220-0ee6004950ed:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fb14795b8-ff24-4861-b3d2-acc9cd05b0ff%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 422
+          },
+          {
+            "id": "e5553d1e-cdc3-4964-9445-81a7a6d82dc4",
+            "type": "textTile",
+            "data": {
+              "text": "### ¿Cómo aplicar transiciones?",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "36afa614-9bc3-4b88-9b30-6e4e3314791a"
+          },
+          {
+            "id": "081766e6-c144-4065-a08e-0e52eb6bed28",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "anim-p1",
+                  "media": {
+                    "data": {
+                      "alt": "PowerPoint con una diapositiva seleccionada y resaltada en el panel de diapositivas",
+                      "source": "generated",
+                      "imageId": "081766e6-c144-4065-a08e-0e52eb6bed28:data.elements.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F62f9a883-9b4c-4305-aa8f-aad14dafd999%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "fill"
+                  },
+                  "content": "## Selecciona la diapositiva\n\nEn el panel de diapositivas, haz clic en la diapositiva a la que deseas aplicar la transición.",
+                  "justify": null
+                },
+                {
+                  "id": "anim-p2",
+                  "media": {
+                    "data": {
+                      "alt": "Cinta de opciones de PowerPoint con la pestaña Transiciones seleccionada y su galería de efectos",
+                      "source": "generated",
+                      "imageId": "081766e6-c144-4065-a08e-0e52eb6bed28:data.elements.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe326a112-8dbf-4086-97c4-74f6a291b780%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "fill"
+                  },
+                  "content": "## Abre la pestaña Transiciones\n\nHaz clic en la pestaña **Transiciones** en la cinta de opciones. Verás una galería de efectos disponibles.",
+                  "justify": null
+                },
+                {
+                  "id": "anim-p3",
+                  "media": {
+                    "data": {
+                      "alt": "Vista previa de dos diapositivas de PowerPoint unidas por un efecto de fundido",
+                      "source": "generated",
+                      "imageId": "081766e6-c144-4065-a08e-0e52eb6bed28:data.elements.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fced5085b-3bbb-42ca-a851-ec5933db9922%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "fill"
+                  },
+                  "content": "## Elige un efecto\n\nHaz clic en cualquier efecto para previsualizar cómo lucirá. Usa efectos sutiles como **Fundido** o **Empuje** para presentaciones profesionales.",
+                  "justify": null
+                },
+                {
+                  "id": "anim-p4",
+                  "media": {
+                    "data": {
+                      "alt": "Cinta de Transiciones de PowerPoint con el botón Aplicar a todas resaltado",
+                      "source": "generated",
+                      "imageId": "081766e6-c144-4065-a08e-0e52eb6bed28:data.elements.3.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F434f7e13-6536-435e-9567-d16996701e34%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "fill"
+                  },
+                  "content": "## Aplica a todas\n\nHaz clic en **Aplicar a todas** para mantener coherencia en toda tu presentación con un solo clic.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "82bd3175-8e7c-4c26-9022-09e28dbdeb02"
+          },
+          {
+            "id": "305b0e6e-5d86-45a2-a908-07c5a92925fc",
+            "type": "textTile",
+            "data": {
+              "text": "### Transiciones vs. Animaciones",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "c47ab4c2-1a20-4531-9ae5-4399671df066"
+          },
+          {
+            "id": "ca990199-fded-4f3d-a622-a8a0f0ef33c1",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "tab-trans",
+                  "label": "Transiciones",
+                  "media": {
+                    "data": {
+                      "alt": "Dos diapositivas de PowerPoint que se funden una en la otra durante una transición",
+                      "source": "generated",
+                      "imageId": "ca990199-fded-4f3d-a622-a8a0f0ef33c1:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F18fa96bd-ba99-46de-b670-bcce58990164%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "fill"
+                  },
+                  "content": "## Transiciones de diapositiva\n\nControlan el **paso de una diapositiva a otra**. Se aplican desde la pestaña **Transiciones**.\n\n- **Fundido:** Cambio suave y elegante, ideal para presentaciones formales\n- **Empuje:** Una diapositiva empuja a la anterior, da sensación de avance\n- **Desvelar:** Revela la siguiente diapositiva de forma gradual\n- **Barrido:** Efecto dinámico que barre la pantalla\n\nPuedes ajustar la **duración** del efecto y agregar **sonido**."
+                },
+                {
+                  "id": "tab-anim",
+                  "label": "Animaciones",
+                  "media": {
+                    "data": {
+                      "alt": "Pestaña Animaciones de PowerPoint con el panel de animaciones abierto y un elemento con efecto",
+                      "source": "generated",
+                      "imageId": "ca990199-fded-4f3d-a622-a8a0f0ef33c1:data.items.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F4adb999e-f5ee-4a1a-89ab-bb0011e75792%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "fill"
+                  },
+                  "content": "## Animaciones de elementos\n\nControlan cómo **aparecen, se mueven o desaparecen** los elementos dentro de una diapositiva. Se aplican desde la pestaña **Animaciones**.\n\n- **Aparecer:** El elemento aparece de golpe al hacer clic\n- **Desvanecer:** Aparece gradualmente con efecto suave\n- **Volar hacia dentro:** Entra desde un borde de la pantalla\n- **Zoom:** Crece desde el centro hacia su tamaño final\n\nUsa el **Panel de animaciones** para controlar el orden y duración."
+                }
+              ]
+            },
+            "rowId": "572cba58-59b8-451a-9fdf-4a56bab4f59b"
+          },
+          {
+            "id": "8baa37b3-3eca-4b1d-8ad4-d42b6410d5b6",
+            "type": "noteTile",
+            "data": {
+              "content": "**Consejo profesional:** Menos es más. Usa una sola transición para toda la presentación y limita las animaciones a los elementos clave. El exceso de movimiento distrae a la audiencia y resta profesionalismo."
+            },
+            "rowId": "46b92d7a-c0d9-4c2c-a9d1-84019112fe84"
+          }
+        ]
+      },
+      {
+        "id": "8b04b21a-963a-4a92-ac4e-541a4e022ddd",
+        "title": "Modo Presentación",
+        "blocks": [
+          {
+            "id": "73e337cd-889d-4df2-ae3f-491d88917f15",
+            "type": "textTile",
+            "data": {
+              "text": "## Modo Presentación\n\nExpón tu trabajo con confianza y control total.",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "textColor": "#ffffff",
+              "overlayColor": "rgba(0, 0, 0, 0.5)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Persona presentando ante una audiencia en una sala oscura, con luz de reflector",
+                "source": "generated",
+                "imageId": "73e337cd-889d-4df2-ae3f-491d88917f15:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fdde941da-3630-4a57-a88d-70a2d040180c%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "e8c4eb1b-180d-4d53-a134-ffaf4148dee8",
+            "width": "full",
+            "height": 506
+          },
+          {
+            "id": "b5d889fd-201d-4505-86d0-270b335983b1",
+            "row": [
+              {
+                "id": "3d0282b4-ecb5-4457-acd9-4e14370bb5d5",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Portátil con la Vista del presentador de PowerPoint en español: notas, diapositiva siguiente y cronómetro",
+                    "source": "generated",
+                    "imageId": "3d0282b4-ecb5-4457-acd9-4e14370bb5d5:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F9462c674-a45d-4bc9-8303-f53cc49b17dc%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.55
+              },
+              {
+                "id": "5fca3b89-7a95-4d0b-ae3d-e8cf8654f476",
+                "type": "textTile",
+                "data": {
+                  "text": "## La vista del presentador\n\nEl **Modo Presentación** te permite mostrar la diapositiva a pantalla completa a tu audiencia, mientras tú ves en tu pantalla:\n\n- La diapositiva actual\n- La **siguiente diapositiva**\n- Tus **notas del orador**\n- Un **cronómetro** para controlar el tiempo",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.45
+              }
+            ],
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "902e1d17-f985-4fa9-9a49-9c2ba638934f",
+            "type": "textTile",
+            "data": {
+              "text": "### Cómo iniciar el Modo Presentación",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d1c577b6-9ea8-429e-915b-5ef844ebae1a"
+          },
+          {
+            "id": "8a88ad2f-09c0-4d7f-a88f-7c6238d84025",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "pres-p1",
+                  "media": null,
+                  "content": "## Desde el principio\n\nVe a la pestaña **Presentación** y haz clic en **Desde el principio** o pulsa **F5**. La presentación iniciará desde la primera diapositiva.",
+                  "justify": null
+                },
+                {
+                  "id": "pres-p2",
+                  "media": null,
+                  "content": "## Desde la diapositiva actual\n\nHaz clic en **Desde la diapositiva actual** o pulsa **Mayús + F5** para iniciar desde donde estás trabajando.",
+                  "justify": null
+                },
+                {
+                  "id": "pres-p3",
+                  "media": null,
+                  "content": "## Vista del presentador\n\nActiva la **Vista del presentador** para ver tus notas y la siguiente diapositiva en tu monitor, mientras la audiencia ve solo la presentación.",
+                  "justify": null
+                },
+                {
+                  "id": "pres-p4",
+                  "media": null,
+                  "content": "## Navegar durante la presentación\n\nUsa las **flechas del teclado** para avanzar o retroceder. Presiona **Escape** para salir en cualquier momento.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "f2bbf035-63c9-4740-a1b6-088e41d3300a"
+          },
+          {
+            "id": "888e3a7a-e6bf-46e2-85a9-d4141748319a",
+            "type": "textTile",
+            "data": {
+              "text": "### Atajos de teclado esenciales",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "c1ffc57b-080d-456a-a40b-3cb082dae9c5"
+          },
+          {
+            "id": "f81ca022-5040-4be9-8bbf-3c072a27b39e",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "fc-1",
+                  "back": "Inicia la presentación **desde el principio**.",
+                  "front": "**F5**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-2",
+                  "back": "Inicia desde la **diapositiva actual**.",
+                  "front": "**Mayús + F5**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-3",
+                  "back": "Avanza a la **siguiente diapositiva** o animación.",
+                  "front": "**Flecha derecha / Enter**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-4",
+                  "back": "Regresa a la **diapositiva anterior**.",
+                  "front": "**Flecha izquierda / Retroceso**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-5",
+                  "back": "Pone la pantalla en **negro**. Útil para pausar la atención del público.",
+                  "front": "**B**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-6",
+                  "back": "**Sale** del modo presentación.",
+                  "front": "**Escape**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "7f14ca54-758e-4b83-9c8a-132fb9651f93"
+          }
+        ]
+      },
+      {
+        "id": "0d48ff5c-0e96-4c58-a43e-4889adf653f8",
+        "title": "Guardar y Exportar",
+        "blocks": [
+          {
+            "id": "d6cf32d8-5bf7-490e-b5da-6dfe87805088",
+            "type": "textTile",
+            "data": {
+              "text": "## **Guardar y Exportar**\n\nAsegura tu trabajo y compártelo en el formato correcto.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "60bc1a03-1c9e-4e3e-a814-1b4bbf850ea6",
+            "width": "lg",
+            "height": 127
+          },
+          {
+            "id": "479a0c28-b306-45eb-8bbe-815aa23bd412",
+            "row": [
+              {
+                "id": "22ea9b94-37e3-4161-adfb-9d47ee355599",
+                "type": "textTile",
+                "data": {
+                  "text": "Guardar tu trabajo correctamente es fundamental para no perder ningún cambio. PowerPoint también te permite **exportar** tu presentación en distintos formatos según cómo la vayas a compartir o usar.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "d4074ba2-42b3-41fb-ba1d-222d4c6da0c8",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Cuadro de diálogo Guardar como de PowerPoint en español con opciones de formato como PDF y video MP4",
+                    "source": "generated",
+                    "imageId": "d4074ba2-42b3-41fb-ba1d-222d4c6da0c8:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc343841d-7b23-49a6-8f16-e8d0eb7ac22c%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "795b633c-8cb1-4d53-b0e0-5837405de07f",
+            "type": "editableVideoTile",
+            "data": {
+              "isV2": true,
+              "video": {
+                "source": "https://storage.googleapis.com/mindsmith/uploads%2Ff1a3a634-b2eb-4947-9c5c-3f7ba054ffa9%2Fhyperframes-render.mp4",
+                "captions": {
+                  "ES": "https://storage.googleapis.com/mindsmith/video-captions/cmxh3fabm006q08k7frgyp8b1.vtt"
+                },
+                "duration": 46767,
+                "thumbnail": "https://storage.googleapis.com/mindsmith/video-thumbnails%2Ff1a3a634-b2eb-4947-9c5c-3f7ba054ffa9.jpg",
+                "transcript": "Guardar tu presentación es el paso más importante para proteger tu trabajo. Usa Control más G para guardar rápidamente en cualquier momento, o ve a Archivo y selecciona Guardar como para elegir dónde guardarlo.\n\nPara compartir tu presentación, puedes exportarla en diferentes formatos. El formato PDF es ideal para enviar por correo o imprimir, ya que mantiene el diseño exacto. El formato PPTX es el estándar para seguir editando en PowerPoint.\n\nTambién puedes exportar tu presentación como video en formato MP4. Esto es muy útil para publicarla en redes sociales, enviarla a personas que no tienen PowerPoint, o reproducirla en modo quiosco de forma automática.",
+                "aspectRatio": 1.7777777777777777
+              },
+              "renderInformation": {
+                "id": "cmxh3fabm006q08k7frgyp8b1",
+                "engine": "v3",
+                "status": "COMPLETE",
+                "createdAt": "2026-12-10T05:05:04.258Z",
+                "contentHash": "v2:1ovu4mz9pi7"
+              },
+              "requireCompletion": false,
+              "restrictSkipAhead": false
+            },
+            "children": [
+              {
+                "id": "cmvsaar9c0vrl6prr89bj2ley",
+                "type": "videoScene",
+                "data": {
+                  "body": "\n<style>\n.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}\n.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#171697;font-size:24px;color:#FFFFFF;}\n.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}\n.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}\n.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}\n.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}\n.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}\n.legacy-v1-tiptap>*{margin:0;}\n.legacy-v1-tiptap>*+*{margin-top:.75em;}\n.legacy-v1-tiptap p{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}\n.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:\"PT Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;color:inherit;}\n.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}\n.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}\n.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}\n.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}\n.legacy-v1-tiptap .caption{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}\n.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}\n.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}\n.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}\n.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}\n.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}\n.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}\n.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}\n.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}\n.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}\n.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}\n.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}\n.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}\n</style>\n<div class=\"legacy-v1-root\">\n  <div class=\"legacy-v1-animated\">\n    \n    <div class=\"legacy-v1-columns\"><div class=\"legacy-v1-column legacy-v1-element-0\"></div><div class=\"legacy-v1-column legacy-v1-element-1\"><div class=\"legacy-v1-text\" style=\"text-align:left;color:#FFFFFF\"><div class=\"legacy-v1-tiptap\"><h2>Guardar tu presentación</h2><p><strong>Ctrl + G</strong> — Guardar rápido <strong>Archivo &gt; Guardar como</strong> — Elegir ubicación</p></div></div></div></div>\n  </div>\n  <div class=\"legacy-v1-speaker-fixed\" style=\"left:0%;width:50%\"><div class=\"legacy-v1-speaker\" data-character-pose=\"speaker\" data-character=\"bdc18bd6c8874f4298de406bc33db2b2\"></div></div>\n</div>\n",
+                  "audios": [
+                    {
+                      "text": "Guardar tu presentación es el paso más importante para proteger tu trabajo. Usa Control más G para guardar rápidamente en cualquier momento, o ve a Archivo y selecciona Guardar como para elegir dónde guardarlo.",
+                      "model": "eleven_v4_turbo",
+                      "audioUrl": "https://storage.googleapis.com/mindsmith/uploads%2F38a31443-fc87-4b08-a591-b40b60004b23%2Fnarration.mp3",
+                      "lengthMs": 14524,
+                      "padEndMs": 0,
+                      "voiceName": "TvwXlYKDN9mj53AXl78x",
+                      "padStartMs": 0,
+                      "wordTimings": [
+                        {
+                          "end": 0.62,
+                          "text": "Guardar",
+                          "start": 0.32
+                        },
+                        {
+                          "end": 0.76,
+                          "text": "tu",
+                          "start": 0.68
+                        },
+                        {
+                          "end": 1.56,
+                          "text": "presentación",
+                          "start": 0.8
+                        },
+                        {
+                          "end": 1.76,
+                          "text": "es",
+                          "start": 1.66
+                        },
+                        {
+                          "end": 1.88,
+                          "text": "el",
+                          "start": 1.8
+                        },
+                        {
+                          "end": 2.22,
+                          "text": "paso",
+                          "start": 1.94
+                        },
+                        {
+                          "end": 2.58,
+                          "text": "más",
+                          "start": 2.38
+                        },
+                        {
+                          "end": 3.26,
+                          "text": "importante",
+                          "start": 2.64
+                        },
+                        {
+                          "end": 3.48,
+                          "text": "para",
+                          "start": 3.34
+                        },
+                        {
+                          "end": 3.96,
+                          "text": "proteger",
+                          "start": 3.52
+                        },
+                        {
+                          "end": 4.1,
+                          "text": "tu",
+                          "start": 4.019
+                        },
+                        {
+                          "end": 4.64,
+                          "text": "trabajo.",
+                          "start": 4.16
+                        },
+                        {
+                          "end": 5.32,
+                          "text": "Usa",
+                          "start": 5.14
+                        },
+                        {
+                          "end": 5.84,
+                          "text": "Control",
+                          "start": 5.4
+                        },
+                        {
+                          "end": 6.16,
+                          "text": "más",
+                          "start": 5.94
+                        },
+                        {
+                          "end": 6.42,
+                          "text": "G",
+                          "start": 6.22
+                        },
+                        {
+                          "end": 6.76,
+                          "text": "para",
+                          "start": 6.58
+                        },
+                        {
+                          "end": 7.16,
+                          "text": "guardar",
+                          "start": 6.82
+                        },
+                        {
+                          "end": 8.02,
+                          "text": "rápidamente",
+                          "start": 7.28
+                        },
+                        {
+                          "end": 8.14,
+                          "text": "en",
+                          "start": 8.06
+                        },
+                        {
+                          "end": 8.64,
+                          "text": "cualquier",
+                          "start": 8.2
+                        },
+                        {
+                          "end": 9.18,
+                          "text": "momento,",
+                          "start": 8.72
+                        },
+                        {
+                          "end": 9.66,
+                          "text": "o",
+                          "start": 9.6
+                        },
+                        {
+                          "end": 9.84,
+                          "text": "ve",
+                          "start": 9.74
+                        },
+                        {
+                          "end": 9.9,
+                          "text": "a",
+                          "start": 9.88
+                        },
+                        {
+                          "end": 10.48,
+                          "text": "Archivo",
+                          "start": 9.96
+                        },
+                        {
+                          "end": 10.64,
+                          "text": "y",
+                          "start": 10.6
+                        },
+                        {
+                          "end": 11.26,
+                          "text": "selecciona",
+                          "start": 10.72
+                        },
+                        {
+                          "end": 11.86,
+                          "text": "Guardar",
+                          "start": 11.44
+                        },
+                        {
+                          "end": 12.34,
+                          "text": "como",
+                          "start": 12.02
+                        },
+                        {
+                          "end": 12.66,
+                          "text": "para",
+                          "start": 12.5
+                        },
+                        {
+                          "end": 13.12,
+                          "text": "elegir",
+                          "start": 12.72
+                        },
+                        {
+                          "end": 13.52,
+                          "text": "dónde",
+                          "start": 13.26
+                        },
+                        {
+                          "end": 14.1,
+                          "text": "guardarlo.",
+                          "start": 13.58
+                        }
+                      ]
+                    }
+                  ],
+                  "textColor": "#FFFFFF",
+                  "background": {
+                    "overlay": null,
+                    "baseColor": "#171697"
+                  },
+                  "transcript": [
+                    {
+                      "id": "61dc2a4f-636f-4d41-9a70-253805f6aa65",
+                      "text": [
+                        {
+                          "text": "Guardar tu presentación es el paso más importante para proteger tu trabajo. Usa Control más G para guardar rápidamente en cualquier momento, o ve a Archivo y selecciona Guardar como para elegir dónde guardarlo.",
+                          "type": "text"
+                        }
+                      ],
+                      "voiceId": null,
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  ]
+                },
+                "children": [
+                  {
+                    "id": "cmvsaar9c0vrm6prr8gtjf6l6",
+                    "type": "characterAsset",
+                    "data": {
+                      "pose": "speaker",
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cmvsaar9c0vrn6prr4mms4jcr",
+                "type": "videoScene",
+                "data": {
+                  "body": "\n<style>\n.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}\n.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#2d1a50;font-size:24px;color:#ffffff;}\n.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}\n.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}\n.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}\n.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}\n.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}\n.legacy-v1-tiptap>*{margin:0;}\n.legacy-v1-tiptap>*+*{margin-top:.75em;}\n.legacy-v1-tiptap p{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}\n.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:\"PT Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;color:inherit;}\n.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}\n.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}\n.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}\n.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}\n.legacy-v1-tiptap .caption{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}\n.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}\n.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}\n.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}\n.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}\n.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}\n.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}\n.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}\n.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}\n.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}\n.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}\n.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}\n.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}\n</style>\n<div class=\"legacy-v1-root\">\n  <div class=\"legacy-v1-animated\">\n    \n    <div class=\"legacy-v1-columns\"><div class=\"legacy-v1-column legacy-v1-element-0\"><div class=\"legacy-v1-media legacy-v1-contain\"><img data-image-ref=\"image-0\" alt=\"Menú de exportación de PowerPoint con opciones PDF y video resaltadas\"></div></div><div class=\"legacy-v1-column legacy-v1-element-1\"><div class=\"legacy-v1-text\" style=\"text-align:left;color:#ffffff\"><div class=\"legacy-v1-tiptap\"><h2>Formatos de exportación</h2><ul><li><p><strong>.pptx</strong> → Para seguir editando</p></li><li><p><strong>.pdf</strong> → Para compartir e imprimir</p></li><li><p><strong>.mp4</strong> → Para publicar como video</p></li></ul></div></div></div></div>\n  </div>\n  \n</div>\n",
+                  "audios": [
+                    {
+                      "text": "Para compartir tu presentación, puedes exportarla en diferentes formatos. El formato PDF es ideal para enviar por correo o imprimir, ya que mantiene el diseño exacto. El formato PPTX es el estándar para seguir editando en PowerPoint.",
+                      "model": "eleven_v4_turbo",
+                      "audioUrl": "https://storage.googleapis.com/mindsmith/uploads%2Fa0125e39-3fa7-4c83-a302-4919a02aa129%2Fnarration.mp3",
+                      "lengthMs": 17241,
+                      "padEndMs": 0,
+                      "voiceName": "TvwXlYKDN9mj53AXl78x",
+                      "padStartMs": 0,
+                      "wordTimings": [
+                        {
+                          "end": 0.44,
+                          "text": "Para",
+                          "start": 0.28
+                        },
+                        {
+                          "end": 0.96,
+                          "text": "compartir",
+                          "start": 0.5
+                        },
+                        {
+                          "end": 1.08,
+                          "text": "tu",
+                          "start": 1.02
+                        },
+                        {
+                          "end": 1.92,
+                          "text": "presentación,",
+                          "start": 1.14
+                        },
+                        {
+                          "end": 2.52,
+                          "text": "puedes",
+                          "start": 2.24
+                        },
+                        {
+                          "end": 3.28,
+                          "text": "exportarla",
+                          "start": 2.58
+                        },
+                        {
+                          "end": 3.42,
+                          "text": "en",
+                          "start": 3.32
+                        },
+                        {
+                          "end": 4.04,
+                          "text": "diferentes",
+                          "start": 3.46
+                        },
+                        {
+                          "end": 4.7,
+                          "text": "formatos.",
+                          "start": 4.1
+                        },
+                        {
+                          "end": 5.36,
+                          "text": "El",
+                          "start": 5.28
+                        },
+                        {
+                          "end": 5.84,
+                          "text": "formato",
+                          "start": 5.44
+                        },
+                        {
+                          "end": 6.64,
+                          "text": "PDF",
+                          "start": 6
+                        },
+                        {
+                          "end": 6.9,
+                          "text": "es",
+                          "start": 6.78
+                        },
+                        {
+                          "end": 7.38,
+                          "text": "ideal",
+                          "start": 6.98
+                        },
+                        {
+                          "end": 7.58,
+                          "text": "para",
+                          "start": 7.46
+                        },
+                        {
+                          "end": 7.9,
+                          "text": "enviar",
+                          "start": 7.62
+                        },
+                        {
+                          "end": 8.08,
+                          "text": "por",
+                          "start": 7.98
+                        },
+                        {
+                          "end": 8.58,
+                          "text": "correo",
+                          "start": 8.16
+                        },
+                        {
+                          "end": 8.74,
+                          "text": "o",
+                          "start": 8.7
+                        },
+                        {
+                          "end": 9.28,
+                          "text": "imprimir,",
+                          "start": 8.82
+                        },
+                        {
+                          "end": 9.76,
+                          "text": "ya",
+                          "start": 9.7
+                        },
+                        {
+                          "end": 9.9,
+                          "text": "que",
+                          "start": 9.8
+                        },
+                        {
+                          "end": 10.4,
+                          "text": "mantiene",
+                          "start": 9.94
+                        },
+                        {
+                          "end": 10.52,
+                          "text": "el",
+                          "start": 10.44
+                        },
+                        {
+                          "end": 10.94,
+                          "text": "diseño",
+                          "start": 10.56
+                        },
+                        {
+                          "end": 11.52,
+                          "text": "exacto.",
+                          "start": 11
+                        },
+                        {
+                          "end": 12.3,
+                          "text": "El",
+                          "start": 12.24
+                        },
+                        {
+                          "end": 12.78,
+                          "text": "formato",
+                          "start": 12.36
+                        },
+                        {
+                          "end": 13.9,
+                          "text": "PPTX",
+                          "start": 12.96
+                        },
+                        {
+                          "end": 14.16,
+                          "text": "es",
+                          "start": 14.06
+                        },
+                        {
+                          "end": 14.28,
+                          "text": "el",
+                          "start": 14.2
+                        },
+                        {
+                          "end": 14.86,
+                          "text": "estándar",
+                          "start": 14.32
+                        },
+                        {
+                          "end": 15.1,
+                          "text": "para",
+                          "start": 14.94
+                        },
+                        {
+                          "end": 15.46,
+                          "text": "seguir",
+                          "start": 15.18
+                        },
+                        {
+                          "end": 16.02,
+                          "text": "editando",
+                          "start": 15.5
+                        },
+                        {
+                          "end": 16.14,
+                          "text": "en",
+                          "start": 16.04
+                        },
+                        {
+                          "end": 16.86,
+                          "text": "PowerPoint.",
+                          "start": 16.18
+                        }
+                      ]
+                    }
+                  ],
+                  "textColor": "#ffffff",
+                  "background": {
+                    "overlay": null,
+                    "baseColor": "#2d1a50"
+                  },
+                  "transcript": [
+                    {
+                      "id": "299ea656-b614-4c75-8124-57cd6e2fe641",
+                      "text": [
+                        {
+                          "text": "Para compartir tu presentación, puedes exportarla en diferentes formatos. El formato PDF es ideal para enviar por correo o imprimir, ya que mantiene el diseño exacto. El formato PPTX es el estándar para seguir editando en PowerPoint.",
+                          "type": "text"
+                        }
+                      ],
+                      "voiceId": null,
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  ]
+                },
+                "children": [
+                  {
+                    "id": "cmvsaar9c0vro6prr2o2bb2ex",
+                    "type": "imageAsset",
+                    "data": {
+                      "ref": "image-0",
+                      "image": {
+                        "alt": "Menú de exportación de PowerPoint con opciones PDF y video resaltadas",
+                        "source": "upload",
+                        "imageId": "cmvsaar9c0vro6prr2o2bb2ex:data.image",
+                        "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F92371823-c931-4234-9330-a3ff610cec13%2Fgenerated-image.webp"
+                      },
+                      "status": "Available"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cmvsaar9c0vrp6prr1phk5eu0",
+                "type": "videoScene",
+                "data": {
+                  "body": "\n<style>\n.legacy-v1-root,.legacy-v1-root *,.legacy-v1-root *::before,.legacy-v1-root *::after{box-sizing:border-box;}\n.legacy-v1-root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:#0f3d30;font-size:24px;color:#ffffff;}\n.legacy-v1-animated{position:absolute;inset:0;overflow:hidden;transform-origin:center center;}\n.legacy-v1-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-columns{position:absolute;inset:0;z-index:10;display:flex;width:100%;height:100%;}\n.legacy-v1-column{position:relative;flex:1 1 0%;height:100%;overflow:hidden;}\n.legacy-v1-text{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8%;overflow:hidden;}\n.legacy-v1-tiptap{width:100%;font-size:2em;word-break:normal;color:inherit;}\n.legacy-v1-tiptap>*{margin:0;}\n.legacy-v1-tiptap>*+*{margin-top:.75em;}\n.legacy-v1-tiptap p{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:1em;line-height:1.5;color:inherit;opacity:.9;}\n.legacy-v1-tiptap h1,.legacy-v1-tiptap h2,.legacy-v1-tiptap h3,.legacy-v1-tiptap h4,.legacy-v1-tiptap h5,.legacy-v1-tiptap h6,.legacy-v1-tiptap .display{font-family:\"PT Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;color:inherit;}\n.legacy-v1-tiptap h1{font-size:1.6em;line-height:1.4;letter-spacing:-.022em;}\n.legacy-v1-tiptap h2{font-size:1.4em;line-height:1.25;letter-spacing:-.022em;}\n.legacy-v1-tiptap h3{font-size:1.125em;line-height:1.4;font-weight:600;}\n.legacy-v1-tiptap .display{font-size:2em;line-height:1.1;letter-spacing:-.022em;}\n.legacy-v1-tiptap .caption{font-family:\"DM Sans\",\"Noto Sans Arabic\",\"Noto Sans Bengali\",\"Noto Sans Devanagari\",\"Noto Sans Hebrew\",\"Noto Sans JP\",\"Noto Sans KR\",\"Noto Sans SC\",\"Noto Sans TC\",\"Noto Sans Thai\",\"Noto Sans Tamil\",\"Noto Sans Telugu\",\"Noto Sans Kannada\",\"Noto Sans Gujarati\",\"Noto Sans Gurmukhi\",\"Noto Sans Malayalam\",\"Noto Sans Myanmar\",\"Noto Sans Khmer\",\"Noto Sans Lao\",\"Noto Sans Sinhala\",\"Noto Sans Ethiopic\",\"Noto Sans Georgian\",\"Noto Sans Armenian\",sans-serif;font-weight:400;font-size:.75em;opacity:.9;}\n.legacy-v1-tiptap ul,.legacy-v1-tiptap ol{padding:0 1em;margin-block:1em;color:inherit;}\n.legacy-v1-tiptap ul{list-style-type:disc;}.legacy-v1-tiptap ol{list-style-type:decimal;}\n.legacy-v1-tiptap li{margin-left:.5em;margin-bottom:.5em;}\n.legacy-v1-align-center .legacy-v1-tiptap ul,.legacy-v1-align-center .legacy-v1-tiptap ol,.legacy-v1-align-right .legacy-v1-tiptap ul,.legacy-v1-align-right .legacy-v1-tiptap ol{list-style-position:inside;padding-inline-start:0;}\n.legacy-v1-align-center .legacy-v1-tiptap li>p,.legacy-v1-align-right .legacy-v1-tiptap li>p{display:inline;}\n.legacy-v1-align-center .legacy-v1-tiptap li>ul,.legacy-v1-align-center .legacy-v1-tiptap li>ol,.legacy-v1-align-right .legacy-v1-tiptap li>ul,.legacy-v1-align-right .legacy-v1-tiptap li>ol{padding-inline-start:1.5em;}\n.legacy-v1-media{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;}\n.legacy-v1-media>img,.legacy-v1-media>video{width:100%;height:100%;display:block;}\n.legacy-v1-contain>img,.legacy-v1-contain>video{object-fit:contain!important;}\n.legacy-v1-cover>img,.legacy-v1-cover>video{object-fit:cover!important;}\n.legacy-v1-speaker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}\n.legacy-v1-speaker-fixed{position:absolute;top:0;bottom:0;z-index:20;overflow:hidden;pointer-events:none;}\n.legacy-v1-speaker{position:absolute;inset:0;z-index:10;width:100%;height:100%;}\n</style>\n<div class=\"legacy-v1-root\">\n  <div class=\"legacy-v1-animated\">\n    \n    <div class=\"legacy-v1-columns\"><div class=\"legacy-v1-column legacy-v1-element-0\"></div><div class=\"legacy-v1-column legacy-v1-element-1\"><div class=\"legacy-v1-text\" style=\"text-align:left;color:#ffffff\"><div class=\"legacy-v1-tiptap\"><h2>Exportar como Video</h2><p>Ideal para redes sociales, presentaciones automáticas o compartir sin necesitar PowerPoint.</p></div></div></div></div>\n  </div>\n  <div class=\"legacy-v1-speaker-fixed\" style=\"left:0%;width:50%\"><div class=\"legacy-v1-speaker\" data-character-pose=\"speaker\" data-character=\"bdc18bd6c8874f4298de406bc33db2b2\"></div></div>\n</div>\n",
+                  "audios": [
+                    {
+                      "text": "También puedes exportar tu presentación como video en formato MP4. Esto es muy útil para publicarla en redes sociales, enviarla a personas que no tienen PowerPoint, o reproducirla en modo quiosco de forma automática.",
+                      "model": "eleven_v4_turbo",
+                      "audioUrl": "https://storage.googleapis.com/mindsmith/uploads%2Fa9771987-6f6b-40eb-bc66-ca5ef00ed76b%2Fnarration.mp3",
+                      "lengthMs": 14994,
+                      "padEndMs": 0,
+                      "voiceName": "TvwXlYKDN9mj53AXl78x",
+                      "padStartMs": 0,
+                      "wordTimings": [
+                        {
+                          "end": 0.64,
+                          "text": "También",
+                          "start": 0.28
+                        },
+                        {
+                          "end": 1,
+                          "text": "puedes",
+                          "start": 0.72
+                        },
+                        {
+                          "end": 1.58,
+                          "text": "exportar",
+                          "start": 1.04
+                        },
+                        {
+                          "end": 1.7,
+                          "text": "tu",
+                          "start": 1.62
+                        },
+                        {
+                          "end": 2.46,
+                          "text": "presentación",
+                          "start": 1.74
+                        },
+                        {
+                          "end": 2.74,
+                          "text": "como",
+                          "start": 2.54
+                        },
+                        {
+                          "end": 3.16,
+                          "text": "video",
+                          "start": 2.78
+                        },
+                        {
+                          "end": 3.36,
+                          "text": "en",
+                          "start": 3.28
+                        },
+                        {
+                          "end": 3.9,
+                          "text": "formato",
+                          "start": 3.44
+                        },
+                        {
+                          "end": 5.04,
+                          "text": "MP4.",
+                          "start": 4.2
+                        },
+                        {
+                          "end": 5.78,
+                          "text": "Esto",
+                          "start": 5.6
+                        },
+                        {
+                          "end": 5.98,
+                          "text": "es",
+                          "start": 5.84
+                        },
+                        {
+                          "end": 6.28,
+                          "text": "muy",
+                          "start": 6.08
+                        },
+                        {
+                          "end": 6.6,
+                          "text": "útil",
+                          "start": 6.36
+                        },
+                        {
+                          "end": 6.82,
+                          "text": "para",
+                          "start": 6.66
+                        },
+                        {
+                          "end": 7.44,
+                          "text": "publicarla",
+                          "start": 6.88
+                        },
+                        {
+                          "end": 7.54,
+                          "text": "en",
+                          "start": 7.48
+                        },
+                        {
+                          "end": 7.84,
+                          "text": "redes",
+                          "start": 7.62
+                        },
+                        {
+                          "end": 8.48,
+                          "text": "sociales,",
+                          "start": 7.9
+                        },
+                        {
+                          "end": 9.26,
+                          "text": "enviarla",
+                          "start": 8.82
+                        },
+                        {
+                          "end": 9.32,
+                          "text": "a",
+                          "start": 9.28
+                        },
+                        {
+                          "end": 9.86,
+                          "text": "personas",
+                          "start": 9.4
+                        },
+                        {
+                          "end": 10.04,
+                          "text": "que",
+                          "start": 9.94
+                        },
+                        {
+                          "end": 10.28,
+                          "text": "no",
+                          "start": 10.16
+                        },
+                        {
+                          "end": 10.64,
+                          "text": "tienen",
+                          "start": 10.36
+                        },
+                        {
+                          "end": 11.3,
+                          "text": "PowerPoint,",
+                          "start": 10.72
+                        },
+                        {
+                          "end": 11.7,
+                          "text": "o",
+                          "start": 11.66
+                        },
+                        {
+                          "end": 12.5,
+                          "text": "reproducirla",
+                          "start": 11.76
+                        },
+                        {
+                          "end": 12.6,
+                          "text": "en",
+                          "start": 12.54
+                        },
+                        {
+                          "end": 12.86,
+                          "text": "modo",
+                          "start": 12.66
+                        },
+                        {
+                          "end": 13.4,
+                          "text": "quiosco",
+                          "start": 12.96
+                        },
+                        {
+                          "end": 13.52,
+                          "text": "de",
+                          "start": 13.44
+                        },
+                        {
+                          "end": 13.86,
+                          "text": "forma",
+                          "start": 13.62
+                        },
+                        {
+                          "end": 14.6,
+                          "text": "automática.",
+                          "start": 13.9
+                        }
+                      ]
+                    }
+                  ],
+                  "textColor": "#ffffff",
+                  "background": {
+                    "overlay": null,
+                    "baseColor": "#0f3d30"
+                  },
+                  "transcript": [
+                    {
+                      "id": "5f2df523-c759-4127-b071-0881d1df46fd",
+                      "text": [
+                        {
+                          "text": "También puedes exportar tu presentación como video en formato MP4. Esto es muy útil para publicarla en redes sociales, enviarla a personas que no tienen PowerPoint, o reproducirla en modo quiosco de forma automática.",
+                          "type": "text"
+                        }
+                      ],
+                      "voiceId": null,
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  ]
+                },
+                "children": [
+                  {
+                    "id": "cmvsaar9c0vrq6prr6i5udpwy",
+                    "type": "characterAsset",
+                    "data": {
+                      "pose": "speaker",
+                      "characterId": "bdc18bd6c8874f4298de406bc33db2b2"
+                    }
+                  }
+                ]
+              }
+            ],
+            "rowId": "21fe1e1b-4360-4a03-a561-c10dfa76998f"
+          },
+          {
+            "id": "306dbbe3-b153-454d-a3f2-8c39a2e3e228",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "d109b956-52b7-432e-b929-8d3dbebe36ed"
+          },
+          {
+            "id": "86a25000-37ad-4f82-a227-540a4a49924c",
+            "type": "textTile",
+            "data": {
+              "text": "### Cuándo usar cada formato",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "c50cbcb2-1504-4db0-92c7-92c1b5a3c6be"
+          },
+          {
+            "id": "9edf1aa1-be22-4d96-9877-f72aa5378347",
+            "type": "timelineTile",
+            "data": {
+              "events": [
+                {
+                  "id": "tl-1",
+                  "date": "\\.PPTX",
+                  "media": null,
+                  "content": "### Archivo de PowerPoint\n\nFormato nativo. Úsalo siempre que quieras **seguir editando** la presentación. Compatible con todas las versiones y con Google Slides.",
+                  "alignment": "start"
+                },
+                {
+                  "id": "tl-2",
+                  "date": "\\.PDF",
+                  "media": null,
+                  "content": "### Documento PDF\n\nIdeal para **compartir e imprimir**. El diseño se conserva exactamente como fue creado, sin importar el dispositivo del receptor.",
+                  "alignment": "start"
+                },
+                {
+                  "id": "tl-3",
+                  "date": "\\.MP4",
+                  "media": null,
+                  "content": "### Video MP4\n\nPerfecto para **publicar en redes sociales**, enviar a personas sin PowerPoint o reproducir automáticamente en pantallas informativas.",
+                  "alignment": "start"
+                },
+                {
+                  "id": "tl-4",
+                  "date": "\\.PNG \\/ \\.JPG",
+                  "media": null,
+                  "content": "### Imágenes\n\nExporta **diapositivas individuales** como imágenes. Útil para redes sociales, documentos o materiales de marketing.",
+                  "alignment": "start"
+                }
+              ],
+              "cyclical": false,
+              "alignment": "start",
+              "showDates": true
+            },
+            "rowId": "b1ea634c-5b74-4da5-afa0-dd48829623a5"
+          },
+          {
+            "id": "3c02f2bf-d48c-4a56-8356-fcfa85b64196",
+            "type": "noteTile",
+            "data": {
+              "content": "**Autoguardado:** Si usas PowerPoint con OneDrive o SharePoint, activa el **Autoguardado** en la esquina superior izquierda. Tus cambios se guardarán automáticamente en la nube en tiempo real."
+            },
+            "rowId": "db3d20bb-1a61-4a67-b2df-353737b74f7a"
+          }
+        ]
+      },
+      {
+        "id": "b91cea8a-85bd-471e-ae51-e4ffd303430a",
+        "title": "Verificación y Organización",
+        "blocks": [
+          {
+            "id": "5428aa28-a6b6-4973-9baa-767ed132766a",
+            "type": "textTile",
+            "data": {
+              "text": "## **Verificación Ortográfica y Organización**\n\nDetalles que hacen la diferencia en una presentación profesional.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "78f1c284-721b-4f0b-979e-17a8c7329b67",
+            "width": "lg",
+            "height": 127
+          },
+          {
+            "id": "6f2842ea-ef78-4ef0-9056-27df2d9d77ca",
+            "row": [
+              {
+                "id": "9f2a75bd-0fc7-479a-94e7-2c5183c8cfa4",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Diapositiva de PowerPoint con una palabra subrayada en rojo por el corrector ortográfico",
+                    "source": "generated",
+                    "imageId": "9f2a75bd-0fc7-479a-94e7-2c5183c8cfa4:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F7401c9b6-7b56-42a2-b4af-e0d530882779%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "fbb5a06d-668c-45b3-895d-063c5ec514ff",
+                "type": "textTile",
+                "data": {
+                  "text": "## Pulir tu presentación\n\nAntes de presentar, revisa dos aspectos clave:\n\n- **Verificación ortográfica** — Detecta errores de escritura automáticamente\n- **Organización de objetos** — Alineación, distribución y orden en capas\n\nEstos dos pasos elevan la calidad visual y la credibilidad de tu presentación.",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "none",
+                  "backgroundColor": "#FFFFFF"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "e2630cba-be27-427c-9c67-2f4d54d94c64",
+            "type": "dividerTile",
+            "data": {
+              "align": "center",
+              "variant": "spacer"
+            },
+            "rowId": "024b6bcc-497c-4db7-b6c0-87cc4fa03ef3"
+          },
+          {
+            "id": "9efdda20-9816-45cd-961d-9198b2e15d45",
+            "type": "textTile",
+            "data": {
+              "text": "### Herramientas esenciales de revisión",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "444a7dfd-deaf-4297-9091-8eda01b9b7bd"
+          },
+          {
+            "id": "3f408978-ccf4-4324-baa2-0f2cf77e4663",
+            "type": "tabsTile",
+            "data": {
+              "items": [
+                {
+                  "id": "tab-spell",
+                  "label": "Verificación Ortográfica",
+                  "media": {
+                    "data": {
+                      "alt": "Pestaña Revisar de PowerPoint con el botón Ortografía resaltado y el panel de corrección abierto",
+                      "source": "generated",
+                      "imageId": "3f408978-ccf4-4324-baa2-0f2cf77e4663:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ff2a28f12-9e6a-4956-b743-8c5cf1cf4440%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "fill"
+                  },
+                  "content": "## Cómo usar el corrector ortográfico\n\nPowerPoint subraya automáticamente los errores en **rojo**. Para una revisión completa:\n\n- Ve a la pestaña **Revisar**\n- Haz clic en **Ortografía** o presiona **F7**\n- El panel de corrección aparecerá con sugerencias\n- Elige **Cambiar** para corregir o **Omitir** para ignorar\n\n**Sinónimos:** Haz clic derecho sobre una palabra y selecciona **Sinónimos** para mejorar el vocabulario."
+                },
+                {
+                  "id": "tab-align",
+                  "label": "Alinear y Distribuir",
+                  "media": {
+                    "data": {
+                      "alt": "Menú Alinear de PowerPoint con las opciones de alineación y distribución",
+                      "source": "generated",
+                      "imageId": "3f408978-ccf4-4324-baa2-0f2cf77e4663:data.items.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F4e048912-bd81-4319-8528-fa2c55c29aeb%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "fill"
+                  },
+                  "content": "## Alineación precisa de elementos\n\nSelecciona los objetos y ve a **Formato de forma > Organizar > Alinear**:\n\n- **Alinear a la izquierda / derecha / centro:** Alinea horizontalmente\n- **Alinear arriba / abajo / centro:** Alinea verticalmente\n- **Distribuir:** Espaciado igual entre elementos\n\n**Truco:** Mantén presionada la tecla **Mayús** para seleccionar múltiples objetos a la vez."
+                },
+                {
+                  "id": "tab-layers",
+                  "label": "Orden y Capas",
+                  "media": {
+                    "data": {
+                      "alt": "Panel de selección de PowerPoint con la lista de capas de objetos de la diapositiva",
+                      "source": "generated",
+                      "imageId": "3f408978-ccf4-4324-baa2-0f2cf77e4663:data.items.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fc5827998-18ef-412e-b7b1-f32a303a1520%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "fill"
+                  },
+                  "content": "## Organizar objetos en capas\n\nCuando los elementos se superponen, controla cuál aparece encima con **Formato de forma > Organizar**:\n\n- **Traer al frente:** Mueve el objeto encima de todos\n- **Enviar al fondo:** Mueve el objeto detrás de todos\n- **Traer adelante / Enviar atrás:** Mueve un nivel a la vez\n\nUsa el **Panel de selección** para ver y gestionar todas las capas de tu diapositiva."
+                }
+              ]
+            },
+            "rowId": "a4af786f-b3cf-477c-adc0-2cd9703734e7"
+          },
+          {
+            "id": "bd0b4f03-fa27-4166-81c7-292af1daa07c",
+            "type": "textTile",
+            "data": {
+              "text": "### Lista de revisión antes de presentar",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "9ec4ce62-ee6a-4e13-9fe9-98c64eb6f019"
+          },
+          {
+            "id": "4a1882c7-50d2-45ca-b8b7-b7ddd1ab7482",
+            "type": "processTile",
+            "data": {
+              "elements": [
+                {
+                  "id": "org-p1",
+                  "media": null,
+                  "content": "## Revisar ortografía\n\nPresiona **F7** y corrige todos los errores detectados. Revisa también nombres propios y términos técnicos que el corrector podría marcar incorrectamente.",
+                  "justify": null
+                },
+                {
+                  "id": "org-p2",
+                  "media": null,
+                  "content": "## Alinear todos los elementos\n\nSelecciona los elementos de cada diapositiva y usa las herramientas de alineación para asegurar posicionamiento perfecto y espaciado correcto.",
+                  "justify": null
+                },
+                {
+                  "id": "org-p3",
+                  "media": null,
+                  "content": "## Verificar el orden de capas\n\nRevisa que ningún elemento importante quede oculto detrás de otro. Usa el Panel de selección para gestionar las capas visualmente.",
+                  "justify": null
+                },
+                {
+                  "id": "org-p4",
+                  "media": null,
+                  "content": "## Vista previa completa\n\nPresiona **F5** y visualiza tu presentación completa como lo haría tu audiencia. Detecta problemas de diseño, texto cortado o animaciones fuera de orden.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "63b132dd-c3a1-4cfd-af80-4e74f098553d"
+          }
+        ]
+      },
+      {
+        "id": "be6801be-9939-40e1-a1b0-a48c8d0a0c23",
+        "blocks": [
+          {
+            "id": "d3b5f9b0-b448-4034-9f3a-8e106ad0f786",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "7f6cf5e7-bf33-43da-b25c-d8210633617d",
+            "width": "lg"
+          },
+          {
+            "id": "3eadc396-bbe9-4266-a4ec-3fa699534c66",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre la **interfaz de PowerPoint**, la **creación y formato de contenido**, el uso de **transiciones y animaciones**, cómo **presentar con el Modo Presentación**, y la forma correcta de **guardar y exportar** tu presentación.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "e3976c8c-6883-42c5-a326-eb0d7b3b5631"
+          },
+          {
+            "id": "d6540705-1fd7-4684-8b73-b817e7e0309b",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona concentrada frente a una computadora en una oficina, como evaluando o resolviendo un problema",
+                "source": "generated",
+                "imageId": "d6540705-1fd7-4684-8b73-b817e7e0309b:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "e706c976-c7ff-4658-84cc-2ad8b5f71362",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "4f23dbc4-bb6c-4fd8-9dc4-0d3190e5fc67",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas basadas en los contenidos de la lección. Cada pregunta refleja situaciones prácticas del uso de PowerPoint en el entorno académico y profesional.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos de la lección si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "de1a04d5-2cc9-421b-b898-fc903c77aaaa"
+          },
+          {
+            "id": "3f4cbd4b-046c-4ff0-8124-2cc00576be31",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "131c791e-eb47-4fea-8e42-0653c280f41e"
+          }
+        ]
+      },
+      {
+        "id": "dde7ba11-13cb-4fa7-9eda-1a92cc007327",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "b04ae8b5-fadc-4f25-ba26-9d93a50773f0",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "171c71f0-418f-4b0b-a176-97004498ec4a"
+          },
+          {
+            "id": "cbd255f3-acd2-4d7a-b456-615127b9f9a1",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "opt1a",
+                  "text": "Editar el contenido de la diapositiva seleccionada en detalle",
+                  "correct": false,
+                  "feedback": "No es esa. Editar el contenido en detalle se hace en el área de edición central, trabajando sobre la diapositiva seleccionada."
+                },
+                {
+                  "id": "opt1b",
+                  "text": "Mostrar las miniaturas para navegar entre diapositivas",
+                  "correct": true,
+                  "feedback": "¡Correcto! El Panel de Diapositivas muestra miniaturas de todas las diapositivas, de modo que puedes revisar la secuencia completa y moverte entre ellas con rapidez."
+                },
+                {
+                  "id": "opt1c",
+                  "text": "Aplicar temas y colores a toda la presentación de una vez",
+                  "correct": false,
+                  "feedback": "No es esa. Los temas y los colores se aplican desde la pestaña Diseño, no desde el Panel de Diapositivas."
+                },
+                {
+                  "id": "opt1d",
+                  "text": "Escribir las notas que verás al presentar ante el público",
+                  "correct": false,
+                  "feedback": "No es esa. Las notas se escriben en el Panel de Notas, ubicado debajo del área de edición."
+                }
+              ],
+              "feedback": "Revisa la sección de Interfaz de PowerPoint para repasar esta función.",
+              "question": "¿Cuál es la función principal del **Panel de Diapositivas** en PowerPoint?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Excelente! Conoces bien los elementos del entorno de trabajo."
+            },
+            "rowId": "e3dc874f-5a56-4e3b-b11d-de75416f4f7f"
+          }
+        ]
+      },
+      {
+        "id": "630471a5-ab8f-4b7a-8140-f81bea2185f4",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "c2a9d242-3463-450d-9c85-2533b5a2c7ca",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "a6bc34ab-eed0-43fc-ac42-5243368f6099",
+            "width": "sm"
+          },
+          {
+            "id": "3303998b-5325-44ba-835c-67e54a2d61a1",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Formato editable nativo de PowerPoint",
+                  "choice": ".PPTX"
+                },
+                {
+                  "id": "m2",
+                  "match": "Ideal para compartir e imprimir sin que se modifique el diseño",
+                  "choice": ".PDF"
+                },
+                {
+                  "id": "m3",
+                  "match": "Exporta la presentación como video para reproducir sin PowerPoint",
+                  "choice": ".MP4"
+                },
+                {
+                  "id": "m4",
+                  "match": "Exporta diapositivas individuales como imágenes",
+                  "choice": ".PNG"
+                }
+              ],
+              "title": "Relaciona cada formato de exportación con su uso correcto.",
+              "contributingToScore": true
+            },
+            "rowId": "e8c8c345-20be-4cb9-997e-771dca8e0fa8"
+          }
+        ]
+      },
+      {
+        "id": "c0d85e24-df99-4eff-bcac-cb43574b59f2",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "3b197076-1714-41d2-9ad0-1b7fd70c2aa0",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "90ba9c5e-23f9-4bd4-96c4-28e7261ce7a8"
+          },
+          {
+            "id": "837f519b-85d2-4ad0-906e-88f5062385fa",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Abre tu presentación en PowerPoint"
+                },
+                {
+                  "id": "r2",
+                  "text": "Ve a la pestaña **Presentación con diapositivas**"
+                },
+                {
+                  "id": "r3",
+                  "text": "Haz clic en **Desde el principio** o presiona **F5**"
+                },
+                {
+                  "id": "r4",
+                  "text": "Usa las teclas de flecha para avanzar entre diapositivas"
+                },
+                {
+                  "id": "r5",
+                  "text": "Presiona **Esc** para finalizar la presentación"
+                }
+              ],
+              "graded": true,
+              "feedback": "Recuerda el orden correcto: abrir, ir a la pestaña, iniciar, navegar y finalizar.",
+              "question": "Ordena los pasos correctos para iniciar el **Modo Presentación** en PowerPoint.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Perfecto! Conoces el proceso completo para presentar."
+            },
+            "rowId": "5b3f1c62-afb3-48d7-96aa-3c8524bd768d"
+          }
+        ]
+      },
+      {
+        "id": "24a55de1-9026-4b44-881a-0165cb0be3ab",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "75074e4e-3630-4791-9c4a-5042c5848fff",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "303418e9-a638-41cb-b137-5d2134aa7408"
+          },
+          {
+            "id": "fe9bf051-73d7-4c1d-888b-5a36a11babba",
+            "type": "textTile",
+            "data": {
+              "text": "Arrastra cada función a la pestaña de PowerPoint a la que pertenece: **Inicio**, **Insertar** o **Diseño**.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "edbe5a54-230a-468d-b94c-6fa74d3c8c0b"
+          },
+          {
+            "id": "b4fc053e-712c-4863-9d55-e7f42b724300",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "s1",
+                      "content": "Cambiar tipo y tamaño de fuente"
+                    },
+                    {
+                      "id": "s2",
+                      "content": "Aplicar negrita, cursiva y subrayado"
+                    },
+                    {
+                      "id": "s3",
+                      "content": "Modificar el color del texto"
+                    }
+                  ],
+                  "content": "Pestaña Inicio"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "s4",
+                      "content": "Agregar imágenes a la diapositiva"
+                    },
+                    {
+                      "id": "s5",
+                      "content": "Insertar formas y gráficos"
+                    },
+                    {
+                      "id": "s6",
+                      "content": "Añadir cuadros de texto"
+                    }
+                  ],
+                  "content": "Pestaña Insertar"
+                },
+                {
+                  "id": "cat3",
+                  "items": [
+                    {
+                      "id": "s7",
+                      "content": "Aplicar un tema a toda la presentación"
+                    },
+                    {
+                      "id": "s8",
+                      "content": "Cambiar la variante de colores"
+                    }
+                  ],
+                  "content": "Pestaña Diseño"
+                }
+              ]
+            },
+            "rowId": "b79cf793-a7f3-4037-8a72-e081d3293a10"
+          }
+        ]
+      },
+      {
+        "id": "e6c527ae-e19b-4cba-8165-8bdd12842fca",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "8254fe03-d21b-4729-aabf-21e4f5c31a91",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "efc275c1-1caa-4c02-a4ee-9aa7411bf703"
+          },
+          {
+            "id": "63834ca7-300a-4288-a92a-6f6559019a42",
+            "type": "shortAnswerTile",
+            "data": {
+              "answer": "Una transición es el efecto visual que ocurre al pasar de una diapositiva a otra. Una animación es el movimiento aplicado a elementos individuales dentro de una diapositiva, como texto o imágenes. Las transiciones se usan para dar fluidez entre diapositivas, mientras que las animaciones se usan para revelar o destacar contenido dentro de una diapositiva.",
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "hgumqrpsp",
+                  "grade": "correct",
+                  "answer": "La transición es el efecto al pasar de una diapositiva a otra, por ejemplo un fundido. La animación mueve un elemento dentro de la diapositiva, como hacer aparecer una viñeta con “Entrada”.",
+                  "feedback": "Respuesta ejemplar: distingue ambos conceptos y da ejemplos concretos de cada uno."
+                },
+                {
+                  "id": "yxdhjmxwu",
+                  "grade": "partial",
+                  "answer": "La transición es entre diapositivas y la animación es dentro de una.",
+                  "feedback": "La idea es correcta, pero falta explicar para qué se usa cada una o dar un ejemplo."
+                },
+                {
+                  "id": "xrxgaffsu",
+                  "grade": "incorrect",
+                  "answer": "Son lo mismo, sirven para que la presentación se vea bonita.",
+                  "feedback": "No distingue los conceptos: la transición afecta el cambio de diapositiva y la animación, a los elementos individuales."
+                }
+              ],
+              "question": "Explica con tus propias palabras la diferencia entre una **transición** y una **animación** en PowerPoint. ¿Cuándo usarías cada una?",
+              "closeMatch": true,
+              "allowPartial": true,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "El aprendiz debe distinguir correctamente que las transiciones ocurren entre diapositivas y las animaciones afectan elementos dentro de una diapositiva. Acepta respuestas que reflejen esta comprensión aunque usen palabras distintas. Usa los ejemplos calificados como referencia: una respuesta como el ejemplo correcto se califica como correcta; si solo distingue los dos conceptos sin ejemplos ni usos, asigna calificación parcial; si los confunde o los trata como lo mismo, asigna incorrecta."
+            },
+            "rowId": "ac91ecd4-310e-4ba9-861f-38524eafd91b"
+          }
+        ]
+      },
+      {
+        "id": "7919987f-ead2-450b-a36c-851ce7fccd78",
+        "blocks": [
+          {
+            "id": "eb6b2ebf-2b81-43a9-96da-47b713dc90f7",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con una estrella y confeti de celebración",
+                "source": "generated",
+                "imageId": "eb6b2ebf-2b81-43a9-96da-47b713dc90f7:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "53ec7c1c-ee8b-4a11-b315-ab78d9c7e1a4",
+            "height": 506
+          },
+          {
+            "id": "7bc5168f-33a4-4b1a-9c16-67c33a937e84",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora dominas la interfaz de PowerPoint, puedes crear y dar formato a presentaciones, aplicar transiciones y animaciones, presentar con confianza usando el Modo Presentación, y guardar o exportar tu trabajo en el formato adecuado.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "7e3441df-e23a-4416-9e10-d855bd4ee24c"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "logo": null,
+      "logoStyle": "white-background",
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "logoAspectRatio": null,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": false,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}

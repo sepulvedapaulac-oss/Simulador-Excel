@@ -1,0 +1,2292 @@
+{
+  "lessonId": "cmp62p8jw00fo04l8ljr98bjg",
+  "title": "5.4 Responder a una invitación de reunión",
+  "published": false,
+  "editorUrl": "https://app.mindsmith.ai/lesson/cmp62p8jw00fo04l8ljr98bjg",
+  "status": "ready",
+  "url": null,
+  "sharingNote": "This lesson is not published — the public URL will not work. Use update_lesson_sharing to publish it, or use get_tracked_links to generate individually tracked links that work without publishing.",
+  "lastEdit": {
+    "chainId": "2254f979-79f7-43a9-a498-12803f51217c",
+    "status": "COMPLETED",
+    "finishedAt": "2026-12-10T04:22:18.072Z",
+    "errorMessage": null,
+    "errorAtStep": null,
+    "agentReplies": [
+      "Listas las dos correcciones, sin tocar nada más:\n\n1. **Pantalla 7, acordeón**: el cuarto encabezado ahora dice «**¿Cómo ver a quién más invitaron?**». Su contenido quedó igual.\n2. **Pantalla 18 (Pregunta 1)**: las retroalimentaciones de las tres alternativas incorrectas (A «Aceptar…», C «Rechazar…» y D «No responder…») ahora inician con «Incorrecto: ». La correcta sigue en B, con modo granular y sin orden aleatorio.\n\nLa lección se mantiene con sus 23 pantallas."
+    ]
+  },
+  "lesson": {
+    "id": "cmp62p8jw00fo04l8ljr98bjg",
+    "title": "5.4 Responder a una invitación de reunión",
+    "contentType": "LESSON",
+    "pages": [
+      {
+        "id": "qujfuczoa",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "oycsvfkol",
+            "type": "textTile",
+            "data": {
+              "text": "## **Módulo 5: Videollamadas, nueva forma de comunicación**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "ftjyjgyrp",
+            "width": "lg"
+          },
+          {
+            "id": "afsnokgnu",
+            "row": [
+              {
+                "id": "zsywyywdj",
+                "type": "textTile",
+                "data": {
+                  "text": "## **Responder a una invitación de reunión**",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textAdornment": "title",
+                  "backgroundColor": {
+                    "alias": "accent-2"
+                  }
+                },
+                "columnWidth": 0.5
+              },
+              {
+                "id": "ndxgaxrra",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona en su escritorio revisando una invitación a reunión de Teams",
+                    "source": "generated",
+                    "imageId": "ndxgaxrra:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F81540134-dd79-4aaf-a356-5575fc9eb9a4%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.5
+              }
+            ],
+            "width": "lg",
+            "height": 570
+          },
+          {
+            "id": "tlaovcwtv",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "04d67c5b-d9dc-476a-a1fc-bdbdc8510fcf",
+                  "label": "Comenzar",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "arrkadyog",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "rqdpcyzlq",
+        "sectionDivider": true,
+        "blocks": [
+          {
+            "id": "usiystooe",
+            "type": "textTile",
+            "data": {
+              "text": "# **Introducción**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": 1024,
+              "overlayColor": "rgba(0, 0, 0, 0.78)",
+              "textAdornment": "title",
+              "backgroundImage": {
+                "alt": "Ilustración de un monitor iluminado rodeado de formas geométricas",
+                "source": "generated",
+                "imageId": "usiystooe:data.backgroundImage",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F245f8f17-7b19-467a-9e5c-7158bcd34093%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              }
+            },
+            "rowId": "bqqmlsnzw",
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "tfeyscnis",
+            "type": "textTile",
+            "data": {
+              "text": "En esta lección aprenderás a **responder correctamente a una reunión de Teams enviada por correo**, desde que recibes la invitación hasta lo que debes hacer al finalizar. Estos son los temas que trabajarás:\n\n- **Recibir y responder la invitación:** cómo llega, qué significan los botones de respuesta y cómo aceptar o proponer un nuevo horario.\n- **Unirse a la reunión:** gestión desde el calendario, pantalla previa, sala de espera y qué hacer si llegas tarde.\n- **Durante y después:** etiqueta en videorreuniones, uso del chat y acciones de seguimiento al finalizar.\n\nRevisa cada sección con atención. Los temas están diseñados para guiarte paso a paso en todo el proceso.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "bvzsfxhar",
+            "width": "lg"
+          },
+          {
+            "id": "pzydkelsr",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "212fc8af-6baa-4bdf-89ed-bf7b03a2a270",
+                  "label": "¡Comencemos!",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": "next"
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "kyqdauaji",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "08e317df-795b-4915-a409-970ce027af42",
+        "title": "Cómo llega la invitación",
+        "blocks": [
+          {
+            "id": "2e1e570b-002f-47e4-8aee-4eaa2dbda8ac",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Cómo llega una invitación a reunión de Teams?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "f5726a09-a144-42f3-8744-91fb00271316",
+            "width": "lg"
+          },
+          {
+            "id": "04238482-f7c7-495d-8401-894f8506b39b",
+            "row": [
+              {
+                "id": "93a8d807-0075-46a9-86c3-4975f3906d12",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Bandeja de entrada con una invitación a reunión de Teams destacada",
+                    "source": "generated",
+                    "imageId": "93a8d807-0075-46a9-86c3-4975f3906d12:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fed12d83c-ce4f-4010-b29b-af2dd281e934%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "4378754e-fa3e-40d0-a938-203ac0ca5aad",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">Cuando alguien te invita a una reunión de Teams, recibirás automáticamente un **correo electrónico** en tu bandeja de entrada.</span>\n\n<span color=\"#040404\">Este correo llega desde la cuenta de quien organizó la reunión y tiene un formato especial que incluye:</span>\n\n- <span color=\"#040404\">El nombre de la reunión</span>\n- <span color=\"#040404\">Fecha, hora y duración</span>\n- <span color=\"#040404\">El enlace para unirse a Teams</span>\n- <span color=\"#040404\">La agenda (si quien organiza la escribió)</span>\n- <span color=\"#040404\">Tres botones de respuesta: **Aceptar**, **Tentativo** o **Rechazar**</span>\n\n<span color=\"#040404\">También aparecerá automáticamente en tu **calendario de Teams y de Outlook**.</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 464
+          },
+          {
+            "id": "ckbxhemat",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p3",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "rsqundtfz"
+          }
+        ]
+      },
+      {
+        "id": "d074fc63-c109-46f4-9c3d-e1f9f2218a44",
+        "title": "Botones de respuesta a la invitación",
+        "blocks": [
+          {
+            "id": "8bbc116a-fe6e-4134-b0e8-85712beb2574",
+            "type": "textTile",
+            "data": {
+              "text": "## **Qué significa cada botón de respuesta**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "922f4ce2-3973-4211-814d-af8d7b45f035"
+          },
+          {
+            "id": "54b94b7b-ea5c-4a46-a6c7-19a0ead6c898",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Cuando abres el correo de invitación, verás tres botones de respuesta. Es importante que respondas siempre, ya que quien organiza necesita saber quién puede asistir para planificar correctamente.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "8ed7df6d-9a44-427e-944d-ac9c55cec7fb"
+          },
+          {
+            "id": "da29de19-dfed-4e2d-b7cb-2e44f37862d2",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "t4fc1",
+                  "back": "%%Confirmas que asistirás a la reunión. La reunión se agrega a tu calendario como un evento confirmado. Quien organiza sabrá que puedes asistir.%%",
+                  "front": "Botón **ACEPTAR** ¿Qué significa?",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "t4fc2",
+                  "back": "%%Indicas que tienes intención de asistir pero no puedes confirmarlo con certeza todavía. La reunión queda marcada en tu calendario con un signo de interrogación.%%",
+                  "front": "Botón **TENTATIVO** ¿Qué significa?",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "t4fc3",
+                  "back": "%%Confirmas que no podrás asistir a la reunión. Quien organiza recibirá tu respuesta negativa. La reunión permanece en el calendario pero marcada como rechazada.%%",
+                  "front": "Botón **RECHAZAR** ¿Qué significa?",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "t4fc4",
+                  "back": "%%Sí. Al hacer clic en cualquiera de los tres botones, puedes elegir si quieres enviar la respuesta con o sin un mensaje de texto explicando el motivo de tu respuesta.%%",
+                  "front": "¿Puedo responder con un **comentario**?",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null,
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "fbezafqkt",
+            "width": "lg"
+          },
+          {
+            "id": "feeqhpyus",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p4",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "etnmmlrwk"
+          }
+        ]
+      },
+      {
+        "id": "b47a1d8b-3b54-440a-92b9-cdcf44bdad3f",
+        "title": "Cómo aceptar una invitación",
+        "blocks": [
+          {
+            "id": "cae1172c-cc60-4e81-b493-67d6d2d926ec",
+            "type": "textTile",
+            "data": {
+              "text": "## **Paso a paso: cómo aceptar una invitación a reunión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "5d68feec-91bc-40f8-a978-9f2c3a6e61f3",
+            "width": "lg"
+          },
+          {
+            "id": "b3924576-1e3c-488c-9dad-49ab11ce0733",
+            "type": "textTile",
+            "data": {
+              "text": "Aceptar una invitación es sencillo, pero hay detalles importantes para asegurarte de que quede bien registrada en tu calendario y quien organiza reciba tu confirmación.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "cb8732aa-6326-431b-b9d4-046dda3f38ab",
+            "width": "lg"
+          },
+          {
+            "id": "kzxufvuqo",
+            "type": "customTile",
+            "data": {
+              "file": {
+                "source": "https://storage.googleapis.com/mindsmith/custom-code-tiles/591c1be2-c941-47b3-8abe-caa84390c103/processed/outlook-aceptar-reunion (2).html",
+                "fileName": "outlook-aceptar-reunion (2).html",
+                "fileSize": 80304
+              },
+              "autoHeight": false,
+              "requireCompletion": false
+            },
+            "rowId": "qcuotunrv",
+            "width": "lg",
+            "height": 1223
+          },
+          {
+            "id": "cfooohkid",
+            "type": "textTile",
+            "data": {
+              "text": "### Resumen",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "xzjqioafa",
+            "width": "lg"
+          },
+          {
+            "id": "aa0a4e5c-cd24-48ee-a093-064a74c03558",
+            "type": "processTile",
+            "data": {
+              "intro": {
+                "id": "tvyruomfd",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "outro": {
+                "id": "bixvacmvt",
+                "media": null,
+                "content": "",
+                "justify": null
+              },
+              "elements": [
+                {
+                  "id": "t4ps1",
+                  "media": null,
+                  "content": "## Abre tu correo\n\nRecibe el correo de invitación en tu bandeja de entrada de Outlook o en el correo web (outlook.office.com).",
+                  "justify": null
+                },
+                {
+                  "id": "t4ps2",
+                  "media": null,
+                  "content": "## Lee la invitación\n\nRevisa el asunto, la fecha, la hora y la agenda antes de responder. Confirma que no tienes conflicto de horario.",
+                  "justify": null
+                },
+                {
+                  "id": "t4ps3",
+                  "media": null,
+                  "content": "## Haz clic en 'Aceptar'\n\nEn el correo, haz clic en el botón **Aceptar** (en azul o verde). Aparecerá un menú con opciones.",
+                  "justify": null
+                },
+                {
+                  "id": "t4ps4",
+                  "media": null,
+                  "content": "## Elige cómo responder\n\nTienes tres opciones:\n\n- **Responder con un mensaje:** escribes algo antes de confirmar\n- **Enviar la respuesta ahora:** confirmas sin escribir nada\n- **No enviar respuesta:** lo agregas a tu calendario sin notificar a quien organiza (no recomendado)",
+                  "justify": null
+                },
+                {
+                  "id": "t4ps5",
+                  "media": null,
+                  "content": "## Verifica en tu calendario\n\nVe al **Calendario de Teams** y confirma que la reunión aparece correctamente con fecha, hora y el enlace para unirte.",
+                  "justify": null
+                }
+              ],
+              "hasIntro": false,
+              "hasOutro": false
+            },
+            "rowId": "4d676ee5-3ba5-4ee9-8d95-f38e6fe57c62",
+            "width": "lg"
+          },
+          {
+            "id": "xhollogma",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p5",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "neihiarya"
+          }
+        ]
+      },
+      {
+        "id": "8f7899e2-3a4e-4110-98cf-511fae029864",
+        "title": "Proponer nuevo horario",
+        "blocks": [
+          {
+            "id": "1b99888c-fecd-4dd7-abd7-77dcf0983d6d",
+            "type": "textTile",
+            "data": {
+              "text": "## **Proponer un nuevo horario para la reunión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "10617472-15f0-4030-96ac-43a3db49213f",
+            "width": "lg"
+          },
+          {
+            "id": "18b08b7c-dbc5-47d5-b5fe-0d1a861d3297",
+            "row": [
+              {
+                "id": "61a4c615-6594-407d-875a-70d44e144fa4",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona revisando horarios disponibles en un calendario digital",
+                    "source": "generated",
+                    "imageId": "61a4c615-6594-407d-875a-70d44e144fa4:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F1d1ec127-fe83-48e1-b096-5a8b27390413%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.4
+              },
+              {
+                "id": "99d65dff-2227-423b-9b32-f3b444b86f56",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">¿El horario propuesto no te funciona pero quieres asistir? </span>\n\n<span color=\"#040404\">Puedes **proponer un nuevo horario** en lugar de simplemente rechazar la invitación.</span>",
+                  "align": "center",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "highlight",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.6
+              }
+            ],
+            "width": "lg",
+            "height": 253
+          },
+          {
+            "id": "kvvqisyag",
+            "type": "textTile",
+            "data": {
+              "text": "### **<span color=\"#f8f0f0\">¿Cómo hacerlo?</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "jnlwvnehj"
+          },
+          {
+            "id": "vocutthzz",
+            "type": "listTile",
+            "data": {
+              "mode": "Staircase",
+              "items": [
+                {
+                  "id": "lst1",
+                  "text": "Abre el correo de invitación"
+                },
+                {
+                  "id": "lst2",
+                  "text": "Haz clic en **Proponer nueva hora** (aparece como una opción adicional)"
+                },
+                {
+                  "id": "lst3",
+                  "text": "Selecciona la fecha y hora que propones"
+                },
+                {
+                  "id": "lst4",
+                  "text": "Puedes añadir un mensaje explicando por qué propones ese cambio"
+                },
+                {
+                  "id": "lst5",
+                  "text": "Quien organiza recibirá tu propuesta y decidirá si la acepta"
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "cdjcotidu"
+          },
+          {
+            "id": "rbuugsnou",
+            "type": "noteTile",
+            "data": {
+              "content": "<span color=\"rgb(4, 4, 4)\">Si quien organiza acepta, se actualiza la invitación para todas las personas participantes.</span>"
+            },
+            "rowId": "xghupkqbv"
+          },
+          {
+            "id": "gimmshdcz",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p6",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "iftkjtwvx"
+          }
+        ]
+      },
+      {
+        "id": "710c914e-c55e-47d8-bd6a-3a8542e835ea",
+        "title": "Ver la reunión en el calendario de Teams",
+        "blocks": [
+          {
+            "id": "57b6e396-4015-415a-bbde-9eb60d014e49",
+            "type": "textTile",
+            "data": {
+              "text": "## **Gestionar la invitación desde el calendario de Teams**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "5c964fc4-a6fd-4d4c-8522-4af4bc47f5bb"
+          },
+          {
+            "id": "a2fc340b-44b5-4b16-8d4d-33c7d5143627",
+            "type": "textTile",
+            "data": {
+              "text": "Además del correo, todas las reuniones a las que te invitaron también aparecen directamente en el calendario de Teams. Desde allí puedes ver todos los detalles y gestionar tu respuesta.",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "5043c341-71dc-489f-a2b1-1bf9bf68222c"
+          },
+          {
+            "id": "9f6120f9-8ec1-4624-b3b0-00664ff1baa1",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "t4acc1",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Vista semanal del calendario de Teams",
+                      "source": "generated",
+                      "imageId": "9f6120f9-8ec1-4624-b3b0-00664ff1baa1:data.items.0.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F87a7d855-d496-4bf2-b504-d1001657638a%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**¿Cómo ver la reunión en el calendario de Teams?**",
+                  "content": "Haz clic en el ícono de **Calendario** en el menú lateral izquierdo de Teams. Verás todas tus reuniones organizadas por día, semana o mes. Las reuniones pendientes de confirmar aparecen con un borde punteado.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "t4acc2",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Panel de la reunión con los botones Aceptar, Tentativo y Rechazar",
+                      "source": "generated",
+                      "imageId": "9f6120f9-8ec1-4624-b3b0-00664ff1baa1:data.items.1.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F4fb379a9-df92-41a3-8cbb-86af1202ecff%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**¿Cómo responder desde el calendario?**",
+                  "content": "Haz clic sobre la reunión en el calendario. En el panel que se abre, verás la opción de **Aceptar**, **Tentativo** o **Rechazar** sin necesidad de ir al correo.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "t4acc3",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Detalle de la reunión con agenda, participantes y enlace para unirse",
+                      "source": "generated",
+                      "imageId": "9f6120f9-8ec1-4624-b3b0-00664ff1baa1:data.items.2.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F518d06bf-6c59-4dfa-9c6f-7d9b5767454f%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**¿Cómo ver los detalles de la reunión?**",
+                  "content": "Haz clic en la reunión y luego en **Editar** o **Ver detalles**. Podrás ver la agenda, la lista de participantes y el enlace de acceso.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "t4acc4",
+                  "image": null,
+                  "media": {
+                    "data": {
+                      "alt": "Lista de participantes con su estado de respuesta",
+                      "source": "generated",
+                      "imageId": "9f6120f9-8ec1-4624-b3b0-00664ff1baa1:data.items.3.media.data",
+                      "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F4d9876d8-d660-479a-b72d-75275e67af91%2Fgenerated-image.webp",
+                      "aspectRatio": 1.78
+                    },
+                    "type": "image",
+                    "imageAlignment": "start"
+                  },
+                  "header": "**¿Cómo ver a quién más invitaron?**",
+                  "content": "En los detalles de la reunión verás una sección de **participantes** con la lista de personas invitadas y su estado de respuesta (aceptó, rechazó, tentativo).",
+                  "imageAlign": "start"
+                }
+              ],
+              "openMode": "multiple"
+            },
+            "rowId": "c7774867-fd6c-4415-bbd1-971dd0535f28"
+          },
+          {
+            "id": "vscnoxegb",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p7",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "etlmkyzoa"
+          }
+        ]
+      },
+      {
+        "id": "9599d8ff-3c12-41a3-8919-514e30d88125",
+        "title": "Cómo unirse a la reunión",
+        "blocks": [
+          {
+            "id": "fa105b17-986c-4eae-bd0b-07da349e053d",
+            "type": "textTile",
+            "data": {
+              "text": "## **Cómo unirte a una reunión de Teams**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "007a31cc-3592-45e4-ba3c-dcc7f1c00a4b"
+          },
+          {
+            "id": "bb44f219-85b8-4afa-bc63-d57e1f9826ff",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Llegó el día y la hora de la reunión. Ahora debes unirte. Teams te ofrece varias formas de acceder.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "c855fe4e-c44e-480b-b17b-e1e88d0f870a"
+          },
+          {
+            "id": "qnkdpnqxw",
+            "type": "accordionTile",
+            "data": {
+              "align": "start",
+              "items": [
+                {
+                  "id": "t4tab_j1",
+                  "image": null,
+                  "header": "**Desde el correo**",
+                  "content": "## Unirse desde el correo de invitación\n\n1. Abre el correo de invitación en tu bandeja de entrada\n2. Haz clic en el botón azul **'Unirse a la reunión de Microsoft Teams'**\n3. Se abrirá Teams en tu computador (o el navegador si no tienes Teams instalado)\n4. Configura tu cámara y micrófono\n5. Haz clic en **Unirse ahora**",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "t4tab_j2",
+                  "image": null,
+                  "header": "**Desde el calendario de Teams**",
+                  "content": "## Unirse desde el calendario de Teams\n\n1. Abre Teams y ve al ícono de **Calendario**\n2. Busca la reunión en la fecha y hora correspondiente\n3. Haz clic sobre la reunión\n4. Haz clic en el botón **Unirse** que aparece en verde\n5. Configura tu cámara y micrófono\n6. Haz clic en **Unirse ahora**",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "t4tab_j3",
+                  "image": null,
+                  "header": "**Desde la notificación de Teams**",
+                  "content": "## Unirse desde la notificación emergente\n\nCuando la reunión está por comenzar, Teams muestra una **notificación emergente** en la esquina de la pantalla con un botón para unirte directamente.\n\nHaz clic en **Unirse** en esa notificación y entrarás directamente a la reunión.",
+                  "imageAlign": "start"
+                },
+                {
+                  "id": "t4tab_j4",
+                  "image": null,
+                  "header": "**Desde el móvil**",
+                  "content": "## Unirse desde el teléfono\n\n1. Abre la aplicación de **Teams** en tu teléfono\n2. Ve al ícono de **Calendario** (parte inferior de la pantalla)\n3. Selecciona la reunión\n4. Haz clic en **Unirse**\n5. Permite acceso a cámara y micrófono si el sistema lo solicita",
+                  "imageAlign": "start"
+                }
+              ]
+            },
+            "rowId": "83bbddef-4886-403c-93a7-176ea2b3f9c3"
+          },
+          {
+            "id": "nwvcnxzpw",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p8",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "psyfkxddq"
+          }
+        ]
+      },
+      {
+        "id": "5a503274-910f-4297-a015-82446ee478ec",
+        "title": "Pantalla previa de la reunión",
+        "blocks": [
+          {
+            "id": "be9fd010-a30e-4fce-8fae-ac8343b098b7",
+            "type": "textTile",
+            "data": {
+              "text": "## **La pantalla previa: configura antes de entrar**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "4e3f84d2-c006-4384-b715-d3f742c1278a",
+            "width": "lg"
+          },
+          {
+            "id": "42932fff-cd27-4cc4-9190-644442413420",
+            "row": [
+              {
+                "id": "45d36664-4ad6-4e6f-a2c3-91c5270e2484",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Pantalla previa de Teams con vista de la cámara y botón Unirse ahora",
+                    "source": "generated",
+                    "imageId": "45d36664-4ad6-4e6f-a2c3-91c5270e2484:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fbdb9714b-35b7-42ca-9b27-be40bcd40d4e%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "fe54cc52-a931-4b3f-a023-2cbaca92c757",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">Antes de entrar a la reunión, Teams muestra una **pantalla previa** donde puedes:</span>\n\n- <span color=\"#040404\">Ver cómo te ve tu cámara</span>\n- <span color=\"#040404\">Activar o desactivar el **micrófono**</span>\n- <span color=\"#040404\">Activar o desactivar la **cámara**</span>\n- <span color=\"#040404\">Seleccionar un **fondo virtual** o difuminar el fondo</span>\n- <span color=\"#040404\">Elegir tus dispositivos de **audio y video**</span>\n\n<span color=\"#040404\">Cuando todo esté en orden, haz clic en **Unirse ahora**.</span>\n\n<span color=\"#040404\">**Recomendación:** Siempre entra unos minutos antes para revisar que todo funcione correctamente.</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 338
+          },
+          {
+            "id": "dwicvsduk",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p9",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "utgvvqnsg"
+          }
+        ]
+      },
+      {
+        "id": "5cf14773-6dc4-4146-9177-a88421fad366",
+        "title": "La sala de espera",
+        "blocks": [
+          {
+            "id": "9534b00e-a1bb-4bbe-b537-7009a5bf9213",
+            "type": "textTile",
+            "data": {
+              "text": "## **La sala de espera: ¿por qué no entro de inmediato?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "7b5674b1-3a9a-4781-a2fc-7824c237f8b9",
+            "width": "lg"
+          },
+          {
+            "id": "1bbc5aac-bbe2-4f47-8bae-55ea6e9e417a",
+            "row": [
+              {
+                "id": "cb7941b8-3337-462b-9192-d96e4014a11d",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Sala de espera de Teams con mensaje de espera",
+                    "source": "generated",
+                    "imageId": "cb7941b8-3337-462b-9192-d96e4014a11d:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F98a63f88-72ad-4ea3-b973-282f3f4863bc%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.4
+              },
+              {
+                "id": "afbd23ab-4507-46af-9174-63bcfadda542",
+                "type": "textTile",
+                "data": {
+                  "text": "<span color=\"#040404\">Al hacer clic en 'Unirse ahora', es posible que veas una pantalla que dice **'Esperando a que alguien te admita'**. Esto es normal y se llama **sala de espera**.</span>\n\n<span color=\"#040404\">**¿Qué es la sala de espera?** Es un área virtual donde las personas participantes esperan antes de entrar a la reunión. Quien organiza recibe una notificación y decide a quién admite.</span>\n\n<span color=\"#040404\">**¿Qué debes hacer?** Esperar con paciencia. Quien organiza te admitirá en cualquier momento. No cierres la ventana de Teams porque perderías el acceso.</span>\n\n<span color=\"#040404\">**¿Cuánto espera?** Depende de quien organiza. Generalmente es muy breve (menos de 1 minuto).</span>",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.6
+              }
+            ],
+            "width": "lg",
+            "height": 338
+          },
+          {
+            "id": "xirgtgxyi",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "fc-sala-1",
+                  "back": "%%Es un área virtual donde las personas participantes esperan antes de entrar a la reunión. Quien organiza recibe una notificación y decide a quién admite.%%",
+                  "front": "**¿Qué es la sala de espera?**",
+                  "backType": "text",
+                  "frontType": "text",
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-sala-2",
+                  "back": "%%**Esperar con paciencia.** Quien organiza te admitirá en cualquier momento. No cierres la ventana de Teams porque perderías el acceso.%%",
+                  "front": "**¿Qué debes hacer?**",
+                  "backType": "text",
+                  "frontType": "text",
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                },
+                {
+                  "id": "fc-sala-3",
+                  "back": "%%Depende de quien organiza. Generalmente es muy breve: **menos de 1 minuto**.%%",
+                  "front": "**¿Cuánto tiempo dura la espera?**",
+                  "backType": "text",
+                  "frontType": "text",
+                  "backJustify": "center",
+                  "frontJustify": "center"
+                }
+              ]
+            },
+            "rowId": "xgjjrvhlo",
+            "width": "lg"
+          },
+          {
+            "id": "mfrmsfypc",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p10",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "dhpznhqig"
+          }
+        ]
+      },
+      {
+        "id": "7fdcaa2f-00f8-49ed-8f77-a7809f6a2fb2",
+        "title": "Si llegas tarde a la reunión",
+        "blocks": [
+          {
+            "id": "a041060c-4d63-424c-8717-b423cad154a4",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué pasa si llegas tarde a la reunión?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "db5e66f3-edf0-4f85-9564-b35a5e59761c"
+          },
+          {
+            "id": "154234dd-4f96-4b0b-9067-37a361a9f35f",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">No te preocupes si llegaste tarde. Teams permite unirse a una reunión en cualquier momento mientras esté activa.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "24173b59-b8ef-461b-8b1c-fe17dee3b957"
+          },
+          {
+            "id": "cadcc56d-085f-4456-a8bb-465f95582a5f",
+            "type": "listTile",
+            "data": {
+              "mode": "Pyramid",
+              "items": [
+                {
+                  "id": "late1",
+                  "text": "Abre el correo de invitación o ve al calendario de Teams y haz clic en **Unirse** de la misma forma que lo harías a tiempo"
+                },
+                {
+                  "id": "late2",
+                  "text": "Cuando entres, activa tu micrófono y saluda brevemente para que quien organiza sepa que te uniste"
+                },
+                {
+                  "id": "late3",
+                  "text": "Si la reunión ya está avanzada, espera un momento apropiado para preguntar sobre lo que te perdiste"
+                },
+                {
+                  "id": "late4",
+                  "text": "Puedes usar el **chat de la reunión** para pedir que alguien te ponga al día sin interrumpir la presentación"
+                },
+                {
+                  "id": "late5",
+                  "text": "Si la reunión fue grabada, solicita el acceso a la grabación para ver lo que no pudiste ver"
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "a3afbe72-67d1-439d-b496-db9ff4f92429"
+          },
+          {
+            "id": "880b790d-3d39-467a-b595-c773bfcbac02",
+            "type": "noteTile",
+            "data": {
+              "content": "**Buena práctica:** Si sabes que llegarás tarde, avisa a quien organiza con anticipación por mensaje en Teams o por correo. Esto es una muestra de respeto y profesionalismo."
+            },
+            "rowId": "3946b1fc-a01a-4242-90b1-de3e54b03e03"
+          },
+          {
+            "id": "lqmwthsvi",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p11",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "jjnksdrzc"
+          }
+        ]
+      },
+      {
+        "id": "c2af07f1-8da5-41b5-a34e-e23228bc6b98",
+        "title": "Etiqueta en videorreuniones",
+        "blocks": [
+          {
+            "id": "16eb54b8-7970-47ac-b574-a97ff42e7d9d",
+            "type": "textTile",
+            "data": {
+              "text": "## **Etiqueta profesional en las videorreuniones**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "227a29b2-2c5f-48cb-ba9b-a4aef5b7133d"
+          },
+          {
+            "id": "3da95a25-ca87-44a8-9d14-c56867c94207",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Las videorreuniones tienen sus propias normas de comportamiento profesional. Seguirlas muestra respeto hacia las demás personas participantes y contribuye al éxito de cada encuentro.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "d46c3780-2c54-48ba-a002-fd4c6ed65ccf"
+          },
+          {
+            "id": "77899235-68b7-4c9a-b517-0bba5e592da8",
+            "type": "carouselTile",
+            "data": {
+              "images": [
+                {
+                  "id": "t4c1",
+                  "image": {
+                    "alt": "Persona en una oficina ordenada durante una videollamada",
+                    "source": "generated",
+                    "imageId": "77899235-68b7-4c9a-b517-0bba5e592da8:data.images.0.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F2c9ed0fd-935f-4688-8c22-5373c36b7541%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Cuida tu entorno:** Elige un lugar ordenado, bien iluminado y sin ruido de fondo. El fondo de tu cámara también es parte de tu imagen profesional.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "t4c2",
+                  "image": {
+                    "alt": "Persona con auriculares y el micrófono silenciado",
+                    "source": "generated",
+                    "imageId": "77899235-68b7-4c9a-b517-0bba5e592da8:data.images.1.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Ff957bbd9-6c59-453f-a80f-3685761754a6%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Silencia cuando no hablas:** Activa el micrófono solo cuando tengas la palabra. El ruido de fondo de varios micrófonos activos dificulta la comunicación.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "t4c3",
+                  "image": {
+                    "alt": "Persona mirando a la cámara del portátil",
+                    "source": "generated",
+                    "imageId": "77899235-68b7-4c9a-b517-0bba5e592da8:data.images.2.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fccf6ed0f-3997-4177-8f0c-26f7b63283ae%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Mira a la cámara:** Para dar sensación de contacto visual, mira directamente a la cámara cuando hablas, no a la pantalla.",
+                  "objectFit": "cover"
+                },
+                {
+                  "id": "t4c4",
+                  "image": {
+                    "alt": "Persona vestida formalmente frente al portátil",
+                    "source": "generated",
+                    "imageId": "77899235-68b7-4c9a-b517-0bba5e592da8:data.images.3.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fb1c810a4-0458-449c-870e-dce232959437%2Fgenerated-image.webp",
+                    "aspectRatio": 1.78
+                  },
+                  "caption": "**Viste apropiadamente:** Aunque estés en casa, mantén una presentación acorde al ambiente laboral durante las reuniones con cámara.",
+                  "objectFit": "cover"
+                }
+              ],
+              "hasCaptions": true
+            },
+            "rowId": "1c16611e-aaf8-490d-9c58-26bf06131458",
+            "width": "sm",
+            "height": 337
+          },
+          {
+            "id": "cjfnqkkhc",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p12",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "ngiwnalxb"
+          }
+        ]
+      },
+      {
+        "id": "b9459a66-3248-4642-9dfe-fcd5263e9f1a",
+        "title": "Qué hacer después de la reunión",
+        "blocks": [
+          {
+            "id": "0a733860-41eb-4f80-a142-497a3cfd1c53",
+            "type": "textTile",
+            "data": {
+              "text": "## **¿Qué hacer después de la reunión?**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "ocpcdgzkn",
+            "width": "lg"
+          },
+          {
+            "id": "12c5395e-39ae-417c-9ff5-cda691627d23",
+            "row": [
+              {
+                "id": "768520b2-8da3-4f46-85be-2808e3a34130",
+                "type": "imageTile",
+                "data": {
+                  "image": {
+                    "alt": "Persona anotando compromisos junto a un portátil",
+                    "source": "generated",
+                    "imageId": "768520b2-8da3-4f46-85be-2808e3a34130:data.image",
+                    "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fcc904e34-41c9-408a-a1b4-c8eac70e8c95%2Fgenerated-image.webp",
+                    "aspectRatio": 1
+                  },
+                  "status": "Available",
+                  "objectFit": "cover"
+                },
+                "columnWidth": 0.45
+              },
+              {
+                "id": "7e049f9f-1560-4c58-b4de-d5196e02b15a",
+                "type": "textTile",
+                "data": {
+                  "text": "Muchas personas creen que una reunión termina cuando se cierra la videollamada, pero en realidad lo que ocurre después es igual de importante. Las acciones que tomes en los minutos y horas siguientes determinan si los acuerdos se cumplen o quedan en el olvido.\n\nParticipar activamente en una reunión incluye dar seguimiento a los temas tratados, asumir con responsabilidad las tareas asignadas y mantener una comunicación clara con el resto del equipo. A continuación te indicamos las acciones más importantes que debes realizar al finalizar cualquier reunión en Teams:",
+                  "align": "start",
+                  "justify": "left",
+                  "capWidth": null,
+                  "textColor": "#222222",
+                  "textAdornment": "none",
+                  "backgroundColor": "#ffffff"
+                },
+                "columnWidth": 0.55
+              }
+            ],
+            "width": "lg",
+            "height": 295
+          },
+          {
+            "id": "pjqhuwtha",
+            "type": "textTile",
+            "data": {
+              "text": "### **<span color=\"#f8f0f0\">Inmediatamente después:</span>**",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "yeqodtiiv"
+          },
+          {
+            "id": "gcrgbrizk",
+            "type": "listTile",
+            "data": {
+              "mode": "Circle",
+              "items": [
+                {
+                  "id": "lst-post1",
+                  "text": "Anota los compromisos que adquiriste"
+                },
+                {
+                  "id": "lst-post2",
+                  "text": "Revisa el chat de la reunión por si hay archivos o información compartida"
+                },
+                {
+                  "id": "lst-post3",
+                  "text": "Envía un mensaje de agradecimiento si la reunión fue importante"
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "zopestjwo"
+          },
+          {
+            "id": "kfgrreliy",
+            "type": "textTile",
+            "data": {
+              "text": "### **<span color=\"#f8f0f0\">En las horas siguientes:</span>**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "uysjtrvxh"
+          },
+          {
+            "id": "tbtjudlta",
+            "type": "listTile",
+            "data": {
+              "mode": "Staircase",
+              "items": [
+                {
+                  "id": "lst-comp1",
+                  "text": "Cumple con los compromisos acordados en los plazos definidos"
+                },
+                {
+                  "id": "lst-comp2",
+                  "text": "Si quedaron tareas pendientes, agrégalas a tu lista de trabajo"
+                },
+                {
+                  "id": "lst-comp3",
+                  "text": "Si la reunión fue grabada, compártela con quien la necesite"
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "rolazhsiu"
+          },
+          {
+            "id": "jbjhjmphc",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p13",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "nkrysvprj"
+          }
+        ]
+      },
+      {
+        "id": "ca54c775-dfca-4d9d-8baa-ac35d6333581",
+        "title": "El chat de la reunión",
+        "blocks": [
+          {
+            "id": "0115d478-a234-4616-a799-062c98db0b9c",
+            "type": "textTile",
+            "data": {
+              "text": "## **El chat de la reunión: información que permanece**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "d616d451-82df-49b4-bcf1-de74e3c3336e"
+          },
+          {
+            "id": "2f8ed28f-2f62-4ab8-b87a-1fc868c7a5cc",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Todo lo que se comparte en el chat durante una reunión de Teams queda guardado y accesible después. Este es un recurso muy valioso para recuperar información.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "02c49aca-2033-489c-a4e6-072983aca342"
+          },
+          {
+            "id": "686f6e5e-61ab-45ba-b628-b28c0d26c8ab",
+            "type": "listTile",
+            "data": {
+              "mode": "Staircase",
+              "items": [
+                {
+                  "id": "ch1",
+                  "text": "Para ver el chat de una reunión pasada, ve al ícono de **Chat** en el menú lateral de Teams"
+                },
+                {
+                  "id": "ch2",
+                  "text": "Busca el nombre de la reunión en la lista de conversaciones. Tendrá el mismo nombre que el evento del calendario."
+                },
+                {
+                  "id": "ch3",
+                  "text": "Dentro del chat encontrarás todos los mensajes enviados durante la reunión, archivos compartidos y la grabación (si se realizó)"
+                },
+                {
+                  "id": "ch4",
+                  "text": "Puedes descargar archivos desde el chat haciendo clic en ellos y seleccionando **Descargar**"
+                },
+                {
+                  "id": "ch5",
+                  "text": "Si la reunión fue grabada, verás un video en el chat. Haz clic en él para reproducirlo directamente desde Teams."
+                }
+              ],
+              "columns": "1"
+            },
+            "rowId": "557f298b-3c9b-4783-a8cd-c5d4d79b149a"
+          },
+          {
+            "id": "ce97c06b-2fb9-43c6-be28-c332dd23f7c4",
+            "type": "noteTile",
+            "data": {
+              "content": "**Recuerda:** El chat de la reunión está disponible para todas las personas que fueron invitadas. Si alguien no pudo asistir, puede ver el chat y la grabación para conocer los temas tratados."
+            },
+            "rowId": "3f42f7cc-639a-455f-95db-23e8c20cce99"
+          },
+          {
+            "id": "zrnunkxfk",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p14",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "mebgphdma"
+          }
+        ]
+      },
+      {
+        "id": "8a7f51aa-0613-495c-9707-588417483560",
+        "title": "Proceso completo para responder y unirse",
+        "blocks": [
+          {
+            "id": "6e7bd72e-4f94-45c0-a627-08da1e3c2910",
+            "type": "textTile",
+            "data": {
+              "text": "## **Proceso completo: de la invitación a la reunión**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "07ca4a4e-8087-4e2d-bc7d-bf7481476f67"
+          },
+          {
+            "id": "be6ea45b-e593-4cf0-bcc7-5774a0a7f5ad",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Repasa el proceso completo que sigue una persona participante desde que recibe una invitación hasta que termina la reunión.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "7e52d7c2-0916-4af7-812a-4ba130f8ebec"
+          },
+          {
+            "id": "fcc5d9b2-6047-44ac-abbd-9b47793c3104",
+            "type": "timelineTile",
+            "data": {
+              "events": [
+                {
+                  "id": "t4tl1",
+                  "date": "Etapa 1",
+                  "media": null,
+                  "content": "### Recibo la invitación\n\nLlega un correo a mi bandeja de entrada con los detalles de la reunión, el enlace de acceso y los botones de respuesta.",
+                  "alignment": null
+                },
+                {
+                  "id": "t4tl2",
+                  "date": "Etapa 2",
+                  "media": null,
+                  "content": "### Leo y evalúo\n\nReviso el título, fecha, hora y agenda para entender de qué trata la reunión y si puedo o debo asistir.",
+                  "alignment": null
+                },
+                {
+                  "id": "t4tl3",
+                  "date": "Etapa 3",
+                  "media": null,
+                  "content": "### Respondo la invitación\n\nHago clic en **Aceptar**, **Tentativo** o **Rechazar** según mi disponibilidad. Si no puedo, propongo un nuevo horario.",
+                  "alignment": null
+                },
+                {
+                  "id": "t4tl4",
+                  "date": "Etapa 4",
+                  "media": null,
+                  "content": "### Me preparo\n\nReviso la agenda, preparo los materiales o información que necesito, verifico que mi micrófono y cámara funcionen.",
+                  "alignment": null
+                },
+                {
+                  "id": "t4tl5",
+                  "date": "Etapa 5",
+                  "media": null,
+                  "content": "### Me uno puntualmente\n\nMinutos antes de la reunión, hago clic en el enlace desde el correo o desde el calendario de Teams.",
+                  "alignment": null
+                },
+                {
+                  "id": "t4tl6",
+                  "date": "Etapa 6",
+                  "media": null,
+                  "content": "### Participo activamente\n\nAtengo las normas de etiqueta: micrófono silenciado cuando no hablo, cámara activa, participo en el chat si necesito comunicarme sin interrumpir.",
+                  "alignment": null
+                },
+                {
+                  "id": "t4tl7",
+                  "date": "Etapa 7",
+                  "media": null,
+                  "content": "### Actúo después de la reunión\n\nAnoto mis compromisos, reviso el chat por archivos e información compartida, y cumplo con las tareas acordadas.",
+                  "alignment": null
+                }
+              ],
+              "cyclical": false,
+              "alignment": "center",
+              "showDates": true
+            },
+            "rowId": "a6dd76d4-35a3-4a89-a86d-bb0360e1b798"
+          },
+          {
+            "id": "qijtocosc",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p15",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "zplgzdkoo"
+          }
+        ]
+      },
+      {
+        "id": "c04f9297-e132-41e1-b4c9-521cc9aab427",
+        "title": "Preguntas frecuentes sobre reuniones",
+        "blocks": [
+          {
+            "id": "84bed354-80f6-45d5-9ffb-e93d39717329",
+            "type": "textTile",
+            "data": {
+              "text": "## **Preguntas frecuentes sobre reuniones en Teams**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "f8d26116-8860-42ec-a1f6-6099c520f23d"
+          },
+          {
+            "id": "7ffddd42-5e4f-47b1-ab20-511bcc481a40",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">Estas son las dudas más comunes que tienen las personas participantes al recibir y responder invitaciones a reuniones de Teams.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "bdf9d38a-8eee-49a4-8d96-d29eb8550be1"
+          },
+          {
+            "id": "ohnhryntk",
+            "type": "flashcardsTile",
+            "data": {
+              "mode": "grid",
+              "items": [
+                {
+                  "id": "t4faq1",
+                  "back": "%%Sí. Si no tienes Teams instalado, puedes hacer clic en el enlace de la invitación y unirte directamente desde tu **navegador web** (Chrome, Edge o Firefox). No necesitas instalar nada.%%",
+                  "front": "**¿Puedo unirme sin tener Teams instalado?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "t4faq2",
+                  "back": "%%No te preocupes. Puedes cambiar tu respuesta en cualquier momento. Abre el correo original de la invitación y haz clic en **Aceptar** o **Tentativo** para actualizar tu respuesta.%%",
+                  "front": "**¿Qué pasa si accidentalmente rechacé la invitación?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "t4faq3",
+                  "back": "%%Depende de los permisos que quien organiza haya configurado. Por norma general, no se debe reenviar invitaciones a personas que no fueron incluidas por quien organiza, especialmente en reuniones confidenciales.%%",
+                  "front": "**¿Puedo reenviar la invitación a otra persona?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "t4faq4",
+                  "back": "%%No. Una vez que la reunión finaliza, el enlace deja de funcionar. Sin embargo, si la reunión fue grabada, puedes acceder a la grabación desde el chat de la reunión en Teams.%%",
+                  "front": "**¿Se puede acceder a la reunión si ya terminó?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                },
+                {
+                  "id": "t4faq5",
+                  "back": "%%Técnicamente sí, pero no es recomendable porque producirá eco de audio. Si cambias de dispositivo, primero cierra la sesión en el dispositivo anterior antes de unirte desde el nuevo.%%",
+                  "front": "**¿Puedo unirme desde dos dispositivos?**",
+                  "backType": "text",
+                  "backImage": null,
+                  "frontType": "text",
+                  "frontImage": null
+                }
+              ]
+            },
+            "rowId": "ijyjinmmq",
+            "width": "lg"
+          },
+          {
+            "id": "yvakqewpq",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "btn-p16",
+                  "label": "Siguiente",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "boarbkzii"
+          }
+        ]
+      },
+      {
+        "id": "xogkwkekl",
+        "blocks": [
+          {
+            "id": "ftztuawws",
+            "type": "textTile",
+            "data": {
+              "text": "## **¡Pon a prueba lo que aprendiste!**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "bdtfqkgat",
+            "width": "lg"
+          },
+          {
+            "id": "ucfgkntll",
+            "type": "textTile",
+            "data": {
+              "text": "Ha llegado el momento de demostrar todo lo que aprendiste en esta lección. Pondrás a prueba tus conocimientos sobre **responder a una reunión de Teams enviada por correo**: cómo llega la invitación, qué significan los botones de respuesta, cómo aceptar o proponer un nuevo horario, unirte desde el calendario o el correo, la sala de espera, la etiqueta en videorreuniones y las acciones que debes tomar al finalizar.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "zsazkbtsb"
+          },
+          {
+            "id": "qniistcng",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Persona frente al computador concentrada resolviendo una tarea",
+                "source": "generated",
+                "imageId": "qniistcng:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2F267c72c8-d5c1-47f0-b97d-4e0768b419c7%2Fgenerated-image.jpg",
+                "aspectRatio": 1.78
+              },
+              "objectFit": "contain"
+            },
+            "rowId": "wvrzekims",
+            "width": "sm",
+            "height": 284
+          },
+          {
+            "id": "fhplytwao",
+            "type": "textTile",
+            "data": {
+              "text": "Esta evaluación está compuesta por preguntas de selección múltiple basadas en situaciones prácticas relacionadas con reuniones en Teams. Cada pregunta evalúa tu comprensión sobre los temas trabajados en la lección.\n\n**Recuerda:**\n\n- **Lee cada pregunta con calma** antes de responder.\n- Puedes volver a revisar los contenidos si lo necesitas antes de comenzar.\n- Cada pregunta incluye una breve retroalimentación que te ayudará a reforzar lo aprendido.",
+              "align": "center",
+              "justify": "left",
+              "capWidth": null,
+              "textAdornment": "none",
+              "backgroundColor": "#FFFFFF"
+            },
+            "rowId": "kawhkthao"
+          },
+          {
+            "id": "dothsekup",
+            "type": "buttonsTile",
+            "data": {
+              "size": "medium",
+              "align": "start",
+              "items": [
+                {
+                  "id": "2ace6a4f-d079-4de9-b534-ad82d92934cb",
+                  "label": "Comenzar Evaluación",
+                  "style": "primary",
+                  "destination": {
+                    "type": "next",
+                    "value": ""
+                  }
+                }
+              ],
+              "justify": "left",
+              "fullWidth": false
+            },
+            "rowId": "vzzhngwxd"
+          }
+        ]
+      },
+      {
+        "id": "rogtttecy",
+        "title": "Pregunta 1",
+        "blocks": [
+          {
+            "id": "lsbwjclve",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 1**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "wslesowgz",
+            "width": "lg"
+          },
+          {
+            "id": "gromifedl",
+            "type": "questionTile",
+            "data": {
+              "graded": true,
+              "options": [
+                {
+                  "id": "q1a",
+                  "text": "Aceptar, para que quien organiza cuente contigo con certeza.",
+                  "correct": false,
+                  "feedback": "Incorrecto: Aceptar indica que asistirás con seguridad. Si tienes dudas, esta opción no refleja tu situación real."
+                },
+                {
+                  "id": "q1b",
+                  "text": "Tentativo, porque podrías asistir pero no es seguro.",
+                  "correct": true,
+                  "feedback": "¡Correcto! Tentativo le comunica a quien organiza que tienes intención de asistir, pero que aún hay incertidumbre. Es la respuesta más honesta en esta situación."
+                },
+                {
+                  "id": "q1c",
+                  "text": "Rechazar, porque no tienes certeza de poder ir.",
+                  "correct": false,
+                  "feedback": "Incorrecto: Rechazar implica que definitivamente no asistirás. Si existe posibilidad de ir, esta opción no es la correcta."
+                },
+                {
+                  "id": "q1d",
+                  "text": "No responder y esperar a ver si puedes asistir.",
+                  "correct": false,
+                  "feedback": "Incorrecto: No responder dificulta la organización de la reunión. Siempre es mejor informar a quien organiza de tu situación."
+                }
+              ],
+              "question": "Recibes una invitación a una reunión de Teams, pero no tienes certeza de poder asistir. ¿Cuál es la opción más adecuada para responder?",
+              "feedbackMode": "granular",
+              "selectMultiple": false,
+              "randomizeOptions": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true
+            },
+            "rowId": "hlohoudxb",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "lbbrhteae",
+        "title": "Pregunta 2",
+        "blocks": [
+          {
+            "id": "wwbzdlfhs",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 2**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "dqmofrixq",
+            "width": "lg"
+          },
+          {
+            "id": "aaphkxjii",
+            "type": "matchingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "m1",
+                  "match": "Al recibir la invitación",
+                  "choice": "Aceptar o responder la invitación"
+                },
+                {
+                  "id": "m2",
+                  "match": "En la pantalla previa",
+                  "choice": "Verificar micrófono y cámara"
+                },
+                {
+                  "id": "m3",
+                  "match": "En la sala de espera",
+                  "choice": "Esperar a que quien organiza te admita"
+                },
+                {
+                  "id": "m4",
+                  "match": "Durante la reunión",
+                  "choice": "Silenciar el micrófono cuando no hablas"
+                },
+                {
+                  "id": "m5",
+                  "match": "Al finalizar la reunión",
+                  "choice": "Anotar los compromisos adquiridos"
+                }
+              ],
+              "title": "Relaciona cada acción con el momento en que ocurre durante el proceso de una reunión de Teams.",
+              "contributingToScore": true
+            },
+            "rowId": "mchoptbkd",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "jwdpttqkd",
+        "title": "Pregunta 3",
+        "blocks": [
+          {
+            "id": "fmvwdpuqs",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 3**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "bmqxnzdel",
+            "width": "lg"
+          },
+          {
+            "id": "fjpxszlwd",
+            "type": "textTile",
+            "data": {
+              "text": "<span color=\"#040404\">A continuación verás una serie de **acciones relacionadas con las reuniones de Teams**. Tu tarea es arrastrar cada acción a la columna que corresponde según el momento en que se realiza:</span>\n\n- <span color=\"#040404\">**Antes de la reunión:** acciones que haces cuando recibes la invitación o mientras te preparas.</span>\n- <span color=\"#040404\">**Durante la reunión:** comportamientos y acciones mientras la reunión está activa.</span>\n- <span color=\"#040404\">**Después de la reunión:** lo que debes hacer una vez que la videollamada finaliza.</span>\n\n<span color=\"#040404\">Arrastra cada tarjeta a la categoría correcta y luego verifica tus respuestas.</span>",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#222222",
+              "textAdornment": "none",
+              "backgroundColor": "#ffffff"
+            },
+            "rowId": "fbjaxwnad"
+          },
+          {
+            "id": "vpohvoxhd",
+            "type": "sortingTile",
+            "data": {
+              "categories": [
+                {
+                  "id": "cat1",
+                  "items": [
+                    {
+                      "id": "s1",
+                      "content": "Aceptar la invitación enviada por correo"
+                    },
+                    {
+                      "id": "s2",
+                      "content": "Proponer un nuevo horario si no puedes asistir"
+                    },
+                    {
+                      "id": "s3",
+                      "content": "Revisar el calendario para confirmar disponibilidad"
+                    }
+                  ],
+                  "content": "Antes de la reunión"
+                },
+                {
+                  "id": "cat2",
+                  "items": [
+                    {
+                      "id": "s4",
+                      "content": "Silenciar el micrófono cuando no estás hablando"
+                    },
+                    {
+                      "id": "s5",
+                      "content": "Usar el chat para compartir información"
+                    },
+                    {
+                      "id": "s6",
+                      "content": "Esperar en la sala de espera hasta que te admitan"
+                    }
+                  ],
+                  "content": "Durante la reunión"
+                },
+                {
+                  "id": "cat3",
+                  "items": [
+                    {
+                      "id": "s7",
+                      "content": "Anotar los compromisos adquiridos"
+                    },
+                    {
+                      "id": "s8",
+                      "content": "Revisar archivos compartidos en el chat"
+                    },
+                    {
+                      "id": "s9",
+                      "content": "Cumplir las tareas asignadas en los plazos acordados"
+                    }
+                  ],
+                  "content": "Después de la reunión"
+                }
+              ]
+            },
+            "rowId": "qdlioldvq",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "isqwbwnsh",
+        "title": "Pregunta 4",
+        "blocks": [
+          {
+            "id": "ylzljbhlc",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 4**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "oasvmeacw",
+            "width": "lg"
+          },
+          {
+            "id": "zcwszziin",
+            "type": "rankingTile",
+            "data": {
+              "items": [
+                {
+                  "id": "r1",
+                  "text": "Recibir la invitación a la reunión en tu correo"
+                },
+                {
+                  "id": "r2",
+                  "text": "Responder la invitación con Aceptar, Tentativo o Rechazar"
+                },
+                {
+                  "id": "r3",
+                  "text": "Ingresar a Teams cuando llegue la hora de la reunión"
+                },
+                {
+                  "id": "r4",
+                  "text": "Pasar por la pantalla previa para verificar cámara y micrófono"
+                },
+                {
+                  "id": "r5",
+                  "text": "Esperar en la sala de espera hasta que te admitan"
+                },
+                {
+                  "id": "r6",
+                  "text": "Entrar a la reunión y participar activamente"
+                }
+              ],
+              "graded": true,
+              "feedback": "El orden correcto sigue el flujo completo: recibir la invitación → responder → acceder a Teams → pantalla previa → sala de espera → participar en la reunión.",
+              "question": "Ordena los siguientes pasos en el orden correcto para unirte a una reunión de Teams a la que te invitaron por correo, desde el primero hasta el último.",
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "feedbackWhenCorrect": "¡Excelente! Conoces perfectamente el proceso completo para unirte a una reunión de Teams."
+            },
+            "rowId": "wqysjsagd",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "jctlpazcp",
+        "title": "Pregunta 5",
+        "blocks": [
+          {
+            "id": "phtoridhx",
+            "type": "textTile",
+            "data": {
+              "text": "## **Pregunta 5**",
+              "align": "start",
+              "justify": "left",
+              "capWidth": null,
+              "textColor": "#ffffff",
+              "textAdornment": "title",
+              "backgroundColor": {
+                "alias": "accent-1"
+              }
+            },
+            "rowId": "didhxjfis",
+            "width": "lg"
+          },
+          {
+            "id": "arldtbyss",
+            "type": "shortAnswerTile",
+            "data": {
+              "graded": true,
+              "grader": "ai",
+              "examples": [
+                {
+                  "id": "arhcqzeba",
+                  "grade": "correct",
+                  "answer": "Debo hacer clic en el enlace de la reunión, esperar en la sala de espera hasta que me admitan, entrar con el micrófono en silencio para no interrumpir y revisar el chat para ver qué se ha tratado hasta ese momento.",
+                  "feedback": "Excelente respuesta. Incluye los pasos clave: acceder, sala de espera, entrar sin interrumpir y usar el chat para contextualizarse."
+                },
+                {
+                  "id": "oysruibcc",
+                  "grade": "partial",
+                  "answer": "Entro a la reunión lo más rápido posible y me uno a la conversación.",
+                  "feedback": "Respuesta parcial. Es correcto unirse rápidamente, pero falta mencionar entrar en silencio, la sala de espera y revisar el chat para no interrumpir."
+                },
+                {
+                  "id": "inboqhjox",
+                  "grade": "incorrect",
+                  "answer": "Llamo a quien organiza para avisarle que llegué tarde.",
+                  "feedback": "Llamar a quien organiza no es el procedimiento correcto. Debes unirte directamente a través del enlace de la reunión o desde el calendario de Teams."
+                }
+              ],
+              "question": "Imagina que llegas tarde a una reunión de Teams a la que ya habías aceptado asistir. ¿Qué pasos debes seguir para unirte sin interrumpir a las demás personas participantes?",
+              "closeMatch": true,
+              "allowPartial": false,
+              "finalFeedbackMode": "full",
+              "contributingToScore": true,
+              "gradingInstructions": "La respuesta correcta debe mencionar: acceder al enlace de la reunión o desde el calendario de Teams, pasar por la sala de espera si aplica, activar el micrófono en silencio al entrar, no interrumpir la conversación en curso y ponerse al día con lo que se discutió usando el chat."
+            },
+            "rowId": "wcnkecsjt",
+            "width": "lg"
+          }
+        ]
+      },
+      {
+        "id": "vovlyulgm",
+        "blocks": [
+          {
+            "id": "jexrlrven",
+            "type": "imageTile",
+            "data": {
+              "image": {
+                "alt": "Trofeo dorado con confeti",
+                "source": "generated",
+                "imageId": "jexrlrven:data.image",
+                "codeActivitySrc": "https://storage.googleapis.com/mindsmith/uploads%2Fe50523d6-d8a4-4d9b-9e78-48e5370e0aba%2Fgenerated-image.webp",
+                "aspectRatio": 1.78
+              },
+              "status": "Available",
+              "objectFit": "custom"
+            },
+            "rowId": "bcwdkezyi",
+            "height": 506
+          },
+          {
+            "id": "zreomnskz",
+            "type": "textTile",
+            "data": {
+              "text": "# ¡Felicitaciones!\n\nHas completado esta lección. Ahora sabes cómo **responder a una reunión de Teams**: aceptar o declinar invitaciones, unirte desde el correo o el calendario, manejar la sala de espera, participar con etiqueta profesional y dar seguimiento a los acuerdos.\n\n**¡Nos vemos en la siguiente lección!**",
+              "align": "center",
+              "justify": "center",
+              "capWidth": null,
+              "textAdornment": "box",
+              "backgroundColor": {
+                "alias": "accent-2"
+              }
+            },
+            "rowId": "bvzazlzqw"
+          }
+        ]
+      }
+    ],
+    "settings": {
+      "exitButton": true,
+      "viewingMode": "horizontal",
+      "hideTitlePage": true,
+      "reportingMode": "pass/incomplete",
+      "scoredContent": "all",
+      "displayRestart": true,
+      "scoredSectionId": null,
+      "sidebarStartOpen": false,
+      "useNewLearnerNav": true,
+      "assessmentRetries": 0,
+      "courseDisplayMode": "list",
+      "narrationAutoplay": false,
+      "navigationFreedom": "restricted",
+      "passingPercentage": 0,
+      "completionCriteria": "assessmentAndView",
+      "entranceAnimations": true,
+      "includeCertificate": false,
+      "previewDescription": null,
+      "requireInteractives": false,
+      "learnerEntranceSurvey": false,
+      "completionPresentation": "dialog",
+      "showPoweredByMindsmith": false,
+      "enhancedScormIntegration": false,
+      "learnerEntranceSurveyEmail": false
+    },
+    "language": "ES-419",
+    "backgroundInfo": null,
+    "newTileLook": true
+  }
+}
