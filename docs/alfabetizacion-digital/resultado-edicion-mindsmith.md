@@ -1,27 +1,25 @@
-# Resultado de la edición en Mindsmith (15 y 16 de diciembre de 2026)
+# Edición y restauración de las lecciones en Mindsmith
 
-Las 16 lecciones están editadas según `instrucciones-edicion-mindsmith.md`. Ninguna quedó publicada y Moodle no se tocó. El texto anterior está en `respaldo-mindsmith-2026-12-15/`.
+## Qué pasó
+- **15 y 16 de diciembre de 2026:** se editaron por error las 16 lecciones de «Alfabetización Digital». Paula aclaró que ese curso no se tocaba.
+- **16 de diciembre:** a pedido de Paula, se restauraron las 16 lecciones desde la copia completa en `respaldo-mindsmith-2026-12-15/json/`.
+- Moodle no se tocó en ningún momento y ninguna lección se publicó. El curso «Herramientas Digitales para el Crecimiento de PYMES» no se modificó.
 
-## Qué tienen ahora todas las lecciones
-- Nota mínima de 80 % en la comprobación.
-- Pantalla «En tu trabajo».
-- Botón «Volver al curso» (course/view.php?id=67).
-- Lenguaje neutro y fechas de 2027.
-- Caso Distribuidora Cordillera en los ejemplos.
-- Videos y simuladores intactos.
+## Verificación contra la copia original
+Las 16 lecciones tienen hoy:
+- el mismo número de páginas que el original;
+- nota mínima de aprobación en 0 %;
+- los mismos videos y simuladores;
+- ni la pantalla «En tu trabajo» ni el botón «Volver al curso».
 
-## Correcciones de contenido
-- **3.2 (IA):** sin GPT‑3.5 ni chat.openai.com. Ahora nombra ChatGPT, Gemini, Copilot y Meta AI, y la edad mínima.
-- **5.1 (Teams):** la grabación se guarda en OneDrive/SharePoint. Teams gratis no graba y sus reuniones son de 60 min y 100 personas.
-- **4.1 y 4.3 (Outlook):** rutas del Outlook nuevo y del clásico.
-- **4.2 (atajos):** Ctrl+G guarda; Ctrl+N es negrita y Ctrl+S subrayado.
-- **1.2:** «Explorador de archivos» y textos del escritorio en español.
-- **2.1:** microsoft365.com y la app «Microsoft Copilot».
+El texto coincide en 1,000 en 14 lecciones. Las otras dos:
+- **4.4:** 0,999. Tres bloques de las páginas 14 y 15 quedaron con ancho completo; el texto es idéntico.
+- **1.2:** 0,975. Se perdió una lista interna del editor con 6 descripciones de puntos en inglés. Los 6 puntos que ve la persona están iguales.
 
-## Pendientes para revisar
-1. **Lección 3.2:** el ejemplo de prompt quedó con el precio «$20.000». Hay que confirmarlo o quitarlo.
-2. **Botón «Volver al curso»:** probar en Moodle que abre en la misma ventana. Aparte de 2.3, solo está verificado en el contenido de 3.1; en las otras 6 lecciones de 1.1 a 3.3 solo lo dice la confirmación de Mindsmith. En 4.1, 4.3, 4.4, 5.2 y 5.3 Mindsmith no permitió configurarlo.
-3. **Lección 5.3:** revisar los botones de navegación en el editor. Mindsmith avisó de dos referencias antiguas.
-4. **Simulador de la lección 5.1:** sigue con nombres genéricos (archivo externo; cambiarlo a mano).
-5. **Títulos sobre fondo de color:** tienen bajo contraste. Viene del diseño original.
-6. **Revisión en pantalla:** falta una revisión visual en vista de estudiante.
+## Diferencias de formato que no cambian ninguna palabra
+- **4.2:** en el correo de ejemplo de la página 9 faltan dos saltos de línea después de «Cordialmente,».
+- **2.2:** la negrita de «Función SUMA» y «Función PROMEDIO» quedó guardada en otro formato; se ve igual.
+- **3.1:** el doble espacio y las líneas vacías de la página 4 se guardaron con espacios de no separación; se ve igual.
+- **4.2, 4.3 y 4.4:** las tablas tienen un párrafo vacío interno que no se ve.
+
+`instrucciones-edicion-mindsmith.md` queda solo como registro: esos cambios **no** están aplicados.
